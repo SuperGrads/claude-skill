@@ -1,6 +1,6 @@
 # Bài đăng mạng xã hội
 
-Áp dụng cho: Facebook (trang cá nhân, nhóm), X/Twitter (bài đơn, chuỗi thread), Threads, Zalo, caption, bình luận. Gồm cả bài tiếng Việt và tiếng Anh.
+Áp dụng cho: Facebook (trang cá nhân, nhóm), X/Twitter (bài đơn, chuỗi thread), Threads, Zalo, caption, bình luận. Giọng mặc định: giọng 5 trong `giong-viet.md`; bài nhóm kỹ thuật dùng giọng 6.
 
 ---
 
@@ -45,13 +45,8 @@
 - Không đánh số kiểu "1/🧵"; dùng "1/", "2/" hoặc không đánh số.
 - Bài cuối: tóm một câu hoặc dẫn link, không hô hào "Follow để xem thêm!" trừ khi người dùng muốn.
 
-### Ngách công nghệ & AI (bài tiếng Anh)
-Các dấu hiệu AI tiếng Anh cần tránh:
-- Từ: *delve, tapestry, testament, landscape, realm, crucial, pivotal, seamless, robust, leverage, unlock, harness, elevate, game-changer, revolutionize, cutting-edge, navigate (the complexities of)*.
-- Khung: *"In today's fast-paced world…"*, *"It's not just X, it's Y."*, *"Here's the thing:"*, *"Let that sink in."*, *"X is a double-edged sword."*, kết bằng *"The future is here."*
-- Dấu gạch ngang dài (—) dày đặc; dấu hai chấm "giật gân" sau mỗi câu mở.
-- Tiêu đề con viết hoa Từng Chữ Cái Đầu.
-Sửa: câu ngắn, động từ mạnh, nói việc đã làm/đã thấy ("I tried X on Y. It failed at Z."). Với người viết không phải bản ngữ, giữ tiếng Anh đơn giản và đúng; đơn giản đọc thật hơn hoa mỹ.
+### Bài tiếng Anh
+Đọc `tieng-anh.md` (danh sách từ, khung câu AI tiếng Anh và quy tắc cho thread).
 
 ## Ví dụ ngắn
 
@@ -71,10 +66,4 @@ Sửa: câu ngắn, động từ mạnh, nói việc đã làm/đã thấy ("I t
 
 (Số tiết, lớp, thời gian ở đây là ví dụ minh họa; khi sửa bài thật, chỉ dùng số liệu người dùng đưa.)
 
-**X tiếng Anh – trước:**
-> In today's fast-paced world, AI is revolutionizing the landscape of industrial maintenance. It's not just a tool — it's a game-changer. 🚀
-
-**Sau:**
-> Fed 3 months of DCS alarm logs to an LLM. It grouped 4,000 alarms into 12 root causes in a few minutes. Two of the 12 were wrong. Still faster than doing it by hand.
-
-(Đây là ví dụ minh họa giọng; con số phải là số liệu thật của người dùng.)
+Ví dụ bài X tiếng Anh: xem cuối `tieng-anh.md`.

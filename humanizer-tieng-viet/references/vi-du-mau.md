@@ -1,6 +1,6 @@
 # Ví dụ mẫu trọn vẹn: trước và sau
 
-Các ví dụ cho thấy mức độ sửa mong muốn. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
+Bảy ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
 
 ---
 
@@ -73,3 +73,30 @@ Các ví dụ cho thấy mức độ sửa mong muốn. Chú ý: bản sau **kh�
 > Anh em ở nhà máy khác vệ sinh lưới lọc biến tần bao lâu một lần?
 
 **Đã sửa:** mở bằng vấn đề thật; giữ ba việc bảo trì của bản gốc nhưng đặt vào câu chuyện; bỏ emoji, hashtag, "Chúc các bạn thành công"; chỗ cần trải nghiệm thật thì để `[cần bổ sung]` thay vì bịa.
+
+---
+
+## Ví dụ 6. Báo cáo sự cố kỹ thuật (giọng kỹ thuật)
+
+**Trước:**
+> Trong quá trình vận hành, hệ thống biến tần đã xảy ra sự cố quá nhiệt, gây ảnh hưởng không nhỏ đến sự ổn định của dây chuyền. Ngay sau khi phát hiện, tổ kỹ thuật đã nhanh chóng tiến hành kiểm tra một cách khẩn trương và toàn diện. Qua quá trình kiểm tra, nguyên nhân được xác định là do lưới lọc bị bám bụi. Sau khi được vệ sinh, thiết bị đã hoạt động trở lại bình thường, góp phần đảm bảo vận hành an toàn, ổn định và hiệu quả.
+
+**Sau (giữ đúng thông tin bản gốc có):**
+> Biến tần báo quá nhiệt trong lúc vận hành. Tổ kỹ thuật kiểm tra và thấy lưới lọc bám bụi. Sau khi vệ sinh lưới lọc, biến tần chạy lại bình thường.
+> [cần bổ sung: thời điểm báo lỗi, mã cảnh báo, nhiệt độ trước/sau, thời gian dừng máy]
+
+**Đã sửa:** bỏ "gây ảnh hưởng không nhỏ" (không có số liệu), "nhanh chóng… khẩn trương và toàn diện" (C2), "tiến hành" (C12), bị động "được xác định", "được vệ sinh" (B7), đuôi "góp phần đảm bảo… an toàn, ổn định và hiệu quả" (C8 + B1). Báo cáo sự cố cần số liệu, nên đánh dấu chỗ cần bổ sung thay vì tự điền.
+
+---
+
+## Ví dụ 7. Tin nhắn trả lời đồng nghiệp (sai người đọc, F1)
+
+Bối cảnh: tổ trưởng hỏi trong nhóm Zalo "Chiều nay có thay được quạt cell A3 không?". Người hỏi đã biết cell A3 hay quá nhiệt.
+
+**Trước:**
+> Dạ, như anh đã biết, cell A3 thời gian qua thường xuyên xảy ra hiện tượng quá nhiệt, đặc biệt vào những ngày nắng nóng. Em đã kiểm tra và nhận thấy quạt có dấu hiệu yếu, tốc độ giảm so với các cell khác. Bên cạnh đó, kho đã có sẵn quạt dự phòng cùng mã. Vì vậy, em nghĩ chiều nay hoàn toàn có thể tiến hành thay thế được ạ.
+
+**Sau:**
+> Dạ được anh. Kho có sẵn quạt cùng mã, em cần dừng cell A3 chừng [cần bổ sung: thời gian] để thay.
+
+**Đã sửa:** đưa câu trả lời lên đầu; bỏ phần kể lại điều tổ trưởng đã biết; giữ đúng hai thông tin người hỏi cần để quyết (có vật tư, cần dừng máy).

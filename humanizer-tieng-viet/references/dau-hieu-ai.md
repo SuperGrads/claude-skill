@@ -1,183 +1,229 @@
 # Danh mục dấu hiệu văn AI tiếng Việt
 
-Mỗi mục: dấu hiệu → vì sao lộ → cách sửa → ví dụ trước/sau. Một từ trong danh sách không phải lúc nào cũng sai; nó lộ khi **lặp lại, đứng thay cho nội dung, hoặc dồn dày**. Một lần "quan trọng" có nội dung đi kèm là bình thường.
+42 dấu hiệu, chia 6 nhóm, xếp từ mạnh đến yếu.
+
+- **Nhóm A (mạnh):** thấy một lần là sửa.
+- **Nhóm B–F:** sửa khi lặp lại hoặc đi kèm dấu hiệu khác.
+- Mục ghi *yếu*: người thật cũng hay dùng; chỉ sửa khi cùng đoạn có từ hai dấu hiệu khác.
+
+Một từ trong danh sách không phải lúc nào cũng sai. Nó lộ khi **lặp lại, đứng thay cho nội dung, hoặc dồn dày**.
 
 ---
 
-## Nhóm 1. Từ ngữ sáo, khuếch đại, rỗng nghĩa
+## A. Dàn dựng thay cho nói thẳng (mạnh)
 
-### 1.1. Cụm "đóng vai trò quan trọng/then chốt/không thể thiếu"
-Lộ vì: nói rằng có vai trò nhưng không nói vai trò gì.
-Sửa: nói thẳng nó làm gì.
+### A1. "Không chỉ… mà còn…", "Không phải X, mà là Y"
+Gồm cả dạng tách hai câu ("Điều này không có nghĩa là X. Nó có nghĩa là Y.") và dạng đuôi phủ định ("…, không cần đoán").
+Lộ vì: vế phủ định nêu điều không ai nói, để vế sau nghe to hơn. Thêm sức nặng mà không thêm ý.
+Sửa: nói thẳng vế sau. Chỉ giữ phép đối khi vế phủ định sửa một hiểu lầm người đọc thật sự có, hoặc cả hai vế đều mang thông tin.
+- Trước: *Đây không chỉ là một câu chuyện cổ tích, mà còn là bài học sâu sắc về lòng biết ơn.*
+- Sau: *Truyện dạy trẻ con nhớ ơn người đã giúp mình.*
+- Trước (tách câu): *Sửa máy không có nghĩa là thay linh kiện. Nó có nghĩa là tìm ra nguyên nhân.*
+- Sau: *Sửa máy là tìm ra nguyên nhân trước khi thay linh kiện.*
+
+### A2. Câu kết một dòng, câu cụt "kịch tính"
+"Đó mới là điều quan trọng.", "Hãy suy ngẫm.", "Và đó là bài học."; dãy câu cụt ("Không ồn ào. Không phô trương. Chỉ lặng lẽ."); câu sau ví dụ gọi tên điều ví dụ vừa cho thấy ("Điều này cho thấy tầm quan trọng của…"); cùng một kiểu câu kết sau mọi đoạn.
+Sửa: bỏ câu kết lặp ý. Gộp dãy câu cụt thành một câu có nội dung. Giữ câu ngắn khi nó mang thông tin mới.
+- Trước: *Người mẹ thức trắng đêm canh con sốt. Không than vãn. Không một lời kể lể. Đó chính là tình mẫu tử.*
+- Sau: *Người mẹ thức trắng đêm canh con sốt mà sáng ra không kể với ai.*
+
+### A3. Câu nghe sâu sắc (châm ngôn giả)
+"Suy cho cùng", "Xét đến cùng", "Bản chất của vấn đề là", "Câu hỏi thật sự là", "Điều thực sự quan trọng là", "X là ngôn ngữ của Y", "X không phải công cụ mà là tấm gương".
+Sửa: thay câu châm ngôn bằng nhận định cụ thể.
+- Trước: *Suy cho cùng, kỷ luật chính là ngôn ngữ của thành công.*
+- Sau: *Bạn nào làm bài tập đều mỗi tối thường thi ổn hơn bạn chỉ học dồn.*
+
+### A4. Màn dạo đầu trước khi vào ý
+"Hãy cùng khám phá…", "Dưới đây là những điều bạn cần biết", "Chúng ta hãy cùng tìm hiểu", "Không để các bạn phải chờ lâu", "Thành thật mà nói?", "Nói thật nhé:", "Điều đáng nói là", "Phần khó nhất là…", "Điểm mấu chốt nằm ở chỗ".
+Sửa: bỏ màn dạo đầu, nói luôn ý. "Phần khó nhất là X" → nói X.
+- Trước: *Có đáng mua không? Thành thật mà nói? Còn tùy.*
+- Sau: *Đáng mua hay không tùy anh dùng nhiều hay ít.*
+
+### A5. Cãi với người không có mặt
+"Nói vậy không có nghĩa là…", "Tôi không nói rằng…", "Cần nói rõ là…", "Có thể nhiều người sẽ nghĩ… nhưng", "Một cách dễ dãi là…".
+Lộ vì: trả lời một phản bác chưa ai nêu, thường là thừa từ bản nháp.
+Sửa: bỏ; nếu trong đó có một nhận định thật thì nói thẳng nhận định.
+
+### A6. Câu hỏi tu từ rồi tự trả lời
+- Trước: *Vậy điều gì làm nên sức hấp dẫn của bài thơ? Đó chính là giọng điệu tâm tình.*
+- Sau: *Bài thơ hấp dẫn trước hết nhờ giọng tâm tình.*
+
+### A7. Mở bài triết lý, thời đại hóa
+"Văn học là tấm gương phản chiếu cuộc sống", "Từ xưa đến nay", "Mỗi người trong chúng ta ai cũng…", "Trong bối cảnh … ngày nay", "Trong thời đại 4.0", "Trong kỷ nguyên số".
+Sửa: vào thẳng đối tượng, hoặc mở bằng một hiện tượng/chi tiết cụ thể có thật.
+- Trước: *Trong bối cảnh xã hội hiện đại ngày nay, vấn đề nghiện điện thoại đang ngày càng nhức nhối.*
+- Sau: *Giờ ra chơi, nhiều nhóm học sinh ngồi cạnh nhau mà mỗi em nhìn một màn hình.*
+
+### A8. Kết bằng tổng kết lặp lại và hô hào
+"Tóm lại", "Nhìn chung", "Như vậy, qua những phân tích trên", "Hãy cùng nhau…", "Mỗi chúng ta cần…", "Tương lai đang rộng mở phía trước".
+Sửa: dừng ở ý mạnh nhất hoặc sự kiện cụ thể cuối cùng. Bài văn học sinh vẫn cần kết bài, nhưng không chép lại thân bài.
+
+---
+
+## B. Nhịp theo luật
+
+### B1. Liệt kê ba vế cố định
+"sâu sắc, tinh tế và giàu cảm xúc", "nhanh chóng, hiệu quả và tiện lợi"; ở quy mô đoạn: ba ví dụ song song rồi một câu bài học.
+Sửa: kiểm từng vế có thêm ý riêng không. Giữ vế đúng nhất, gộp, hoặc phát triển một vế. Giữ ba vế khi nội dung thật có ba phần (ví dụ mục tiêu theo mẫu: năng lực – phẩm chất).
+
+### B2. Lặp chủ ngữ, lặp cách mở câu
+"Tác giả… Tác giả… Nhà văn…", "Em… Em… Em…".
+Sửa: gộp câu, đổi chủ ngữ ("ông", "nhà văn"), lược chủ ngữ khi rõ, hoặc mở câu bằng hành động. Không cấm tuyệt đối: lặp có chủ ý để tạo nhịp thì giữ.
+
+### B3. Nhịp câu đều tăm tắp
+Câu nào cũng 20–30 chữ, đoạn nào cũng 4 câu, câu nào cũng mở bằng chủ ngữ.
+Sửa: chen câu ngắn 4–8 chữ; đưa trạng ngữ lên đầu ở vài câu; để đoạn dài ngắn khác nhau.
+
+### B4. Từ nối dày đặc ở đầu câu
+"Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Đồng thời", "Không những vậy", "Trước hết… Tiếp theo… Cuối cùng", "Qua đó", "Từ đó", "Nhờ vậy".
+Sửa: bỏ quá nửa. Ý nối với nhau bằng nội dung.
+
+### B5. Rào đón chồng chất (*yếu*)
+"có thể phần nào", "ở một mức độ nhất định", "trong một số trường hợp có lẽ", "dường như có thể".
+Sửa: giữ một lời rào đúng chỗ khi thật sự chưa chắc. Giữ nguyên phạm vi áp dụng, cảnh báo an toàn, điều kiện kỹ thuật.
+
+### B6. Dấu gạch ngang dài (—) làm mối nối vạn năng (*yếu một lần*)
+Tiếng Việt ít dùng dấu này giữa câu.
+Sửa: thay bằng dấu phẩy, hai chấm, ngoặc đơn hoặc tách câu. Nếu bài mẫu của người dùng có dùng thì giữ ở mức tương tự. Không động đến dấu gạch trong mã, đường dẫn, mã hiệu thiết bị.
+
+### B7. Bị động "được… bởi", câu giấu người làm (*yếu*)
+- Trước: *Bài thơ được sáng tác bởi Xuân Quỳnh vào năm 1967.*
+- Sau: *Xuân Quỳnh viết bài thơ năm 1967.*
+Văn bản hành chính, biên bản kỹ thuật được giữ bị động khi cần.
+
+---
+
+## C. Thổi phồng và mượn uy tín
+
+Sự kiện bên dưới thường đúng. Giữ sự kiện, bỏ phần trang trí.
+
+### C1. "Đóng vai trò quan trọng/then chốt/không thể thiếu"
+Sửa: nói nó làm gì.
 - Trước: *Chi tiết chiếc lá cuối cùng đóng vai trò vô cùng quan trọng trong truyện.*
 - Sau: *Chiếc lá cuối cùng là thứ giữ Giôn-xi lại với sự sống.*
 
-### 1.2. Phó từ khuếch đại dồn dập: "vô cùng", "hết sức", "cực kỳ", "vô cùng sâu sắc", "đặc biệt"
-Lộ vì: AI tăng cường độ thay cho bằng chứng.
-Sửa: bỏ phó từ; nếu câu yếu đi thì thiếu bằng chứng, không thiếu phó từ.
-- Trước: *Bài thơ mang đến cho người đọc những cảm xúc vô cùng sâu sắc và hết sức xúc động.*
-- Sau: *Đọc đến khổ cuối, người đọc dễ thấy nghẹn lại.*
+### C2. Phó từ khuếch đại dồn dập
+"vô cùng", "hết sức", "cực kỳ", "vô cùng sâu sắc", "đặc biệt", "thực sự".
+Sửa: bỏ phó từ. Câu yếu đi là thiếu bằng chứng, không phải thiếu phó từ.
 
-### 1.3. "Một cách" + tính từ
-"một cách sâu sắc", "một cách hiệu quả", "một cách tinh tế", "một cách sinh động".
+### C3. "Một cách" + tính từ
+"một cách sâu sắc", "một cách hiệu quả", "một cách sinh động".
 Sửa: dùng thẳng tính từ/động từ, hoặc bỏ.
-- Trước: *Tác giả đã khắc họa một cách sinh động và chân thực hình ảnh người mẹ.*
-- Sau: *Tác giả vẽ người mẹ bằng mấy việc rất thật: thức khuya, vá áo, để phần cơm.*
 
-### 1.4. Từ "văn hoa" rỗng: hành trình, bức tranh, dấu ấn, nốt trầm, gam màu, sợi dây kết nối, hành trang, ngọn lửa, chìa khóa
-Lộ vì: ẩn dụ đặt sẵn, dùng cho mọi chủ đề.
-Sửa: giữ khi ẩn dụ thật sự soi sáng nội dung; bỏ khi chỉ trang trí.
-- Trước: *Học tập là một hành trình dài, nơi mỗi bài học là một viên gạch xây nên tương lai.*
-- Sau: *Học là chuyện cả năm, không phải chuyện một buổi.*
+### C4. Ẩn dụ đặt sẵn
+"hành trình", "bức tranh", "dấu ấn", "nốt trầm", "gam màu", "sợi dây kết nối", "hành trang", "ngọn lửa", "chìa khóa", "viên gạch".
+Sửa: giữ khi ẩn dụ soi sáng nội dung; bỏ khi chỉ trang trí.
 
-### 1.5. Cụm "giá trị nhân văn sâu sắc", "thông điệp ý nghĩa", "bài học quý giá"
-Lộ vì: kết luận dán sẵn, không nói giá trị/thông điệp là gì.
-Sửa: phát biểu thẳng thông điệp bằng một câu.
-- Trước: *Qua đó, tác phẩm gửi gắm thông điệp ý nghĩa và giá trị nhân văn sâu sắc.*
-- Sau: *Truyện nhắc rằng một lời xin lỗi muộn vẫn tốt hơn không bao giờ nói.*
+### C5. Kết luận dán sẵn
+"giá trị nhân văn sâu sắc", "thông điệp ý nghĩa", "bài học quý giá", "để lại ấn tượng khó phai".
+Sửa: phát biểu thẳng giá trị/thông điệp bằng một câu cụ thể.
 
-### 1.6. Từ Hán Việt "kêu" thay từ thường
-"hỗ trợ" (giúp), "minh chứng cho" (cho thấy), "tiến hành" (làm), "thực hiện việc" (làm), "mang tính" (có tính / bỏ), "nhằm mục đích" (để), "sở hữu" (có), "trải nghiệm" (thử, gặp).
-Sửa: dùng từ thường nếu không mất sắc thái. Văn bản hành chính được giữ nhiều hơn.
-- Trước: *Học sinh tiến hành thực hiện việc thảo luận nhóm nhằm mục đích tìm hiểu văn bản.*
-- Sau: *Học sinh thảo luận nhóm để tìm hiểu văn bản.*
+### C6. Thổi phồng ý nghĩa
+"đánh dấu bước ngoặt", "mở ra kỷ nguyên mới", "khẳng định vị thế", "để lại dấu ấn đậm nét", "tương lai đầy hứa hẹn"; đoạn rập khuôn "Dù còn nhiều khó khăn… vẫn không ngừng phát triển".
+Sửa: giữ sự kiện, bỏ ý nghĩa gán thêm. Kết ở sự kiện cụ thể cuối cùng hoặc kế hoạch thật nếu nguồn có nêu.
+- Trước: *Năm 2015, nhà máy chính thức đi vào hoạt động, đánh dấu bước ngoặt quan trọng trong sự phát triển của ngành điện khu vực.*
+- Sau: *Nhà máy vận hành từ năm 2015.*
 
-### 1.7. "Không thể phủ nhận", "Có thể nói rằng", "Phải chăng", "Thật vậy"
-Lộ vì: đệm câu, không thêm ý.
-Sửa: xóa, câu vẫn đứng được.
+### C7. Liên hệ mơ hồ
+"gắn liền với", "có liên quan đến", "liên quan mật thiết", "gắn bó với".
+Sửa: nói rõ quan hệ (ông là người sáng lập / là tác giả / làm việc ở…). Không biết rõ thì giữ cách nói mơ hồ.
 
-### 1.8. Thời đại hóa: "Trong bối cảnh … ngày nay", "Trong thời đại 4.0", "Trong xã hội hiện đại", "Trong kỷ nguyên số"
-Lộ vì: mở đầu mặc định của AI cho mọi đề nghị luận.
-Sửa: bỏ, hoặc thay bằng một hiện tượng cụ thể có thật.
-- Trước: *Trong bối cảnh xã hội hiện đại ngày nay, vấn đề nghiện điện thoại đang ngày càng trở nên nhức nhối.*
-- Sau: *Giờ ra chơi, nhiều nhóm học sinh ngồi cạnh nhau mà mỗi em nhìn một màn hình.*
+### C8. Đuôi "góp phần/thể hiện/khẳng định/phản ánh" gắn vào sự kiện
+- Trước: *Ngôi đình sơn màu đỏ và vàng, thể hiện khát vọng ấm no, phản ánh tâm hồn người Việt và góp phần khẳng định bản sắc dân tộc.*
+- Sau: *Ngôi đình sơn đỏ và vàng.* (Giữ phần ý nghĩa chỉ khi nguồn có nói.)
 
----
+### C9. Giọng quảng cáo
+"nằm ẩn mình", "tọa lạc tại", "điểm đến không thể bỏ qua", "trải nghiệm tuyệt vời", "đẳng cấp", "đậm đà bản sắc", "thiên nhiên tươi đẹp", "đột phá".
+Sửa: nói thứ đó là gì, ở đâu, có gì.
 
-## Nhóm 2. Khung câu lặp và kết cấu máy móc
+### C10. Mượn uy tín
+"các chuyên gia cho rằng", "nhiều nghiên cứu chỉ ra", "theo các nhà phê bình", danh sách báo đài đã đưa tin.
+Sửa: biết nguồn thật thì nêu tên và nội dung. Không biết thì bỏ phần dựa dẫm hoặc bỏ nhận định. Thiếu trích nguồn không phải là dấu hiệu.
 
-### 2.1. "Không chỉ … mà còn …" dùng liên tục
-Một lần thì được. Hai lần trong một đoạn là lộ.
-Sửa: tách thành hai câu, hoặc dùng "và", hoặc chọn ý mạnh hơn.
+### C11. Né "là" và "có"
+"đóng vai trò là", "được xem là", "được coi là", "sở hữu", "mang trong mình", "tự hào là".
+Sửa: dùng "là", "có".
+- Trước: *Phòng thí nghiệm sở hữu ba khu riêng biệt và được xem là nơi thực hành của học sinh.*
+- Sau: *Phòng thí nghiệm có ba khu, là nơi học sinh thực hành.*
 
-### 2.2. "Không phải X, mà là Y" để tạo kịch tính
-- Trước: *Đây không chỉ là một câu chuyện, mà là một bài học về lòng biết ơn.*
-- Sau: *Câu chuyện nói về lòng biết ơn.* (hoặc bỏ hẳn nếu đoạn sau đã nói)
+### C12. Từ Hán Việt kêu thay từ thường
+"hỗ trợ" (giúp), "minh chứng cho" (cho thấy), "tiến hành" (làm), "thực hiện việc" (làm), "nhằm mục đích" (để), "trải nghiệm" (thử, gặp).
+Văn bản hành chính, kỹ thuật được giữ nhiều hơn.
 
-### 2.3. Liệt kê ba vế cố định
-"sâu sắc, tinh tế và giàu cảm xúc", "kiến thức, kỹ năng và thái độ" (trừ khi là mục tiêu theo mẫu), "nhanh chóng, hiệu quả và tiện lợi".
-Sửa: giữ vế đúng nhất, hoặc đổi sang hai/bốn vế có nội dung thật.
-
-### 2.4. Câu hỏi tu từ tự trả lời
-- Trước: *Vậy điều gì đã làm nên sức hấp dẫn của bài thơ? Đó chính là giọng điệu tâm tình.*
-- Sau: *Bài thơ hấp dẫn trước hết nhờ giọng tâm tình.*
-
-### 2.5. Nhịp câu đều tăm tắp
-Mỗi câu 20–30 chữ, mỗi đoạn 4 câu, mở bằng chủ ngữ.
-Sửa: chen câu ngắn 4–8 chữ; đổi trật tự (trạng ngữ lên đầu, đảo vị ngữ) ở một vài câu; để đoạn dài ngắn khác nhau.
-
-### 2.6. Từ nối dày đặc ở đầu câu
-"Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Đồng thời", "Không những vậy", "Trước hết… Tiếp theo… Cuối cùng".
-Sửa: bỏ quá nửa. Ý nối với nhau bằng nội dung, không cần từ nối ở mỗi câu.
-
-### 2.7. Lặp chủ ngữ dài
-"Tác giả Tô Hoài… Tác giả Tô Hoài… Nhà văn Tô Hoài…"
-Sửa: dùng "ông", "nhà văn", hoặc lược chủ ngữ khi rõ.
-
-### 2.8. "Qua đó", "Từ đó", "Nhờ vậy" làm cầu nối kết luận ở cuối mọi đoạn
-Sửa: kết đoạn bằng ý mạnh nhất, không cần cầu nối.
+### C13. Câu đệm (*yếu*)
+"Không thể phủ nhận", "Có thể nói rằng", "Phải chăng", "Thật vậy", "Rõ ràng là".
+Sửa: xóa; câu vẫn đứng được.
 
 ---
 
-## Nhóm 3. Mở bài và kết bài kiểu AI
+## D. Trình bày theo luật
 
-### 3.1. Mở vòng vo, triết lý chung
-"Văn học là tấm gương phản chiếu cuộc sống…", "Từ xưa đến nay…", "Mỗi người trong chúng ta ai cũng có…", "Cuộc sống là…".
-Sửa: vào thẳng đối tượng. Với bài văn mẫu có yêu cầu mở bài gián tiếp, dùng một chi tiết cụ thể (một kỷ niệm có thật trong đề, một câu thơ, một hình ảnh) thay cho câu triết lý.
-
-### 3.2. Kết bằng tổng kết lặp lại
-"Tóm lại", "Nhìn chung", "Có thể thấy", "Như vậy, qua những phân tích trên…".
-Sửa: kết bằng một ý mới hơn một chút: một liên hệ, một câu hỏi để ngỏ thật sự, hoặc dừng ở ý mạnh nhất. Bài văn của học sinh vẫn cần kết bài, nhưng không chép lại thân bài.
-
-### 3.3. Kết bằng hô hào
-"Hãy cùng nhau…", "Mỗi chúng ta cần…", "Hãy trân trọng từng khoảnh khắc…".
-Sửa: bỏ, hoặc đổi thành điều người viết tự làm/tự nghĩ: "Em sẽ…" chỉ khi bài yêu cầu liên hệ bản thân.
-
----
-
-## Nhóm 4. Lập luận và giọng điệu
-
-### 4.1. Khen chung chung, không bằng chứng
-"Bài thơ rất hay và ý nghĩa", "Nhân vật được xây dựng thành công".
-Sửa: mỗi lời khen phải trỏ vào một chi tiết trong văn bản. Không có chi tiết thì bỏ lời khen.
-
-### 4.2. Cân bằng giả
-Ý nào cũng kèm "tuy nhiên, cũng cần lưu ý rằng…", "mặt khác…" dù không có mặt trái thật.
-Sửa: chỉ giữ phản đề khi nó có nội dung.
-
-### 4.3. Né tránh, rào đón quá mức
-"có thể phần nào", "ở một mức độ nhất định", "trong một số trường hợp".
-Sửa: nói chắc khi có cơ sở; rào đón một lần ở đúng chỗ.
-
-### 4.4. Cảm xúc khai báo
-"Em vô cùng xúc động", "Tôi cảm thấy rất tự hào".
-Sửa: cho thấy cảm xúc qua phản ứng cụ thể (đọc lại đoạn đó, nhớ đến ai, im lặng…) nếu bài có sẵn chất liệu; không bịa.
-
-### 4.5. Đạo đức hóa mọi thứ
-Mọi đoạn đều kết bằng một bài học.
-Sửa: để bài học ở một chỗ, thường là cuối bài.
-
----
-
-## Nhóm 5. Trình bày
-
-### 5.1. In đậm tràn lan
+### D1. In đậm trang trí
 Sửa: văn xuôi gần như không in đậm. Giáo án chỉ in đậm tên mục và tên hoạt động.
 
-### 5.2. Gạch đầu dòng thay cho văn
-Ý nối với nhau mà bị cắt thành gạch đầu dòng.
-Sửa: gộp thành câu/đoạn. Giữ gạch đầu dòng cho danh sách thật (thiết bị, bước làm, tiêu chí).
+### D2. Gạch đầu dòng có nhãn đậm thay cho văn
+"- **Ưu điểm:** …", "- **Hiệu quả:** …" mà nhãn không mang thông tin riêng.
+Sửa: gộp thành câu/đoạn. Giữ danh sách thật (thiết bị, bước thao tác, tiêu chí, thông số).
 
-### 5.3. Tiêu đề con cho mọi đoạn ngắn
-Sửa: bỏ khi văn bản dưới ~300 chữ hoặc là bài văn.
+### D3. Tiêu đề trang trí
+Viết hoa từng chữ kiểu tiếng Anh ("Kế Hoạch Bài Dạy"), emoji hay mũi tên ở tiêu đề, đường kẻ ngang giữa mọi phần, tiêu đề viết cho kêu thay vì nói phần đó chứa gì.
+Sửa: viết hoa chữ đầu và tên riêng (hoặc viết hoa toàn bộ nếu theo mẫu), bỏ trang trí.
 
-### 5.4. Dấu gạch ngang dài (—) dày đặc
-Tiếng Việt ít dùng dấu này giữa câu.
-Sửa: thay bằng dấu phẩy, hai chấm, ngoặc đơn hoặc tách câu.
-
-### 5.5. Ngoặc kép bao quanh từ thường để nhấn
+### D4. Ngoặc kép bao từ thường để nhấn (*yếu*)
 Sửa: bỏ ngoặc kép, trừ trích dẫn và từ dùng theo nghĩa đặc biệt.
 
-### 5.6. Emoji và hashtag
-Xem `bai-dang-mxh.md`. Trong văn bản sư phạm: không dùng.
-
-### 5.7. Viết hoa sai kiểu tiếng Anh
-"Kế Hoạch Bài Dạy", "Mục Tiêu Bài Học".
-Sửa: chỉ viết hoa chữ đầu và tên riêng, hoặc viết hoa toàn bộ nếu là tiêu đề theo mẫu.
+### D5. Câu đầu lặp lại tiêu đề
+- Trước: *## Bảo trì quạt làm mát \n Bảo trì quạt làm mát là việc quan trọng. \n Quạt bẩn làm biến tần quá nhiệt.*
+- Sau: *## Bảo trì quạt làm mát \n Quạt bẩn làm biến tần quá nhiệt.*
 
 ---
 
-## Nhóm 6. Dấu vết trợ lý
+## E. Đồ thừa từ trợ lý và bản nháp
 
-### 6.1. Câu mở xu nịnh / dẫn nhập
-"Câu hỏi rất hay!", "Dưới đây là…", "Chắc chắn rồi!", "Tôi rất vui được giúp".
-Sửa: xóa sạch khỏi văn bản thành phẩm.
+Bỏ thẳng.
 
-### 6.2. Câu kết mời gọi
-"Hy vọng bài viết hữu ích!", "Nếu cần thêm, đừng ngần ngại…".
-Sửa: xóa.
+### E1. Dấu vết trợ lý (mạnh nhất, dễ sót nhất)
+"Câu hỏi rất hay!", "Chắc chắn rồi!", "Dưới đây là…", "Hy vọng bài viết hữu ích!", "Nếu cần thêm, đừng ngần ngại…", "Bạn có muốn tôi…?".
+Sửa: bỏ lớp vỏ, giữ nội dung.
 
-### 6.3. Chú thích về chính văn bản
-"(Lưu ý: đây là bài mẫu tham khảo)", "Bài viết khoảng 500 chữ".
-Sửa: xóa khỏi thành phẩm; nếu cần, nói với người dùng ở ngoài văn bản.
+### E2. Rào giới hạn hiểu biết, đoán mò lấp chỗ trống
+"Hiện chưa có nhiều thông tin công bố về…", "Dựa trên thông tin hiện có", "Có lẽ ông đã lớn lên trong…", "Người ta cho rằng".
+Sửa: nói thẳng nguồn không có thông tin đó, hoặc bỏ câu. Không giữ phỏng đoán.
 
-### 6.4. Xưng hô lệch vai
-Bài văn mẫu học sinh mà xưng "tôi" kiểu người lớn; bài đăng cá nhân mà xưng "chúng ta" như diễn giả.
-Sửa: theo vai người viết (xem file tương ứng).
+### E3. Viết về chính văn bản
+"Bài viết dưới đây sẽ…", "Bảng sau so sánh…", "Nội dung được tổng hợp từ…", "Phần này được bổ sung để thay thế…", "(Bài khoảng 500 chữ)".
+Sửa: bỏ; nói về đối tượng chứ không nói về bài. Giữ ghi chú nguồn người đọc cần, giữ lưu ý thay đổi việc người đọc phải làm. *Yếu* nếu chỉ một lần.
+
+### E4. Xưng hô lệch vai
+Bài văn mẫu học sinh xưng "tôi" giọng người lớn; bài đăng cá nhân xưng "chúng ta" như diễn giả; giáo án gọi học sinh là "các bạn" khi người dùng quen gọi "các em".
+Sửa: theo vai người viết (xem `giong-viet.md`).
 
 ---
 
-## Bảng tra nhanh: thay thế thường dùng
+## F. Lập luận, giọng điệu và người đọc
+
+### F1. Giải thích lại điều người đọc đã biết
+Trong tin nhắn trả lời, bình luận, email nội bộ: nhắc lại vấn đề, kể lại quá trình chẩn đoán, bày bằng chứng, rồi mới đến kết luận ở dòng cuối.
+Sửa: đưa quyết định lên đầu; chỉ giữ lý do có thể làm người đọc đổi ý và đường link/thông tin họ cần để làm tiếp.
+
+### F2. Khen chung chung, không bằng chứng
+"Bài thơ rất hay và ý nghĩa", "Nhân vật được xây dựng thành công".
+Sửa: mỗi lời khen trỏ vào một chi tiết trong văn bản. Không có chi tiết thì bỏ lời khen.
+
+### F3. Cân bằng giả
+Ý nào cũng kèm "tuy nhiên, cũng cần lưu ý…", "mặt khác…" dù không có mặt trái thật.
+Sửa: chỉ giữ phản đề có nội dung.
+
+### F4. Cảm xúc khai báo
+"Em vô cùng xúc động", "Tôi cảm thấy rất tự hào".
+Sửa: cho thấy cảm xúc qua phản ứng cụ thể nếu bài có sẵn chất liệu ("đọc đến đây em phải dừng lại"); không bịa.
+
+### F5. Bài học ở cuối mọi đoạn
+Sửa: để bài học ở một chỗ, thường là cuối bài, hoặc để người đọc tự rút ra.
+
+---
+
+## Bảng tra nhanh
 
 | Kiểu AI | Thử thay bằng |
 |---|---|
@@ -185,11 +231,17 @@ Sửa: theo vai người viết (xem file tương ứng).
 | góp phần làm nổi bật | làm rõ / cho thấy |
 | mang đến cho người đọc | (bỏ, nói thẳng điều người đọc thấy) |
 | thể hiện một cách sâu sắc | cho thấy rõ |
-| tiến hành / thực hiện việc | làm / (động từ chính) |
+| được xem là / đóng vai trò là | là |
+| sở hữu / mang trong mình | có |
+| tiến hành / thực hiện việc | (động từ chính) |
 | nhằm mục đích | để |
 | bên cạnh đó / ngoài ra | (bỏ) / còn |
-| có thể nói rằng | (bỏ) |
+| có thể nói rằng / không thể phủ nhận | (bỏ) |
 | tóm lại / nhìn chung | (bỏ, kết bằng ý mạnh) |
-| không chỉ… mà còn… (lần 2 trở đi) | và / tách câu |
+| không chỉ… mà còn… | (nói thẳng vế sau) / và |
+| điều này cho thấy tầm quan trọng của | (bỏ) |
 | trong bối cảnh hiện nay | (bỏ, hoặc nêu hiện tượng cụ thể) |
 | giá trị nhân văn sâu sắc | (phát biểu giá trị đó) |
+| đánh dấu bước ngoặt | (bỏ, giữ sự kiện) |
+| các chuyên gia cho rằng | (nêu tên nguồn, hoặc bỏ) |
+| hãy cùng khám phá | (bỏ) |
