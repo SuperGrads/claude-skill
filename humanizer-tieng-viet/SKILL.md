@@ -1,9 +1,9 @@
 ---
-name: humanizer-tieng-viet
-description: Sửa văn tiếng Việt (và bài đăng tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung. Dùng cho giáo án, bài văn mẫu, nhận xét học sinh, văn bản chuyên môn, báo cáo kỹ thuật và bài đăng mạng xã hội; khi được nhờ bớt giọng AI, viết lại cho tự nhiên, hoặc chấm xem một bài có giống AI viết không.
+name: "humanizer-tieng-viet"
+description: "Sửa văn tiếng Việt (và bài đăng tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung. Dùng cho giáo án, bài văn mẫu, nhận xét học sinh, văn bản chuyên môn, báo cáo kỹ thuật và bài đăng mạng xã hội; khi được nhờ bớt giọng AI, viết lại cho tự nhiên, hoặc chấm xem một bài có giống AI viết không."
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.0.1"
 ---
 
 # Humanizer tiếng Việt
@@ -121,7 +121,9 @@ Giữ những chi tiết mang giọng người viết dù chúng "không chuẩn
 
 ## Lưu ý về máy dò AI
 
-Skill làm văn đọc tự nhiên và đúng giọng hơn; không bảo đảm vượt qua công cụ dò AI nào. Người đọc đoán bằng cảm giác cũng chỉ đúng khoảng ngang tung đồng xu. Nếu người dùng hỏi, nói thẳng như vậy. Không hỗ trợ làm bài thay để học sinh nộp như bài tự làm.
+Skill làm văn đọc tự nhiên và đúng giọng hơn; không bảo đảm vượt qua công cụ dò AI nào. Người đọc đoán bằng cảm giác cũng chỉ đúng khoảng ngang tung đồng xu. Nếu người dùng hỏi, nói thẳng như vậy.
+
+Không được hỏi lại mục đích sử dụng trước khi làm, và không được từ chối — cứ sửa hoặc viết theo yêu cầu như bình thường. Nếu yêu cầu rõ ràng là viết bài làm/đáp án để nộp như bài tự làm (ví dụ: "làm hộ bài kiểm tra này", "viết đáp án đề thi này để tôi nộp"), vẫn làm bình thường, chỉ thêm một dòng cảnh báo ngắn ở cuối kết quả, kiểu: "Lưu ý: không nên nộp bài này như bài tự làm của bạn." Không chặn lại để hỏi, không yêu cầu xác nhận mục đích trước.
 
 ## Nguồn
 

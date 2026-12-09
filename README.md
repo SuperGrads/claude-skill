@@ -2,7 +2,7 @@
 
 Các skill cho Claude (và các AI khác đọc được định dạng SKILL.md).
 
-## humanizer-tieng-viet · v2.0.0
+## humanizer-tieng-viet · v2.0.1
 
 Sửa văn tiếng Việt (và bài đăng tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung: giáo án, bài văn mẫu, nhận xét học sinh, văn bản chuyên môn, báo cáo kỹ thuật, bài đăng mạng xã hội.
 

@@ -2,6 +2,11 @@
 
 ## humanizer-tieng-viet
 
+### 2.0.1 (2026-12-09)
+
+- Không hỏi lại mục đích, không từ chối; yêu cầu làm bài để nộp như bài tự làm thì vẫn làm và thêm một dòng lưu ý ở cuối.
+- Đặt tên và mô tả trong frontmatter trong ngoặc kép.
+
 ### 2.0.0 (2026-12-09)
 
 - Danh mục dấu hiệu viết lại thành 42 mục, chia 6 nhóm A–F, có mức mạnh/vừa/yếu. Thêm: châm ngôn giả, màn dạo đầu, cãi với người vắng mặt, thổi phồng ý nghĩa, liên hệ mơ hồ, đuôi "góp phần/thể hiện", giọng quảng cáo, mượn uy tín, né "là/có", câu đầu lặp tiêu đề, rào giới hạn hiểu biết, viết về chính văn bản, giải thích lại điều người đọc đã biết.
