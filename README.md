@@ -1,6 +1,6 @@
 # claude-skills
 
-Các skill cho Claude (và các AI khác đọc được định dạng SKILL.md).
+Các skill cho Claude, Grok, Google Antigravity và các AI khác đọc được định dạng SKILL.md.
 
 ## humanizer-tieng-viet · v2.0.1
 
@@ -44,6 +44,36 @@ Gửi kèm 1–2 bài tự viết để skill bắt chước giọng của bạn
 git clone https://github.com/SuperGrads/claude-skill.git
 cp -r claude-skill/humanizer-tieng-viet ~/.claude/skills/
 ```
+
+**Google Antigravity (App, CLI, IDE):**
+
+Antigravity dùng cùng chuẩn SKILL.md nên chép nguyên thư mục là chạy.
+
+Cài cho mọi dự án, trên Windows (PowerShell):
+```powershell
+git clone https://github.com/SuperGrads/claude-skill.git $env:TEMP\claude-skill
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.gemini\config\skills" | Out-Null
+Copy-Item -Recurse -Force "$env:TEMP\claude-skill\humanizer-tieng-viet" "$env:USERPROFILE\.gemini\config\skills\"
+```
+
+Trên macOS/Linux:
+```bash
+git clone https://github.com/SuperGrads/claude-skill.git /tmp/claude-skill
+mkdir -p ~/.gemini/config/skills
+cp -r /tmp/claude-skill/humanizer-tieng-viet ~/.gemini/config/skills/
+```
+
+Chỉ cho một dự án: chép thư mục vào `<thư mục dự án>/.agents/skills/humanizer-tieng-viet/`.
+
+Cách gọi:
+- Agent tự dùng skill khi thấy phù hợp, hoặc nêu tên skill trong lời nhắn.
+- App: gõ `/humanizer-tieng-viet`.
+- CLI: gõ `/humanizer-tieng-viet`; nếu vừa cài giữa phiên thì chạy `/skills reload` hoặc mở cuộc trò chuyện mới.
+- IDE: xem skill đang bật trong menu Customizations ở khung agent.
+
+Cập nhật bản mới: `git pull` trong thư mục đã clone rồi chép lại như trên.
+
+Tham khảo: [tài liệu Agent skills của Antigravity](https://antigravity.google/docs/skills).
 
 ### Cấu trúc
 
