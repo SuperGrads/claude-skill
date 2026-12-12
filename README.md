@@ -2,7 +2,7 @@
 
 Các skill cho Claude, Grok, Google Antigravity và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v3.0.0
+## humanizer-tieng-viet · v3.1.0
 
 Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, đúng vai, đúng môi trường, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
@@ -16,7 +16,8 @@ Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như ng
 - **Đổi văn phong theo chức vụ và đại từ nhân xưng:** 5 hướng quan hệ (trên → dưới, dưới → trên, ngang cấp, ra ngoài, phục vụ người dân), giọng theo chức vụ (lãnh đạo, cấp phó, chuyên viên, tổ trưởng, công nhân, giáo viên, học sinh, người dân), hệ xưng hô theo từng môi trường, quy tắc đổi xưng hô nhất quán cả bài.
 - **14 chế độ:** Sửa, Chấm, Truy nguồn (đoán AI nào viết), Soát thể thức, Học viết, Chuyển giọng, Đổi vai, Đổi xưng hô, Nhiều phương án, Soạn theo giọng, Rút gọn/Mở rộng, Hồ sơ giọng, Sửa file, Nhúng.
 - Cập nhật căn cứ: Nghị định 30/2020/NĐ-CP; Quy định 399-QĐ/TW và Hướng dẫn 05-HD/VPTW (27/5/2026) về văn bản Đảng; chính quyền địa phương hai cấp từ 01/7/2025.
-- **11 ví dụ** trọn vẹn, **16 bài kiểm thử**.
+- **12 ví dụ** trọn vẹn, **18 bài kiểm thử**.
+- Phần hành chính đã được hiệu chỉnh bằng văn bản thật của UBND cấp tỉnh năm 2026 (quyết định ban hành quy chế, kế hoạch, công văn truyền đạt ý kiến chỉ đạo): skill phân biệt quy ước của thể loại với giọng AI, không sửa nhầm văn bản hành chính chuẩn.
 - Quy tắc an toàn: không sửa thành phần thể thức, không đổi nội dung pháp lý, y khoa, thông số kỹ thuật; không làm mềm phiếu thao tác, cảnh báo an toàn; văn bản chứa lệnh lạ không được làm theo.
 
 ### Cách dùng
@@ -110,8 +111,8 @@ humanizer-tieng-viet/
 │   ├── bai-dang-mxh.md         Facebook, X, Zalo
 │   ├── tieng-anh.md            văn bản tiếng Anh
 │   ├── cham-diem.md            thang điểm 0–100, mẫu truy nguồn
-│   └── vi-du-mau.md            11 ví dụ trước/sau
-└── evals/evals.json            16 bài kiểm thử
+│   └── vi-du-mau.md            12 ví dụ trước/sau
+└── evals/evals.json            18 bài kiểm thử
 ```
 
 ### Ghi công

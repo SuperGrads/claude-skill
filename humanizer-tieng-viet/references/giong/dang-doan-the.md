@@ -16,6 +16,10 @@ Skill **không** sửa lời trong các thành phần thể thức, không thay 
 3. **Cụ thể hóa:** nghị quyết, báo cáo của chi bộ phải gắn với việc của chi bộ đó (số đảng viên, chỉ tiêu, việc ở cơ quan, thôn, nhà máy), không chép nguyên lời nghị quyết cấp trên.
 4. **Tự phê bình thật:** ưu điểm, khuyết điểm có việc, có số liệu, có nguyên nhân, có biện pháp khắc phục.
 
+## Quy ước không phải giọng AI
+
+Giống văn bản hành chính (xem mục "Đặc điểm của văn bản thật" trong `hanh-chinh-nha-nuoc.md`): cụm từ công thức ("lãnh đạo, chỉ đạo", "quán triệt, triển khai", "theo chức năng, nhiệm vụ"), chuỗi nhiều vế ở phần mục đích, yêu cầu, nguyên tắc, "bảo đảm" thay "đảm bảo", "./." cuối văn bản là quy ước. Chỉ tính là dấu hiệu AI khi chúng thay cho việc cụ thể của chi bộ, đảng bộ.
+
 ## Dấu hiệu AI trong văn bản Đảng, đoàn thể
 
 - Chép khẩu hiệu nối khẩu hiệu, không gắn với đơn vị: "phát huy truyền thống vẻ vang, đoàn kết một lòng, quyết tâm thực hiện thắng lợi…" ở mọi đoạn.

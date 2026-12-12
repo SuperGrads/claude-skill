@@ -4,7 +4,7 @@ Dùng cho chế độ **Chấm** ("bài này có giống AI viết không", "ch�
 
 ## Cách tính điểm (0–100, càng cao càng giống AI)
 
-1. Đếm dấu hiệu theo `dau-hieu-ai.md` (A–F), `dau-hieu-nen-tang.md` (G, H) và mục "Dấu hiệu AI trong …" của file giọng tương ứng; bỏ qua chỗ nằm trong trích dẫn, tên riêng, thành phần thể thức, thuật ngữ chuyên ngành.
+1. Đếm dấu hiệu theo `dau-hieu-ai.md` (A–F), `dau-hieu-nen-tang.md` (G, H) và mục "Dấu hiệu AI trong …" của file giọng tương ứng; bỏ qua chỗ nằm trong trích dẫn, tên riêng, thành phần thể thức, thuật ngữ chuyên ngành và quy ước của thể loại (văn bản hành chính, Đảng: xem mục "Đặc điểm của văn bản thật" trong `giong/hanh-chinh-nha-nuoc.md`). Văn bản hành chính thật thường chấm dưới 20 điểm dù câu dài, nhiều cụm công thức.
 2. Cộng điểm thô:
    - Mỗi lần dấu hiệu **nhóm H** (dấu vết kỹ thuật): 10 điểm.
    - Mỗi lần xuất hiện dấu hiệu **nhóm A** hoặc **E1**: 6 điểm.

@@ -14,11 +14,37 @@
 5. **Số liệu, thời hạn, căn cứ cụ thể** thay cho tính từ ("kịp thời", "hiệu quả" chỉ dùng khi có tiêu chí).
 6. **Giữ nguyên thể thức:** Quốc hiệu, Tiêu ngữ, tên cơ quan, số – ký hiệu, địa danh – ngày tháng, tên loại – trích yếu, căn cứ, chữ ký, "Nơi nhận". Skill **không** sửa lời trong các thành phần này, chỉ báo nếu thiếu.
 
+## Đặc điểm của văn bản thật: KHÔNG phải giọng AI
+
+Rút từ văn bản thật đã ký ban hành năm 2026 của UBND cấp tỉnh (quyết định ban hành quy chế, kế hoạch triển khai, công văn truyền đạt ý kiến chỉ đạo). Những đặc điểm dưới đây là **quy ước của thể loại**. Khi chấm hoặc sửa văn bản hành chính, **không** đánh dấu chúng là dấu hiệu AI, **không** sửa bỏ.
+
+**Cụm từ công thức lặp lại là đúng:**
+- "chủ trì, phối hợp với các sở, ngành, Ủy ban nhân dân cấp xã và các cơ quan, đơn vị có liên quan"; "theo chức năng, nhiệm vụ được giao"; "theo quy định của pháp luật"; "tham mưu Ủy ban nhân dân tỉnh"; "chịu trách nhiệm về nội dung thuộc lĩnh vực, địa bàn quản lý".
+- Chuỗi động từ nối bằng dấu phẩy và dấu chấm phẩy trong một câu dài: "rà soát, đánh giá…; tổng hợp, đề xuất…; chịu trách nhiệm…".
+
+**Chuỗi nhiều vế ở phần nguyên tắc, mục đích, yêu cầu là đúng** (không áp dụng B1, C2 ở các phần này):
+- "bảo đảm kịp thời, đồng bộ, hiệu quả"; "thiết thực, tiết kiệm, hiệu quả, phù hợp với điều kiện thực tế"; "khách quan, công khai, minh bạch, đúng tiêu chí, đúng trình tự"; khẩu hiệu nguyên tắc trong ngoặc kép ("đúng – đủ – sạch – sống…").
+- B1, C2 chỉ là dấu hiệu AI khi chuỗi tính từ **thay cho số liệu** ở phần đánh giá kết quả (báo cáo, tổng kết), hoặc chen vào thư, tin, bài phát biểu.
+
+**Từ ngữ, chính tả theo thói quen văn bản nhà nước:**
+- Dùng **"bảo đảm"** (không dùng "đảm bảo"); "hằng năm", "hằng quý".
+- Số dưới 10 viết có số 0 đứng trước khi chỉ số lượng trong văn bản quy phạm, quyết định: "từ 02 doanh nghiệp trở lên", "từ 02 đơn vị hành chính cấp xã".
+- Ngày tháng trong căn cứ viết đầy đủ "ngày 29 tháng 01 năm 2022"; trong thân văn bản được viết gọn "ngày 15/11/2026"; thời hạn ghi "(hoàn thành tháng 9/2027)", "trong tháng 12/2028".
+- Tên cơ quan viết đầy đủ ở lần đầu, viết tắt về sau hoặc trong phụ lục, nơi nhận (UBND, HĐND, CSDL, DNNN, PCT, CVP); định nghĩa viết tắt bằng "(sau đây gọi tắt là …)" hoặc chú thích cuối trang "Sau đây viết tắt là …".
+- Kết thúc phần nội dung bằng "./.".
+- "Thường xuyên" là thời hạn hợp lệ cho nhiệm vụ liên tục (theo dõi, đào tạo); chỉ là lỗi khi gán cho việc có sản phẩm cụ thể.
+
+**Tên cơ quan sau sắp xếp (2025–2026):** Ủy ban nhân dân các xã, phường; Ủy ban nhân dân cấp xã; Sở Nông nghiệp và Môi trường; Sở Nội vụ; Sở Tài chính; Sở Khoa học và Công nghệ; Sở Xây dựng; Chi cục Hải quan khu vực …. Nhắc "cấp huyện, cấp xã trước sắp xếp tổ chức bộ máy" để chỉ tài liệu, việc trong quá khứ là đúng, không phải H7.
+
+**Cách ký và nơi nhận (thể thức, không sửa):** "TM. ỦY BAN NHÂN DÂN / CHỦ TỊCH"; "TM. ỦY BAN NHÂN DÂN / KT. CHỦ TỊCH / PHÓ CHỦ TỊCH"; "TL. CHỦ TỊCH / KT. CHÁNH VĂN PHÒNG / PHÓ CHÁNH VĂN PHÒNG". Nơi nhận: "- Như trên;", "- … (để b/c);", "- Lưu: VT, [đơn vị soạn thảo]." (đôi khi kèm tên viết tắt người soạn).
+
+**Điều thật sự là dấu hiệu AI trong văn bản hành chính** là những thứ văn bản thật **không có**: lời dẫn cảm xúc, ẩn dụ, câu châm ngôn; câu "không chỉ… mà còn" kiểu văn nghị luận; đánh giá kết quả bằng tính từ không số liệu; giải pháp không cơ quan chủ trì, không thời hạn; xưng "chúng tôi", "bạn"; in đậm kiểu blog, emoji; viết sai tên loại hoặc lẫn bố cục của loại văn bản khác; căn cứ đã hết hiệu lực hay cơ quan không còn tồn tại.
+
 ## Dấu hiệu AI riêng trong văn bản hành chính
 
 - Mở bằng đoạn chính sách chung dài trước khi vào việc ("Thực hiện chủ trương lớn của Đảng và Nhà nước về chuyển đổi số, nhằm nâng cao…") khi văn bản không cần căn cứ đó.
 - Tính từ đánh giá không tiêu chí: "đạt nhiều kết quả quan trọng, toàn diện", "chuyển biến tích cực, rõ nét".
-- Liệt kê ba vế cố định: "kịp thời, đúng quy định, hiệu quả"; "công khai, minh bạch, đúng pháp luật" ở mọi câu.
+- Chuỗi tính từ ("kịp thời, đúng quy định, hiệu quả") dùng thay cho số liệu ở phần **đánh giá kết quả**, hoặc lặp ở mọi câu kể cả câu giao việc. (Ở phần nguyên tắc, mục đích, yêu cầu thì đây là quy ước, xem mục trên.)
 - Giải pháp chung chung không chủ thể, không thời hạn: "Tăng cường công tác tuyên truyền…", "Nâng cao chất lượng…".
 - Văn phong dịch, "được thực hiện bởi", "nhằm mục đích để".
 - Gạch đầu dòng in đậm kiểu bài blog, emoji, đề mục câu hỏi.
@@ -26,12 +52,15 @@
 
 ---
 
-### HC-01. Công văn (đề nghị, đôn đốc, trả lời, xin ý kiến)
-- **Dùng khi:** trao đổi công việc giữa cơ quan; trả lời kiến nghị.
+### HC-01. Công văn (đề nghị, đôn đốc, trả lời, xin ý kiến, truyền đạt ý kiến chỉ đạo)
+- **Dùng khi:** trao đổi công việc giữa cơ quan; trả lời kiến nghị; Văn phòng truyền đạt ý kiến chỉ đạo của lãnh đạo.
+- **Thể thức đặc trưng:** trích yếu dạng "V/v …" đặt dưới số, ký hiệu; "Kính gửi:" một hoặc nhiều nơi.
+- **Kiểu truyền đạt ý kiến chỉ đạo** (rất ngắn, một đến ba đoạn): đoạn 1 nêu sự việc, văn bản cấp trên (ngày, số, trích yếu, "gửi kèm theo"); đoạn 2 "[Chức danh, họ tên] có ý kiến chỉ đạo như sau:"; đoạn 3 "Giao [cơ quan] …; …; …./." – chuỗi việc nối bằng dấu chấm phẩy, có căn cứ điều khoản cụ thể ("theo quy định tại Điều 9 Thông tư"). Ký "TL. CHỦ TỊCH / KT. CHÁNH VĂN PHÒNG …".
 - **Xưng hô:** "Kính gửi: [cơ quan/chức danh]"; chủ ngữ là cơ quan ban hành; gọi cơ quan nhận theo tên hoặc "Quý cơ quan" (đối ngoại).
 - **Câu và từ:** đoạn mở nêu căn cứ hoặc lý do trong 1–2 câu; thân nêu việc đề nghị theo từng điểm; kết "UBND xã … đề nghị … quan tâm, phối hợp thực hiện./."
 - **Tránh:** lời cảm ơn dài, thuyết minh vòng vo, nhiều việc trong một công văn.
 - **Mẫu:** *Thực hiện Kế hoạch số …/KH-UBND ngày … của UBND tỉnh, UBND xã An Phú đề nghị các thôn báo cáo số hộ cần hỗ trợ sửa nhà trước ngày 20/12/2026.*
+- **Mẫu (truyền đạt ý kiến chỉ đạo):** *Chủ tịch UBND xã có ý kiến chỉ đạo như sau: Giao Phòng Kinh tế nghiên cứu nội dung Công văn số …; chủ động triển khai theo chức năng, nhiệm vụ được giao; báo cáo kết quả trước ngày 25/12/2026./.*
 
 ### HC-02. Tờ trình
 - **Dùng khi:** đề nghị cấp có thẩm quyền phê duyệt chủ trương, kinh phí, nhân sự, văn bản.
@@ -50,14 +79,16 @@
 ### HC-04. Kế hoạch, chương trình, phương án
 - **Dùng khi:** triển khai một nhiệm vụ, phong trào, sự kiện.
 - **Xưng hô:** cơ quan ban hành; không đại từ.
-- **Câu và từ:** bố cục mục đích – yêu cầu – nội dung – thời gian – kinh phí – tổ chức thực hiện; mỗi nhiệm vụ có cơ quan chủ trì, phối hợp, thời hạn, sản phẩm.
-- **Tránh:** "mục đích" và "yêu cầu" viết giống nhau; nhiệm vụ không chủ thể; thời gian "thường xuyên" cho mọi việc.
+- **Bố cục thường gặp (kế hoạch triển khai văn bản cấp trên):** câu mở "Thực hiện [căn cứ]; …, Ủy ban nhân dân [cấp] ban hành Kế hoạch triển khai thực hiện trên địa bàn … như sau:" → I. MỤC ĐÍCH, YÊU CẦU (1. Mục đích; 2. Yêu cầu, gạch "-") → II. MỤC TIÊU, CHỈ TIÊU CỤ THỂ (mỗi chỉ tiêu mở bằng "1. Về …:" kèm tỷ lệ % và mốc tháng/năm) → III. NHIỆM VỤ VÀ GIẢI PHÁP (gạch "-", ý con "+", thời hạn trong ngoặc) → IV. KINH PHÍ THỰC HIỆN → V. TỔ CHỨC THỰC HIỆN (theo từng cơ quan, cơ quan chủ trì đứng đầu, mục cuối là các sở, ngành, UBND cấp xã; câu kết "Trong quá trình tổ chức thực hiện, nếu có khó khăn, vướng mắc, … kịp thời phản ánh về … để tổng hợp, báo cáo …./.") → Phụ lục bảng: STT | Nội dung nhiệm vụ | Cơ quan chủ trì | Cơ quan phối hợp | Sản phẩm/Kết quả dự kiến | Thời hạn hoàn thành.
+- **Câu và từ:** mỗi nhiệm vụ có cơ quan chủ trì, phối hợp, thời hạn, sản phẩm; chỉ tiêu bằng con số.
+- **Tránh:** "mục đích" và "yêu cầu" viết giống nhau; nhiệm vụ không chủ thể; "thường xuyên" cho việc có sản phẩm cụ thể; chỉ tiêu định tính ("nâng cao rõ rệt").
 - **Mẫu:** *Văn phòng HĐND và UBND xã chủ trì, phối hợp Công an xã rà soát dữ liệu dân cư thôn 1–5; hoàn thành trước 31/01/2027.*
 
 ### HC-05. Quyết định, nghị quyết cá biệt
 - **Dùng khi:** quyết định bổ nhiệm, giao nhiệm vụ, phê duyệt, khen thưởng; nghị quyết HĐND xã, tỉnh.
 - **Xưng hô:** chức danh có thẩm quyền ("CHỦ TỊCH ỦY BAN NHÂN DÂN XÃ …"); "QUYẾT ĐỊNH:" rồi các Điều.
 - **Câu và từ:** câu điều khoản ngắn, mệnh lệnh; mỗi Điều một nội dung; điều cuối giao trách nhiệm thi hành.
+- **Quyết định ban hành kèm quy chế, quy định:** danh sách căn cứ mỗi dòng "Căn cứ …;" (luật kèm các luật sửa đổi, nghị định), dòng "Theo đề nghị của [Giám đốc Sở …] tại Tờ trình số … ngày …;" → Điều 1 ban hành kèm theo; Điều 2 quy định chuyển tiếp (nếu có); Điều 3 hiệu lực thi hành ("thay thế …; bãi bỏ …"; "có hiệu lực thi hành kể từ ngày …") và trách nhiệm thi hành ("Chánh Văn phòng …; Giám đốc các sở; … chịu trách nhiệm thi hành Quyết định này./."). Quy chế kèm theo chia Chương – Điều – khoản (1, 2) – điểm (a, b), Chương I "QUY ĐỊNH CHUNG" mở bằng "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng". Câu dài, nhiều mệnh đề trong điều khoản là bình thường; chỉ sửa khi mơ hồ về chủ thể hay nghĩa vụ.
 - **Tránh:** giải thích, lý lẽ trong phần điều khoản; tính từ.
 - **Mẫu:** *Điều 1. Giao bà Nguyễn Thị A, chuyên viên Phòng Văn hóa – Xã hội, theo dõi công tác chuyển đổi số của xã từ ngày 15/12/2026.*
 

@@ -65,6 +65,7 @@ Sửa: dừng ở ý mạnh nhất hoặc sự kiện cụ thể cuối cùng. B
 ### B1. Liệt kê ba vế cố định
 "sâu sắc, tinh tế và giàu cảm xúc", "nhanh chóng, hiệu quả và tiện lợi"; ở quy mô đoạn: ba ví dụ song song rồi một câu bài học.
 Sửa: kiểm từng vế có thêm ý riêng không. Giữ vế đúng nhất, gộp, hoặc phát triển một vế. Giữ ba vế khi nội dung thật có ba phần (ví dụ mục tiêu theo mẫu: năng lực – phẩm chất).
+**Ngoại lệ:** phần nguyên tắc, mục đích, yêu cầu của văn bản hành chính, văn bản Đảng dùng chuỗi nhiều vế theo quy ước ("bảo đảm kịp thời, đồng bộ, hiệu quả"); không tính là dấu hiệu (xem `giong/hanh-chinh-nha-nuoc.md`, mục "Đặc điểm của văn bản thật").
 
 ### B2. Lặp chủ ngữ, lặp cách mở câu
 "Tác giả… Tác giả… Nhà văn…", "Em… Em… Em…".
@@ -105,6 +106,7 @@ Sửa: nói nó làm gì.
 ### C2. Phó từ khuếch đại dồn dập
 "vô cùng", "hết sức", "cực kỳ", "vô cùng sâu sắc", "đặc biệt", "thực sự".
 Sửa: bỏ phó từ. Câu yếu đi là thiếu bằng chứng, không phải thiếu phó từ.
+**Ngoại lệ:** từ mức độ có trong công thức của văn bản nhà nước ("nghiêm túc", "kịp thời", "tuyệt đối không …") khi gắn với một yêu cầu cụ thể.
 
 ### C3. "Một cách" + tính từ
 "một cách sâu sắc", "một cách hiệu quả", "một cách sinh động".

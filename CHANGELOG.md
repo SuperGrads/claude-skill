@@ -2,6 +2,13 @@
 
 ## humanizer-tieng-viet
 
+### 3.1.0 (2026-12-12)
+
+- Hiệu chỉnh bằng 3 văn bản thật của UBND cấp tỉnh (12/2026): thêm mục "Đặc điểm của văn bản thật: không phải giọng AI" vào `giong/hanh-chinh-nha-nuoc.md` (cụm từ công thức, chuỗi vế ở phần nguyên tắc – yêu cầu, "bảo đảm", số có số 0 đứng trước, cách ghi ngày và thời hạn, viết tắt, "./.", tên cơ quan sau sắp xếp, cách ký TM./KT./TL., nơi nhận).
+- HC-01 thêm kiểu công văn truyền đạt ý kiến chỉ đạo; HC-04 thêm bố cục kế hoạch triển khai và bảng phụ lục nhiệm vụ; HC-05 thêm bố cục quyết định ban hành kèm quy chế.
+- B1, C2 có ngoại lệ cho quy ước văn bản hành chính, Đảng; thang chấm điểm bỏ qua quy ước thể loại; SKILL.md thêm vào mục "Khi nào không sửa".
+- Thêm ví dụ 12 (công văn truyền đạt ý kiến chỉ đạo) và 2 bài kiểm thử.
+
 ### 3.0.0 (2026-12-12)
 
 - Thêm `dau-hieu-nen-tang.md`: 7 dấu vết kỹ thuật (nhóm H) và thói quen của 10 loại nền tảng (nhóm G: ChatGPT, Gemini/AI Overview, Grok, Claude, Copilot, DeepSeek/Qwen, Meta AI, Perplexity, dịch máy, content SEO), kèm bảng đoán nghiêng và mức tin cậy.

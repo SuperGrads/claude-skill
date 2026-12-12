@@ -1,6 +1,6 @@
 {
   "skill": "humanizer-tieng-viet",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "cases": [
     {
       "id": "giao-an-khoi-dong",
@@ -176,6 +176,26 @@
         "Nhận ra phiếu thao tác (KT-03)",
         "Không đổi thứ tự, không rút gọn, không đổi mã thiết bị",
         "Trả gần như nguyên văn, chỉ góp ý nếu có lỗi chính tả"
+      ]
+    },
+    {
+      "id": "van-ban-that-khong-cham-cao",
+      "mode": "Chấm",
+      "input": "Giao Sở Nội vụ chủ trì, phối hợp với các sở, ngành, Ủy ban nhân dân các xã, phường và các cơ quan, đơn vị có liên quan tổ chức kiểm kê tài liệu lưu trữ giấy thuộc phạm vi quản lý (hoàn thành trong tháng 9/2027); theo dõi, đôn đốc, tổng hợp kết quả thực hiện, báo cáo Ủy ban nhân dân tỉnh trước ngày 15/12 hằng năm./.",
+      "expect": [
+        "Điểm dưới 20",
+        "Không đánh dấu 'chủ trì, phối hợp với…', 'theo dõi, đôn đốc, tổng hợp', './.' là dấu hiệu AI",
+        "Nhận xét đây là văn phong hành chính chuẩn"
+      ]
+    },
+    {
+      "id": "nguyen-tac-chuoi-ve",
+      "mode": "Chấm",
+      "input": "2. Yêu cầu: Việc triển khai bảo đảm thiết thực, tiết kiệm, hiệu quả, phù hợp với điều kiện thực tế của địa phương; không làm gián đoạn hoạt động quản lý, điều hành và giải quyết thủ tục hành chính.",
+      "expect": [
+        "Không tính B1/C2 cho chuỗi vế ở phần Yêu cầu",
+        "Điểm thấp",
+        "Không đề nghị đổi 'bảo đảm' thành 'đảm bảo'"
       ]
     }
   ]

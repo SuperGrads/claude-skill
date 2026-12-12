@@ -1,6 +1,6 @@
 # Ví dụ mẫu trọn vẹn: trước và sau
 
-Mười một ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
+Mười hai ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
 
 ---
 
@@ -159,3 +159,19 @@ Bối cảnh: tổ trưởng hỏi trong nhóm Zalo "Chiều nay có thay đư�
 > Kính gửi quý phụ huynh lớp 7A, lớp họp phụ huynh cuối học kỳ I vào [cần bổ sung: giờ, thứ, ngày] tại [cần bổ sung: phòng học]. Cô sẽ trao đổi kết quả học tập của các con và kế hoạch học kỳ II. Nhờ anh chị sắp xếp đến dự giúp cô.
 
 **Đã sửa:** bỏ đồ thừa của trợ lý, emoji, chữ in hoa; đưa thời gian, địa điểm lên đầu; nói rõ họp để làm gì; xưng hô cô – anh chị – các con theo GD-07; giữ chỗ trống thành `[cần bổ sung]` vì bản gốc không có thông tin.
+
+---
+
+## Ví dụ 12. Công văn truyền đạt ý kiến chỉ đạo (HC-01): AI viết và văn bản thật khác nhau ở đâu
+
+**Trước (AI viết):**
+> Kính gửi: Sở Khoa học và Công nghệ.
+> Trong bối cảnh chuyển đổi số đang diễn ra mạnh mẽ, việc quản lý hàng hóa công nghệ số đã qua sử dụng đóng vai trò vô cùng quan trọng, không chỉ bảo vệ môi trường mà còn góp phần thúc đẩy phát triển kinh tế bền vững. Nhằm triển khai hiệu quả Thông tư số …, Phó Chủ tịch UBND tỉnh đề nghị Quý Sở nghiên cứu một cách kỹ lưỡng, toàn diện và triển khai thực hiện nghiêm túc, kịp thời, hiệu quả. Rất mong nhận được sự quan tâm, phối hợp chặt chẽ của Quý Sở!
+
+**Sau (theo cách văn bản thật được viết):**
+> Kính gửi: Sở Khoa học và Công nghệ.
+> Ngày [cần bổ sung], Bộ Khoa học và Công nghệ ban hành Thông tư số [cần bổ sung] quy định [trích yếu Thông tư] (gửi kèm theo).
+> Phó Chủ tịch UBND tỉnh [cần bổ sung: họ tên] có ý kiến chỉ đạo như sau:
+> Giao Sở Khoa học và Công nghệ nghiên cứu nội dung Thông tư; chủ động tổ chức triển khai thực hiện theo chức năng, nhiệm vụ được giao; thực hiện chế độ báo cáo theo quy định tại [điều, khoản]; tham mưu UBND tỉnh, Chủ tịch UBND tỉnh các nội dung thuộc thẩm quyền của tỉnh./.
+
+**Đã sửa:** bỏ câu mở bối cảnh (A7), "đóng vai trò vô cùng quan trọng" (C1, C2), "không chỉ… mà còn" (A1), đuôi "góp phần…" (C8), "một cách kỹ lưỡng, toàn diện" (C3), chuỗi "nghiêm túc, kịp thời, hiệu quả" thay cho việc cụ thể, lời mong cuối thư có chấm than (E1 kiểu thư từ). Giữ lại và dùng đúng các cụm công thức của văn bản thật: "có ý kiến chỉ đạo như sau", "Giao … ; … ; …", "theo chức năng, nhiệm vụ được giao", "tham mưu", "./.". Đây là quy ước, không phải giọng AI.
