@@ -1,6 +1,6 @@
 # Bài đăng mạng xã hội
 
-Áp dụng cho: Facebook (trang cá nhân, nhóm), X/Twitter (bài đơn, chuỗi thread), Threads, Zalo, caption, bình luận. Giọng mặc định: giọng 5 trong `giong-viet.md`; bài nhóm kỹ thuật dùng giọng 6.
+Áp dụng cho: Facebook (trang cá nhân, nhóm), X/Twitter (bài đơn, chuỗi thread), Threads, Zalo, caption, bình luận. Giọng mặc định: DS-01 (`giong/doi-song-ca-nhan.md`); bài nhóm kỹ thuật dùng KT-07; trang của chính quyền dùng HC-11; bán hàng dùng DS-09.
 
 ---
 

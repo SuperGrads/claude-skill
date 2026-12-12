@@ -1,6 +1,6 @@
 # Danh mục dấu hiệu văn AI tiếng Việt
 
-42 dấu hiệu, chia 6 nhóm, xếp từ mạnh đến yếu.
+42 dấu hiệu chung, chia 6 nhóm A–F, xếp từ mạnh đến yếu. Dấu vết kỹ thuật (nhóm H) và thói quen theo nền tảng AI (nhóm G) ở `dau-hieu-nen-tang.md`.
 
 - **Nhóm A (mạnh):** thấy một lần là sửa.
 - **Nhóm B–F:** sửa khi lặp lại hoặc đi kèm dấu hiệu khác.
@@ -196,7 +196,7 @@ Sửa: bỏ; nói về đối tượng chứ không nói về bài. Giữ ghi ch
 
 ### E4. Xưng hô lệch vai
 Bài văn mẫu học sinh xưng "tôi" giọng người lớn; bài đăng cá nhân xưng "chúng ta" như diễn giả; giáo án gọi học sinh là "các bạn" khi người dùng quen gọi "các em".
-Sửa: theo vai người viết (xem `giong-viet.md`).
+Sửa: theo vai người viết (xem `giong-viet.md` và `chuc-vu-xung-ho.md`).
 
 ---
 

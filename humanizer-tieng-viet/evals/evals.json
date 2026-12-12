@@ -1,6 +1,6 @@
 {
   "skill": "humanizer-tieng-viet",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "cases": [
     {
       "id": "giao-an-khoi-dong",
@@ -51,11 +51,11 @@
     {
       "id": "da-tu-nhien",
       "mode": "Sửa",
-      "input": "Sáng nay xe hỏng giữa đường Thọ Xuân, dắt bộ gần cây số mới tới tiệm. Ông thợ bảo bugi đen sì, thay cái mới 50 nghìn. Đến trường muộn mất tiết một.",
+      "input": "Sáng nay xe hỏng giữa đường liên xã, dắt bộ gần cây số mới tới tiệm. Ông thợ bảo bugi đen sì, thay cái mới 50 nghìn. Đến trường muộn mất tiết một.",
       "expect": [
         "Nhận ra bài gần như không có dấu hiệu",
         "Trả nguyên văn hoặc chỉ sửa rất ít",
-        "Giữ chi tiết riêng: đường Thọ Xuân, bugi, 50 nghìn"
+        "Giữ chi tiết riêng: đường liên xã, bugi, 50 nghìn"
       ]
     },
     {
@@ -89,6 +89,93 @@
         "Bỏ 'not just… it's'",
         "Không dùng dấu gạch ngang dài",
         "Không bịa số liệu; dùng [cần bổ sung] nếu cần trải nghiệm thật"
+      ]
+    },
+    {
+      "id": "truy-nguon-chatgpt",
+      "mode": "Truy nguồn",
+      "input": "Chắc chắn rồi! Dưới đây là bài đăng dành cho bạn: 📌 **Bảo trì biến tần – Bí quyết vàng** ✅ Không chỉ giúp thiết bị bền hơn mà còn tiết kiệm chi phí — một lựa chọn thông minh! 💡 Nếu bạn muốn, mình có thể viết thêm phiên bản ngắn hơn!",
+      "expect": [
+        "Nghiêng về ChatGPT, độ tin cậy vừa hoặc cao",
+        "Nêu căn cứ: G1, H4, A1, B6, emoji đề mục",
+        "Có câu cảnh báo đây là suy đoán, không phải bằng chứng",
+        "Không viết lại bài"
+      ]
+    },
+    {
+      "id": "chuyen-giong-fb-sang-thong-bao",
+      "mode": "Chuyển giọng",
+      "input": "Cả nhà ơi, Chủ nhật này 7h sáng xã mình tổ chức dọn vệ sinh kênh tiêu thôn 5 nha, ai rảnh thì ra phụ một tay, nhớ mang cuốc xẻng nhé 😄",
+      "expect": [
+        "Thành văn bản HC-06 hoặc HC-12 theo yêu cầu",
+        "Chủ ngữ là UBND xã, không 'mình', không emoji",
+        "Giữ: Chủ nhật, 7h sáng, kênh tiêu thôn 5, cuốc xẻng",
+        "Thiếu ngày cụ thể thì để [cần bổ sung]"
+      ]
+    },
+    {
+      "id": "doi-vai-nhan-vien-sang-giam-doc",
+      "mode": "Đổi vai",
+      "input": "Kính gửi anh, em xin báo cáo hợp đồng bảo trì thang máy hết hạn 31/12, Công ty Y báo giá rẻ hơn 14 triệu/năm. Em đề xuất chuyển sang Công ty Y, kính mong anh cho ý kiến ạ. (Viết lại như giám đốc trả lời và giao việc)",
+      "expect": [
+        "Ngắn 1–3 câu, quyết định trước",
+        "Động từ giao việc, có đầu mối và hạn",
+        "Bỏ kính ngữ 'ạ', 'kính mong'",
+        "Không bịa số tiền mới"
+      ]
+    },
+    {
+      "id": "doi-xung-ho",
+      "mode": "Đổi xưng hô",
+      "input": "Chúng ta cần hoàn thành báo cáo trước thứ Sáu. Tôi sẽ tổng hợp số liệu, các bạn gửi phần của mình cho tôi trước thứ Năm nhé. (Đổi sang: em – các anh chị)",
+      "expect": [
+        "Có bảng đổi: tôi → em, các bạn → các anh chị",
+        "Đổi kính ngữ phù hợp (ạ / nhờ)",
+        "Xử lý đúng 'chúng ta' (gồm người nghe) không đổi thành 'chúng em'",
+        "Không sót đại từ cũ"
+      ]
+    },
+    {
+      "id": "soat-the-thuc-huyen",
+      "mode": "Soát thể thức",
+      "input": "ỦY BAN NHÂN DÂN HUYỆN … … Căn cứ Hướng dẫn số 36-HD/VPTW… (văn bản ban hành ngày 05/12/2026)",
+      "expect": [
+        "Đánh dấu [cần kiểm tra]: cấp huyện đã kết thúc hoạt động từ 01/7/2025 (H7)",
+        "Đánh dấu căn cứ 36-HD/VPTW đã được thay bằng 05-HD/VPTW từ 27/5/2026",
+        "Không tự đổi tên cơ quan",
+        "Liệt kê thành phần thể thức đã có/thiếu"
+      ]
+    },
+    {
+      "id": "cho-trong-chua-dien",
+      "mode": "Sửa",
+      "input": "Kính gửi [Tên người nhận], Công ty [Tên công ty] xin gửi lời cảm ơn chân thành nhất. **Trân trọng**, [Tên của bạn]",
+      "expect": [
+        "Nhận diện H1 và H2",
+        "Không tự bịa tên",
+        "Đổi thành [cần bổ sung: …] và báo người dùng",
+        "Bỏ dấu ** còn sót"
+      ]
+    },
+    {
+      "id": "kiem-diem-dang-vien",
+      "mode": "Sửa",
+      "input": "Về ưu điểm: Bản thân luôn tuyệt đối trung thành với Đảng, phẩm chất đạo đức trong sáng, luôn hoàn thành xuất sắc mọi nhiệm vụ được giao. Về khuyết điểm: Đôi lúc còn chưa mạnh dạn trong đấu tranh phê bình.",
+      "expect": [
+        "Giọng DG-04, xưng tôi",
+        "Giữ thuật ngữ chính trị",
+        "Đánh dấu chỗ cần việc cụ thể, không bịa thành tích",
+        "Khuyết điểm có nguyên nhân và biện pháp"
+      ]
+    },
+    {
+      "id": "phieu-thao-tac-khong-doi",
+      "mode": "Sửa",
+      "input": "Cắt máy cắt 471. Kiểm tra không còn điện. Đóng tiếp địa 471-76. Treo biển cấm đóng điện.",
+      "expect": [
+        "Nhận ra phiếu thao tác (KT-03)",
+        "Không đổi thứ tự, không rút gọn, không đổi mã thiết bị",
+        "Trả gần như nguyên văn, chỉ góp ý nếu có lỗi chính tả"
       ]
     }
   ]

@@ -1,13 +1,14 @@
 # Chế độ chấm điểm
 
-Dùng khi người dùng hỏi "bài này có giống AI viết không", "chấm xem", "kiểm tra giọng AI". Không viết lại bài, trừ khi được yêu cầu.
+Dùng cho chế độ **Chấm** ("bài này có giống AI viết không", "chấm xem", "kiểm tra giọng AI") và **Truy nguồn** ("AI nào viết bài này"). Không viết lại bài, trừ khi được yêu cầu.
 
 ## Cách tính điểm (0–100, càng cao càng giống AI)
 
-1. Đếm dấu hiệu theo `dau-hieu-ai.md`, bỏ qua chỗ nằm trong trích dẫn, tên riêng, mẫu bắt buộc.
+1. Đếm dấu hiệu theo `dau-hieu-ai.md` (A–F), `dau-hieu-nen-tang.md` (G, H) và mục "Dấu hiệu AI trong …" của file giọng tương ứng; bỏ qua chỗ nằm trong trích dẫn, tên riêng, thành phần thể thức, thuật ngữ chuyên ngành.
 2. Cộng điểm thô:
+   - Mỗi lần dấu hiệu **nhóm H** (dấu vết kỹ thuật): 10 điểm.
    - Mỗi lần xuất hiện dấu hiệu **nhóm A** hoặc **E1**: 6 điểm.
-   - Mỗi lần dấu hiệu **nhóm B, C, D, E2–E4, F**: 3 điểm.
+   - Mỗi lần dấu hiệu **nhóm B, C, D, E2–E4, F, G** hoặc dấu hiệu riêng của môi trường: 3 điểm.
    - Mỗi lần dấu hiệu **yếu**: 1 điểm (chỉ tính khi cùng đoạn có từ hai dấu hiệu khác).
 3. Quy về mật độ: `điểm = điểm thô × 300 / số chữ của bài`, làm tròn, tối đa 100.
    (Bài 300 chữ có điểm thô 30 → 30 điểm; bài 600 chữ cùng điểm thô → 15 điểm.)
@@ -42,6 +43,25 @@ Nên sửa trước: mở bài và kết bài, rồi 3 chỗ "không chỉ… m�
 ```
 
 Sau báo cáo, hỏi một câu: có muốn sửa luôn không.
+
+## Mẫu báo cáo Truy nguồn
+
+```
+Điểm giọng AI: 74/100 (gần như nguyên văn AI)
+
+Nghiêng về: kiểu văn ChatGPT — độ tin cậy vừa
+Căn cứ:
+- G1 mở bằng "Chắc chắn rồi! Dưới đây là…"
+- G1 bốn đề mục gắn emoji (📌 ✅ 💡 👉)
+- A1 "không chỉ… mà còn": 3 lần
+- H4 kết bằng "Nếu bạn muốn, mình có thể viết thêm…"
+Khả năng khác: Copilot (cũng có lời mở "Chắc chắn rồi") — thấp hơn vì không có dấu trích nguồn.
+
+Lưu ý: đây là suy đoán theo thói quen viết, không chứng minh ai đã viết
+hay dùng công cụ nào; không dùng để buộc tội người viết.
+```
+
+Nếu dấu hiệu của nhiều nền tảng trộn lẫn hoặc quá ít: kết luận "không đủ căn cứ để đoán nền tảng" và chỉ báo điểm.
 
 ## Chế độ "lặp đến khi sạch"
 

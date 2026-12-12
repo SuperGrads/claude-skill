@@ -1,6 +1,6 @@
 # Ví dụ mẫu trọn vẹn: trước và sau
 
-Bảy ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
+Mười một ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
 
 ---
 
@@ -100,3 +100,62 @@ Bối cảnh: tổ trưởng hỏi trong nhóm Zalo "Chiều nay có thay đư�
 > Dạ được anh. Kho có sẵn quạt cùng mã, em cần dừng cell A3 chừng [cần bổ sung: thời gian] để thay.
 
 **Đã sửa:** đưa câu trả lời lên đầu; bỏ phần kể lại điều tổ trưởng đã biết; giữ đúng hai thông tin người hỏi cần để quyết (có vật tư, cần dừng máy).
+
+---
+
+## Ví dụ 8. Công văn của UBND xã (HC-01, chế độ Sửa)
+
+**Trước:**
+> Thực hiện chủ trương lớn của Đảng và Nhà nước về chuyển đổi số quốc gia, nhằm nâng cao hiệu quả công tác quản lý nhà nước một cách toàn diện, đồng bộ và hiệu quả, UBND xã trân trọng đề nghị các thôn tích cực, chủ động triển khai thực hiện nghiêm túc việc rà soát, cập nhật dữ liệu dân cư. Đây không chỉ là nhiệm vụ chính trị quan trọng mà còn là trách nhiệm của mỗi cán bộ, góp phần xây dựng chính quyền số hiện đại, phục vụ nhân dân ngày càng tốt hơn.
+
+**Sau:**
+> Thực hiện Kế hoạch số [cần bổ sung: số, ngày] của UBND tỉnh về rà soát dữ liệu dân cư, UBND xã đề nghị Trưởng các thôn:
+> 1. Rà soát, đối chiếu danh sách nhân khẩu của thôn với danh sách xã gửi kèm; ghi rõ trường hợp sai lệch.
+> 2. Gửi kết quả về Văn phòng HĐND và UBND xã trước ngày [cần bổ sung: ngày].
+> Trong quá trình thực hiện, nếu có vướng mắc, liên hệ [cần bổ sung: tên, số điện thoại cán bộ phụ trách].
+
+**Đã sửa:** thay câu chủ trương chung bằng căn cứ cụ thể (để trống vì bản gốc không có); bỏ "một cách toàn diện, đồng bộ và hiệu quả" (C3, B1), "tích cực, chủ động… nghiêm túc" (C2), "không chỉ… mà còn" (A1), đuôi "góp phần xây dựng…" (C8); tách việc thành bước có hạn và đầu mối. Thể thức (Quốc hiệu, số ký hiệu, nơi nhận) giữ nguyên, không có trong đoạn này.
+
+---
+
+## Ví dụ 9. Bản kiểm điểm đảng viên (DG-04)
+
+**Trước:**
+> Về ưu điểm: Bản thân luôn tuyệt đối trung thành với Đảng, có lập trường tư tưởng chính trị vững vàng, phẩm chất đạo đức trong sáng, lối sống giản dị, luôn hoàn thành xuất sắc mọi nhiệm vụ được giao, đoàn kết, gương mẫu, được đồng chí, đồng nghiệp tin yêu.
+> Về khuyết điểm: Đôi lúc còn chưa mạnh dạn trong đấu tranh phê bình.
+
+**Sau (giữ đúng những gì người viết cung cấp, đánh dấu chỗ cần chất liệu thật):**
+> Về ưu điểm: Tôi chấp hành nghiêm chủ trương của Đảng, nội quy cơ quan. Trong năm, tôi [cần bổ sung: 2–3 việc cụ thể đã làm, có số liệu].
+> Về khuyết điểm: Trong sinh hoạt chi bộ, tôi còn ngại góp ý với đồng chí cùng tổ. [cần bổ sung: một ví dụ cụ thể]. Nguyên nhân là tôi sợ va chạm, ảnh hưởng quan hệ công tác.
+> Biện pháp khắc phục: Mỗi kỳ sinh hoạt, tôi chuẩn bị trước ít nhất một ý kiến góp ý cụ thể về công việc của tổ.
+
+**Đã sửa:** chuỗi tính từ tự khen (C2, F2) thay bằng chỗ điền việc thật; khuyết điểm một dòng chung chung (dấu hiệu riêng của bản kiểm điểm) được làm rõ nguyên nhân và biện pháp; giữ thuật ngữ chính trị.
+
+---
+
+## Ví dụ 10. Đổi vai: cùng nội dung, từ chuyên viên sang giám đốc (DN-02 → DN-03, chế độ Đổi vai)
+
+**Bản gốc – chuyên viên gửi giám đốc:**
+> Kính gửi anh, em xin báo cáo: hợp đồng bảo trì thang máy với Công ty X hết hạn ngày 31/12. Em đã lấy 3 báo giá, Công ty Y rẻ nhất (86 triệu/năm, rẻ hơn 14 triệu so với hiện tại), dịch vụ tương đương. Em đề xuất chuyển sang Công ty Y, kính mong anh xem xét cho ý kiến ạ.
+
+**Sau – giám đốc trả lời và giao việc:**
+> Đồng ý chuyển sang Công ty Y. Phòng Hành chính hoàn thiện hợp đồng, trình ký trước 25/12; thông báo Công ty X không gia hạn.
+
+**Đã đổi:** hướng quan hệ dưới → trên thành trên → dưới; bỏ kính ngữ và lời xin; độ dài từ 5 câu còn 2; động từ "xin báo cáo, đề xuất" thành "đồng ý, hoàn thiện, thông báo"; thêm đầu mối và hạn (lấy từ ngày hết hạn trong bản gốc).
+
+---
+
+## Ví dụ 11. Truy nguồn rồi sửa: tin nhắn họp phụ huynh (GD-07)
+
+**Trước:**
+> Chắc chắn rồi! Dưới đây là thông báo họp phụ huynh dành cho bạn: 📢
+> **📌 THÔNG BÁO QUAN TRỌNG 📌**
+> Kính gửi Quý phụ huynh thân mến! Nhằm tăng cường sự phối hợp chặt chẽ giữa gia đình và nhà trường — không chỉ vì sự tiến bộ của các em mà còn vì một tương lai tươi sáng — lớp 7A trân trọng kính mời Quý phụ huynh tham dự buổi họp vào [Thời gian] tại [Địa điểm]. ✨ Sự hiện diện của Quý vị là nguồn động viên to lớn! 💪
+> Nếu bạn muốn, mình có thể viết thêm phiên bản ngắn gọn hơn!
+
+**Truy nguồn:** nghiêng về kiểu văn ChatGPT, độ tin cậy vừa: lời mở "Chắc chắn rồi! Dưới đây là…" (G1, H4), đề mục gắn emoji (G1), gạch dài và "không chỉ… mà còn" (B6, A1), chỗ trống `[Thời gian]` (H1), lời mời cuối (H4). Chỉ là suy đoán theo thói quen viết.
+
+**Sau:**
+> Kính gửi quý phụ huynh lớp 7A, lớp họp phụ huynh cuối học kỳ I vào [cần bổ sung: giờ, thứ, ngày] tại [cần bổ sung: phòng học]. Cô sẽ trao đổi kết quả học tập của các con và kế hoạch học kỳ II. Nhờ anh chị sắp xếp đến dự giúp cô.
+
+**Đã sửa:** bỏ đồ thừa của trợ lý, emoji, chữ in hoa; đưa thời gian, địa điểm lên đầu; nói rõ họp để làm gì; xưng hô cô – anh chị – các con theo GD-07; giữ chỗ trống thành `[cần bổ sung]` vì bản gốc không có thông tin.

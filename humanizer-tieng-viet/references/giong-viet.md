@@ -1,73 +1,145 @@
-# Bảy kiểu giọng
+# Danh mục giọng văn (75 giọng)
 
-Chọn một giọng ở Bước 1. Nếu người dùng đưa bài mẫu của chính họ, giọng bài mẫu thắng mọi mô tả dưới đây.
+Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc file của nhóm đó để có quy tắc chi tiết, dấu hiệu AI riêng của môi trường và câu mẫu. Giọng chỉ đặt khung; chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
-Mỗi giọng có: dùng khi nào, xưng hô, câu, từ ngữ, được phép, tránh, và một câu mẫu.
+**Bài mẫu do chính người dùng viết thắng mọi mô tả giọng.**
 
----
+## Cách chọn nhanh
 
-## 1. Giáo viên giảng (lời nói trên lớp)
+1. Văn bản có thể thức nhà nước (Quốc hiệu, số ký hiệu, Nơi nhận)? → **HC**; của tổ chức Đảng (tiêu đề "ĐẢNG CỘNG SẢN VIỆT NAM") → **DG**.
+2. Ở trường học → **GD**; công ty → **DN**; nhà máy, công trường → **KT**; ngành y, luật, báo chí, ngân hàng… → **CN**.
+3. Viết với tư cách cá nhân → **DS**.
+4. Văn bản tiếng Anh → **EN-01** (`tieng-anh.md`).
+5. Không khớp mã nào: chọn mã gần nhất và nói rõ đã chọn gì.
 
-- **Dùng khi:** lời dẫn, câu hỏi, lời chốt trong giáo án; kịch bản giảng; lời nhắn học sinh.
-- **Xưng hô:** cô/thầy – các em (theo người dùng).
-- **Câu:** ngắn, 8–18 chữ; đọc thành tiếng trong một hơi.
-- **Từ ngữ:** từ thường, ví dụ từ đời sống học sinh (lớp học, sân trường, bạn bè, việc nhà, quê).
-- **Được phép:** câu hỏi gợi trải nghiệm, chút hài hước nhẹ ở phần khởi động.
-- **Tránh:** diễn văn, ẩn dụ đặt sẵn, đùa trong phần chốt kiến thức.
-- **Mẫu:** *Các em đã bao giờ làm sai rồi day dứt mãi chưa? Hôm nay ta đọc chuyện một chú dế cũng từng như thế.*
+## GD – Giáo dục · `giong/giao-duc.md`
 
-## 2. Giáo án và văn bản chuyên môn (viết, nộp trường)
+| Mã | Giọng |
+|---|---|
+| GD-01 | Giáo viên giảng trên lớp |
+| GD-02 | Giáo án và văn bản chuyên môn của tổ, trường |
+| GD-03 | Học sinh tiểu học (bài văn mẫu) |
+| GD-04 | Học sinh lớp 6–7 |
+| GD-05 | Học sinh lớp 8–9 |
+| GD-06 | Học sinh THPT, thi tốt nghiệp |
+| GD-07 | Giáo viên chủ nhiệm gửi phụ huynh |
+| GD-08 | Nhà trường gửi cấp trên, gửi xã |
+| GD-09 | Sinh viên, giảng viên đại học |
 
-- **Dùng khi:** phần mục tiêu, tiến trình, sản phẩm của giáo án; báo cáo tổ; sáng kiến kinh nghiệm; kế hoạch.
-- **Xưng hô:** GV – HS; "tôi" trong sáng kiến kinh nghiệm.
-- **Câu:** gọn, khẳng định, động từ quan sát được (nêu, chỉ ra, so sánh, viết, trình bày).
-- **Từ ngữ:** thuật ngữ chuyên môn chuẩn của chương trình GDPT 2018 và Công văn 5512; số liệu thay cho tính từ.
-- **Được phép:** bị động khi cần, văn phong hành chính.
-- **Tránh:** "vượt trội", "rõ rệt", "sâu sắc" không có số liệu; câu mở chính sách chung.
-- **Mẫu:** *HS chỉ ra được cách tác giả dùng ngôi kể thứ nhất để Dế Mèn tự kể lại lỗi lầm của mình.*
+## HC – Hành chính nhà nước (tỉnh, xã, sở ngành) · `giong/hanh-chinh-nha-nuoc.md`
 
-## 3. Học sinh lớp 6–7 (bài văn mẫu)
+| Mã | Giọng |
+|---|---|
+| HC-01 | Công văn (đề nghị, đôn đốc, trả lời, xin ý kiến) |
+| HC-02 | Tờ trình |
+| HC-03 | Báo cáo (định kỳ, chuyên đề, sơ kết, tổng kết) |
+| HC-04 | Kế hoạch, chương trình, phương án |
+| HC-05 | Quyết định, nghị quyết cá biệt |
+| HC-06 | Thông báo (kết luận cuộc họp, thông báo chung) |
+| HC-07 | Biên bản (họp, kiểm tra, làm việc, vi phạm) |
+| HC-08 | Giấy mời, giấy giới thiệu, công điện |
+| HC-09 | Trả lời công dân, giải quyết đơn thư, thông báo niêm yết |
+| HC-10 | Bài phát biểu của lãnh đạo chính quyền |
+| HC-11 | Tin bài cổng thông tin, trang mạng xã hội của chính quyền |
+| HC-12 | Thông báo trên loa truyền thanh cơ sở |
 
-- **Dùng khi:** bài văn mẫu, đoạn văn mẫu cho lớp 6–7.
-- **Xưng hô:** em (hoặc "tôi" khi đề yêu cầu nhập vai).
-- **Câu:** giản dị, phần lớn câu đơn và câu ghép ngắn; đôi câu cảm nhận trực tiếp.
-- **Từ ngữ:** từ quen thuộc; thuật ngữ cơ bản (so sánh, nhân hóa, ngôi kể).
-- **Được phép:** cảm nhận hồn nhiên, liên hệ bản thân gần gũi.
-- **Tránh:** "thi pháp", "tầng sâu ý nghĩa", "diễn ngôn"; câu dài nhiều mệnh đề; văn mẫu sáo.
-- **Mẫu:** *Em thích nhất đoạn Dế Mèn đứng trước mộ Dế Choắt. Đọc đến đó em thấy thương cả hai.*
+## DG – Đảng · `giong/dang-doan-the.md`
 
-## 4. Học sinh lớp 8–9 (bài văn mẫu, nghị luận)
+| Mã | Giọng |
+|---|---|
+| DG-01 | Nghị quyết của chi bộ, đảng ủy cơ sở |
+| DG-02 | Báo cáo của cấp ủy (kết quả lãnh đạo, sơ kết, tổng kết, báo cáo chính trị) |
+| DG-03 | Biên bản sinh hoạt chi bộ |
+| DG-04 | Bản kiểm điểm cá nhân đảng viên |
+| DG-05 | Chỉ thị, kế hoạch, thông báo kết luận của cấp ủy |
+| DG-06 | Phát biểu, tham luận tại đại hội, hội nghị Đảng |
+| DG-07 | Bài thu hoạch học tập nghị quyết, bài viết cảm nhận |
+| DG-08 | Đơn xin vào Đảng, bản tự khai, đơn của đảng viên |
 
-- **Dùng khi:** bài văn mẫu lớp 8–9, nghị luận văn học, nghị luận xã hội, bài thi vào 10.
-- **Xưng hô:** em / tôi theo đề.
-- **Câu:** đa dạng, có câu phức; lập luận có luận điểm – dẫn chứng – nhận xét.
-- **Từ ngữ:** thuật ngữ phân tích (biện pháp tu từ, điểm nhìn, giọng điệu, kết cấu) dùng đúng chỗ.
-- **Được phép:** chính kiến riêng, phản biện nhẹ, so sánh với văn bản khác đã học.
-- **Tránh:** mở bài triết lý chung, kết bài hô hào, khen không dẫn chứng.
-- **Mẫu:** *Điểm nhìn của bé Thu làm câu chuyện day dứt hơn: người đọc biết anh Sáu là cha em, còn em thì chưa.*
+## DT – Đoàn thể (Đoàn, Công đoàn, Mặt trận, các hội) · `giong/dang-doan-the.md`
 
-## 5. Mạng xã hội (cá nhân)
+| Mã | Giọng |
+|---|---|
+| DT-01 | Đoàn Thanh niên |
+| DT-02 | Công đoàn |
+| DT-03 | Mặt trận Tổ quốc và các hội (Phụ nữ, Nông dân, Cựu chiến binh, Người cao tuổi) |
+| DT-04 | Thư kêu gọi ủng hộ, thư cảm ơn |
 
-- **Dùng khi:** Facebook, Threads, Zalo, bình luận, bài đăng nhóm.
-- **Xưng hô:** mình – mọi người / tôi – các bạn / em – các anh chị (theo nhóm).
-- **Câu:** tự nhiên, đoạn 1–4 câu, có câu rất ngắn.
-- **Từ ngữ:** khẩu ngữ vừa phải ("thì", "mà", "chứ", "cũng"); tránh teencode nếu người dùng không dùng.
-- **Được phép:** quan điểm, do dự thật ("mình chưa chắc"), câu hỏi cụ thể cho người đọc.
-- **Tránh:** emoji đầu dòng, hashtag dồn, giọng diễn giả, bài học đạo lý ở cuối.
-- **Mẫu:** *Tuần này mình nhờ AI soạn thử phần khởi động cho mấy tiết Văn. Dùng được một nửa, nửa kia phải viết lại vì câu hỏi quá người lớn.*
+## DN – Doanh nghiệp, văn phòng công ty · `giong/doanh-nghiep.md`
 
-## 6. Kỹ thuật (bảo trì, vận hành, sự cố)
+| Mã | Giọng |
+|---|---|
+| DN-01 | Email, tin nhắn nội bộ ngang cấp |
+| DN-02 | Báo cáo, email gửi cấp trên |
+| DN-03 | Chỉ đạo, giao việc từ cấp trên |
+| DN-04 | Thư khách hàng, đối tác |
+| DN-05 | Xin lỗi, xử lý khiếu nại |
+| DN-06 | Thông báo nội bộ, quy định, chính sách nhân sự |
+| DN-07 | Biên bản họp, tóm tắt cuộc họp |
+| DN-08 | Đề xuất, tờ trình nội bộ (mua sắm, kinh phí, nhân sự) |
+| DN-09 | Tin nhắn Zalo, Teams, Slack công việc |
+| DN-10 | Tin tuyển dụng, mô tả công việc |
+| DN-11 | Thông cáo báo chí, bài PR, giới thiệu doanh nghiệp |
+| DN-12 | Văn bản nhạy cảm: từ chối, kỷ luật, chấm dứt hợp đồng |
+| DN-13 | Doanh nghiệp nhà nước, tập đoàn (quy trình, quyết định nội bộ) |
+| DN-14 | Startup, công ty công nghệ |
 
-- **Dùng khi:** báo cáo sự cố, biên bản kiểm tra, hướng dẫn thao tác, bài chia sẻ trong nhóm kỹ thuật.
-- **Xưng hô:** tổ, ca, chúng tôi / mình (bài chia sẻ).
-- **Câu:** ngắn, chính xác, một ý một câu; trình tự thời gian rõ.
-- **Từ ngữ:** giữ nguyên mã thiết bị, mã cảnh báo, thông số, đơn vị (kV, A, °C, Hz), tên tín hiệu, tên khối logic. Thuật ngữ tiếng Anh giữ nguyên nếu đó là cách ngành gọi (trip, interlock, setpoint).
-- **Được phép:** danh sách bước thao tác, bảng thông số, câu mệnh lệnh trong hướng dẫn.
-- **Tránh:** "đảm bảo vận hành an toàn, ổn định, hiệu quả" không nội dung; thổi phồng ("giải pháp đột phá"); làm mềm cảnh báo an toàn.
-- **Mẫu:** *14h20 biến tần báo quá nhiệt cell A3, tải 72%. Mở tủ thấy lưới lọc bị bít. Vệ sinh lưới lọc, chạy lại 15h05, nhiệt độ cell về 48 °C.*
+## KT – Kỹ thuật, vận hành, sản xuất · `giong/ky-thuat-san-xuat.md`
 
-## 7. Tiếng Anh
+| Mã | Giọng |
+|---|---|
+| KT-01 | Báo cáo sự cố |
+| KT-02 | Nhật ký vận hành, sổ giao nhận ca |
+| KT-03 | Phiếu công tác, phiếu thao tác |
+| KT-04 | Quy trình vận hành, hướng dẫn kỹ thuật |
+| KT-05 | Biên bản nghiệm thu, biên bản kiểm tra thiết bị |
+| KT-06 | Đề xuất vật tư, phương án sửa chữa |
+| KT-07 | Bài chia sẻ kinh nghiệm trong nhóm kỹ thuật |
+| KT-08 | Đánh giá rủi ro, hồ sơ an toàn, điều tra tai nạn |
 
-- **Dùng khi:** bài đăng X, LinkedIn, email, README bằng tiếng Anh.
-- Xem `tieng-anh.md`.
-- **Mẫu:** *Fed three months of alarm logs to an LLM. It grouped them into 12 root causes. Two were wrong. Still faster than doing it by hand.*
+## CN – Ngành chuyên môn khác · `giong/chuyen-nganh.md`
+
+| Mã | Giọng |
+|---|---|
+| CN-01 | Y tế |
+| CN-02 | Pháp lý (hợp đồng, đơn từ tố tụng, văn bản luật sư, tư vấn) |
+| CN-03 | Ngân hàng, tài chính, kế toán |
+| CN-04 | Báo chí (tin, bài phản ánh, phóng sự) |
+| CN-05 | Học thuật (luận văn, bài báo khoa học, đề tài, báo cáo nghiên cứu) |
+| CN-06 | Truyền thông, quảng cáo, marketing |
+| CN-07 | Lực lượng vũ trang (Công an, Quân đội), dân quân tự vệ |
+| CN-08 | Văn hóa, lễ hội, tín ngưỡng |
+| CN-09 | Nông nghiệp, khuyến nông, hướng dẫn bà con |
+| CN-10 | Công nghệ thông tin, hướng dẫn phần mềm |
+
+## DS – Đời sống, cá nhân · `giong/doi-song-ca-nhan.md`
+
+| Mã | Giọng |
+|---|---|
+| DS-01 | Bài đăng mạng xã hội cá nhân |
+| DS-02 | Đơn từ cá nhân gửi cơ quan |
+| DS-03 | Thư, tin nhắn cá nhân trang trọng |
+| DS-04 | Phát biểu sự kiện gia đình, cộng đồng |
+| DS-05 | Điếu văn, lời cảm tạ tang lễ |
+| DS-06 | Thư xin việc, CV, giới thiệu bản thân |
+| DS-07 | Văn tự sự, hồi ký, nhật ký, bài viết cảm nhận |
+| DS-08 | Kịch bản video ngắn (TikTok, YouTube, Reels) |
+| DS-09 | Bán hàng online, bài đăng nhóm cộng đồng |
+
+## EN – Tiếng Anh · `tieng-anh.md`
+
+| Mã | Giọng |
+|---|---|
+| EN-01 | Bài đăng X, LinkedIn, email, README bằng tiếng Anh |
+
+## Bảng đối chiếu mã cũ (bản 2.x)
+
+| Bản 2.x | Bản 3.0 |
+|---|---|
+| 1. Giáo viên giảng | GD-01 |
+| 2. Giáo án, văn bản chuyên môn | GD-02 |
+| 3. Học sinh lớp 6–7 | GD-04 |
+| 4. Học sinh lớp 8–9 | GD-05 |
+| 5. Mạng xã hội | DS-01 |
+| 6. Kỹ thuật | KT-01 đến KT-08 |
+| 7. Tiếng Anh | EN-01 |

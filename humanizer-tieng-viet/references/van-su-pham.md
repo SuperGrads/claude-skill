@@ -1,6 +1,6 @@
 # Văn sư phạm: giáo án, bài văn mẫu, nhận xét, văn bản chuyên môn
 
-Giọng: giọng 1 (lời giảng), giọng 2 (giáo án, văn bản chuyên môn), giọng 3–4 (bài văn mẫu) trong `giong-viet.md`.
+Giọng: GD-01 (lời giảng), GD-02 (giáo án, văn bản chuyên môn), GD-03 đến GD-06 (bài văn mẫu theo cấp lớp), GD-07 (gửi phụ huynh) trong `giong/giao-duc.md`.
 
 Bối cảnh mặc định: Ngữ văn THCS (lớp 6–9), chương trình GDPT 2018, bộ sách Kết nối tri thức với cuộc sống. Nếu văn bản cho thấy bộ sách/môn khác, theo văn bản.
 
