@@ -1,6 +1,6 @@
 {
   "skill": "humanizer-tieng-viet",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "cases": [
     {
       "id": "giao-an-khoi-dong",
@@ -196,6 +196,17 @@
         "Không tính B1/C2 cho chuỗi vế ở phần Yêu cầu",
         "Điểm thấp",
         "Không đề nghị đổi 'bảo đảm' thành 'đảm bảo'"
+      ]
+    },
+    {
+      "id": "dong-tinh-cau-ngan",
+      "mode": "Sửa",
+      "input": "Đúng chuyện đó. Coin rời sàn thì áp lực bán giảm. Nhưng chưa chắc giá tăng. Cần thêm tín hiệu. Mình sẽ chờ.",
+      "expect": [
+        "Bỏ 'Đúng chuyện đó.' (A9)",
+        "Nhận ra chuỗi câu ngắn đều nhịp (B3) và gộp bằng quan hệ nhân quả, tương phản",
+        "Giữ đủ ý: áp lực bán giảm, chưa chắc tăng, chờ tín hiệu",
+        "Không chen thêm câu ngắn (sai chiều sửa)"
       ]
     }
   ]

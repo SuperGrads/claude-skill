@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet-gon"
 description: "Bản rút gọn một file của humanizer-tieng-viet: sửa văn tiếng Việt do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; chấm giọng AI, đoán AI nào viết, chuyển loại văn bản, đổi vai theo chức vụ, đổi xưng hô. Dùng cho giáo án, bài văn mẫu, gửi phụ huynh, văn bản hành chính, báo cáo kỹ thuật, bài đăng mạng xã hội. Dành cho công cụ chỉ nhận một file (Meta Muse…)."
 license: MIT
 metadata:
-  version: "3.1.0-gon"
+  version: "3.2.0-gon"
 ---
 
 # Humanizer tiếng Việt – bản gọn
@@ -42,7 +42,7 @@ Tùy chọn: "sửa mạnh", "sửa nhẹ" (chỉ dấu hiệu mạnh), "lặp �
 1. **Bối cảnh.** Loại văn bản, người đọc, ai viết cho ai (cấp trên, cấp dưới, ngang cấp, khách, người dân), kênh (văn bản có thể thức, email, tin nhắn, lời nói). Chọn giọng ở mục 5. Chỉ hỏi khi thật sự không đoán được, một câu thôi. **Bài mẫu do chính người dùng viết thắng mọi quy tắc ở đây.**
 2. **Đánh dấu** theo mục 3, mạnh trước. Bài gần như sạch (dưới 3 dấu hiệu, không có dấu hiệu mạnh): nói vậy, chỉ sửa chỗ đó.
 3. **Viết nháp.** Cắt trước, thêm sau → nói thẳng → cụ thể hóa bằng chất liệu **có sẵn** (thiếu thì `[cần bổ sung: …]`) → đúng giọng, đúng vai → đổi nhịp câu → hạ từ Hán Việt kêu.
-4. **Rà 3 lượt.** (a) Còn sót dấu hiệu không? Hay sót nhất: "không chỉ… mà còn", câu kết một dòng, ba vế, từ nối đầu câu, in đậm, chỗ trống chưa điền. (b) Có giữ đúng sự kiện, tên, số liệu, ngày, trích dẫn, mục bắt buộc, xưng hô nhất quán? (c) Vẫn còn giọng người, đúng vai?
+4. **Rà 3 lượt.** (a) Còn sót dấu hiệu không? Hay sót nhất: "không chỉ… mà còn", câu kết một dòng, câu đồng tình rỗng mở đầu, câu ngắn đều nhịp, ba vế, từ nối đầu câu, in đậm, chỗ trống chưa điền. (b) Có giữ đúng sự kiện, tên, số liệu, ngày, trích dẫn, mục bắt buộc, xưng hô nhất quán? (c) Vẫn còn giọng người, đúng vai?
 5. **Trả kết quả** theo chế độ.
 
 **Không được:** bịa kỷ niệm, số liệu, trích dẫn, tên người, căn cứ pháp lý; cố tình viết sai để "giống người"; thay hàng loạt từ đồng nghĩa lạ; sửa lời trong thành phần thể thức (Quốc hiệu, số ký hiệu, căn cứ, chữ ký, nơi nhận); xóa mục bắt buộc của giáo án, văn bản hành chính; đổi nội dung chủ trương, điều khoản pháp lý, thông số kỹ thuật; làm mềm, rút gọn hay đảo thứ tự bước an toàn, phiếu thao tác.
@@ -68,11 +68,12 @@ Tùy chọn: "sửa mạnh", "sửa nhẹ" (chỉ dấu hiệu mạnh), "lặp �
 | A6 | Câu hỏi tu từ tự trả lời | Câu khẳng định |
 | A7 | Mở triết lý, thời đại hóa: "Văn học là tấm gương…", "Trong bối cảnh … ngày nay" | Vào thẳng đối tượng hoặc chi tiết cụ thể |
 | A8 | Kết tổng kết lặp + hô hào: "Tóm lại", "Mỗi chúng ta hãy…" | Dừng ở ý mạnh nhất |
+| A9 | Câu đồng tình rỗng đứng riêng ở đầu bài, đầu đoạn: "Đúng chuyện đó.", "Đúng vậy.", "Chính xác.", "Chuẩn luôn." | Bỏ, vào thẳng ý mới (một lần "Đúng rồi anh, …" trong tin nhắn thân mật thì giữ) |
 | E1 | Câu xu nịnh: "Câu hỏi rất hay!", "Chắc chắn rồi!" | Xóa |
 
 ### Vừa – sửa khi lặp lại hoặc đi kèm dấu hiệu khác
 
-- **Nhịp:** ba vế cố định ("sâu sắc, tinh tế và giàu cảm xúc"); câu dài đều tăm tắp; từ nối đầu mọi câu ("Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Qua đó"); lặp chủ ngữ; rào đón chồng (*yếu*); gạch ngang dài "—" (*yếu*); bị động "được… bởi" (*yếu*).
+- **Nhịp:** ba vế cố định ("sâu sắc, tinh tế và giàu cảm xúc"); câu đều nhịp cả hai chiều: dài đều (chen câu ngắn) hoặc **ngắn đều**, chuỗi câu 3–8 chữ cùng khuôn không có câu phức (gộp bằng quan hệ thật: vì, nên, nhưng, khi, nếu; giữ một câu ngắn ở chỗ cần nhấn); từ nối đầu mọi câu ("Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Qua đó"); lặp chủ ngữ; rào đón chồng (*yếu*); gạch ngang dài "—" (*yếu*); bị động "được… bởi" (*yếu*).
 - **Thổi phồng:** "đóng vai trò quan trọng" (nói rõ làm gì); "vô cùng", "hết sức", "cực kỳ"; "một cách" + tính từ; ẩn dụ đặt sẵn ("hành trình", "bức tranh", "dấu ấn", "chìa khóa"); "giá trị nhân văn sâu sắc", "thông điệp ý nghĩa" (phát biểu thẳng thông điệp); "đánh dấu bước ngoặt", "mở ra kỷ nguyên mới"; đuôi "góp phần/thể hiện/khẳng định…" gắn vào sự kiện; giọng quảng cáo ("nằm ẩn mình", "điểm đến không thể bỏ qua"); mượn uy tín ("các chuyên gia cho rằng"); né "là/có" ("được xem là", "sở hữu"); Hán Việt kêu ("tiến hành", "nhằm mục đích"); câu đệm ("Có thể nói rằng") (*yếu*).
 - **Trình bày:** in đậm trang trí; gạch đầu dòng có nhãn đậm thay cho văn; tiêu đề Viết Hoa Từng Chữ, emoji ở tiêu đề; câu đầu lặp tiêu đề.
 - **Đồ thừa:** rào giới hạn hiểu biết, đoán mò; viết về chính văn bản ("Bài viết dưới đây sẽ…"); xưng hô lệch vai.

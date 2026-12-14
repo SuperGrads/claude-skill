@@ -1,6 +1,6 @@
 # Danh mục dấu hiệu văn AI tiếng Việt
 
-42 dấu hiệu chung, chia 6 nhóm A–F, xếp từ mạnh đến yếu. Dấu vết kỹ thuật (nhóm H) và thói quen theo nền tảng AI (nhóm G) ở `dau-hieu-nen-tang.md`.
+43 dấu hiệu chung, chia 6 nhóm A–F, xếp từ mạnh đến yếu. Dấu vết kỹ thuật (nhóm H) và thói quen theo nền tảng AI (nhóm G) ở `dau-hieu-nen-tang.md`.
 
 - **Nhóm A (mạnh):** thấy một lần là sửa.
 - **Nhóm B–F:** sửa khi lặp lại hoặc đi kèm dấu hiệu khác.
@@ -58,6 +58,14 @@ Sửa: vào thẳng đối tượng, hoặc mở bằng một hiện tượng/ch
 "Tóm lại", "Nhìn chung", "Như vậy, qua những phân tích trên", "Hãy cùng nhau…", "Mỗi chúng ta cần…", "Tương lai đang rộng mở phía trước".
 Sửa: dừng ở ý mạnh nhất hoặc sự kiện cụ thể cuối cùng. Bài văn học sinh vẫn cần kết bài, nhưng không chép lại thân bài.
 
+### A9. Câu đồng tình rỗng mở đầu
+"Đúng chuyện đó.", "Đúng vậy.", "Chính xác.", "Chuẩn luôn.", "Hoàn toàn đúng.", "Bạn nói đúng.", "Điểm này rất đáng chú ý." đứng thành một câu riêng ở đầu bài, đầu đoạn hoặc đầu câu trả lời, rồi mới vào ý (thường là nhắc lại điều người kia vừa nói).
+Lộ vì: câu chỉ báo hiệu "tôi đồng ý", không thêm thông tin; AI dùng nó làm câu đệm khi trả lời và khi viết bình luận. Hay đi kèm câu ngắn đều nhịp (B3).
+Sửa: bỏ câu đồng tình, vào thẳng ý mới. Nếu sự đồng tình là nội dung chính, gắn nó với lý do cụ thể trong cùng một câu.
+- Trước: *Đúng chuyện đó. Coin rời sàn thì áp lực bán giảm. Nhưng chưa chắc giá tăng. Cần thêm tín hiệu.*
+- Sau: *Coin rời sàn thì áp lực bán ngắn hạn nhẹ đi, nhưng chừng đó chưa đủ để nói giá sẽ tăng; mình còn chờ xem BTC có giữ được vùng 46.800 USD không.*
+Không tính là dấu hiệu: một lần "Đúng rồi anh," hay "Chuẩn, …" trong tin nhắn thân mật, nối liền với nội dung phía sau.
+
 ---
 
 ## B. Nhịp theo luật
@@ -71,9 +79,16 @@ Sửa: kiểm từng vế có thêm ý riêng không. Giữ vế đúng nhất, 
 "Tác giả… Tác giả… Nhà văn…", "Em… Em… Em…".
 Sửa: gộp câu, đổi chủ ngữ ("ông", "nhà văn"), lược chủ ngữ khi rõ, hoặc mở câu bằng hành động. Không cấm tuyệt đối: lặp có chủ ý để tạo nhịp thì giữ.
 
-### B3. Nhịp câu đều tăm tắp
-Câu nào cũng 20–30 chữ, đoạn nào cũng 4 câu, câu nào cũng mở bằng chủ ngữ.
-Sửa: chen câu ngắn 4–8 chữ; đưa trạng ngữ lên đầu ở vài câu; để đoạn dài ngắn khác nhau.
+### B3. Nhịp câu đều tăm tắp (cả hai chiều)
+Có hai dạng, cùng một bệnh: độ dài và cấu trúc câu không thay đổi.
+- **Dài đều:** câu nào cũng 20–30 chữ, đoạn nào cũng 4 câu, câu nào cũng mở bằng chủ ngữ.
+- **Ngắn đều:** chuỗi câu ngắn 3–8 chữ liên tiếp, cùng khuôn chủ – vị, không có câu phức, không có mệnh đề phụ ("Thị trường giảm. Nhà đầu tư lo. Dòng tiền rút ra. Cần thận trọng."). Đọc như gạch đầu dòng bị bỏ dấu gạch. Khác A2 ở chỗ không nhằm tạo kịch tính, chỉ là thiếu biến hóa; thường đi kèm A9.
+Cách đo nhanh: trong một đoạn từ 4 câu trở lên, nếu câu dài nhất không gấp đôi câu ngắn nhất là đáng ngờ.
+Sửa:
+- Dài đều: chen câu ngắn 4–8 chữ; đưa trạng ngữ lên đầu ở vài câu; để đoạn dài ngắn khác nhau.
+- Ngắn đều: gộp các câu cùng ý bằng quan hệ thật giữa chúng (vì, nên, nhưng, khi, nếu, để, mà); thêm câu phức có mệnh đề phụ; giữ lại một câu ngắn ở chỗ cần nhấn. Không gộp máy móc bằng dấu phẩy.
+- Trước: *BTC đang quanh 47.340 USD. Cá voi gom mạnh. Coin rời sàn. Áp lực bán giảm. Mình chờ tín hiệu.*
+- Sau: *BTC đang quanh 47.340 USD trong lúc cá voi gom mạnh và rút coin khỏi sàn, nên áp lực bán ngắn hạn nhẹ đi. Mình vẫn chờ. Giá phải giữ được đáy nhịp rơi sáng nay đã.*
 
 ### B4. Từ nối dày đặc ở đầu câu
 "Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Đồng thời", "Không những vậy", "Trước hết… Tiếp theo… Cuối cùng", "Qua đó", "Từ đó", "Nhờ vậy".
@@ -247,3 +262,4 @@ Sửa: để bài học ở một chỗ, thường là cuối bài, hoặc để
 | đánh dấu bước ngoặt | (bỏ, giữ sự kiện) |
 | các chuyên gia cho rằng | (nêu tên nguồn, hoặc bỏ) |
 | hãy cùng khám phá | (bỏ) |
+| Đúng chuyện đó. / Đúng vậy. / Chính xác. (câu riêng) | (bỏ, vào thẳng ý) |

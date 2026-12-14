@@ -2,6 +2,12 @@
 
 ## humanizer-tieng-viet
 
+### 3.2.0 (2026-12-14)
+
+- Thêm dấu hiệu **A9 – câu đồng tình rỗng mở đầu** ("Đúng chuyện đó.", "Đúng vậy.", "Chính xác.", "Chuẩn luôn."…), có ngoại lệ cho tin nhắn thân mật.
+- Sửa **B3 – nhịp câu đều** thành hai chiều: thêm dạng **câu ngắn đều** (chuỗi câu 3–8 chữ cùng khuôn), cách đo nhanh và cách sửa ngược chiều (gộp bằng quan hệ thật, thêm câu phức) để không chen thêm câu ngắn vào bài vốn đã toàn câu ngắn.
+- Cập nhật bản gọn (3.2.0-gon), danh sách dấu hiệu hay sót, bảng thay thế; thêm 1 bài kiểm thử.
+
 ### Hướng dẫn cài theo nền tảng (2026-12-14)
 
 - Thêm `docs/cai-dat/`: hướng dẫn riêng cho Claude, Claude Code, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và công cụ khác; README chính chỉ còn bảng dẫn tới từng hướng dẫn.

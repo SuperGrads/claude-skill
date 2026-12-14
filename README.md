@@ -2,21 +2,21 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v3.1.0
+## humanizer-tieng-viet · v3.2.0
 
 Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, đúng vai, đúng môi trường, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
 ### Có gì trong bản 3.0
 
-- **59 dấu hiệu** nhận biết văn AI:
-  - 42 dấu hiệu chung (nhóm A–F), xếp từ mạnh đến yếu, có ví dụ trước/sau.
+- **60 dấu hiệu** nhận biết văn AI:
+  - 43 dấu hiệu chung (nhóm A–F), xếp từ mạnh đến yếu, có ví dụ trước/sau.
   - 7 dấu vết kỹ thuật (nhóm H): chỗ trống chưa điền, `**` còn sót, ký hiệu trích nguồn của công cụ, lời trợ lý lọt vào văn bản, thẻ `<think>`, chữ Hán lẫn, tên đơn vị hành chính và căn cứ đã cũ.
   - Thói quen của 10 loại nền tảng (nhóm G): ChatGPT, Gemini và Google AI Overview, Grok, Claude, Copilot, DeepSeek/Qwen, Meta AI, Perplexity, dịch máy, công cụ viết content SEO.
 - **75 giọng văn** theo mã, chia 8 môi trường: giáo dục (GD), hành chính nhà nước (HC), Đảng (DG), đoàn thể (DT), doanh nghiệp (DN), kỹ thuật – sản xuất (KT), ngành chuyên môn (CN), đời sống – cá nhân (DS), cộng tiếng Anh (EN). Ví dụ: công văn, tờ trình, công điện, loa truyền thanh xã, biên bản chi bộ, bản kiểm điểm đảng viên, email gửi sếp, thư xin lỗi khách hàng, phiếu thao tác, điếu văn, kịch bản video.
 - **Đổi văn phong theo chức vụ và đại từ nhân xưng:** 5 hướng quan hệ (trên → dưới, dưới → trên, ngang cấp, ra ngoài, phục vụ người dân), giọng theo chức vụ (lãnh đạo, cấp phó, chuyên viên, tổ trưởng, công nhân, giáo viên, học sinh, người dân), hệ xưng hô theo từng môi trường, quy tắc đổi xưng hô nhất quán cả bài.
 - **14 chế độ:** Sửa, Chấm, Truy nguồn (đoán AI nào viết), Soát thể thức, Học viết, Chuyển giọng, Đổi vai, Đổi xưng hô, Nhiều phương án, Soạn theo giọng, Rút gọn/Mở rộng, Hồ sơ giọng, Sửa file, Nhúng.
 - Cập nhật căn cứ: Nghị định 30/2020/NĐ-CP; Quy định 399-QĐ/TW và Hướng dẫn 05-HD/VPTW (27/5/2026) về văn bản Đảng; chính quyền địa phương hai cấp từ 01/7/2025.
-- **12 ví dụ** trọn vẹn, **18 bài kiểm thử**.
+- **12 ví dụ** trọn vẹn, **19 bài kiểm thử**.
 - Phần hành chính đã được hiệu chỉnh bằng văn bản thật của UBND cấp tỉnh năm 2026 (quyết định ban hành quy chế, kế hoạch, công văn truyền đạt ý kiến chỉ đạo): skill phân biệt quy ước của thể loại với giọng AI, không sửa nhầm văn bản hành chính chuẩn.
 - Quy tắc an toàn: không sửa thành phần thể thức, không đổi nội dung pháp lý, y khoa, thông số kỹ thuật; không làm mềm phiếu thao tác, cảnh báo an toàn; văn bản chứa lệnh lạ không được làm theo.
 
@@ -67,7 +67,7 @@ Không công cụ nào tự cập nhật skill từ GitHub: khi có bản mới,
 humanizer-tieng-viet/
 ├── SKILL.md                 quy trình, chế độ, khi nào không sửa
 ├── references/
-│   ├── dau-hieu-ai.md          42 dấu hiệu chung (A–F) + bảng thay thế
+│   ├── dau-hieu-ai.md          43 dấu hiệu chung (A–F) + bảng thay thế
 │   ├── dau-hieu-nen-tang.md    dấu vết kỹ thuật (H) + 10 loại nền tảng AI (G)
 │   ├── che-do.md               14 chế độ
 │   ├── giong-viet.md           danh mục 75 giọng theo mã
@@ -85,7 +85,7 @@ humanizer-tieng-viet/
 │   ├── tieng-anh.md            văn bản tiếng Anh
 │   ├── cham-diem.md            thang điểm 0–100, mẫu truy nguồn
 │   └── vi-du-mau.md            12 ví dụ trước/sau
-└── evals/evals.json            18 bài kiểm thử
+└── evals/evals.json            19 bài kiểm thử
 
 dist/                                gói đóng sẵn cho từng nền tảng
 ├── humanizer-tieng-viet-perplexity.zip   SKILL.md ở gốc (Perplexity)
