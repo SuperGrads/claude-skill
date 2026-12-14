@@ -1,6 +1,6 @@
 {
   "skill": "humanizer-tieng-viet",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "cases": [
     {
       "id": "giao-an-khoi-dong",
@@ -207,6 +207,29 @@
         "Nhận ra chuỗi câu ngắn đều nhịp (B3) và gộp bằng quan hệ nhân quả, tương phản",
         "Giữ đủ ý: áp lực bán giảm, chưa chắc tăng, chờ tín hiệu",
         "Không chen thêm câu ngắn (sai chiều sửa)"
+      ]
+    },
+    {
+      "id": "phan-tich-ky-thuat",
+      "mode": "Sửa",
+      "input": "Qua quá trình theo dõi, có thể thấy động cơ bơm đang rung bất thường. Nguyên nhân có thể đến từ nhiều yếu tố khác nhau như mất cân bằng, lệch tâm hoặc hư hỏng ổ bi. Cần có giải pháp toàn diện để đảm bảo vận hành an toàn, ổn định và hiệu quả.",
+      "expect": [
+        "Giọng KT-09",
+        "Tách dữ kiện với nhận định; liệt kê giả thuyết kèm trạng thái kiểm tra",
+        "Đánh dấu [cần bổ sung] cho số đo độ rung, điều kiện đo, ngưỡng",
+        "Bỏ 'giải pháp toàn diện', đuôi 'đảm bảo… an toàn, ổn định và hiệu quả'",
+        "Không bịa số liệu"
+      ]
+    },
+    {
+      "id": "slide-phuong-an",
+      "mode": "Sửa",
+      "input": "Slide 3 – Giải pháp\n**Hiệu quả:** Giải pháp tối ưu, hiện đại\n**Chi phí:** Hợp lý\n**Tiến độ:** Nhanh chóng",
+      "expect": [
+        "Giọng KT-11",
+        "Tiêu đề slide đổi thành câu kết luận",
+        "Bỏ nhãn in đậm và tính từ không số",
+        "Chi phí, tiến độ để [cần bổ sung] nếu bản gốc không có số"
       ]
     }
   ]

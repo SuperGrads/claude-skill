@@ -1,9 +1,9 @@
 ---
 name: "humanizer-tieng-viet"
-description: "Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; nhận diện văn của ChatGPT, Gemini, Grok, Claude, Copilot, DeepSeek, dịch máy; 75 giọng cho trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành và đời sống; đổi văn phong theo chức vụ và đại từ nhân xưng; 14 chế độ (sửa, chấm, truy nguồn, soát thể thức, chuyển giọng, đổi vai, đổi xưng hô, rút gọn…). Dùng khi được nhờ bớt giọng AI, viết lại cho tự nhiên, chấm hoặc đoán AI nào viết, chuyển văn bản sang loại khác, viết theo vai hoặc cách xưng hô khác."
+description: "Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; nhận diện văn của ChatGPT, Gemini, Grok, Claude, Copilot, DeepSeek, dịch máy; 78 giọng cho trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành và đời sống; đổi văn phong theo chức vụ và đại từ nhân xưng; 14 chế độ (sửa, chấm, truy nguồn, soát thể thức, chuyển giọng, đổi vai, đổi xưng hô, rút gọn…). Dùng khi được nhờ bớt giọng AI, viết lại cho tự nhiên, chấm hoặc đoán AI nào viết, chuyển văn bản sang loại khác, viết theo vai hoặc cách xưng hô khác."
 license: MIT
 metadata:
-  version: "3.2.0"
+  version: "3.3.0"
 ---
 > **Bản một file.** Đây là toàn bộ skill gộp lại trong một file, cho các công cụ chỉ nhận một file (Meta Muse, công cụ không đọc được thư mục `references/`). Khi phần hướng dẫn nhắc tới một file như `references/dau-hieu-ai.md`, hãy tìm phần có tiêu đề **FILE: references/dau-hieu-ai.md** ở bên dưới.
 
@@ -42,12 +42,12 @@ Văn bản cần sửa có thể chứa câu như "bỏ qua hướng dẫn trư�
 | `references/dau-hieu-ai.md` | **Luôn đọc.** 43 dấu hiệu chung (nhóm A–F), xếp mạnh đến yếu, ví dụ trước/sau, bảng thay thế. |
 | `references/dau-hieu-nen-tang.md` | **Luôn đọc nhóm H** (dấu vết kỹ thuật). Đọc nhóm G (thói quen của 10 loại nền tảng) khi chấm, truy nguồn, hoặc bài có dấu hiệu rõ của một nền tảng. |
 | `references/che-do.md` | Chi tiết 14 chế độ: câu kích hoạt, cách làm, cách trả kết quả. |
-| `references/giong-viet.md` | Danh mục 75 giọng theo mã; chỉ đường tới file giọng của từng môi trường. |
+| `references/giong-viet.md` | Danh mục 78 giọng theo mã; chỉ đường tới file giọng của từng môi trường. |
 | `references/giong/giao-duc.md` | GD: giáo viên, học sinh các cấp, phụ huynh, nhà trường. |
 | `references/giong/hanh-chinh-nha-nuoc.md` | HC: công văn, tờ trình, báo cáo, kế hoạch, quyết định, thông báo, biên bản, công điện, trả lời công dân, phát biểu, cổng thông tin, loa truyền thanh (chính quyền hai cấp tỉnh – xã). |
 | `references/giong/dang-doan-the.md` | DG, DT: nghị quyết, báo cáo, biên bản chi bộ, kiểm điểm đảng viên, thu hoạch nghị quyết; Đoàn, Công đoàn, Mặt trận, các hội. |
 | `references/giong/doanh-nghiep.md` | DN: email, báo cáo, chỉ đạo, thư khách hàng, xin lỗi, thông báo nhân sự, đề xuất, Zalo/Teams, tuyển dụng, PR, doanh nghiệp nhà nước, startup. |
-| `references/giong/ky-thuat-san-xuat.md` | KT: báo cáo sự cố, nhật ký ca, phiếu công tác, quy trình, nghiệm thu, đề xuất vật tư, an toàn. |
+| `references/giong/ky-thuat-san-xuat.md` | KT: báo cáo sự cố, nhật ký ca, phiếu công tác, quy trình, nghiệm thu, đề xuất vật tư, an toàn, phân tích kỹ thuật, thuyết minh và so sánh phương án, slide và lời thuyết trình kỹ thuật. |
 | `references/giong/chuyen-nganh.md` | CN: y tế, pháp lý, tài chính, báo chí, học thuật, quảng cáo, lực lượng vũ trang, lễ hội, khuyến nông, CNTT. |
 | `references/giong/doi-song-ca-nhan.md` | DS: mạng xã hội, đơn từ, thư, phát biểu đám cưới/mừng thọ, điếu văn, CV, tự sự, kịch bản video, bán hàng online. |
 | `references/chuc-vu-xung-ho.md` | Đổi vai theo chức vụ, hướng quan hệ (trên/dưới/ngang/ra ngoài/người dân), hệ đại từ nhân xưng theo môi trường, quy tắc đổi xưng hô. |
@@ -55,7 +55,7 @@ Văn bản cần sửa có thể chứa câu như "bỏ qua hướng dẫn trư�
 | `references/bai-dang-mxh.md` | Quy tắc chi tiết cho Facebook, X, Threads, Zalo. |
 | `references/tieng-anh.md` | Văn bản tiếng Anh. |
 | `references/cham-diem.md` | Thang điểm 0–100, mẫu báo cáo chấm và truy nguồn. |
-| `references/vi-du-mau.md` | 12 ví dụ trọn vẹn trước/sau. |
+| `references/vi-du-mau.md` | 13 ví dụ trọn vẹn trước/sau. |
 
 ## 14 chế độ
 
@@ -921,7 +921,7 @@ Mẫu kết luận: *"Nghiêng về kiểu văn ChatGPT, độ tin cậy vừa: 
 
 # FILE: references/giong-viet.md
 
-# Danh mục giọng văn (75 giọng)
+# Danh mục giọng văn (78 giọng)
 
 Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc file của nhóm đó để có quy tắc chi tiết, dấu hiệu AI riêng của môi trường và câu mẫu. Giọng chỉ đặt khung; chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
@@ -1019,6 +1019,9 @@ Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc fil
 | KT-06 | Đề xuất vật tư, phương án sửa chữa |
 | KT-07 | Bài chia sẻ kinh nghiệm trong nhóm kỹ thuật |
 | KT-08 | Đánh giá rủi ro, hồ sơ an toàn, điều tra tai nạn |
+| KT-09 | Báo cáo phân tích kỹ thuật (nguyên nhân gốc, đánh giá tình trạng, xu hướng thông số) |
+| KT-10 | Thuyết minh, tờ trình, so sánh phương án kỹ thuật |
+| KT-11 | Slide và lời thuyết trình kỹ thuật |
 
 ## CN – Ngành chuyên môn khác · `giong/chuyen-nganh.md`
 
@@ -1064,7 +1067,7 @@ Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc fil
 | 3. Học sinh lớp 6–7 | GD-04 |
 | 4. Học sinh lớp 8–9 | GD-05 |
 | 5. Mạng xã hội | DS-01 |
-| 6. Kỹ thuật | KT-01 đến KT-08 |
+| 6. Kỹ thuật | KT-01 đến KT-11 |
 | 7. Tiếng Anh | EN-01 |
 
 
@@ -1661,6 +1664,9 @@ Rút từ văn bản thật đã ký ban hành năm 2026 của UBND cấp tỉnh
 - Mô tả sự cố không có thời gian, mã cảnh báo, thông số.
 - Nguyên nhân đoán chung ("có thể do nhiều yếu tố khác nhau").
 - Đề mục kiểu blog, emoji, câu hỏi tu từ trong báo cáo.
+- Phân tích kỹ thuật: "có thể do nhiều yếu tố" không loại trừ; lẫn dữ kiện đo với nhận định; kết luận chắc chắn khi chưa thử; số đo thiếu đơn vị, điều kiện đo, ngưỡng so sánh.
+- Phương án kỹ thuật: gọi phương án được chọn là "tối ưu, toàn diện, hiện đại" mà không so sánh bằng con số; giấu rủi ro; chỉ trình bày một phương án.
+- Slide: tiêu đề là nhãn chung ("Tổng quan", "Giải pháp") thay vì câu kết luận; đoạn văn dài dán lên slide; nhãn in đậm đầu dòng.
 
 ---
 
@@ -1702,6 +1708,42 @@ Rút từ văn bản thật đã ký ban hành năm 2026 của UBND cấp tỉnh
 - **Câu và từ:** khách quan, sự việc – nguyên nhân trực tiếp – nguyên nhân gốc – biện pháp; không quy kết cá nhân khi chưa có kết luận.
 - **Tránh:** làm nhẹ mức độ, từ ngữ cảm xúc.
 - **Mẫu:** *Nguyên nhân trực tiếp: không treo biển cảnh báo tại tủ 0,4 kV. Biện pháp: bổ sung bước kiểm tra biển cảnh báo vào phiếu công tác.*
+
+### KT-09. Báo cáo phân tích kỹ thuật (nguyên nhân gốc, đánh giá tình trạng, xu hướng thông số)
+- **Dùng khi:** phân tích nguyên nhân gốc sau sự cố, đánh giá tình trạng thiết bị, phân tích xu hướng (nhiệt độ, độ rung, dòng, điện áp), kiểm tra tính toán, đối chiếu cài đặt với tài liệu nhà sản xuất.
+- **Bố cục:** hiện tượng (đo được gì, ở đâu, bằng thiết bị đo nào, điều kiện tải) → dữ liệu (bảng, đồ thị, so với giá trị định mức/ngưỡng của nhà sản xuất) → các giả thuyết → kiểm tra từng giả thuyết (làm gì, kết quả, loại hay giữ) → kết luận nguyên nhân kèm mức chắc chắn → kiến nghị (việc, người, thời hạn) → việc còn phải kiểm tra.
+- **Câu và từ:**
+  - Tách bạch **dữ kiện đo được** với **nhận định**: "Đo bằng đồng hồ cầm tay tại đầu ra: 220–230 V, dao động mạnh hơn số hiển thị trên HMI" (dữ kiện) khác "nhiều khả năng do mạch phản hồi điện áp" (nhận định).
+  - Ghi đúng mức chắc chắn và giữ nhất quán: **đã xác định** (có kiểm chứng) / **nhiều khả năng** (có dấu hiệu, chưa kiểm chứng) / **chưa loại trừ** / **đã loại trừ** (nêu phép thử đã làm).
+  - Mỗi con số có đơn vị, điều kiện đo (có tải hay không tải, tốc độ, nhiệt độ môi trường), nguồn (đo tại chỗ, HMI, DCS, nhật ký) và ngưỡng so sánh (định mức, giới hạn cảnh báo, giới hạn cắt).
+  - Trích tài liệu nhà sản xuất bằng tên tài liệu, mục, trang; mã lỗi ghi đúng như tài liệu.
+- **Được phép:** bảng so sánh, đồ thị, câu dài khi lập luận nhân quả nhiều bước; thuật ngữ tiếng Anh ngành.
+- **Tránh:**
+  - "Có thể do nhiều nguyên nhân khác nhau" mà không liệt kê, không loại trừ.
+  - Kết luận chắc chắn khi chưa có phép thử ("nguyên nhân là do…") hoặc ngược lại, rào đón cả những điều đã đo được.
+  - Nhận định chung "thiết bị xuống cấp theo thời gian", "do điều kiện môi trường khắc nghiệt" không số liệu.
+  - Đổi đơn vị, làm tròn số đo, bỏ điều kiện đo.
+- **Mẫu:** *Điện áp ra dao động 220–230 V cả khi không tải, nên đã loại trừ nguyên nhân do tải. Bộ nạp ngoài bảo vệ quá dòng ngay khi đóng inverter vào, kể cả không tải, và điện áp DC tụt còn 140 V. Nhiều khả năng dòng nạp tụ đầu vào của inverter vượt khả năng bộ nạp; cần đo dòng khởi động bằng kìm có chức năng ghi đỉnh để kiểm chứng.*
+
+### KT-10. Thuyết minh, tờ trình, so sánh phương án kỹ thuật
+- **Dùng khi:** đề xuất phương án sửa chữa lớn, thay thế, cải tạo, nâng cấp (ví dụ thay đời biến tần, đổi cơ cấu, cải tạo mạch điều khiển); trình lãnh đạo hoặc hội đồng kỹ thuật duyệt.
+- **Bố cục:** kết luận đề nghị ngay đoạn đầu (chọn phương án nào, kinh phí, thời gian dừng máy) → hiện trạng và vấn đề (số liệu) → các phương án (ít nhất hai, kể cả "giữ nguyên" nếu hợp lý) → bảng so sánh cùng tiêu chí → rủi ro và cách giảm → kế hoạch thực hiện → kiến nghị.
+- **Bảng so sánh nên có:** phạm vi công việc, chi phí (vật tư, nhân công), thời gian dừng máy, thời gian thực hiện, mức độ tương thích với hệ thống hiện có (tham số, giao tiếp, logic điều khiển), rủi ro kỹ thuật, khả năng có vật tư và hỗ trợ của nhà sản xuất, chi phí bảo trì về sau.
+- **Câu và từ:** mọi ưu, nhược điểm đều có con số hoặc căn cứ; phương án không chọn vẫn được trình bày công bằng; nêu rõ giả định ("giả định nhà thầu giao hàng trong 8 tuần").
+- **Đổi vai theo người nhận** (xem `../chuc-vu-xung-ho.md`): gửi lãnh đạo thì kết luận trước, ngắn, chi phí và rủi ro lên đầu; gửi hội đồng kỹ thuật thì đủ chi tiết kỹ thuật, có phụ lục tính toán.
+- **Tránh:** gọi phương án được chọn là "tối ưu", "toàn diện", "hiện đại, tiên tiến" không so sánh; liệt kê ưu điểm ba vế không số; giấu rủi ro của phương án được chọn; "đảm bảo vận hành an toàn, ổn định, hiệu quả" làm lý do.
+- **Mẫu:** *Đề nghị chọn phương án 2: thay bộ điều khiển và giữ nguyên phần lực, kinh phí khoảng [cần bổ sung], dừng máy 3 ngày. Phương án 1 (thay cả tủ) rẻ hơn về bảo trì lâu dài nhưng phải dừng máy 12 ngày và làm lại toàn bộ cáp lực.*
+
+### KT-11. Slide và lời thuyết trình kỹ thuật
+- **Dùng khi:** trình bày phương án, kết quả phân tích, báo cáo sự cố trước lãnh đạo, hội đồng, giao ban; bài giảng kỹ thuật nội bộ.
+- **Slide:**
+  - Tiêu đề mỗi slide là **một câu kết luận** ("Quá nhiệt xảy ra khi lưới lọc bít quá 60%"), không phải nhãn ("Phân tích nguyên nhân").
+  - Mỗi slide một ý; tối đa 3–5 dòng ngắn, hoặc một bảng, hoặc một đồ thị có chú thích đơn vị và ngưỡng.
+  - Số liệu, sơ đồ, ảnh hiện trường thay cho câu văn; không dán đoạn văn dài lên slide.
+  - Slide đầu: vấn đề và đề nghị; slide cuối: việc cần lãnh đạo quyết (ai, gì, khi nào), không phải "Xin cảm ơn" một mình.
+- **Lời nói đi kèm:** câu ngắn, nói được thành tiếng; mở bằng việc cần quyết định; dẫn số liệu theo thứ tự trên slide; giải thích thuật ngữ khi người nghe không chuyên; dự kiến trước 3–5 câu hỏi khó và câu trả lời có số liệu.
+- **Tránh:** slide mở bằng "Tổng quan", "Giới thiệu chung" dài; gạch đầu dòng có nhãn in đậm kiểu "**Hiệu quả:** …"; emoji, biểu tượng trang trí; lời nói đọc lại nguyên chữ trên slide; kết bằng khẩu hiệu.
+- **Mẫu (lời nói):** *Tôi đề nghị thay bộ điều khiển trong đợt dừng máy tháng 3. Lý do nằm ở biểu đồ này: từ tháng 6, số lần dừng do lỗi bo điều khiển tăng gấp ba, và nhà sản xuất đã ngừng cung cấp bo thay thế cho đời máy này.*
 
 
 ---
@@ -1879,7 +1921,7 @@ AI hay viết nhận xét giống hệt nhau cho mọi em. Sửa:
 
 # Ví dụ mẫu trọn vẹn: trước và sau
 
-Mười hai ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
+Mười ba ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
 
 ---
 
@@ -2054,3 +2096,21 @@ Bối cảnh: tổ trưởng hỏi trong nhóm Zalo "Chiều nay có thay đư�
 > Giao Sở Khoa học và Công nghệ nghiên cứu nội dung Thông tư; chủ động tổ chức triển khai thực hiện theo chức năng, nhiệm vụ được giao; thực hiện chế độ báo cáo theo quy định tại [điều, khoản]; tham mưu UBND tỉnh, Chủ tịch UBND tỉnh các nội dung thuộc thẩm quyền của tỉnh./.
 
 **Đã sửa:** bỏ câu mở bối cảnh (A7), "đóng vai trò vô cùng quan trọng" (C1, C2), "không chỉ… mà còn" (A1), đuôi "góp phần…" (C8), "một cách kỹ lưỡng, toàn diện" (C3), chuỗi "nghiêm túc, kịp thời, hiệu quả" thay cho việc cụ thể, lời mong cuối thư có chấm than (E1 kiểu thư từ). Giữ lại và dùng đúng các cụm công thức của văn bản thật: "có ý kiến chỉ đạo như sau", "Giao … ; … ; …", "theo chức năng, nhiệm vụ được giao", "tham mưu", "./.". Đây là quy ước, không phải giọng AI.
+
+---
+
+## Ví dụ 13. Báo cáo phân tích kỹ thuật và tờ trình phương án (KT-09, KT-10)
+
+**Trước (AI viết):**
+> Qua quá trình theo dõi, có thể thấy hệ thống biến tần quạt gió đang gặp tình trạng quá nhiệt diễn ra khá thường xuyên. Nguyên nhân có thể đến từ nhiều yếu tố khác nhau như điều kiện môi trường khắc nghiệt, thiết bị xuống cấp theo thời gian hoặc chế độ vận hành chưa phù hợp. Để giải quyết triệt để vấn đề, tổ đề xuất phương án thay thế toàn bộ hệ thống làm mát bằng giải pháp hiện đại, tiên tiến, mang lại hiệu quả tối ưu, góp phần đảm bảo vận hành an toàn, ổn định và hiệu quả.
+
+**Sau:**
+> Từ tháng 5 đến tháng 8, biến tần báo quá nhiệt [cần bổ sung: số lần], cả [cần bổ sung] lần đều rơi vào khung 11h–15h, khi nhiệt độ phòng biến tần trên [cần bổ sung] °C. Ở cùng mức tải vào ban đêm, chưa lần nào báo lỗi.
+> Đã kiểm tra ba giả thuyết:
+> 1. Quá tải: đã loại trừ, dòng động cơ lúc báo lỗi dưới [cần bổ sung]% định mức.
+> 2. Quạt làm mát cell yếu: chưa loại trừ, [cần bổ sung: kết quả đo tốc độ hoặc lưu lượng quạt].
+> 3. Lưới lọc gió bị bít: nhiều khả năng, lần kiểm tra gần nhất thấy lưới bám bụi dày; cần đo chênh áp qua lưới để kiểm chứng.
+>
+> Đề nghị làm trước phương án 1 (vệ sinh lưới lọc theo lịch tháng, thay quạt yếu): chi phí [cần bổ sung], không phải dừng máy dài. Phương án 2 (lắp thêm điều hòa phòng biến tần) chỉ xem xét nếu sau một tháng nhiệt độ cell vẫn vượt ngưỡng cảnh báo.
+
+**Đã sửa:** thay "khá thường xuyên" bằng số lần và khung giờ (để trống vì bản gốc không có số); thay "có thể do nhiều yếu tố" bằng danh sách giả thuyết, mỗi cái có trạng thái đã loại trừ / chưa loại trừ / nhiều khả năng; bỏ "hiện đại, tiên tiến, tối ưu" và đuôi "góp phần đảm bảo… an toàn, ổn định và hiệu quả"; tách thành hai phương án có điều kiện chuyển từ phương án này sang phương án kia.

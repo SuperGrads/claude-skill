@@ -1,4 +1,4 @@
-# Danh mục giọng văn (75 giọng)
+# Danh mục giọng văn (78 giọng)
 
 Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc file của nhóm đó để có quy tắc chi tiết, dấu hiệu AI riêng của môi trường và câu mẫu. Giọng chỉ đặt khung; chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
@@ -96,6 +96,9 @@ Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc fil
 | KT-06 | Đề xuất vật tư, phương án sửa chữa |
 | KT-07 | Bài chia sẻ kinh nghiệm trong nhóm kỹ thuật |
 | KT-08 | Đánh giá rủi ro, hồ sơ an toàn, điều tra tai nạn |
+| KT-09 | Báo cáo phân tích kỹ thuật (nguyên nhân gốc, đánh giá tình trạng, xu hướng thông số) |
+| KT-10 | Thuyết minh, tờ trình, so sánh phương án kỹ thuật |
+| KT-11 | Slide và lời thuyết trình kỹ thuật |
 
 ## CN – Ngành chuyên môn khác · `giong/chuyen-nganh.md`
 
@@ -141,5 +144,5 @@ Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc fil
 | 3. Học sinh lớp 6–7 | GD-04 |
 | 4. Học sinh lớp 8–9 | GD-05 |
 | 5. Mạng xã hội | DS-01 |
-| 6. Kỹ thuật | KT-01 đến KT-08 |
+| 6. Kỹ thuật | KT-01 đến KT-11 |
 | 7. Tiếng Anh | EN-01 |

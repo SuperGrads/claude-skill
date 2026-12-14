@@ -2,6 +2,12 @@
 
 ## humanizer-tieng-viet
 
+### 3.3.0 (2026-12-14)
+
+- Thêm 3 giọng kỹ thuật (78 giọng): **KT-09** báo cáo phân tích kỹ thuật (nguyên nhân gốc, đánh giá tình trạng, xu hướng thông số; tách dữ kiện với nhận định, 4 mức chắc chắn), **KT-10** thuyết minh, tờ trình, so sánh phương án kỹ thuật (bảng so sánh cùng tiêu chí, giả định, đổi vai theo người nhận), **KT-11** slide và lời thuyết trình kỹ thuật (tiêu đề slide là câu kết luận).
+- Thêm dấu hiệu AI riêng cho phân tích, phương án, slide kỹ thuật; ví dụ 13; 2 bài kiểm thử; cập nhật bản gọn 3.3.0-gon.
+- Ví dụ được viết từ kinh nghiệm thực tế nhưng đã bỏ tên nhà máy, mã thiết bị, số seri và giá trị cài đặt.
+
 ### 3.2.0 (2026-12-14)
 
 - Thêm dấu hiệu **A9 – câu đồng tình rỗng mở đầu** ("Đúng chuyện đó.", "Đúng vậy.", "Chính xác.", "Chuẩn luôn."…), có ngoại lệ cho tin nhắn thân mật.

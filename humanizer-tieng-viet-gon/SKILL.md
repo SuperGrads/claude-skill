@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet-gon"
 description: "Bản rút gọn một file của humanizer-tieng-viet: sửa văn tiếng Việt do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; chấm giọng AI, đoán AI nào viết, chuyển loại văn bản, đổi vai theo chức vụ, đổi xưng hô. Dùng cho giáo án, bài văn mẫu, gửi phụ huynh, văn bản hành chính, báo cáo kỹ thuật, bài đăng mạng xã hội. Dành cho công cụ chỉ nhận một file (Meta Muse…)."
 license: MIT
 metadata:
-  version: "3.2.0-gon"
+  version: "3.3.0-gon"
 ---
 
 # Humanizer tiếng Việt – bản gọn
@@ -107,7 +107,7 @@ Tùy chọn: "sửa mạnh", "sửa nhẹ" (chỉ dấu hiệu mạnh), "lặp �
 
 ## 5. Giọng hay dùng
 
-Bản đầy đủ có 75 giọng (giáo dục, hành chính, Đảng, đoàn thể, doanh nghiệp, kỹ thuật, ngành chuyên môn, đời sống). Bản gọn giữ các giọng dưới đây; gặp loại khác thì chọn giọng gần nhất và nói rõ.
+Bản đầy đủ có 78 giọng (giáo dục, hành chính, Đảng, đoàn thể, doanh nghiệp, kỹ thuật, ngành chuyên môn, đời sống). Bản gọn giữ các giọng dưới đây; gặp loại khác thì chọn giọng gần nhất và nói rõ.
 
 **GD-01 Giáo viên giảng.** Cô/thầy – các em. Câu 8–18 chữ, đọc được trong một hơi, ví dụ từ đời sống học sinh. Tránh giọng diễn văn. *Mẫu: Các em đã bao giờ làm sai rồi day dứt mãi chưa? Hôm nay ta đọc chuyện một chú dế cũng từng như thế.*
 
@@ -130,6 +130,12 @@ Bản đầy đủ có 75 giọng (giáo dục, hành chính, Đảng, đoàn th
 **DN-02 Báo cáo, email gửi cấp trên (công ty).** Em/tôi – anh/chị. Kết luận và việc cần sếp quyết lên đầu, sau đó 2–4 ý số liệu, rủi ro nói thẳng.
 
 **KT-01 Báo cáo sự cố.** Trình tự thời gian; thời điểm – hiện tượng – mã cảnh báo – thông số – xử lý – kết quả – nguyên nhân – kiến nghị. Giữ nguyên mã thiết bị, thông số, đơn vị, thuật ngữ ngành (trip, interlock, setpoint). *Mẫu: 14h20 biến tần báo quá nhiệt cell A3, tải 72%. Mở tủ thấy lưới lọc bị bít. Vệ sinh lưới lọc, chạy lại 15h05, nhiệt độ cell về 48 °C.*
+
+**KT-09 Báo cáo phân tích kỹ thuật.** Hiện tượng → dữ liệu (đơn vị, điều kiện đo, nguồn, ngưỡng so sánh) → các giả thuyết → kiểm tra, loại trừ từng giả thuyết → kết luận kèm mức chắc chắn (đã xác định / nhiều khả năng / chưa loại trừ / đã loại trừ) → kiến nghị → việc còn phải kiểm tra. Tách dữ kiện đo được với nhận định. Tránh "có thể do nhiều nguyên nhân" không loại trừ.
+
+**KT-10 Thuyết minh, so sánh phương án kỹ thuật.** Đề nghị chọn phương án nào, kinh phí, thời gian dừng máy ngay đoạn đầu; ít nhất hai phương án, bảng so sánh cùng tiêu chí (chi phí, dừng máy, tương thích, rủi ro, vật tư, bảo trì); nêu giả định; không gọi phương án được chọn là "tối ưu, toàn diện" khi chưa so sánh bằng số.
+
+**KT-11 Slide và lời thuyết trình kỹ thuật.** Tiêu đề slide là câu kết luận, không phải nhãn; mỗi slide một ý, số liệu, đồ thị thay câu văn; slide cuối là việc cần quyết. Lời nói câu ngắn, mở bằng việc cần quyết, không đọc lại chữ trên slide.
 
 **KT-03 Phiếu công tác, phiếu thao tác.** Chỉ sửa chính tả. Không đổi thứ tự, không rút gọn, không làm mềm biện pháp an toàn.
 

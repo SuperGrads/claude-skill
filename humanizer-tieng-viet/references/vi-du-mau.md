@@ -1,6 +1,6 @@
 # Ví dụ mẫu trọn vẹn: trước và sau
 
-Mười hai ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
+Mười ba ví dụ cho thấy mức độ sửa mong muốn. Mã như A1, C8 trỏ tới mục trong `dau-hieu-ai.md`. Chú ý: bản sau **không thêm thông tin mới**, chỉ cắt, cụ thể hóa bằng chất liệu có sẵn và đổi nhịp.
 
 ---
 
@@ -175,3 +175,21 @@ Bối cảnh: tổ trưởng hỏi trong nhóm Zalo "Chiều nay có thay đư�
 > Giao Sở Khoa học và Công nghệ nghiên cứu nội dung Thông tư; chủ động tổ chức triển khai thực hiện theo chức năng, nhiệm vụ được giao; thực hiện chế độ báo cáo theo quy định tại [điều, khoản]; tham mưu UBND tỉnh, Chủ tịch UBND tỉnh các nội dung thuộc thẩm quyền của tỉnh./.
 
 **Đã sửa:** bỏ câu mở bối cảnh (A7), "đóng vai trò vô cùng quan trọng" (C1, C2), "không chỉ… mà còn" (A1), đuôi "góp phần…" (C8), "một cách kỹ lưỡng, toàn diện" (C3), chuỗi "nghiêm túc, kịp thời, hiệu quả" thay cho việc cụ thể, lời mong cuối thư có chấm than (E1 kiểu thư từ). Giữ lại và dùng đúng các cụm công thức của văn bản thật: "có ý kiến chỉ đạo như sau", "Giao … ; … ; …", "theo chức năng, nhiệm vụ được giao", "tham mưu", "./.". Đây là quy ước, không phải giọng AI.
+
+---
+
+## Ví dụ 13. Báo cáo phân tích kỹ thuật và tờ trình phương án (KT-09, KT-10)
+
+**Trước (AI viết):**
+> Qua quá trình theo dõi, có thể thấy hệ thống biến tần quạt gió đang gặp tình trạng quá nhiệt diễn ra khá thường xuyên. Nguyên nhân có thể đến từ nhiều yếu tố khác nhau như điều kiện môi trường khắc nghiệt, thiết bị xuống cấp theo thời gian hoặc chế độ vận hành chưa phù hợp. Để giải quyết triệt để vấn đề, tổ đề xuất phương án thay thế toàn bộ hệ thống làm mát bằng giải pháp hiện đại, tiên tiến, mang lại hiệu quả tối ưu, góp phần đảm bảo vận hành an toàn, ổn định và hiệu quả.
+
+**Sau:**
+> Từ tháng 5 đến tháng 8, biến tần báo quá nhiệt [cần bổ sung: số lần], cả [cần bổ sung] lần đều rơi vào khung 11h–15h, khi nhiệt độ phòng biến tần trên [cần bổ sung] °C. Ở cùng mức tải vào ban đêm, chưa lần nào báo lỗi.
+> Đã kiểm tra ba giả thuyết:
+> 1. Quá tải: đã loại trừ, dòng động cơ lúc báo lỗi dưới [cần bổ sung]% định mức.
+> 2. Quạt làm mát cell yếu: chưa loại trừ, [cần bổ sung: kết quả đo tốc độ hoặc lưu lượng quạt].
+> 3. Lưới lọc gió bị bít: nhiều khả năng, lần kiểm tra gần nhất thấy lưới bám bụi dày; cần đo chênh áp qua lưới để kiểm chứng.
+>
+> Đề nghị làm trước phương án 1 (vệ sinh lưới lọc theo lịch tháng, thay quạt yếu): chi phí [cần bổ sung], không phải dừng máy dài. Phương án 2 (lắp thêm điều hòa phòng biến tần) chỉ xem xét nếu sau một tháng nhiệt độ cell vẫn vượt ngưỡng cảnh báo.
+
+**Đã sửa:** thay "khá thường xuyên" bằng số lần và khung giờ (để trống vì bản gốc không có số); thay "có thể do nhiều yếu tố" bằng danh sách giả thuyết, mỗi cái có trạng thái đã loại trừ / chưa loại trừ / nhiều khả năng; bỏ "hiện đại, tiên tiến, tối ưu" và đuôi "góp phần đảm bảo… an toàn, ổn định và hiệu quả"; tách thành hai phương án có điều kiện chuyển từ phương án này sang phương án kia.
