@@ -1,6 +1,6 @@
 # claude-skills
 
-Các skill cho Claude, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
+Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
 ## humanizer-tieng-viet · v3.1.0
 
@@ -45,74 +45,21 @@ Gửi kèm 1–2 bài tự viết để skill bắt chước giọng của bạn
 
 ### Cài đặt
 
-**Claude (claude.ai, app):**
-1. Tải [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) (không cần giải nén).
-2. Mở claude.ai, vào Settings (Cài đặt) → Capabilities → Skills, bấm Upload skill và chọn file vừa tải.
-3. Bật skill. Nếu đã cài bản cũ, xóa bản cũ rồi tải bản mới lên.
+Mỗi nền tảng có hướng dẫn riêng trong thư mục [`docs/cai-dat/`](docs/cai-dat/):
 
-**Grok:** tải cùng file zip, vào trang Skills của Grok và tải file lên.
-
-**Perplexity (Computer):**
-
-Cần gói có `SKILL.md` nằm ngay ở gốc file zip, nên dùng gói riêng:
-1. Tải [humanizer-tieng-viet-perplexity.zip](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-perplexity.zip).
-2. Trong Perplexity Computer, mở trang **Plugins** → **Add custom** → **Upload plugin or skill** (giao diện cũ: **Customize → Skills → Create skill → Upload skill**).
-3. Kéo thả file zip vào. Giới hạn của Perplexity: file zip tối đa 20 MB và 100 file; gói này khoảng 75 KB, 19 file.
-
-Cần gói dịch vụ có Perplexity Computer; nếu dùng tài khoản tổ chức, quản trị viên phải cho phép tải skill lên. Skill dùng được cả với Perplexity Agent API (tải lên làm custom skill).
-
-**Meta Muse:**
-
-Ứng dụng Muse hiện chưa có nút cài skill, nên dùng bản một file đính kèm vào cuộc trò chuyện. Có hai bản:
-
-| Bản | Độ dài | Khi nào dùng |
+| Nền tảng | Gói | Hướng dẫn |
 |---|---|---|
-| [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (**nên dùng**) | khoảng 3.600 chữ | Giữ quy trình, 10 chế độ chính, dấu hiệu mạnh, tóm tắt dấu hiệu vừa, bảng nền tảng AI, quy ước văn bản hành chính, các giọng hay dùng (giáo án, văn mẫu, phụ huynh, công văn, báo cáo, kế hoạch, chi bộ, email gửi sếp, sự cố kỹ thuật, bài đăng, đơn từ), chức vụ và xưng hô, thang điểm, ví dụ |
-| [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) | khoảng 27.000 chữ | Toàn bộ skill (75 giọng, 14 chế độ); dùng khi bản gọn thiếu loại văn bản bạn cần |
+| Claude (claude.ai, ứng dụng) | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [Claude](docs/cai-dat/claude.md) |
+| Claude Code | thư mục `humanizer-tieng-viet/` | [Claude Code](docs/cai-dat/claude-code.md) |
+| ChatGPT | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [ChatGPT](docs/cai-dat/chatgpt.md) |
+| Gemini (Spark, Enterprise) | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [Gemini](docs/cai-dat/gemini.md) |
+| Grok | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [Grok](docs/cai-dat/grok.md) |
+| Google Antigravity | thư mục `humanizer-tieng-viet/` | [Antigravity](docs/cai-dat/antigravity.md) |
+| Perplexity | [humanizer-tieng-viet-perplexity.zip](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-perplexity.zip) | [Perplexity](docs/cai-dat/perplexity.md) |
+| Meta Muse | [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) | [Muse](docs/cai-dat/muse.md) |
+| Công cụ khác | tùy cách công cụ nhận skill | [Công cụ khác](docs/cai-dat/cong-cu-khac.md) |
 
-1. Tải một trong hai file trên.
-2. Đính kèm file vào cuộc trò chuyện với Muse.
-3. Nhắn: *"Hãy dùng skill này mỗi khi tôi nhờ sửa văn cho bớt giọng AI, chấm giọng AI hoặc đổi văn phong, và ghi nhớ nó cho các lần sau."*
-
-Muse Code (công cụ dành cho lập trình viên của Meta) đọc được SKILL.md chuẩn: chép cả thư mục `humanizer-tieng-viet` vào thư mục skill mà Muse Code quy định (xem tài liệu của Muse Code).
-
-Hai bản một file cũng dùng được cho mọi công cụ chỉ nhận một file `.md` (ví dụ Grok khi không nhận file zip, hoặc dán vào ChatGPT, Gemini làm hướng dẫn tùy chỉnh). Bản gọn cũng là một skill hợp lệ (thư mục `humanizer-tieng-viet-gon/`), có thể cài thay bản đầy đủ khi công cụ giới hạn độ dài.
-
-**Claude Code:**
-```bash
-git clone https://github.com/SuperGrads/claude-skill.git
-cp -r claude-skill/humanizer-tieng-viet ~/.claude/skills/
-```
-
-**Google Antigravity (App, CLI, IDE):**
-
-Antigravity dùng cùng chuẩn SKILL.md nên chép nguyên thư mục là chạy.
-
-Cài cho mọi dự án, trên Windows (PowerShell):
-```powershell
-git clone https://github.com/SuperGrads/claude-skill.git $env:TEMP\claude-skill
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.gemini\config\skills" | Out-Null
-Copy-Item -Recurse -Force "$env:TEMP\claude-skill\humanizer-tieng-viet" "$env:USERPROFILE\.gemini\config\skills\"
-```
-
-Trên macOS/Linux:
-```bash
-git clone https://github.com/SuperGrads/claude-skill.git /tmp/claude-skill
-mkdir -p ~/.gemini/config/skills
-cp -r /tmp/claude-skill/humanizer-tieng-viet ~/.gemini/config/skills/
-```
-
-Chỉ cho một dự án: chép thư mục vào `<thư mục dự án>/.agents/skills/humanizer-tieng-viet/`.
-
-Cách gọi:
-- Agent tự dùng skill khi thấy phù hợp, hoặc nêu tên skill trong lời nhắn.
-- App: gõ `/humanizer-tieng-viet`.
-- CLI: gõ `/humanizer-tieng-viet`; nếu vừa cài giữa phiên thì chạy `/skills reload` hoặc mở cuộc trò chuyện mới.
-- IDE: xem skill đang bật trong menu Customizations ở khung agent.
-
-Cập nhật bản mới: `git pull` trong thư mục đã clone rồi chép lại như trên.
-
-Tham khảo: [tài liệu Agent skills của Antigravity](https://antigravity.google/docs/skills).
+Không công cụ nào tự cập nhật skill từ GitHub: khi có bản mới, tải gói mới và cài lại.
 
 ### Cấu trúc
 
@@ -148,6 +95,7 @@ dist/                                gói đóng sẵn cho từng nền tảng
 humanizer-tieng-viet-gon/SKILL.md    nguồn của bản rút gọn
 
 scripts/build.py                     tạo lại các gói: python3 scripts/build.py
+docs/cai-dat/                        hướng dẫn cài cho từng nền tảng
 ```
 
 ### Ghi công

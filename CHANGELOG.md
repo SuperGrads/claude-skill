@@ -2,6 +2,11 @@
 
 ## humanizer-tieng-viet
 
+### Hướng dẫn cài theo nền tảng (2026-12-14)
+
+- Thêm `docs/cai-dat/`: hướng dẫn riêng cho Claude, Claude Code, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và công cụ khác; README chính chỉ còn bảng dẫn tới từng hướng dẫn.
+- Sửa đường dẫn cài trên Claude thành Customize → Skills.
+
 ### Bản rút gọn 3.1.0-gon (2026-12-14)
 
 - Thêm skill `humanizer-tieng-viet-gon` (khoảng 3.600 chữ, một file): quy trình, 10 chế độ chính, dấu hiệu mạnh H và A, tóm tắt dấu hiệu vừa, bảng nền tảng AI, quy ước văn bản hành chính, các giọng hay dùng (giáo dục, hành chính, chi bộ, công ty, kỹ thuật, mạng xã hội, đơn từ), chức vụ và xưng hô, thang điểm, 4 ví dụ. Dành cho Meta Muse và công cụ giới hạn độ dài.
