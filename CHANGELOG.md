@@ -2,6 +2,12 @@
 
 ## humanizer-tieng-viet
 
+### Gói phát hành (2026-12-14) – nội dung skill giữ nguyên 3.1.0
+
+- Thêm gói cho Perplexity Computer (`dist/humanizer-tieng-viet-perplexity.zip`, SKILL.md ở gốc file zip).
+- Thêm bản gộp một file (`dist/humanizer-tieng-viet-mot-file.md`) cho Meta Muse và các công cụ chỉ nhận một file.
+- Thêm `scripts/build.py` để tạo lại cả 3 gói; README thêm hướng dẫn cài cho Perplexity và Muse.
+
 ### 3.1.0 (2026-12-12)
 
 - Hiệu chỉnh bằng 3 văn bản thật của UBND cấp tỉnh (12/2026): thêm mục "Đặc điểm của văn bản thật: không phải giọng AI" vào `giong/hanh-chinh-nha-nuoc.md` (cụm từ công thức, chuỗi vế ở phần nguyên tắc – yêu cầu, "bảo đảm", số có số 0 đứng trước, cách ghi ngày và thời hạn, viết tắt, "./.", tên cơ quan sau sắp xếp, cách ký TM./KT./TL., nơi nhận).

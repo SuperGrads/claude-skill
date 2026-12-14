@@ -1,6 +1,6 @@
 # claude-skills
 
-Các skill cho Claude, Grok, Google Antigravity và các AI khác đọc được định dạng SKILL.md.
+Các skill cho Claude, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
 ## humanizer-tieng-viet · v3.1.0
 
@@ -51,6 +51,26 @@ Gửi kèm 1–2 bài tự viết để skill bắt chước giọng của bạn
 3. Bật skill. Nếu đã cài bản cũ, xóa bản cũ rồi tải bản mới lên.
 
 **Grok:** tải cùng file zip, vào trang Skills của Grok và tải file lên.
+
+**Perplexity (Computer):**
+
+Cần gói có `SKILL.md` nằm ngay ở gốc file zip, nên dùng gói riêng:
+1. Tải [humanizer-tieng-viet-perplexity.zip](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-perplexity.zip).
+2. Trong Perplexity Computer, mở trang **Plugins** → **Add custom** → **Upload plugin or skill** (giao diện cũ: **Customize → Skills → Create skill → Upload skill**).
+3. Kéo thả file zip vào. Giới hạn của Perplexity: file zip tối đa 20 MB và 100 file; gói này khoảng 75 KB, 19 file.
+
+Cần gói dịch vụ có Perplexity Computer; nếu dùng tài khoản tổ chức, quản trị viên phải cho phép tải skill lên. Skill dùng được cả với Perplexity Agent API (tải lên làm custom skill).
+
+**Meta Muse:**
+
+Ứng dụng Muse hiện chưa có nút cài skill, nên dùng bản gộp một file:
+1. Tải [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md).
+2. Đính kèm file vào cuộc trò chuyện với Muse (file khá dài, khoảng 27.000 chữ, nên đính kèm thay vì dán).
+3. Nhắn: *"Hãy dùng skill này mỗi khi tôi nhờ sửa văn cho bớt giọng AI, chấm giọng AI hoặc đổi văn phong, và ghi nhớ nó cho các lần sau."*
+
+Muse Code (công cụ dành cho lập trình viên của Meta) đọc được SKILL.md chuẩn: chép cả thư mục `humanizer-tieng-viet` vào thư mục skill mà Muse Code quy định (xem tài liệu của Muse Code).
+
+Bản một file cũng dùng được cho mọi công cụ chỉ nhận một file `.md` (ví dụ Grok khi không nhận file zip).
 
 **Claude Code:**
 ```bash
@@ -113,6 +133,12 @@ humanizer-tieng-viet/
 │   ├── cham-diem.md            thang điểm 0–100, mẫu truy nguồn
 │   └── vi-du-mau.md            12 ví dụ trước/sau
 └── evals/evals.json            18 bài kiểm thử
+
+dist/                                gói đóng sẵn cho từng nền tảng
+├── humanizer-tieng-viet-perplexity.zip   SKILL.md ở gốc (Perplexity)
+└── humanizer-tieng-viet-mot-file.md      gộp mọi file (Meta Muse, công cụ một file)
+
+scripts/build.py                     tạo lại các gói: python3 scripts/build.py
 ```
 
 ### Ghi công
