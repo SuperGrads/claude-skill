@@ -2,6 +2,11 @@
 
 ## humanizer-tieng-viet
 
+### Bản rút gọn 3.1.0-gon (2026-12-14)
+
+- Thêm skill `humanizer-tieng-viet-gon` (khoảng 3.600 chữ, một file): quy trình, 10 chế độ chính, dấu hiệu mạnh H và A, tóm tắt dấu hiệu vừa, bảng nền tảng AI, quy ước văn bản hành chính, các giọng hay dùng (giáo dục, hành chính, chi bộ, công ty, kỹ thuật, mạng xã hội, đơn từ), chức vụ và xưng hô, thang điểm, 4 ví dụ. Dành cho Meta Muse và công cụ giới hạn độ dài.
+- `scripts/build.py` tạo thêm `dist/humanizer-tieng-viet-gon.md`.
+
 ### Gói phát hành (2026-12-14) – nội dung skill giữ nguyên 3.1.0
 
 - Thêm gói cho Perplexity Computer (`dist/humanizer-tieng-viet-perplexity.zip`, SKILL.md ở gốc file zip).

@@ -63,14 +63,20 @@ Cần gói dịch vụ có Perplexity Computer; nếu dùng tài khoản tổ ch
 
 **Meta Muse:**
 
-Ứng dụng Muse hiện chưa có nút cài skill, nên dùng bản gộp một file:
-1. Tải [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md).
-2. Đính kèm file vào cuộc trò chuyện với Muse (file khá dài, khoảng 27.000 chữ, nên đính kèm thay vì dán).
+Ứng dụng Muse hiện chưa có nút cài skill, nên dùng bản một file đính kèm vào cuộc trò chuyện. Có hai bản:
+
+| Bản | Độ dài | Khi nào dùng |
+|---|---|---|
+| [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (**nên dùng**) | khoảng 3.600 chữ | Giữ quy trình, 10 chế độ chính, dấu hiệu mạnh, tóm tắt dấu hiệu vừa, bảng nền tảng AI, quy ước văn bản hành chính, các giọng hay dùng (giáo án, văn mẫu, phụ huynh, công văn, báo cáo, kế hoạch, chi bộ, email gửi sếp, sự cố kỹ thuật, bài đăng, đơn từ), chức vụ và xưng hô, thang điểm, ví dụ |
+| [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) | khoảng 27.000 chữ | Toàn bộ skill (75 giọng, 14 chế độ); dùng khi bản gọn thiếu loại văn bản bạn cần |
+
+1. Tải một trong hai file trên.
+2. Đính kèm file vào cuộc trò chuyện với Muse.
 3. Nhắn: *"Hãy dùng skill này mỗi khi tôi nhờ sửa văn cho bớt giọng AI, chấm giọng AI hoặc đổi văn phong, và ghi nhớ nó cho các lần sau."*
 
 Muse Code (công cụ dành cho lập trình viên của Meta) đọc được SKILL.md chuẩn: chép cả thư mục `humanizer-tieng-viet` vào thư mục skill mà Muse Code quy định (xem tài liệu của Muse Code).
 
-Bản một file cũng dùng được cho mọi công cụ chỉ nhận một file `.md` (ví dụ Grok khi không nhận file zip).
+Hai bản một file cũng dùng được cho mọi công cụ chỉ nhận một file `.md` (ví dụ Grok khi không nhận file zip, hoặc dán vào ChatGPT, Gemini làm hướng dẫn tùy chỉnh). Bản gọn cũng là một skill hợp lệ (thư mục `humanizer-tieng-viet-gon/`), có thể cài thay bản đầy đủ khi công cụ giới hạn độ dài.
 
 **Claude Code:**
 ```bash
@@ -136,7 +142,10 @@ humanizer-tieng-viet/
 
 dist/                                gói đóng sẵn cho từng nền tảng
 ├── humanizer-tieng-viet-perplexity.zip   SKILL.md ở gốc (Perplexity)
-└── humanizer-tieng-viet-mot-file.md      gộp mọi file (Meta Muse, công cụ một file)
+├── humanizer-tieng-viet-mot-file.md      gộp mọi file (bản đầy đủ, công cụ một file)
+└── humanizer-tieng-viet-gon.md           bản rút gọn (Meta Muse)
+
+humanizer-tieng-viet-gon/SKILL.md    nguồn của bản rút gọn
 
 scripts/build.py                     tạo lại các gói: python3 scripts/build.py
 ```

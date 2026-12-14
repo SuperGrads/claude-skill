@@ -3,12 +3,14 @@
 
 1. humanizer-tieng-viet.zip              thư mục skill bên trong (Claude, Grok, Antigravity, Claude Code)
 2. dist/humanizer-tieng-viet-perplexity.zip   SKILL.md nằm ngay ở gốc file zip (Perplexity Computer)
-3. dist/humanizer-tieng-viet-mot-file.md      gộp mọi file vào một file .md (Meta Muse, công cụ chỉ nhận một file)
+3. dist/humanizer-tieng-viet-mot-file.md      gộp mọi file vào một file .md (bản đầy đủ, công cụ chỉ nhận một file)
+4. dist/humanizer-tieng-viet-gon.md           bản rút gọn viết tay (humanizer-tieng-viet-gon/SKILL.md), cho Meta Muse
 
 Chạy từ thư mục gốc repo:  python3 scripts/build.py
 """
 import os
 import re
+import shutil
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -56,7 +58,8 @@ def main():
     build_zip(os.path.join(ROOT, f"{SKILL}.zip"), SKILL)
     build_zip(os.path.join(DIST, f"{SKILL}-perplexity.zip"), "")
     build_single_md(os.path.join(DIST, f"{SKILL}-mot-file.md"))
-    for f in [f"{SKILL}.zip", f"dist/{SKILL}-perplexity.zip", f"dist/{SKILL}-mot-file.md"]:
+    shutil.copyfile(os.path.join(ROOT, f"{SKILL}-gon", "SKILL.md"), os.path.join(DIST, f"{SKILL}-gon.md"))
+    for f in [f"{SKILL}.zip", f"dist/{SKILL}-perplexity.zip", f"dist/{SKILL}-mot-file.md", f"dist/{SKILL}-gon.md"]:
         print(f"{f}: {os.path.getsize(os.path.join(ROOT, f)) / 1024:.0f} KB")
 
 
