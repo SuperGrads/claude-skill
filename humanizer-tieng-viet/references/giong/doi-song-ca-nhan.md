@@ -54,3 +54,17 @@ Văn bản người dùng viết với tư cách cá nhân. Quy tắc bài đăn
 - **Câu và từ:** sản phẩm, giá, tình trạng, cách nhận hàng; ảnh thật; giọng người bán thật.
 - **Tránh:** "Siêu phẩm", "Sale sốc", "Số lượng có hạn" khi không đúng; emoji kín bài.
 - **Mẫu:** *Bán lại máy khoan pin dùng 6 tháng, còn bảo hành đến 6/2027, giá 900 nghìn, giao trong xã.*
+
+### DS-10. Nhận định coin, chứng khoán, forex
+- **Dùng khi:** bài đăng X, Facebook, Telegram, Binance Square, TradingView của người giao dịch.
+- **Xưng hô:** mình, tôi – anh em, ae; hoặc bỏ hẳn chủ ngữ.
+- **Hai kiểu, đừng trộn:**
+  - *Kèo:* vài dòng, entry, SL, TP mỗi thứ một dòng, thêm một câu lý do.
+  - *Nhận định:* văn liền mạch, nói mình nghĩ giá sẽ đi đâu, vì sao, đang giữ gì. Có thể không có lệnh.
+- **Thứ làm bài giống người thật nhất,** xếp theo mức quan trọng: (1) nghiêng hẳn về một hướng; (2) nhắc lệnh đang giữ hoặc nhận định hôm trước, đúng hay trật; (3) một chút cảm xúc hay lời khuyên thẳng ("chưa quen thì đứng ngoài"). Không có trong nguồn thì hỏi, **không bịa**.
+- **Con số:** viết như dân trong nghề nói: 51k7, 44k5, vùng 28k, 58.5. Không kèm "USD" sau mỗi số. Khi **soạn mới** thì chỉ dùng số dẫn tới quyết định, thường 5–8 số. Khi **sửa bài có sẵn** thì giữ đủ số, gắn mỗi số vào một lý do; thấy thừa thì đề xuất bỏ.
+- **Từ:** entry, SL, TP, vol, H1/H4/D1, sideway, test lại, quét râu, thủng, gãy, hồi, đu, múc, kèo. Theo mức người dùng hay dùng, đừng nhồi. Không giải thích thuật ngữ.
+- **Tránh:** hai kịch bản cân nhau khi người viết thật ra đã nghiêng một bên; khung cố định tin → vĩ mô → on-chain → kế hoạch → câu hỏi; kể RSI, OI, funding, Fear & Greed thành danh sách mà không nói chúng dẫn tới đâu; câu chốt triết lý ("mình không mua vì X, mình mua khi Y"); câu hỏi cuối kiểu "đây là A hay B?"; tiêu đề in hoa kèm emoji "🔥 CHIẾN LƯỢC", "🟢 KỊCH BẢN MUA".
+- **Không được đổi:** điều kiện vào lệnh, mức dừng lỗ, phần trăm rủi ro, câu miễn trừ. Làm tròn mà lệnh đổi nghĩa thì giữ số gốc. Không thêm lời hứa lợi nhuận, không thêm lời mời mua, không tự gán hướng hay vị thế cho người viết.
+- **Mẫu kèo:** *ABC hồi lên 24 nhưng vol yếu, chưa vào. Chờ H4 đóng trên 24,3. Entry 24,4, SL 23,6, TP 26. Thủng 23 thì bỏ.*
+- **Mẫu nhận định:** *Hôm trước mình nói ABC về 22 mới có người mua, đúng là quét 21.8 rồi bật. Nhưng nhịp hồi này mình không tin, vol lẹt đẹt quá. Vẫn giữ nửa lệnh short, gãy 23 thì ngồi chờ 20.*

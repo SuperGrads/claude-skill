@@ -1,4 +1,4 @@
-# Danh mục giọng văn (78 giọng)
+# Danh mục giọng văn (79 giọng)
 
 Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc file của nhóm đó để có quy tắc chi tiết, dấu hiệu AI riêng của môi trường và câu mẫu. Giọng chỉ đặt khung; chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
@@ -128,6 +128,7 @@ Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc fil
 | DS-07 | Văn tự sự, hồi ký, nhật ký, bài viết cảm nhận |
 | DS-08 | Kịch bản video ngắn (TikTok, YouTube, Reels) |
 | DS-09 | Bán hàng online, bài đăng nhóm cộng đồng |
+| DS-10 | Nhận định coin, chứng khoán, forex |
 
 ## EN – Tiếng Anh · `tieng-anh.md`
 

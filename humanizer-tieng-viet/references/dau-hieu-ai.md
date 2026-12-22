@@ -1,12 +1,14 @@
 # Danh mục dấu hiệu văn AI tiếng Việt
 
-43 dấu hiệu chung, chia 6 nhóm A–F, xếp từ mạnh đến yếu. Dấu vết kỹ thuật (nhóm H) và thói quen theo nền tảng AI (nhóm G) ở `dau-hieu-nen-tang.md`.
+43 dấu hiệu chung, chia 6 nhóm A–F, xếp từ mạnh đến yếu. Dấu vết kỹ thuật (nhóm H) và thói quen theo nền tảng AI (nhóm G) ở `dau-hieu-nen-tang.md`; dấu hiệu cấu trúc (nhóm I) ở `sua-sau.md`.
 
 - **Nhóm A (mạnh):** thấy một lần là sửa.
 - **Nhóm B–F:** sửa khi lặp lại hoặc đi kèm dấu hiệu khác.
 - Mục ghi *yếu*: người thật cũng hay dùng; chỉ sửa khi cùng đoạn có từ hai dấu hiệu khác.
 
 Một từ trong danh sách không phải lúc nào cũng sai. Nó lộ khi **lặp lại, đứng thay cho nội dung, hoặc dồn dày**.
+
+Các mục ghi *[số liệu: …]* đã được đối chiếu với văn người thật (`so-lieu-doi-chieu.md`). Mục ghi *không xác nhận* thì người viết dùng ngang hoặc nhiều hơn AI: **đừng tự động xóa**, xóa sạch chỉ làm bài nhẵn hơn.
 
 ---
 
@@ -56,6 +58,7 @@ Sửa: vào thẳng đối tượng, hoặc mở bằng một hiện tượng/ch
 
 ### A8. Kết bằng tổng kết lặp lại và hô hào
 "Tóm lại", "Nhìn chung", "Như vậy, qua những phân tích trên", "Hãy cùng nhau…", "Mỗi chúng ta cần…", "Tương lai đang rộng mở phía trước".
+*[số liệu: riêng các từ "tóm lại", "nhìn chung" không xác nhận. Lỗi là chép lại thân bài và hô hào, không phải hai từ này.]*
 Sửa: dừng ở ý mạnh nhất hoặc sự kiện cụ thể cuối cùng. Bài văn học sinh vẫn cần kết bài, nhưng không chép lại thân bài.
 
 ### A9. Câu đồng tình rỗng mở đầu
@@ -85,8 +88,8 @@ Có hai dạng, cùng một bệnh: độ dài và cấu trúc câu không thay 
 - **Ngắn đều:** chuỗi câu ngắn 3–8 chữ liên tiếp, cùng khuôn chủ – vị, không có câu phức, không có mệnh đề phụ ("Thị trường giảm. Nhà đầu tư lo. Dòng tiền rút ra. Cần thận trọng."). Đọc như gạch đầu dòng bị bỏ dấu gạch. Khác A2 ở chỗ không nhằm tạo kịch tính, chỉ là thiếu biến hóa; thường đi kèm A9.
 Cách đo nhanh: trong một đoạn từ 4 câu trở lên, nếu câu dài nhất không gấp đôi câu ngắn nhất là đáng ngờ.
 Sửa:
-- Dài đều: chen câu ngắn 4–8 chữ; đưa trạng ngữ lên đầu ở vài câu; để đoạn dài ngắn khác nhau.
-- Ngắn đều: gộp các câu cùng ý bằng quan hệ thật giữa chúng (vì, nên, nhưng, khi, nếu, để, mà); thêm câu phức có mệnh đề phụ; giữ lại một câu ngắn ở chỗ cần nhấn. Không gộp máy móc bằng dấu phẩy.
+- Dài đều: tách câu ở chỗ ý thật sự đổi, nối ở chỗ ý còn dính; không chen câu ngắn cho có nhịp (I13). **Giữ lại câu dài.** Người viết có câu trên 35 chữ ở khoảng một phần năm số câu; chặt hết thành câu 10–20 chữ là tạo ra một kiểu đều khác (I10).
+- Ngắn đều: gộp các câu cùng ý bằng quan hệ thật giữa chúng (vì, nên, nhưng, khi, nếu, để, mà); thêm câu phức có mệnh đề phụ; câu ngắn chỉ giữ khi tự nó là thông tin. Không gộp máy móc bằng dấu phẩy.
 - Trước: *BTC đang quanh 47.340 USD. Cá voi gom mạnh. Coin rời sàn. Áp lực bán giảm. Mình chờ tín hiệu.*
 - Sau: *BTC đang quanh 47.340 USD trong lúc cá voi gom mạnh và rút coin khỏi sàn, nên áp lực bán ngắn hạn nhẹ đi. Mình vẫn chờ. Giá phải giữ được đáy nhịp rơi sáng nay đã.*
 
@@ -102,7 +105,7 @@ Sửa: giữ một lời rào đúng chỗ khi thật sự chưa chắc. Giữ n
 Tiếng Việt ít dùng dấu này giữa câu.
 Sửa: thay bằng dấu phẩy, hai chấm, ngoặc đơn hoặc tách câu. Nếu bài mẫu của người dùng có dùng thì giữ ở mức tương tự. Không động đến dấu gạch trong mã, đường dẫn, mã hiệu thiết bị.
 
-### B7. Bị động "được… bởi", câu giấu người làm (*yếu*)
+### B7. Bị động "được… bởi", câu giấu người làm (*yếu*, không xác nhận)
 - Trước: *Bài thơ được sáng tác bởi Xuân Quỳnh vào năm 1967.*
 - Sau: *Xuân Quỳnh viết bài thơ năm 1967.*
 Văn bản hành chính, biên bản kỹ thuật được giữ bị động khi cần.
@@ -118,13 +121,15 @@ Sửa: nói nó làm gì.
 - Trước: *Chi tiết chiếc lá cuối cùng đóng vai trò vô cùng quan trọng trong truyện.*
 - Sau: *Chiếc lá cuối cùng là thứ giữ Giôn-xi lại với sự sống.*
 
-### C2. Phó từ khuếch đại dồn dập
+### C2. Phó từ khuếch đại dồn dập (*yếu*, không xác nhận)
 "vô cùng", "hết sức", "cực kỳ", "vô cùng sâu sắc", "đặc biệt", "thực sự".
-Sửa: bỏ phó từ. Câu yếu đi là thiếu bằng chứng, không phải thiếu phó từ.
+*[số liệu: người dùng "rất" gấp hơn 2 lần AI, "vô cùng", "cực kỳ" cũng nhiều hơn.]*
+Sửa: chỉ bỏ khi hai phó từ đứng sát nhau hoặc đi với tính từ trừu tượng ("vô cùng sâu sắc"). "Rất đông", "cực kỳ khó chịu" thì giữ.
 **Ngoại lệ:** từ mức độ có trong công thức của văn bản nhà nước ("nghiêm túc", "kịp thời", "tuyệt đối không …") khi gắn với một yêu cầu cụ thể.
 
 ### C3. "Một cách" + tính từ
 "một cách sâu sắc", "một cách hiệu quả", "một cách sinh động".
+Cùng họ: "sự" + tính từ/động từ ("sự nỗ lực", "sự thay đổi") và "những" thừa. *[số liệu: AI dùng "sự" gần gấp 3, "những" gấp 1,6 lần người.]*
 Sửa: dùng thẳng tính từ/động từ, hoặc bỏ.
 
 ### C4. Ẩn dụ đặt sẵn
@@ -132,7 +137,7 @@ Sửa: dùng thẳng tính từ/động từ, hoặc bỏ.
 Sửa: giữ khi ẩn dụ soi sáng nội dung; bỏ khi chỉ trang trí.
 
 ### C5. Kết luận dán sẵn
-"giá trị nhân văn sâu sắc", "thông điệp ý nghĩa", "bài học quý giá", "để lại ấn tượng khó phai".
+"giá trị nhân văn sâu sắc", "thông điệp ý nghĩa", "bài học quý giá", "để lại ấn tượng khó phai", "minh chứng (rõ nét) cho", "tầm quan trọng của", "nền tảng vững chắc", "nỗ lực không ngừng".
 Sửa: phát biểu thẳng giá trị/thông điệp bằng một câu cụ thể.
 
 ### C6. Thổi phồng ý nghĩa
@@ -157,17 +162,17 @@ Sửa: nói thứ đó là gì, ở đâu, có gì.
 "các chuyên gia cho rằng", "nhiều nghiên cứu chỉ ra", "theo các nhà phê bình", danh sách báo đài đã đưa tin.
 Sửa: biết nguồn thật thì nêu tên và nội dung. Không biết thì bỏ phần dựa dẫm hoặc bỏ nhận định. Thiếu trích nguồn không phải là dấu hiệu.
 
-### C11. Né "là" và "có"
+### C11. Né "là" và "có" (*yếu*)
 "đóng vai trò là", "được xem là", "được coi là", "sở hữu", "mang trong mình", "tự hào là".
 Sửa: dùng "là", "có".
 - Trước: *Phòng thí nghiệm sở hữu ba khu riêng biệt và được xem là nơi thực hành của học sinh.*
 - Sau: *Phòng thí nghiệm có ba khu, là nơi học sinh thực hành.*
 
-### C12. Từ Hán Việt kêu thay từ thường
+### C12. Từ Hán Việt kêu thay từ thường (*yếu*, trừ "nhằm")
 "hỗ trợ" (giúp), "minh chứng cho" (cho thấy), "tiến hành" (làm), "thực hiện việc" (làm), "nhằm mục đích" (để), "trải nghiệm" (thử, gặp).
 Văn bản hành chính, kỹ thuật được giữ nhiều hơn.
 
-### C13. Câu đệm (*yếu*)
+### C13. Câu đệm (*yếu*, không xác nhận)
 "Không thể phủ nhận", "Có thể nói rằng", "Phải chăng", "Thật vậy", "Rõ ràng là".
 Sửa: xóa; câu vẫn đứng được.
 

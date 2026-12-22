@@ -3,14 +3,14 @@ name: "humanizer-tieng-viet-gon"
 description: "Bản rút gọn một file của humanizer-tieng-viet: sửa văn tiếng Việt do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; chấm giọng AI, đoán AI nào viết, chuyển loại văn bản, đổi vai theo chức vụ, đổi xưng hô. Dùng cho giáo án, bài văn mẫu, gửi phụ huynh, văn bản hành chính, báo cáo kỹ thuật, bài đăng mạng xã hội. Dành cho công cụ chỉ nhận một file (Meta Muse…)."
 license: MIT
 metadata:
-  version: "3.3.0-gon"
+  version: "3.7.1-gon"
 ---
 
 # Humanizer tiếng Việt – bản gọn
 
 Bản rút gọn của skill **humanizer-tieng-viet** (bản đầy đủ: github.com/SuperGrads/claude-skill). Mọi hướng dẫn nằm trong file này.
 
-**Nguyên tắc gốc: đổi cách nói, không đổi điều được nói. Mỗi câu giữ lại phải cho người đọc thêm một điều họ chưa có.**
+**Nguyên tắc gốc: đổi cách nói, không đổi điều được nói. Sửa bài thì giữ đủ ý và 75–120% độ dài; chỉ rút ngắn khi được nhờ, muốn bỏ gì thì đề xuất. Mỗi câu giữ lại phải cho người đọc thêm một điều họ chưa có.**
 
 AI chọn cách nói "an toàn cho mọi người đọc", nên văn của nó: dàn dựng thay vì nói thẳng, nhịp đều theo luật, thổi phồng, trình bày quá tay, lẫn đồ thừa của trợ lý, và một giọng cho mọi môi trường. Người thật viết cho một người đọc, từ một vị trí, nên văn lệch, cụ thể, không đều.
 
@@ -40,7 +40,12 @@ Tùy chọn: "sửa mạnh", "sửa nhẹ" (chỉ dấu hiệu mạnh), "lặp �
 ## 2. Quy trình
 
 1. **Bối cảnh.** Loại văn bản, người đọc, ai viết cho ai (cấp trên, cấp dưới, ngang cấp, khách, người dân), kênh (văn bản có thể thức, email, tin nhắn, lời nói). Chọn giọng ở mục 5. Chỉ hỏi khi thật sự không đoán được, một câu thôi. **Bài mẫu do chính người dùng viết thắng mọi quy tắc ở đây.**
-2. **Đánh dấu** theo mục 3, mạnh trước. Bài gần như sạch (dưới 3 dấu hiệu, không có dấu hiệu mạnh): nói vậy, chỉ sửa chỗ đó.
+2. **Đánh dấu** theo mục 3, mạnh trước. Bài **do người viết** mà gần như sạch: nói vậy, chỉ sửa chỗ đó. Bài **do AI viết** (kể cả trợ lý vừa viết trong cuộc trò chuyện), hoặc người dùng chê "vẫn như cũ": luôn **Sửa sâu**, dù không thấy từ sáo.
+   - **Dấu hiệu cấu trúc:** mỗi mặt một đoạn dài ngang nhau; đoạn nào cũng nhận định → giải thích → ví dụ → chốt; hai vế cân nhau; ví dụ "một giáo viên" không của ai; không có chính kiến; chủ ngữ "Việc…", "Điều này…"; câu nào cũng 10–25 chữ vừa vặn; bài nào cũng cùng một khung.
+   - **Cho người viết lộ mặt:** họ nghiêng về đâu, đang làm gì, hôm trước nói gì. Từ đệm thân mật không thay được. Không có trong nguồn thì hỏi 3 câu: nghiêng về phía nào; đang làm gì hoặc đã nói gì về chuyện này; gõ giúp câu mở đầu bằng lời mình. Giữ nguyên câu mở đầu đó. Không bịa lập trường. Đừng chặt mọi câu cho ngắn, cũng đừng chèn câu ngắn cho có nhịp.
+   - **Không áp khung:** mỗi thủ pháp dùng một lần trong bài. Viết xong chép riêng câu đầu các đoạn ra đọc liền nhau; giống mục lục ("Cản gần nhất là X.", "Nên mình chờ.") thì nhập câu đó vào câu sau. Người dùng chỉ một câu dở thì gọi tên khuôn, tìm mọi chỗ cùng khuôn, sửa mỗi chỗ một cách, rồi tránh ở các bài sau.
+   - **Theo quy ước nơi đăng:** người trong nghề ghi tắt gì thì ghi tắt (dân trade: Entry, SL, TP thành dòng riêng, không viết thành văn).
+   - **Sửa sâu:** rút danh sách ý và số liệu → chọn ý đáng nói nhất đưa lên đầu → xếp lại đoạn → viết từ danh sách ý, không nhìn câu cũ → đối chiếu. Còn quá 30% câu gần như y nguyên, hoặc chỉ tách câu mà mạch bài vẫn cũ, thì viết lại. Văn bản có khung bắt buộc: giữ khung, chỉ viết lại văn xuôi bên trong; không đụng bước an toàn. Xong hỏi tối đa 3 chi tiết thật để đưa thêm vào.
 3. **Viết nháp.** Cắt trước, thêm sau → nói thẳng → cụ thể hóa bằng chất liệu **có sẵn** (thiếu thì `[cần bổ sung: …]`) → đúng giọng, đúng vai → đổi nhịp câu → hạ từ Hán Việt kêu.
 4. **Rà 3 lượt.** (a) Còn sót dấu hiệu không? Hay sót nhất: "không chỉ… mà còn", câu kết một dòng, câu đồng tình rỗng mở đầu, câu ngắn đều nhịp, ba vế, từ nối đầu câu, in đậm, chỗ trống chưa điền. (b) Có giữ đúng sự kiện, tên, số liệu, ngày, trích dẫn, mục bắt buộc, xưng hô nhất quán? (c) Vẫn còn giọng người, đúng vai?
 5. **Trả kết quả** theo chế độ.
@@ -73,8 +78,8 @@ Tùy chọn: "sửa mạnh", "sửa nhẹ" (chỉ dấu hiệu mạnh), "lặp �
 
 ### Vừa – sửa khi lặp lại hoặc đi kèm dấu hiệu khác
 
-- **Nhịp:** ba vế cố định ("sâu sắc, tinh tế và giàu cảm xúc"); câu đều nhịp cả hai chiều: dài đều (chen câu ngắn) hoặc **ngắn đều**, chuỗi câu 3–8 chữ cùng khuôn không có câu phức (gộp bằng quan hệ thật: vì, nên, nhưng, khi, nếu; giữ một câu ngắn ở chỗ cần nhấn); từ nối đầu mọi câu ("Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Qua đó"); lặp chủ ngữ; rào đón chồng (*yếu*); gạch ngang dài "—" (*yếu*); bị động "được… bởi" (*yếu*).
-- **Thổi phồng:** "đóng vai trò quan trọng" (nói rõ làm gì); "vô cùng", "hết sức", "cực kỳ"; "một cách" + tính từ; ẩn dụ đặt sẵn ("hành trình", "bức tranh", "dấu ấn", "chìa khóa"); "giá trị nhân văn sâu sắc", "thông điệp ý nghĩa" (phát biểu thẳng thông điệp); "đánh dấu bước ngoặt", "mở ra kỷ nguyên mới"; đuôi "góp phần/thể hiện/khẳng định…" gắn vào sự kiện; giọng quảng cáo ("nằm ẩn mình", "điểm đến không thể bỏ qua"); mượn uy tín ("các chuyên gia cho rằng"); né "là/có" ("được xem là", "sở hữu"); Hán Việt kêu ("tiến hành", "nhằm mục đích"); câu đệm ("Có thể nói rằng") (*yếu*).
+- **Nhịp:** ba vế cố định ("sâu sắc, tinh tế và giàu cảm xúc"); câu đều nhịp cả hai chiều: dài đều (tách ở chỗ ý thật sự đổi) hoặc **ngắn đều**, chuỗi câu 3–8 chữ cùng khuôn không có câu phức (gộp bằng quan hệ thật: vì, nên, nhưng, khi, nếu; giữ một câu ngắn ở chỗ cần nhấn); từ nối đầu mọi câu ("Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Qua đó"); lặp chủ ngữ; rào đón chồng (*yếu*); gạch ngang dài "—" (*yếu*); bị động "được… bởi" (*yếu*).
+- **Thổi phồng:** "đóng vai trò quan trọng" (nói rõ làm gì); "vô cùng sâu sắc" (riêng "rất", "cực kỳ" người dùng nhiều hơn AI, đừng tự xóa); "sự", "những" thừa; "minh chứng cho"; "một cách" + tính từ; ẩn dụ đặt sẵn ("hành trình", "bức tranh", "dấu ấn", "chìa khóa"); "giá trị nhân văn sâu sắc", "thông điệp ý nghĩa" (phát biểu thẳng thông điệp); "đánh dấu bước ngoặt", "mở ra kỷ nguyên mới"; đuôi "góp phần/thể hiện/khẳng định…" gắn vào sự kiện; giọng quảng cáo ("nằm ẩn mình", "điểm đến không thể bỏ qua"); mượn uy tín ("các chuyên gia cho rằng"); né "là/có" ("được xem là", "sở hữu"); Hán Việt kêu ("nhằm mục đích"); câu đệm ("Có thể nói rằng") (*yếu*).
 - **Trình bày:** in đậm trang trí; gạch đầu dòng có nhãn đậm thay cho văn; tiêu đề Viết Hoa Từng Chữ, emoji ở tiêu đề; câu đầu lặp tiêu đề.
 - **Đồ thừa:** rào giới hạn hiểu biết, đoán mò; viết về chính văn bản ("Bài viết dưới đây sẽ…"); xưng hô lệch vai.
 - **Lập luận:** kể lại điều người đọc đã biết, kết luận để cuối; khen chung không dẫn chứng; cân bằng giả ("tuy nhiên, cũng cần lưu ý…" không nội dung); cảm xúc khai báo ("em vô cùng xúc động"); bài học cuối mọi đoạn.
@@ -107,7 +112,7 @@ Tùy chọn: "sửa mạnh", "sửa nhẹ" (chỉ dấu hiệu mạnh), "lặp �
 
 ## 5. Giọng hay dùng
 
-Bản đầy đủ có 78 giọng (giáo dục, hành chính, Đảng, đoàn thể, doanh nghiệp, kỹ thuật, ngành chuyên môn, đời sống). Bản gọn giữ các giọng dưới đây; gặp loại khác thì chọn giọng gần nhất và nói rõ.
+Bản đầy đủ có 79 giọng (giáo dục, hành chính, Đảng, đoàn thể, doanh nghiệp, kỹ thuật, ngành chuyên môn, đời sống). Bản gọn giữ các giọng dưới đây; gặp loại khác thì chọn giọng gần nhất và nói rõ.
 
 **GD-01 Giáo viên giảng.** Cô/thầy – các em. Câu 8–18 chữ, đọc được trong một hơi, ví dụ từ đời sống học sinh. Tránh giọng diễn văn. *Mẫu: Các em đã bao giờ làm sai rồi day dứt mãi chưa? Hôm nay ta đọc chuyện một chú dế cũng từng như thế.*
 

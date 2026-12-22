@@ -2,6 +2,57 @@
 
 ## humanizer-tieng-viet
 
+### 3.7.1 (2026-12-22)
+
+- `do_lap.py` so thêm kiểu mở bài giữa nhiều bài; sổ lỗi thêm khuôn "mở bài nào cũng bằng mốc giờ", phát hiện khi sửa thử ba bài liền.
+
+### 3.7.0 (2026-12-22)
+
+- **Bỏ các quy tắc ép khung nhịp** ("chen câu ngắn 4–8 chữ", "chỗ khác để cụt"). Hình dạng câu do nội dung quyết định; mỗi thủ pháp dùng một lần trong bài.
+- Thêm **sổ lỗi lặp** (`references/so-loi.md`): thấy một lỗi thì gọi tên khuôn, tìm mọi chỗ cùng khuôn, sửa mỗi chỗ một cách, tránh ở các bài sau.
+- Thêm `scripts/do_lap.py` dò khuôn lặp trong bài vừa viết và so với bài trước, mốc lấy từ bài người thật.
+- Thêm dấu hiệu I13: câu nhãn mở đoạn, câu chuyển ý cụt.
+
+### 3.6.1 (2026-12-22)
+
+- **Sửa lỗi cắt cụt bài:** khi sửa phải giữ đủ ý và 75–120% độ dài bản gốc. Chỉ rút ngắn khi người dùng nhờ; muốn bỏ ý nào thì đề xuất.
+- `do_thay_doi.py` kiểm thêm độ dài, bài mất nội dung thì không đạt (thêm `--rut-gon` khi được nhờ rút ngắn).
+- Viết lại ví dụ 14, 15 cho đủ ý; thêm 1 bài kiểm thử.
+
+### 3.6.0 (2026-12-22)
+
+- **Đính chính 3.5.0:** mốc "quá 38 từ khẩu ngữ là giả giọng" sai, vì lấy từ bộ bài nhiều tin chép lại. Đo lại trên bài diễn đàn tự viết: người thật trung bình 34, tới 62 vẫn thường. Sửa I9, `do_giong.py`, ví dụ 14, bản gọn. Thêm cảnh báo ngược: bài cá nhân quá khô.
+- Thêm `references/nghien-cuu.md`: các nghiên cứu về giọng văn AI và điều rút ra.
+- **Xin chất liệu bằng ba câu hỏi nhanh** (nghiêng về đâu, đang làm gì hoặc đã nói gì, câu mở đầu tự gõ) và giữ nguyên câu mở đầu của người dùng.
+- DS-10 viết lại theo bài trade thật của người Việt: tách kèo với nhận định, cách ghi giá, điều gì làm bài giống người thật.
+- Ví dụ 15 thêm bản có chất liệu của người viết; thêm 1 bài kiểm thử.
+
+### 3.5.0 (2026-12-22)
+
+- **Hiệu chỉnh bằng số liệu thật** (`references/so-lieu-doi-chieu.md`): báo người viết, báo AI viết lại, bài Facebook trước thời ChatGPT.
+- **Hạ mức các dấu hiệu không được xác nhận:** "rất", "vô cùng", "tiến hành", "tóm lại", "sở hữu", "được… bởi", dấu hai chấm, "chứ không". Thêm các cụm AI hay viết mà bản cũ bỏ sót.
+- **Sửa hướng dẫn sai về nhịp:** không chặt mọi câu cho ngắn; người viết có câu trên 35 chữ.
+- Nhóm I thêm 4 dấu hiệu: **I9 khẩu ngữ diễn**, I10 câu nào cũng vừa vặn, I11 sai quy ước nơi đăng, I12 cùng khung qua nhiều bài.
+- Thêm `scripts/do_giong.py` so bài với văn người thật.
+- Thêm giọng **DS-10** nhận định coin, chứng khoán, forex (79 giọng).
+- Chấm điểm báo hai điểm riêng (từ ngữ; khung và nhịp); bỏ kết luận "đọc như người viết" khi bài chỉ sạch từ sáo; số liệu cụ thể không còn được coi là bằng chứng người viết.
+- Ưu tiên chữ thật của người dùng: bài mẫu, nháp thô, hồ sơ giọng.
+- Thay ví dụ 14 (bản cũ mắc lỗi I9), thêm ví dụ 15, 2 bài kiểm thử; cập nhật bản gọn 3.5.0-gon.
+
+### 3.4.1 (2026-12-22)
+
+- `do_thay_doi.py` đo thêm mạch bài (chữ cũ giữ đúng thứ tự cũ), bắt kiểu sửa chỉ tách câu mà 3.4.0 cho lọt.
+- Chế độ Chấm luôn soi nhóm I, không kết luận "đọc như người viết" chỉ vì bài sạch từ sáo.
+- Bài đăng: thêm dấu hiệu dồn số liệu.
+
+### 3.4.0 (2026-12-22)
+
+- Sửa lỗi "sửa xong gần như không đổi" với bài do Claude và các mô hình mới viết.
+- Thêm `references/sua-sau.md`: 8 dấu hiệu cấu trúc (**nhóm I**), quy trình viết lại từ ý, ngưỡng thay đổi, cách xin chất liệu thật.
+- **Sửa sâu tự bật** khi bản gốc do AI viết, kể cả bài trợ lý vừa viết trong cùng cuộc trò chuyện. Lối thoát "ít dấu hiệu thì trả nguyên văn" chỉ còn cho bài người viết hoặc không rõ nguồn.
+- Bước rà soát thêm Lượt 0 đo mức thay đổi, có công cụ `scripts/do_thay_doi.py`. Cho phép đổi thứ tự trình bày ý (trước đây bị cấm).
+- Thêm ví dụ 14, 2 bài kiểm thử; cập nhật bản gọn 3.4.0-gon.
+
 ### 3.3.0 (2026-12-14)
 
 - Thêm 3 giọng kỹ thuật (78 giọng): **KT-09** báo cáo phân tích kỹ thuật (nguyên nhân gốc, đánh giá tình trạng, xu hướng thông số; tách dữ kiện với nhận định, 4 mức chắc chắn), **KT-10** thuyết minh, tờ trình, so sánh phương án kỹ thuật (bảng so sánh cùng tiêu chí, giả định, đổi vai theo người nhận), **KT-11** slide và lời thuyết trình kỹ thuật (tiêu đề slide là câu kết luận).

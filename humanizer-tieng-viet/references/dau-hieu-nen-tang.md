@@ -81,7 +81,8 @@ Sửa: hạ giọng theo bối cảnh, bỏ emoji và tiếng lóng trong văn b
 - Đưa nhiều phương án, cân nhắc hai mặt kể cả khi người đọc chỉ cần một kết luận (F3).
 - Câu dài, nhiều dấu phẩy, ngoặc đơn chú thích.
 - Kết bằng một câu hỏi lại người dùng.
-Sửa: chốt kết luận trước, cắt rào đón thừa (B5), bỏ câu hỏi cuối trong văn bản thành phẩm.
+- Đời mới: từ ngữ khá sạch, gần như không có dấu hiệu nhóm A, C; lộ ở khung bài (nhóm I trong `sua-sau.md`): đoạn cùng khuôn, câu chốt gọn cuối đoạn, hai vế cân nhau, ví dụ không của ai.
+Sửa: dùng Sửa sâu, không vá từng từ; chốt kết luận trước, cắt rào đón thừa (B5), bỏ câu hỏi cuối trong văn bản thành phẩm.
 
 ### G5. Microsoft Copilot
 - Giọng văn phòng, khuôn mẫu Office: "Kính gửi Quý vị", "Trân trọng cảm ơn sự quan tâm".

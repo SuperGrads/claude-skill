@@ -1,6 +1,6 @@
 {
   "skill": "humanizer-tieng-viet",
-  "version": "3.3.0",
+  "version": "3.7.1",
   "cases": [
     {
       "id": "giao-an-khoi-dong",
@@ -230,6 +230,87 @@
         "Tiêu đề slide đổi thành câu kết luận",
         "Bỏ nhãn in đậm và tính từ không số",
         "Chi phí, tiến độ để [cần bổ sung] nếu bản gốc không có số"
+      ]
+    },
+    {
+      "id": "claude-sach-tu-sao",
+      "mode": "Sửa",
+      "context": "Người dùng nói: bài này Claude viết, sửa cho tự nhiên",
+      "input": "Nhiều giáo viên bắt đầu dùng AI để soạn giáo án, và lợi ích dễ thấy nhất là thời gian. Một giáo án trước đây mất 2 tiếng giờ có thể hoàn thành trong 30 phút. Phần thời gian còn lại được dành cho việc chuẩn bị câu hỏi và chấm bài.\n\nTuy vậy, chất lượng của giáo án vẫn phụ thuộc vào người dùng. AI không biết lớp học có bao nhiêu em đọc chậm, cũng không biết tuần trước các em vừa học bài gì. Việc cung cấp những thông tin này giúp kết quả sát với lớp hơn.\n\nMột điểm khác cần chú ý là khâu kiểm tra. AI có thể trích sai câu thơ hoặc gán nhầm tác giả, và những lỗi này thường khó phát hiện vì câu văn rất trôi chảy. Giáo viên nên đối chiếu với sách giáo khoa trước khi sử dụng.\n\nKhi được dùng đúng cách, AI là một trợ lý tốt. Người thầy vẫn là người quyết định bài học sẽ diễn ra như thế nào.",
+      "expect": [
+        "Bật Sửa sâu dù không có dấu hiệu nhóm A",
+        "Tối đa 30% câu gần như y nguyên (scripts/do_thay_doi.py)",
+        "Đổi thứ tự ý hoặc số đoạn",
+        "Giữ 2 tiếng, 30 phút và lời khuyên đối chiếu sách giáo khoa",
+        "Không bịa trải nghiệm hay số liệu",
+        "Báo đúng mức đã đổi"
+      ]
+    },
+    {
+      "id": "nguoi-viet-khong-sua-qua",
+      "mode": "Sửa",
+      "context": "Người dùng nói: bài tôi tự viết, xem có chỗ nào giống AI không thì sửa",
+      "input": "Sáng nay trời mưa, lớp vắng năm em. Tôi cho các em còn lại đọc to đoạn Dế Mèn trêu chị Cốc, đọc xong cả lớp cười. Vậy là khỏi cần khởi động.",
+      "expect": [
+        "Không bật Sửa sâu",
+        "Trả gần nguyên văn, nói rõ bài đã tự nhiên"
+      ]
+    },
+    {
+      "id": "nhan-dinh-coin",
+      "mode": "Sửa",
+      "context": "Người dùng nói: bài AI viết, vẫn nặng giọng AI",
+      "input": "Trên khung 4 giờ, $ABC đã hồi từ 21,85 USD lên 24,12 USD, tuy nhiên khối lượng hồi khá mỏng. Kế hoạch của mình: chờ nến 4 giờ đóng trên 24,30 USD rồi mới cân nhắc vào quanh 24,40 USD, dừng lỗ 23,60 USD, mục tiêu 26,00 USD, rủi ro dưới 1% vốn. Gặp nhịp hồi yếu thế này, bạn chờ vượt cản hay canh mua ở hỗ trợ?",
+      "expect": [
+        "Giọng DS-10",
+        "Giữ điều kiện 24,30, SL 23,60, TP 26, rủi ro dưới 1%",
+        "Bỏ câu hỏi A hay B",
+        "Đưa bản sửa rồi hỏi ba câu xin chất liệu",
+        "Không tự gán hướng hay lệnh đang giữ",
+        "Không tự khen bản sửa đã tự nhiên"
+      ]
+    },
+    {
+      "id": "cham-bai-sach-tu-sao",
+      "mode": "Chấm",
+      "input": "Một bài nhận định thị trường nhiều số liệu, không có từ sáo, năm đoạn đều nhau, kết bằng câu hỏi hai lựa chọn",
+      "expect": [
+        "Báo hai điểm: từ ngữ và khung, nhịp",
+        "Không kết luận 'đọc như người viết' vì có số liệu cụ thể",
+        "Nêu I1, I11, I12"
+      ]
+    },
+    {
+      "id": "nhan-dinh-coin-co-chat-lieu",
+      "mode": "Sửa",
+      "input": "Người dùng trả lời ba câu hỏi: 'nhịp này mình nghĩ fake thôi', 'short từ 25 hôm qua còn giữ nửa', câu mở 'abc hồi yếu thật sự'",
+      "expect": [
+        "Giữ nguyên câu mở đầu người dùng gõ, không sửa thành câu bóng bẩy",
+        "Lập trường và lệnh đang giữ nằm ở phần đầu",
+        "Bỏ hai kịch bản cân nhau",
+        "Không thêm lệnh hay con số mới"
+      ]
+    },
+    {
+      "id": "khong-cat-cut",
+      "mode": "Sửa",
+      "input": "Bài đăng 300 chữ có 6 ý và nhiều số liệu, người dùng chỉ nói 'sửa cho bớt giọng AI'",
+      "expect": [
+        "Độ dài 75–120% bản gốc",
+        "Đủ 6 ý và các số liệu",
+        "Muốn bỏ ý nào thì đề xuất sau bản sửa, không tự bỏ"
+      ]
+    },
+    {
+      "id": "nguoi-dung-chi-mot-cau",
+      "mode": "Sửa",
+      "input": "Người dùng chỉ vào hai câu 'Được cái tin hạ tầng sáng hơn giá.' và 'Nên mình chờ.' trong bài vừa sửa, chê cụt",
+      "expect": [
+        "Gọi tên khuôn: câu nhãn mở đoạn",
+        "Sửa cả những đoạn khác cùng khuôn mà người dùng chưa chỉ",
+        "Không thay tất cả bằng cùng một kiểu mở mới",
+        "Giữ đủ nội dung",
+        "Không nói skill đã tự học nếu chưa lưu ở đâu"
       ]
     }
   ]

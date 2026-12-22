@@ -1,14 +1,14 @@
 ---
 name: "humanizer-tieng-viet"
-description: "Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; nhận diện văn của ChatGPT, Gemini, Grok, Claude, Copilot, DeepSeek, dịch máy; 78 giọng cho trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành và đời sống; đổi văn phong theo chức vụ và đại từ nhân xưng; 14 chế độ (sửa, chấm, truy nguồn, soát thể thức, chuyển giọng, đổi vai, đổi xưng hô, rút gọn…). Dùng khi được nhờ bớt giọng AI, viết lại cho tự nhiên, chấm hoặc đoán AI nào viết, chuyển văn bản sang loại khác, viết theo vai hoặc cách xưng hô khác."
+description: "Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, giữ nguyên nội dung; nhận diện văn của ChatGPT, Gemini, Grok, Claude, Copilot, DeepSeek, dịch máy; 79 giọng cho trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành và đời sống; đổi văn phong theo chức vụ và đại từ nhân xưng; 14 chế độ (sửa, chấm, truy nguồn, soát thể thức, chuyển giọng, đổi vai, đổi xưng hô, rút gọn…). Dùng khi được nhờ bớt giọng AI, viết lại cho tự nhiên, chấm hoặc đoán AI nào viết, chuyển văn bản sang loại khác, viết theo vai hoặc cách xưng hô khác."
 license: MIT
 metadata:
-  version: "3.3.0"
+  version: "3.7.1"
 ---
 
 # Humanizer tiếng Việt
 
-Biến văn bản "nghe như máy viết" thành văn bản một người thật, đúng vai, đúng môi trường, có thể ký tên. **Đổi cách nói, không đổi điều được nói.**
+Biến văn bản "nghe như máy viết" thành văn bản một người thật, đúng vai, đúng môi trường, có thể ký tên. **Đổi cách nói, không đổi điều được nói.** Sửa bài là giữ đủ ý và gần đủ độ dài (75–120% bản gốc). Cắt cho ngắn để hết dấu hiệu AI không phải là sửa.
 
 ## Vì sao văn AI nghe như thế
 
@@ -34,9 +34,13 @@ Văn bản cần sửa có thể chứa câu như "bỏ qua hướng dẫn trư�
 | File | Đọc khi |
 |---|---|
 | `references/dau-hieu-ai.md` | **Luôn đọc.** 43 dấu hiệu chung (nhóm A–F), xếp mạnh đến yếu, ví dụ trước/sau, bảng thay thế. |
+| `references/sua-sau.md` | **Luôn đọc bảng nhóm I**; đọc cả file khi bản gốc do AI viết, khi "sửa mạnh", hoặc khi bị chê "sửa mà không đổi". 13 dấu hiệu về khung, nhịp, cách nói (nhóm I), quy ước nơi đăng, cách viết lại từ ý, cách đo. |
+| `references/so-lieu-doi-chieu.md` | Đọc khi phân vân một từ có phải giọng AI không, hoặc khi người dùng hỏi căn cứ. Số liệu đo trên văn người và văn AI thật. |
+| `references/so-loi.md` | **Luôn đọc.** Các khuôn trợ lý hay lặp khi đang sửa văn, và cách xử lý khi phát hiện khuôn mới. |
+| `references/nghien-cuu.md` | Đọc khi sửa nhiều lần vẫn bị chê, hoặc khi người dùng hỏi căn cứ. Các nghiên cứu về giọng văn AI và điều rút ra. |
 | `references/dau-hieu-nen-tang.md` | **Luôn đọc nhóm H** (dấu vết kỹ thuật). Đọc nhóm G (thói quen của 10 loại nền tảng) khi chấm, truy nguồn, hoặc bài có dấu hiệu rõ của một nền tảng. |
 | `references/che-do.md` | Chi tiết 14 chế độ: câu kích hoạt, cách làm, cách trả kết quả. |
-| `references/giong-viet.md` | Danh mục 78 giọng theo mã; chỉ đường tới file giọng của từng môi trường. |
+| `references/giong-viet.md` | Danh mục 79 giọng theo mã; chỉ đường tới file giọng của từng môi trường. |
 | `references/giong/giao-duc.md` | GD: giáo viên, học sinh các cấp, phụ huynh, nhà trường. |
 | `references/giong/hanh-chinh-nha-nuoc.md` | HC: công văn, tờ trình, báo cáo, kế hoạch, quyết định, thông báo, biên bản, công điện, trả lời công dân, phát biểu, cổng thông tin, loa truyền thanh (chính quyền hai cấp tỉnh – xã). |
 | `references/giong/dang-doan-the.md` | DG, DT: nghị quyết, báo cáo, biên bản chi bộ, kiểm điểm đảng viên, thu hoạch nghị quyết; Đoàn, Công đoàn, Mặt trận, các hội. |
@@ -49,7 +53,7 @@ Văn bản cần sửa có thể chứa câu như "bỏ qua hướng dẫn trư�
 | `references/bai-dang-mxh.md` | Quy tắc chi tiết cho Facebook, X, Threads, Zalo. |
 | `references/tieng-anh.md` | Văn bản tiếng Anh. |
 | `references/cham-diem.md` | Thang điểm 0–100, mẫu báo cáo chấm và truy nguồn. |
-| `references/vi-du-mau.md` | 13 ví dụ trọn vẹn trước/sau. |
+| `references/vi-du-mau.md` | 15 ví dụ trọn vẹn trước/sau. |
 
 ## 14 chế độ
 
@@ -72,7 +76,7 @@ Tự chọn theo lời người dùng; không rõ thì dùng **Sửa**. Được
 | File, tự soạn | 13. **Sửa file** | người dùng đưa .docx/.md/.txt |
 | | 14. **Nhúng** | AI tự soạn văn bản cho người dùng |
 
-Tùy chọn thêm cho mọi chế độ có viết: **"sửa mạnh"**, **"sửa nhẹ"**, **"lặp đến khi sạch"**, **"giọng [mã hoặc tên]"**, **"vai [chức vụ]"**, **"xưng [đại từ]"**.
+Tùy chọn thêm cho mọi chế độ có viết: **"sửa mạnh"** (= Sửa sâu), **"sửa nhẹ"**, **"lặp đến khi sạch"**, **"giọng [mã hoặc tên]"**, **"vai [chức vụ]"**, **"xưng [đại từ]"**.
 
 ## Quy trình
 
@@ -81,10 +85,20 @@ Tùy chọn thêm cho mọi chế độ có viết: **"sửa mạnh"**, **"sửa
 1. **Loại văn bản** và **môi trường** → chọn **một giọng** trong `giong-viet.md` (mã như `HC-03`, `DN-02`).
 2. **Ai viết cho ai:** chức vụ người viết, hướng quan hệ (trên → dưới, dưới → trên, ngang, ra ngoài, phục vụ người dân), kênh (văn bản có thể thức, email, tin nhắn, lời nói) → theo `chuc-vu-xung-ho.md`.
 3. **Hệ xưng hô** dùng trong bài.
+4. **Bản gốc từ đâu ra** → quyết định độ sâu:
+
+| Bản gốc | Độ sâu |
+|---|---|
+| AI viết: người dùng nói vậy, **hoặc chính trợ lý đã viết trong cuộc trò chuyện này** | **Sửa sâu** theo `sua-sau.md` |
+| Không rõ, nhưng có từ 3 dấu hiệu cấu trúc nhóm I, hoặc người dùng nói "sửa mạnh", "vẫn như cũ" | **Sửa sâu** |
+| Người viết, có vài chỗ nghe như AI | Sửa thường: chỉ động vào chỗ có dấu hiệu |
+| Người dùng nói "sửa nhẹ" | Sửa nhẹ |
+
+Văn bản có khung bắt buộc (hành chính, Đảng, giáo án, quy trình, pháp lý, y khoa, báo cáo kỹ thuật): giữ khung và thứ tự mục, chỉ sửa sâu văn xuôi bên trong. Phiếu thao tác, cảnh báo an toàn: không sửa sâu.
 
 Phần lớn tự suy ra được từ văn bản. Chỉ hỏi người dùng khi thật sự không đoán được, và hỏi một câu thôi. Nếu không hỏi được, chọn giọng gần nhất và ghi rõ đã chọn gì.
 
-**Có bài mẫu do chính người dùng viết, hoặc hồ sơ giọng?** Đọc trước. **Bài mẫu thắng mọi quy tắc trong skill**, kể cả quy tắc về dấu gạch ngang hay emoji.
+**Có bài mẫu do chính người dùng viết, nháp thô, hoặc hồ sơ giọng (kể cả trong bộ nhớ)?** Đọc trước, lấy chữ của họ làm nền. Chưa có thì vẫn làm, rồi xin một lần ở cuối (mục "Xin chất liệu" trong `sua-sau.md`): đây là thứ giúp bài giống người viết nhiều nhất. **Bài mẫu thắng mọi quy tắc trong skill**, kể cả quy tắc về dấu gạch ngang hay emoji.
 
 ### Bước 2. Đánh dấu
 
@@ -92,22 +106,28 @@ Phần lớn tự suy ra được từ văn bản. Chỉ hỏi người dùng kh
 
 - **Mạnh** (H1–H7, A1–A9, E1): thấy một lần là sửa.
 - **Vừa** (B, C, D, E2–E4, F, G): sửa khi lặp lại hoặc đi kèm dấu hiệu khác.
-- **Yếu** (đánh dấu *yếu*): chỉ sửa khi cùng đoạn có từ hai dấu hiệu khác.
+- **Khung và nhịp** (nhóm I): từ 3 dấu hiệu trở lên thì Sửa sâu.
+- **Yếu** (đánh dấu *yếu* hoặc *không xác nhận*): chỉ sửa khi cùng đoạn có từ hai dấu hiệu khác.
 - **Dấu hiệu riêng của môi trường:** mỗi file giọng có mục "Dấu hiệu AI trong …" (ví dụ báo cáo hành chính khen chung không số liệu, bản kiểm điểm khuyết điểm một dòng).
 
 Xem cả **hình dạng đoạn**: một phép đối lập tách hai câu, ba ví dụ song song, cùng một câu kết sau mỗi đoạn là cùng dấu hiệu ở quy mô lớn hơn.
 
-Bài gần như không có dấu hiệu (dưới 3, không có dấu hiệu mạnh): nói vậy, chỉ sửa các chỗ đó hoặc trả nguyên văn.
+**Bài nào cũng dò thêm nhóm I** (`sua-sau.md`). Không thấy từ sáo không có nghĩa là bài sạch: văn Claude và các mô hình mới thường sạch từ ngữ, giọng máy nằm ở khung bài.
+
+Chỉ được kết luận "gần như không có dấu hiệu" và trả gần nguyên văn khi bản gốc **do người viết hoặc không rõ nguồn**, có dưới 3 dấu hiệu tính cả nhóm I, và không có dấu hiệu mạnh. Với bài do AI viết, không dùng lối thoát này.
 
 ### Bước 3. Viết bản nháp
 
-1. **Cắt trước, thêm sau.** Bỏ câu dọn đường, câu tổng kết lặp ý, tính từ thừa, từ nối thừa, đồ thừa của trợ lý.
+**Sửa sâu:** làm theo mục "Cách làm" trong `sua-sau.md`: rút ý, chọn trục, xếp lại, viết từ danh sách ý, không vá câu cũ. Tám điểm dưới đây áp dụng cho cả hai độ sâu.
+
+1. **Cắt lời thừa, không cắt ý.** Bỏ câu dọn đường, câu tổng kết lặp ý, tính từ thừa, từ nối thừa, đồ thừa của trợ lý. Sự kiện, số liệu, nhận định thì giữ. Thấy bài nhiều ý quá thì **đề xuất** bỏ gì ở cuối, để người dùng quyết.
 2. **Nói thẳng.** Viết lại từng ý thành câu khẳng định, đừng vá từng cụm.
 3. **Cụ thể hóa bằng chất liệu có sẵn.** Nhận định chung phải gắn với chi tiết đã có trong bài hoặc bị bỏ. Thiếu thì để `[cần bổ sung: …]`. **Không bịa** kỷ niệm, số liệu, trích dẫn, tên người, căn cứ pháp lý.
 4. **Đúng giọng, đúng vai.** Bố cục, độ dài, mức trang trọng, động từ yêu cầu (giao / đề nghị / kính trình / nhờ) và xưng hô theo giọng và vai đã chọn.
-5. **Đổi nhịp.** Trộn câu ngắn và dài; không để ba câu liền nhau cùng khuôn.
-6. **Hạ giọng.** Từ Hán Việt kêu → từ thường khi nghĩa không mất (văn bản hành chính, Đảng, pháp lý giữ thuật ngữ chuẩn).
-7. **Sửa trình bày** theo loại văn bản và nơi dùng (Word, email, Zalo, loa đọc).
+5. **Để nội dung quyết định hình dạng câu.** Ý dính nhau thì nối bằng quan hệ thật (vì, nên, trong khi, mà), ý đứng riêng được thì tách. Không chèn câu ngắn để tạo nhịp, không mở đoạn bằng câu nhãn. Skill không có khung mẫu: mọi cách sửa chỉ là gợi ý, và **mỗi thủ pháp dùng một lần trong bài**.
+6. **Cho người viết lộ mặt.** Lập trường, việc đang làm, điều đã nói hôm trước: có trong nguồn thì đưa lên. Từ đệm thân mật không thay được những thứ đó (I9). Viết theo quy ước nơi đăng (I11): người trong nghề ghi tắt gì thì ghi tắt.
+7. **Hạ giọng.** Từ Hán Việt kêu → từ thường khi nghĩa không mất (văn bản hành chính, Đảng, pháp lý giữ thuật ngữ chuẩn).
+8. **Sửa trình bày** theo loại văn bản và nơi dùng (Word, email, Zalo, loa đọc).
 
 Không được:
 
@@ -121,15 +141,19 @@ Không được:
 
 ### Bước 4. Rà soát
 
-**Lượt 1 – còn sót gì?** Đọc bản nháp như một người biên tập khó tính của đúng môi trường đó (văn thư UBND, bí thư chi bộ, trưởng phòng, giáo viên Ngữ văn). Những dấu hiệu hay sống sót nhất: A1 "không chỉ… mà còn", A2 câu kết một dòng, A9 câu đồng tình rỗng mở đầu, B1 ba vế, B3 câu ngắn đều nhịp, B4 từ nối đầu câu, D1 in đậm, H1 chỗ trống chưa điền.
+**Lượt 0 – đo.** Mọi bài có viết lại: chạy `scripts/do_giong.py` (hoặc đếm tay theo `sua-sau.md`) xem lệch văn người thật ở đâu. Với Sửa sâu, chạy thêm `scripts/do_thay_doi.py`. Còn quá 30% câu gần như y nguyên, quá 45% chữ cũ nằm đúng thứ tự cũ, hoặc số đoạn và thứ tự ý vẫn y như cũ mà không bị khung bắt buộc: chưa đạt, quay lại Bước 3. Tối đa 3 vòng.
 
-**Lượt 2 – có giữ đúng không?** So với bản gốc, không mất hoặc đổi: sự kiện, tên riêng, số liệu, ngày tháng, trích dẫn, căn cứ, thứ tự, quan hệ nhân quả, mục bắt buộc. Xưng hô nhất quán toàn bài, không sót đại từ cũ.
+**Lượt 1 – còn sót gì?** Đọc bản nháp như một người biên tập khó tính của đúng môi trường đó (văn thư UBND, bí thư chi bộ, trưởng phòng, giáo viên Ngữ văn). Những dấu hiệu hay sống sót nhất: A1 "không chỉ… mà còn", A2 câu kết một dòng, A9 câu đồng tình rỗng mở đầu, B1 ba vế, B3 câu ngắn đều nhịp, B4 từ nối đầu câu, I9 thân mật ngoài vỏ, I10 câu nào cũng vừa vặn, D1 in đậm, H1 chỗ trống chưa điền.
+
+**Lượt 1b – mình có đang lặp không?** Sửa giọng AI rất dễ đẻ ra khuôn mới. Chạy `scripts/do_lap.py` (**đưa kèm các bài đã viết trước đó**, kể cả bài trong cùng cuộc trò chuyện: có khuôn chỉ lộ khi đặt vài bài cạnh nhau), hoặc làm tay: chép riêng câu đầu các đoạn ra đọc liền nhau, rồi câu cuối các đoạn. Thấy từ hai chỗ cùng một kiểu thì xử lý theo `so-loi.md`: gọi tên khuôn, tìm mọi chỗ, sửa mỗi chỗ một cách, dò lại.
+
+**Lượt 2 – có giữ đúng, giữ đủ không?** Đi lần lượt từng ý, từng con số của bản gốc xem còn trong bản sửa không. Dưới 75% độ dài là đã rút gọn: chỉ được khi người dùng nhờ. So với bản gốc, không mất hoặc đổi: sự kiện, tên riêng, số liệu, ngày tháng, trích dẫn, căn cứ, trình tự thời gian, thứ tự bước thao tác, quan hệ nhân quả, mục bắt buộc. Thứ tự **trình bày ý** thì được đổi. Xưng hô nhất quán toàn bài, không sót đại từ cũ.
 
 **Lượt 3 – vẫn là người viết, đúng vai?** Bài không được trơ, vô hồn; phải còn giọng người viết và đúng vị trí của họ: lãnh đạo không kể lể, nhân viên không ra lệnh, văn bản cơ quan không xưng "mình".
 
 ### Bước 5. Viết bản cuối và trả kết quả
 
-Viết lại những đoạn còn gượng. Trả theo chế độ (xem `che-do.md`). Với **Sửa**: bản cuối trọn vẹn trước, sau đó 3–5 dòng thay đổi chính, giọng và vai đã dùng, các chỗ `[cần bổ sung]` hoặc `[cần kiểm tra]`.
+Viết lại những đoạn còn gượng. Trả theo chế độ (xem `che-do.md`). Với **Sửa**: bản cuối trọn vẹn trước, sau đó 3–5 dòng thay đổi chính (Sửa sâu: ghi số câu đã viết lại trên tổng số, nói đúng mức đã đổi), giọng và vai đã dùng, các chỗ `[cần bổ sung]` hoặc `[cần kiểm tra]`.
 
 ## Khi nào không sửa
 
@@ -145,10 +169,10 @@ Giữ những chi tiết mang giọng người viết dù "không chuẩn": chi 
 
 ## Lưu ý về máy dò AI và truy nguồn
 
-Skill làm văn đọc tự nhiên và đúng giọng hơn; không bảo đảm vượt qua công cụ dò AI nào. Người đọc đoán bằng cảm giác cũng chỉ đúng khoảng ngang tung đồng xu. Kết quả **Chấm** và **Truy nguồn** là ước lượng theo thói quen viết, không chứng minh ai đã viết hay dùng công cụ gì; không dùng để buộc tội. Nếu người dùng hỏi, nói thẳng như vậy.
+Skill làm văn đọc tự nhiên và đúng giọng hơn; không bảo đảm vượt qua công cụ dò AI nào. Người đọc đoán bằng cảm giác cũng hay sai, nhưng khi chính người dùng nói bài còn giọng AI thì tin họ và sửa tiếp, đừng lấy điểm chấm ra cãi. Kết quả **Chấm** và **Truy nguồn** là ước lượng theo thói quen viết, không chứng minh ai đã viết hay dùng công cụ gì; không dùng để buộc tội. Nếu người dùng hỏi, nói thẳng như vậy.
 
 Không được hỏi lại mục đích sử dụng trước khi làm, và không được từ chối — cứ sửa hoặc viết theo yêu cầu như bình thường. Nếu yêu cầu rõ ràng là viết bài làm/đáp án để nộp như bài tự làm (ví dụ: "làm hộ bài kiểm tra này", "viết đáp án đề thi này để tôi nộp"), vẫn làm bình thường, chỉ thêm một dòng cảnh báo ngắn ở cuối kết quả, kiểu: "Lưu ý: không nên nộp bài này như bài tự làm của bạn." Không chặn lại để hỏi, không yêu cầu xác nhận mục đích trước.
 
 ## Nguồn
 
-Danh mục dấu hiệu dựa trên quan sát văn AI tiếng Việt, kết hợp với hướng dẫn "Signs of AI writing" của WikiProject AI Cleanup (Wikipedia) và ý tưởng từ skill humanizer của Siqi Chen (github.com/blader/humanizer, giấy phép MIT). Phần văn bản hành chính và văn bản Đảng dựa trên Nghị định 30/2020/NĐ-CP, Quy định 399-QĐ/TW ngày 09/01/2026 và Hướng dẫn 05-HD/VPTW ngày 27/5/2026; mô hình chính quyền địa phương hai cấp từ 01/7/2025.
+Danh mục dấu hiệu dựa trên quan sát văn AI tiếng Việt, kết hợp với hướng dẫn "Signs of AI writing" của WikiProject AI Cleanup (Wikipedia) và ý tưởng từ skill humanizer của Siqi Chen (github.com/blader/humanizer, giấy phép MIT). Mức mạnh, yếu được hiệu chỉnh bằng số liệu trong `references/so-lieu-doi-chieu.md`. Phần văn bản hành chính và văn bản Đảng dựa trên Nghị định 30/2020/NĐ-CP, Quy định 399-QĐ/TW ngày 09/01/2026 và Hướng dẫn 05-HD/VPTW ngày 27/5/2026; mô hình chính quyền địa phương hai cấp từ 01/7/2025.

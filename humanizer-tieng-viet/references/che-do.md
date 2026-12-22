@@ -12,7 +12,7 @@ Mọi chế độ có viết lại văn bản đều đi qua quy trình 5 bướ
 - **Câu kích hoạt:** "bớt giọng AI", "viết lại cho tự nhiên", "sửa cho giống người viết", "humanize".
 - **Làm:** quy trình 5 bước với giọng đã chọn.
 - **Trả về:** bản cuối trọn vẹn + 3–5 dòng thay đổi chính + các chỗ `[cần bổ sung]`.
-- **Tùy chọn:** "sửa mạnh" (viết lại triệt để, cắt nhiều), "sửa nhẹ" (chỉ dấu hiệu mạnh nhóm A, E, H), "lặp đến khi sạch" (chấm → sửa → chấm lại, tối đa 3 vòng).
+- **Tùy chọn:** "sửa mạnh" (Sửa sâu: viết lại từ ý theo `sua-sau.md`; **tự bật** khi bản gốc do AI viết), "sửa nhẹ" (chỉ dấu hiệu mạnh nhóm A, E, H), "lặp đến khi sạch" (chấm → sửa → chấm lại, tối đa 3 vòng).
 
 ### 2. Chấm
 - **Câu kích hoạt:** "bài này có giống AI không", "chấm giọng AI", "kiểm tra xem".
@@ -61,7 +61,7 @@ Mọi chế độ có viết lại văn bản đều đi qua quy trình 5 bướ
 
 ### 10. Soạn theo giọng (từ ý chính)
 - **Câu kích hoạt:** người dùng đưa ghi chú, gạch đầu dòng, ý chính, và nhờ "viết thành …".
-- **Làm:** viết mới theo giọng và vai đã chọn, chỉ dùng thông tin người dùng đưa; chỗ thiếu để `[cần bổ sung: …]`; tự rà bằng danh mục dấu hiệu trước khi trả.
+- **Làm:** viết mới theo giọng và vai đã chọn, chỉ dùng thông tin người dùng đưa; nếu ghi chú đã là câu của họ thì **giữ chữ của họ**, chỉ dọn lỗi và sắp xếp; chỗ thiếu để `[cần bổ sung: …]`; tự rà bằng danh mục dấu hiệu trước khi trả.
 - **Trả về:** văn bản hoàn chỉnh + danh sách chỗ cần bổ sung.
 
 ### 11. Rút gọn / Mở rộng
@@ -71,7 +71,7 @@ Mọi chế độ có viết lại văn bản đều đi qua quy trình 5 bướ
 
 ### 12. Hồ sơ giọng
 - **Câu kích hoạt:** "học giọng của tôi", "đây là mấy bài tôi viết, sau này viết giống vậy".
-- **Làm:** đọc 2–5 bài mẫu; ghi lại: độ dài câu trung bình, cách mở và kết, xưng hô, từ hay dùng, từ không bao giờ dùng, dấu câu (có dùng gạch ngang, chấm than, "..." không), emoji, mức trang trọng theo từng loại văn bản.
+- **Làm:** đọc 2–5 bài mẫu người dùng tự viết (hỏi lại nếu bài mẫu có vẻ đã qua AI); chạy `scripts/do_giong.py` lấy số; ghi lại: câu dài nhất và ngắn nhất, lỗi hay cách viết riêng nên giữ, chữ viết tắt, cách ghi số, độ dài câu trung bình, cách mở và kết, xưng hô, từ hay dùng, từ không bao giờ dùng, dấu câu (có dùng gạch ngang, chấm than, "..." không), emoji, mức trang trọng theo từng loại văn bản.
 - **Trả về:** khối "Hồ sơ giọng" 10–15 dòng để người dùng dán lại ở lần sau (hoặc nhờ lưu vào bộ nhớ nếu công cụ cho phép), kèm một đoạn ngắn viết thử theo hồ sơ.
 
 ## Nhóm 4. Làm việc với file và khi tự soạn
@@ -83,5 +83,5 @@ Mọi chế độ có viết lại văn bản đều đi qua quy trình 5 bướ
 
 ### 14. Nhúng
 - **Khi nào:** Claude (hoặc AI đang dùng skill) tự soạn giáo án, văn bản, bài đăng cho người dùng.
-- **Làm:** chọn giọng và vai phù hợp, viết, rồi tự rà theo danh mục dấu hiệu trước khi đưa.
+- **Làm:** chọn giọng và vai phù hợp, viết, rồi tự rà theo danh mục dấu hiệu, kể cả nhóm I trong `sua-sau.md`, trước khi đưa. Đừng viết xong mới sửa: chọn trục và chi tiết riêng ngay từ đầu. Nếu người dùng nhờ sửa bài trợ lý vừa viết, dùng Sửa sâu.
 - **Trả về:** chỉ bản cuối; không nhắc đến skill.

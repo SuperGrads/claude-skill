@@ -22,6 +22,8 @@ DIST = os.path.join(ROOT, "dist")
 def skill_files():
     out = []
     for d, _, fs in os.walk(SRC):
+        if "__pycache__" in d:
+            continue
         for f in sorted(fs):
             p = os.path.join(d, f)
             out.append((p, os.path.relpath(p, SRC)))

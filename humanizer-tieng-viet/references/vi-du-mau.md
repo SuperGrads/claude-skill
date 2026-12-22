@@ -193,3 +193,59 @@ Bối cảnh: tổ trưởng hỏi trong nhóm Zalo "Chiều nay có thay đư�
 > Đề nghị làm trước phương án 1 (vệ sinh lưới lọc theo lịch tháng, thay quạt yếu): chi phí [cần bổ sung], không phải dừng máy dài. Phương án 2 (lắp thêm điều hòa phòng biến tần) chỉ xem xét nếu sau một tháng nhiệt độ cell vẫn vượt ngưỡng cảnh báo.
 
 **Đã sửa:** thay "khá thường xuyên" bằng số lần và khung giờ (để trống vì bản gốc không có số); thay "có thể do nhiều yếu tố" bằng danh sách giả thuyết, mỗi cái có trạng thái đã loại trừ / chưa loại trừ / nhiều khả năng; bỏ "hiện đại, tiên tiến, tối ưu" và đuôi "góp phần đảm bảo… an toàn, ổn định và hiệu quả"; tách thành hai phương án có điều kiện chuyển từ phương án này sang phương án kia.
+
+
+---
+
+## Ví dụ 14. Bài Claude viết: sạch từ sáo mà vẫn giọng máy (DS-01, Sửa sâu)
+
+**Trước (AI viết):**
+> Nhiều giáo viên bắt đầu dùng AI để soạn giáo án, và lợi ích dễ thấy nhất là thời gian. Một giáo án trước đây mất 2 tiếng giờ có thể hoàn thành trong 30 phút. Phần thời gian còn lại được dành cho việc chuẩn bị câu hỏi và chấm bài.
+>
+> Tuy vậy, chất lượng của giáo án vẫn phụ thuộc vào người dùng. AI không biết lớp học có bao nhiêu em đọc chậm, cũng không biết tuần trước các em vừa học bài gì. Việc cung cấp những thông tin này giúp kết quả sát với lớp hơn.
+>
+> Một điểm khác cần chú ý là khâu kiểm tra. AI có thể trích sai câu thơ hoặc gán nhầm tác giả, và những lỗi này thường khó phát hiện vì câu văn rất trôi chảy. Giáo viên nên đối chiếu với sách giáo khoa trước khi sử dụng.
+>
+> Khi được dùng đúng cách, AI là một trợ lý tốt. Người thầy vẫn là người quyết định bài học sẽ diễn ra như thế nào.
+
+**Chưa đạt (chỉ thay từ):** "Nhiều giáo viên bắt đầu dùng AI để soạn giáo án, và cái lợi dễ thấy nhất là thời gian. Một giáo án trước đây mất 2 tiếng giờ có thể xong trong 30 phút…" Vẫn bốn đoạn, vẫn thứ tự cũ.
+
+**Cũng chưa đạt (chỉ đổi vỏ):** "Bù lại, bài nào trước soạn mất 2 tiếng thì nay còn 30 phút. Muốn sát lớp thì phải kể cho nó nghe đã…" Đã đổi bố cục và thêm từ khẩu ngữ, nhưng vẫn kể đủ mọi mặt, câu nào cũng vừa vặn (I10), và không biết người viết là ai (I9).
+
+**Sau:**
+> Giáo án AI soạn nhanh thật nhưng phải dò lại với sách giáo khoa trước khi dùng, vì nó có thể trích sai câu thơ hoặc gán nhầm tác giả mà câu văn vẫn trôi chảy, đọc lướt rất khó thấy.
+>
+> Nhiều thầy cô bắt đầu dùng vì đỡ được thời gian, bài trước soạn mất 2 tiếng giờ còn 30 phút, chỗ dư ra để nghĩ câu hỏi với chấm bài.
+>
+> Còn soạn ra có sát lớp hay không là do mình. AI không biết lớp có bao nhiêu em đọc chậm, tuần trước học bài gì, mình ghi rõ cho nó thì giáo án sát hơn hẳn, không ghi thì nhận về một bài chung chung. Dùng đúng cách thì nó giúp được nhiều, nhưng tiết học đi thế nào vẫn là người dạy quyết.
+>
+> [cần bổ sung: một lỗi trích sai mình từng gặp]
+
+**Đã sửa:** bài gốc không có dấu hiệu nhóm A nào nhưng dính I1, I2, I3, I6, I8, I10. Đưa ý đáng nói nhất lên đầu, đoạn sau bắt đầu từ chuyện chứ không từ một câu nhãn (I13), người dạy làm chủ ngữ thay cho "việc cung cấp". **Giữ đủ ý và gần đủ độ dài.**
+
+---
+
+## Ví dụ 15. Bài nhận định coin (DS-10, Sửa sâu)
+
+**Trước (AI viết):**
+> Trên khung 4 giờ, $ABC đã hồi từ 21,85 USD lên 24,12 USD, tuy nhiên khối lượng hồi khá mỏng, chỉ đạt 0,8 triệu USD so với trung bình 20 nến là 1,3 triệu USD. RSI đang ở 48, Fear and Greed ở 22, funding dương 0,005%. Vùng mình để ý nhất là 24,30 USD, nơi Fib 0,5 trùng với EMA50.
+>
+> Kế hoạch của mình: chờ nến 4 giờ đóng trên 24,30 USD với khối lượng vượt trung bình rồi mới cân nhắc vào quanh 24,40 USD, dừng lỗ 23,60 USD, mục tiêu 26,00 USD. Nếu giá đóng dưới 23,00 USD thì mình đứng ngoài.
+>
+> Gặp nhịp hồi yếu thế này, bạn chờ vượt cản hay canh mua ở hỗ trợ?
+
+**Sai: cắt cụt.** "$ABC hồi lên 24 nhưng vol yếu. Chưa vào. Entry 24,4, SL 23,6, TP 26. Đóng dưới 23 thì bỏ." Qua hết phép đo, nhưng mất nửa bài. Chỉ viết vậy khi người dùng nhờ rút thành kèo.
+
+**Sau, khi chưa có gì từ người dùng (giữ đủ ý):**
+> $ABC hồi từ 21,85 lên 24,12 trên H4 mà mình vẫn chưa mua, vì vol hồi có 0,8 triệu đô trong khi trung bình 20 nến là 1,3 triệu. Ngay phía trên lại là 24,3, fib 0.5 với EMA50 cùng nằm đó. RSI 48, funding dương 0,005%, Fear and Greed 22, chưa có gì đủ để mình vội.
+>
+> H4 đóng trên 24,3 và vol vượt trung bình thì mình vào quanh 24,4, SL 23,6, TP 26. Đóng dưới 23 thì đứng ngoài.
+>
+> Anh em chờ qua cản hay mua ở hỗ trợ?
+
+**Sau, khi người dùng trả lời ba câu hỏi** (giả sử họ gõ: "nhịp này mình nghĩ fake thôi", "short từ 25 hôm qua còn giữ nửa", "abc hồi yếu thật sự"):
+> abc hồi yếu thật sự, từ 22 lên 24 mà vol chưa bằng 2/3 bình thường. Nhịp này mình nghĩ fake thôi.
+>
+> Short từ 25 hôm qua mình vẫn giữ nửa. Sai thì chỉ khi H4 đóng trên 24,3 có vol, lúc đó mình bỏ short, tính chuyện long 24,4, SL 23,6, TP 26.
+
+**Đã sửa:** bản đầu giữ đủ số liệu nhưng gắn chúng vào lý do chưa mua (I1), viết tắt như dân trong nghề (I11), câu dài ngắn lẫn lộn (I10). Bản sau giữ nguyên câu mở của người viết, có lập trường, có lệnh đang giữ (I6, I9, I12). Khác biệt lớn nhất đến từ ba câu trả lời, không đến từ kỹ thuật viết. Lập trường và lệnh đang giữ phải do người dùng nói, không được nghĩ hộ.
