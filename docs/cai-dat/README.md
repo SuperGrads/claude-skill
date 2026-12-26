@@ -5,6 +5,7 @@
 | Claude (claude.ai, ứng dụng) | Tải lên ở Customize → Skills | `humanizer-tieng-viet.zip` | [claude.md](claude.md) |
 | Claude Code | Chép thư mục | thư mục `humanizer-tieng-viet/` | [claude-code.md](claude-code.md) |
 | ChatGPT | Plugins → Skills → Upload | `humanizer-tieng-viet.zip` | [chatgpt.md](chatgpt.md) |
+| ChatGPT Go | Như ChatGPT; chưa có thẻ Skills thì dùng Project | `humanizer-tieng-viet.zip` hoặc `dist/humanizer-tieng-viet-gon.md` | [chatgpt-go.md](chatgpt-go.md) |
 | Gemini (Spark, Enterprise) | Skills → Upload / Import | `humanizer-tieng-viet.zip` | [gemini.md](gemini.md) |
 | Grok | Skills → Import | `humanizer-tieng-viet.zip` | [grok.md](grok.md) |
 | Google Antigravity | Chép thư mục | thư mục `humanizer-tieng-viet/` | [antigravity.md](antigravity.md) |

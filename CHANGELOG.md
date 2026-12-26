@@ -2,6 +2,10 @@
 
 ## humanizer-tieng-viet
 
+### Hướng dẫn cho ChatGPT Go (2026-12-26) – nội dung skill giữ nguyên 3.7.1
+
+- Thêm `docs/cai-dat/chatgpt-go.md`: cách kiểm tra tài khoản Go có Skills chưa, và cách dùng bản gọn trong Project khi chưa có. Trang ChatGPT chung dẫn sang trang này.
+
 ### 3.7.1 (2026-12-22)
 
 - `do_lap.py` so thêm kiểu mở bài giữa nhiều bài; sổ lỗi thêm khuôn "mở bài nào cũng bằng mốc giờ", phát hiện khi sửa thử ba bài liền.

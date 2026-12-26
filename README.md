@@ -54,6 +54,7 @@ Mỗi nền tảng có hướng dẫn riêng trong thư mục [`docs/cai-dat/`](
 | Claude (claude.ai, ứng dụng) | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [Claude](docs/cai-dat/claude.md) |
 | Claude Code | thư mục `humanizer-tieng-viet/` | [Claude Code](docs/cai-dat/claude-code.md) |
 | ChatGPT | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [ChatGPT](docs/cai-dat/chatgpt.md) |
+| ChatGPT Go | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) hoặc [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) | [ChatGPT Go](docs/cai-dat/chatgpt-go.md) |
 | Gemini (Spark, Enterprise) | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [Gemini](docs/cai-dat/gemini.md) |
 | Grok | [humanizer-tieng-viet.zip](https://github.com/SuperGrads/claude-skill/raw/main/humanizer-tieng-viet.zip) | [Grok](docs/cai-dat/grok.md) |
 | Google Antigravity | thư mục `humanizer-tieng-viet/` | [Antigravity](docs/cai-dat/antigravity.md) |

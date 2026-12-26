@@ -4,6 +4,7 @@
 
 ## Cần có
 - Tài khoản ChatGPT có tính năng Skills. Với workspace doanh nghiệp, quản trị viên phải bật Skills cho vai trò của bạn.
+- Dùng gói Go: xem hướng dẫn riêng [ChatGPT Go](chatgpt-go.md).
 
 ## Các bước
 1. Tải file `humanizer-tieng-viet.zip`.
@@ -19,6 +20,6 @@ Xóa skill cũ trong thẻ Skills, tải file zip mới lên.
 
 ## Lỗi thường gặp
 - *Skill hiện là đã cài nhưng ChatGPT báo không thấy trong phiên:* đã có người dùng gặp lỗi này trên diễn đàn OpenAI. Thử mở cuộc trò chuyện mới, hoặc xóa và tải lại skill.
-- *Không có thẻ Skills:* tài khoản hoặc workspace chưa được bật tính năng.
+- *Không có thẻ Skills:* tài khoản hoặc workspace chưa được bật tính năng. Trong lúc chờ có thể dùng skill qua Project, xem Cách 2 ở [ChatGPT Go](chatgpt-go.md).
 
 Tham khảo: [Skills in ChatGPT – OpenAI Help Center](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
