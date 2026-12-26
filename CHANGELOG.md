@@ -2,9 +2,7 @@
 
 ## humanizer-tieng-viet
 
-### 4.0.0-beta.5 (2026-12-26) – bản thử
-
-Bản 4.0 đầu tiên trên GitHub. Bốn bản thử trước đó chỉ dùng nội bộ.
+### 4.0.0 (2026-12-26)
 
 **Mới**
 

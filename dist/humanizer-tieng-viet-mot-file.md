@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet"
 description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.0.0-beta.5"
+  version: "4.0.0"
 ---
 > **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới `references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách "không chạy được mã".
 

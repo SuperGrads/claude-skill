@@ -2,11 +2,11 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v4.0.0-beta.5 (bản thử)
+## humanizer-tieng-viet · v4.0.0
 
 Skill này sửa những bài tiếng Việt (và tiếng Anh) nghe như máy viết, để đọc lên giống chính người ký tên viết ra: đúng vai, đúng nơi dùng, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
-Bản 4.0 đang dùng thử. Cần bản cũ thì tải [gói 3.7.1](https://github.com/SuperGrads/claude-skill/raw/550c8f3a9697676eae8928fd7f2f119744bdbb9d/humanizer-tieng-viet.zip).
+Cần bản cũ thì tải [gói 3.7.1](https://github.com/SuperGrads/claude-skill/raw/550c8f3a9697676eae8928fd7f2f119744bdbb9d/humanizer-tieng-viet.zip).
 
 ### Bản 4.0 khác gì
 

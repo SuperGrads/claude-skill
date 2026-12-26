@@ -1,5 +1,5 @@
 {
- "phien_ban": "4.0.0-beta.5",
+ "phien_ban": "4.0.0",
  "ghi_chu": "Mỗi bài có văn bản thật để chạy: 'yeu_cau' là lời người dùng, 'goc' là bài cần xử lý, 'them' là thông tin đưa kèm. 'may' máy tự chấm được (chay.py cham), 'nguoi' phải đọc mới biết. Trừ hai đoạn khóa luận và một đoạn chỉ thị có ghi nguồn, các bài đều do trợ lý AI soạn; tên, số trong đó là giả.",
  "bai": [
   {

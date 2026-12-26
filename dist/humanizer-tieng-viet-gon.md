@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet-gon"
 description: "Bản gọn một file của humanizer-tieng-viet. Dùng khi người dùng muốn văn bản tiếng Việt bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi hỏi bài có giống AI không; khi chuyển loại văn bản, đổi vai, đổi xưng hô, rút gọn, dịch cho tự nhiên. Dành cho công cụ chỉ nhận một file (Project của ChatGPT, Meta Muse)."
 license: MIT
 metadata:
-  version: "4.0.0-beta.5-gon"
+  version: "4.0.0-gon"
 ---
 
 # Humanizer tiếng Việt – bản gọn
