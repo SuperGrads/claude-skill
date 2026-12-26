@@ -1,0 +1,7 @@
+=====
+Anh Dũng, tuần này còn hai việc vướng.
+
+Thứ Tư máy nén số 2 nhảy quá tải một lần, reset thì chạy lại được nhưng em chưa rõ nguyên nhân, tuần tới em đo dòng để tìm.
+
+Quạt C chưa bảo dưỡng vì thiếu vòng bi 6319. Kho báo 15/1 có, tuần tới hàng về thì em làm luôn. Quạt A, B đã xong.
+=====

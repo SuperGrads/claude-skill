@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chọn bản nghe giống người viết</title>
+<style>
+:root { --nen: #f4f1ea; --giay: #fffdf8; --chu: #23211d; --mo: #6d675c; --ke: #ddd6c8; --nhan: #1f5c4d; --nhan-chu: #ffffff; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --nen: #171614; --giay: #211f1c; --chu: #ece7dc; --mo: #a59d8e; --ke: #3a362f; --nhan: #8fd0bd; --nhan-chu: #12201c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--nen); color: var(--chu); font: 17px/1.6 "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 120px; }
+h1 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 4px; }
+.nho { color: var(--mo); font-size: .92rem; margin: 0; }
+.tien { height: 4px; background: var(--ke); margin: 16px 0 20px; border-radius: 2px; overflow: hidden; }
+.tien i { display: block; height: 100%; background: var(--nhan); width: 0; transition: width .2s; }
+details { border-top: 1px solid var(--ke); border-bottom: 1px solid var(--ke); padding: 10px 0; margin: 12px 0 18px; }
+summary { cursor: pointer; font-weight: 600; min-height: 28px; }
+.van { white-space: pre-wrap; overflow-wrap: anywhere; }
+.hai { display: grid; gap: 14px; }
+@media (min-width: 800px) { .hai { grid-template-columns: 1fr 1fr; } }
+article { background: var(--giay); border: 1px solid var(--ke); border-radius: 10px; padding: 14px 16px 16px; }
+article h2 { font-size: 1rem; margin: 0 0 8px; color: var(--mo); font-weight: 600; }
+label { display: block; margin-top: 18px; font-weight: 600; }
+input { width: 100%; margin-top: 6px; padding: 11px 12px; font: inherit; color: inherit; background: var(--giay); border: 1px solid var(--ke); border-radius: 8px; }
+.nut { position: fixed; inset: auto 0 0 0; background: var(--nen); border-top: 1px solid var(--ke); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
+.nut div { max-width: 1040px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+button { font: inherit; font-weight: 600; min-height: 48px; padding: 8px; border-radius: 8px; border: 1px solid var(--nhan); background: transparent; color: var(--nhan); cursor: pointer; }
+button.chinh { background: var(--nhan); color: var(--nhan-chu); }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--nhan); outline-offset: 2px; }
+table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: .95rem; }
+td, th { text-align: left; padding: 7px 8px 7px 0; border-bottom: 1px solid var(--ke); vertical-align: top; }
+.to { font-size: 1.6rem; font-weight: 700; line-height: 1.3; margin: 10px 0; }
+</style>
+</head>
+<body>
+<main id="m"></main>
+<div class="nut" id="n"></div>
+<script>
+const BAI = /*DU_LIEU*/[];
+const m = document.getElementById("m"), n = document.getElementById("n"), chon = [];
+const the = (ten, chu, lop) => { const e = document.createElement(ten); if (chu != null) e.textContent = chu; if (lop) e.className = lop; return e; };
+const nut = (chu, lam, lop) => { const e = the("button", chu, lop); e.type = "button"; e.onclick = lam; return e; };
+
+function ve() {
+  const i = chon.length;
+  m.replaceChildren(); n.replaceChildren();
+  if (i >= BAI.length) return xong();
+  const b = BAI[i], tien = the("div", null, "tien"), vach = the("i");
+  vach.style.width = 100 * i / BAI.length + "%"; tien.append(vach);
+  const goc = the("details"); goc.append(the("summary", "Xem bản gốc"), the("p", b.goc || "(không có, đây là bài soạn mới)", "van"));
+  const hai = the("div", null, "hai");
+  for (const [ten, chu] of [["Bản 1", b.a], ["Bản 2", b.b]]) { const c = the("article"); c.append(the("h2", ten), the("div", chu, "van")); hai.append(c); }
+  const nh = the("label", "Vì sao? (không bắt buộc)"), o = the("input"); o.id = "ly-do"; nh.htmlFor = "ly-do"; o.placeholder = "ví dụ: câu cuối nghe như diễn văn";
+  m.append(the("h1", "Bản nào nghe giống người viết hơn?"), the("p", `Bài ${i + 1}/${BAI.length}. Yêu cầu: ${b.yeu_cau}`, "nho"), tien, goc, hai, nh, o);
+  const ghi = (k) => { chon.push({ ten: b.ten, k, ly: o.value.trim() }); scrollTo(0, 0); ve(); };
+  const d = the("div"); d.append(nut("Bản 1", () => ghi(b.k[0])), nut("Ngang nhau", () => ghi("hoa")), nut("Bản 2", () => ghi(b.k[1]))); n.append(d);
+}
+
+function xong() {
+  const dem = (k) => chon.filter((x) => x.k === k).length, ten = { cu: "bản cũ", moi: "bản mới", hoa: "ngang nhau" };
+  m.append(the("h1", "Kết quả"), the("p", `Bản mới ${dem("moi")} · Bản cũ ${dem("cu")} · Ngang nhau ${dem("hoa")}`, "to"));
+  const t = the("table"), dau = the("tr"); dau.append(the("th", "Bài"), the("th", "Chọn"), the("th", "Vì sao")); t.append(dau);
+  for (const x of chon) { const h = the("tr"); h.append(the("td", x.ten), the("td", ten[x.k]), the("td", x.ly)); t.append(h); }
+  m.append(t, the("p", "Ít bài thì chênh vài lượt chưa nói lên gì. Lý do bạn ghi thường có ích hơn con số.", "nho"));
+  const chu = [`Bản mới ${dem("moi")}, bản cũ ${dem("cu")}, ngang nhau ${dem("hoa")}.`, ...chon.map((x) => `- ${x.ten}: ${ten[x.k]}${x.ly ? " – " + x.ly : ""}`)].join("\n");
+  const c = nut("Chép kết quả", async () => {
+    try { await navigator.clipboard.writeText(chu); c.textContent = "Đã chép"; }
+    catch { const o = the("textarea"); o.value = chu; o.rows = 8; o.style.width = "100%"; m.append(o); o.select(); c.textContent = "Chép ở ô bên trên"; }
+  }, "chinh");
+  const d = the("div"); d.style.gridTemplateColumns = "2fr 1fr"; d.append(c, nut("Làm lại", () => { chon.length = 0; ve(); })); n.append(d);
+}
+ve();
+</script>
+</body>
+</html>

@@ -1,15 +1,15 @@
-# Danh mục giọng văn (79 giọng)
+# Danh mục giọng văn (84 giọng)
 
-Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc file của nhóm đó để có quy tắc chi tiết, dấu hiệu AI riêng của môi trường và câu mẫu. Giọng chỉ đặt khung; chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
+Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`), rồi mở đúng giọng đó: `python3 scripts/giong.py HC-03` in ra quy tắc, dấu hiệu AI riêng của nhóm, đoạn văn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm và mục tương ứng trong `doan-mau.md`. Chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
-**Bài mẫu do chính người dùng viết thắng mọi mô tả giọng.**
+**Hồ sơ giọng và bài mẫu của chính người dùng thắng mọi mô tả giọng.**
 
 ## Cách chọn nhanh
 
 1. Văn bản có thể thức nhà nước (Quốc hiệu, số ký hiệu, Nơi nhận)? → **HC**; của tổ chức Đảng (tiêu đề "ĐẢNG CỘNG SẢN VIỆT NAM") → **DG**.
 2. Ở trường học → **GD**; công ty → **DN**; nhà máy, công trường → **KT**; ngành y, luật, báo chí, ngân hàng… → **CN**.
 3. Viết với tư cách cá nhân → **DS**.
-4. Văn bản tiếng Anh → **EN-01** (`tieng-anh.md`).
+4. Văn bản tiếng Anh → **EN** (`tieng-anh.md`).
 5. Không khớp mã nào: chọn mã gần nhất và nói rõ đã chọn gì.
 
 ## GD – Giáo dục · `giong/giao-duc.md`
@@ -134,16 +134,9 @@ Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`). Đọc fil
 
 | Mã | Giọng |
 |---|---|
-| EN-01 | Bài đăng X, LinkedIn, email, README bằng tiếng Anh |
-
-## Bảng đối chiếu mã cũ (bản 2.x)
-
-| Bản 2.x | Bản 3.0 |
-|---|---|
-| 1. Giáo viên giảng | GD-01 |
-| 2. Giáo án, văn bản chuyên môn | GD-02 |
-| 3. Học sinh lớp 6–7 | GD-04 |
-| 4. Học sinh lớp 8–9 | GD-05 |
-| 5. Mạng xã hội | DS-01 |
-| 6. Kỹ thuật | KT-01 đến KT-11 |
-| 7. Tiếng Anh | EN-01 |
+| EN-01 | Mạng xã hội: X, LinkedIn, blog ngắn |
+| EN-02 | Email công việc |
+| EN-03 | README, tài liệu kỹ thuật |
+| EN-04 | Báo cáo kỹ thuật, sự cố, nghiệm thu |
+| EN-05 | CV, thư xin việc, giới thiệu bản thân |
+| EN-06 | Học thuật: tóm tắt, bài báo, luận văn |

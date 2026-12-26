@@ -6,9 +6,9 @@ Văn bản người dùng viết với tư cách cá nhân. Quy tắc bài đăn
 
 ### DS-01. Bài đăng mạng xã hội cá nhân
 - **Xưng hô:** mình – mọi người / tôi – các bạn / em – các anh chị.
-- **Câu và từ:** tự nhiên, đoạn 1–4 câu; quan điểm riêng; câu hỏi cụ thể cho người đọc.
+- **Câu và từ:** câu dài ngắn lẫn lộn, nối bằng thì, mà, nên, chứ khi hai ý dính nhau, đừng rắc cho ra giọng; đoạn 1–4 câu; quan điểm riêng; có câu hỏi thì hỏi điều mình thật sự muốn biết.
 - **Tránh:** emoji đầu dòng, hashtag dồn, giọng diễn giả, bài học đạo lý cuối bài.
-- **Mẫu:** *Tuần này mình nhờ AI soạn thử phần khởi động cho mấy tiết Văn. Dùng được một nửa, nửa kia phải viết lại.*
+- **Mẫu:** *Tuần này mình nhờ AI soạn thử phần khởi động cho mấy tiết Văn, dùng được một nửa, còn nửa kia đọc thì xuôi tai mà đem vào lớp hỏi thì không em nào trả lời được.*
 
 ### DS-02. Đơn từ cá nhân gửi cơ quan
 - **Dùng khi:** đơn đề nghị, đơn xin xác nhận, đơn xin nghỉ phép, đơn khiếu nại, đơn kiến nghị, đơn xin việc theo mẫu.
@@ -41,7 +41,7 @@ Văn bản người dùng viết với tư cách cá nhân. Quy tắc bài đăn
 - **Mẫu:** *8 năm bảo trì dây chuyền đóng gói ở nhà máy xi măng, trực tiếp xử lý hơn 200 sự cố động cơ và cảm biến.*
 
 ### DS-07. Văn tự sự, hồi ký, nhật ký, bài viết cảm nhận
-- **Câu và từ:** chi tiết riêng, giác quan, đối thoại thật; cảm xúc qua hành động; cho phép câu cụt, từ địa phương.
+- **Câu và từ:** chi tiết riêng, giác quan, đối thoại thật; cảm xúc qua hành động; câu kể được phép dài và rẽ ngang, có từ địa phương thì giữ.
 - **Tránh:** kết bằng bài học đạo lý, cảm xúc khai báo, so sánh đặt sẵn.
 - **Mẫu:** *Mẹ để phần cơm trong cái lồng bàn tre, cá kho đã nguội, bên cạnh là quả trứng luộc bóc sẵn.*
 
@@ -62,7 +62,7 @@ Văn bản người dùng viết với tư cách cá nhân. Quy tắc bài đăn
   - *Kèo:* vài dòng, entry, SL, TP mỗi thứ một dòng, thêm một câu lý do.
   - *Nhận định:* văn liền mạch, nói mình nghĩ giá sẽ đi đâu, vì sao, đang giữ gì. Có thể không có lệnh.
 - **Thứ làm bài giống người thật nhất,** xếp theo mức quan trọng: (1) nghiêng hẳn về một hướng; (2) nhắc lệnh đang giữ hoặc nhận định hôm trước, đúng hay trật; (3) một chút cảm xúc hay lời khuyên thẳng ("chưa quen thì đứng ngoài"). Không có trong nguồn thì hỏi, **không bịa**.
-- **Con số:** viết như dân trong nghề nói: 51k7, 44k5, vùng 28k, 58.5. Không kèm "USD" sau mỗi số. Khi **soạn mới** thì chỉ dùng số dẫn tới quyết định, thường 5–8 số. Khi **sửa bài có sẵn** thì giữ đủ số, gắn mỗi số vào một lý do; thấy thừa thì đề xuất bỏ.
+- **Con số:** viết như dân trong nghề nói: 51k7, 44k5, vùng 28k, 58.5. Không kèm "USD" sau mỗi số. Khi **soạn mới** thì chỉ dùng số dẫn tới quyết định, thường 5–8 số. Khi **sửa bài có sẵn** thì giữ đủ số, gắn mỗi số vào một lý do; thấy thừa thì đề xuất bỏ. Phép thử nhanh: che một đoạn đi, kế hoạch vào lệnh không đổi con số nào thì đoạn ấy là đoạn đề xuất bỏ hoặc gom vào một câu.
 - **Từ:** entry, SL, TP, vol, H1/H4/D1, sideway, test lại, quét râu, thủng, gãy, hồi, đu, múc, kèo. Theo mức người dùng hay dùng, đừng nhồi. Không giải thích thuật ngữ.
 - **Tránh:** hai kịch bản cân nhau khi người viết thật ra đã nghiêng một bên; khung cố định tin → vĩ mô → on-chain → kế hoạch → câu hỏi; kể RSI, OI, funding, Fear & Greed thành danh sách mà không nói chúng dẫn tới đâu; câu chốt triết lý ("mình không mua vì X, mình mua khi Y"); câu hỏi cuối kiểu "đây là A hay B?"; tiêu đề in hoa kèm emoji "🔥 CHIẾN LƯỢC", "🟢 KỊCH BẢN MUA".
 - **Không được đổi:** điều kiện vào lệnh, mức dừng lỗ, phần trăm rủi ro, câu miễn trừ. Làm tròn mà lệnh đổi nghĩa thì giữ số gốc. Không thêm lời hứa lợi nhuận, không thêm lời mời mua, không tự gán hướng hay vị thế cho người viết.

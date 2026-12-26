@@ -1,0 +1,7 @@
+=====
+Slide 3 – [cần bổ sung: câu kết luận, ví dụ phương án nào rẻ hơn hoặc xong sớm hơn]
+- Hiệu quả: [cần bổ sung: chỉ số trước và sau]
+- Chi phí: [cần bổ sung: số tiền, so với phương án khác]
+- Tiến độ: [cần bổ sung: số ngày, thời gian dừng máy]
+=====
+Ba dòng gốc chỉ có tính từ, người nghe không quyết được gì từ đó. Gửi mình số, mình viết lại thành slide có kết luận.

@@ -2,6 +2,39 @@
 
 ## humanizer-tieng-viet
 
+### 4.0.0-beta.5 (2026-12-26) – bản thử
+
+Bản 4.0 đầu tiên trên GitHub. Bốn bản thử trước đó chỉ dùng nội bộ.
+
+**Mới**
+
+- **Hồ sơ giọng đứng ở bước 1** (`ho-so-giong.md`, `scripts/ho_so.py`): đo thói quen từ bài tự viết, bản sửa so với chính người đó.
+- **Nối ý** (`noi-y.md`): câu đề – thuyết, năm cách nối câu, hư từ, viết nhất quán; thêm 8 dấu hiệu cú pháp (nhóm K).
+- **14 đoạn văn mẫu dài** (`doan-mau.md`) thay cho các câu mẫu quá ngắn.
+- **Khóa nghĩa** (`scripts/so_sanh.py`): báo khi rơi hoặc thêm số liệu, tên, mã hiệu, lời cấm, "phải", giới hạn, điều kiện.
+- **Tiếng Anh viết lại** (6 giọng, 16 dấu hiệu, 18 lỗi người Việt hay mắc) và chế độ **Dịch** (`dich.md`).
+- **Sửa file Word** giữ định dạng (`scripts/word.py`); mọi script đọc được .docx.
+- `giong.py` mở đúng một giọng kèm đoạn mẫu và ví dụ, khỏi đọc cả file.
+- **Câu mở bài tự kiểm** (E5): dưới mỗi bài có một dòng "Người lạ đọc câu đầu sẽ hiểu: ai, làm gì, với ai, vì sao". `soat.py` in riêng hai dòng đầu, và báo "PHẢI SỬA TRƯỚC KHI TRẢ BÀI" khi còn từ xúc phạm trong lời người viết, nền tảng làm người ("Facebook chửi") hoặc dấu vết kỹ thuật. Danh sách từ chỉ bắt được một phần: thử 19 câu hỏng mới viết, máy bắt 5.
+- **Chặn nêm khẩu ngữ quá tay** (I9): mức trần cho *mà, rồi, thì, hẳn…* và từ đệm lặp ba lần trong một đoạn, đo từ bài người viết.
+- **Bài nhận định thị trường** (DS-10): báo dồn số liệu, lặp đơn vị (I11), đủ bộ khung quen (I12), kết bằng câu hỏi chọn A hay B.
+- **Bài về người thật, chuyện đang nóng** (`bai-dang-mxh.md`): dò diễn biến mới, thuật lại đúng mức, không biến điều đoán thành sự thật, chê việc chứ không chê người đọc.
+- **52 bài kiểm thử** có văn bản thật, máy chấm được một phần, kèm trang chọn mù; thêm bài thử tự động cho script và ví dụ mẫu (`tests/`).
+
+**Sửa sai của bản cũ**
+
+- Ví dụ 5, 9, 10, 11, 13 có chi tiết bản gốc không đưa (số lần, nguyên nhân, hạn, tên phòng…). Viết lại cả 17 ví dụ, có bài thử chặn việc này.
+- Bản gọn ghi 0–20 điểm là "đọc như người viết". Đã bỏ: điểm thấp không kết luận được ai viết.
+- Tách câu sai ở "ThS.", "TP.", "v.v."; coi 24,30 và 24,3 là hai số khác nhau.
+- Gạch ngang dài bị coi là dấu hiệu AI trong tiếng Việt: đo lại thì báo người viết dùng nhiều hơn.
+- Bản cũ dặn AI làm hộ cả bài phải nộp rồi chỉ thêm một dòng nhắc. Nay bài học sinh, sinh viên phải nộp lấy điểm chuyển sang chế độ Học viết.
+
+**Gọn lại**
+
+- `SKILL.md` từ 20,9 KB còn khoảng 11 KB. Mọi dấu hiệu nằm ở một nguồn `scripts/luat.json`; bảng tra nhanh, bảng tiếng Anh, bản gọn đều sinh từ đó.
+- `soat.py` thay `do_giong.py` và `do_lap.py`; `so_sanh.py` thay `do_thay_doi.py`. Bộ bài thử cũ `evals.json` nhập vào `bo-bai.json`.
+- Số liệu đo lại trên năm bộ văn bản (`so-lieu-doi-chieu.md`), có thêm khóa luận và nhóm bài người viết rồi AI sửa.
+
 ### Hướng dẫn cho ChatGPT Go (2026-12-26) – nội dung skill giữ nguyên 3.7.1
 
 - Thêm `docs/cai-dat/chatgpt-go.md`: cách kiểm tra tài khoản Go có Skills chưa, và cách dùng bản gọn trong Project khi chưa có. Trang ChatGPT chung dẫn sang trang này.

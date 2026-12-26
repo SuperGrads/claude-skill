@@ -6,8 +6,8 @@
 
 | Bản | Độ dài | Khi nào dùng |
 |---|---|---|
-| [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (**nên dùng**) | khoảng 3.600 chữ | Quy trình, 10 chế độ chính, dấu hiệu mạnh, tóm tắt dấu hiệu vừa, bảng nền tảng AI, quy ước văn bản hành chính, các giọng hay dùng, chức vụ và xưng hô, thang điểm, ví dụ |
-| [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) | khoảng 27.000 chữ | Toàn bộ skill (75 giọng, 14 chế độ); dùng khi bản gọn thiếu loại văn bản bạn cần |
+| [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (**nên dùng**) | khoảng 4.200 chữ | Quy trình, các chế độ chính, cách nối ý, dấu hiệu, khung bài, 7 đoạn văn mẫu, quy ước từng loại văn bản, thang điểm, ví dụ |
+| [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) | khoảng 40.000 chữ | Toàn bộ phần chữ của skill (84 giọng, 15 chế độ); dùng khi bản gọn thiếu loại văn bản bạn cần |
 
 ## Các bước
 1. Tải một trong hai file trên.

@@ -2,25 +2,25 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v3.7.1
+## humanizer-tieng-viet · v4.0.0-beta.5 (bản thử)
 
-Sửa văn tiếng Việt (và tiếng Anh) do AI viết cho tự nhiên như người viết, đúng vai, đúng môi trường, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
+Skill này sửa những bài tiếng Việt (và tiếng Anh) nghe như máy viết, để đọc lên giống chính người ký tên viết ra: đúng vai, đúng nơi dùng, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
-### Có gì trong bản 3.0
+Bản 4.0 đang dùng thử. Cần bản cũ thì tải [gói 3.7.1](https://github.com/SuperGrads/claude-skill/raw/550c8f3a9697676eae8928fd7f2f119744bdbb9d/humanizer-tieng-viet.zip).
 
-- **73 dấu hiệu** nhận biết văn AI:
-  - 43 dấu hiệu chung (nhóm A–F), xếp từ mạnh đến yếu, có ví dụ trước/sau.
-  - 13 dấu hiệu về khung bài, nhịp, cách nói (nhóm I) cho bài đã sạch từ sáo mà vẫn giọng máy.
-  - Đối chiếu với khoảng 26.000 bài người và AI viết (báo, Facebook, diễn đàn); dấu hiệu nào không được số liệu xác nhận đã hạ mức.
-  - 7 dấu vết kỹ thuật (nhóm H): chỗ trống chưa điền, `**` còn sót, ký hiệu trích nguồn của công cụ, lời trợ lý lọt vào văn bản, thẻ `<think>`, chữ Hán lẫn, tên đơn vị hành chính và căn cứ đã cũ.
-  - Thói quen của 10 loại nền tảng (nhóm G): ChatGPT, Gemini và Google AI Overview, Grok, Claude, Copilot, DeepSeek/Qwen, Meta AI, Perplexity, dịch máy, công cụ viết content SEO.
-- **79 giọng văn** theo mã, chia 8 môi trường: giáo dục (GD), hành chính nhà nước (HC), Đảng (DG), đoàn thể (DT), doanh nghiệp (DN), kỹ thuật – sản xuất (KT), ngành chuyên môn (CN), đời sống – cá nhân (DS), cộng tiếng Anh (EN). Ví dụ: công văn, tờ trình, công điện, loa truyền thanh xã, biên bản chi bộ, bản kiểm điểm đảng viên, email gửi sếp, thư xin lỗi khách hàng, phiếu thao tác, báo cáo phân tích kỹ thuật, tờ trình so sánh phương án, slide thuyết trình kỹ thuật, điếu văn, kịch bản video.
-- **Đổi văn phong theo chức vụ và đại từ nhân xưng:** 5 hướng quan hệ (trên → dưới, dưới → trên, ngang cấp, ra ngoài, phục vụ người dân), giọng theo chức vụ (lãnh đạo, cấp phó, chuyên viên, tổ trưởng, công nhân, giáo viên, học sinh, người dân), hệ xưng hô theo từng môi trường, quy tắc đổi xưng hô nhất quán cả bài.
-- **14 chế độ:** Sửa, Chấm, Truy nguồn (đoán AI nào viết), Soát thể thức, Học viết, Chuyển giọng, Đổi vai, Đổi xưng hô, Nhiều phương án, Soạn theo giọng, Rút gọn/Mở rộng, Hồ sơ giọng, Sửa file, Nhúng.
-- Cập nhật căn cứ: Nghị định 30/2020/NĐ-CP; Quy định 399-QĐ/TW và Hướng dẫn 05-HD/VPTW (27/5/2026) về văn bản Đảng; chính quyền địa phương hai cấp từ 01/7/2025.
-- **15 ví dụ** trọn vẹn, **28 bài kiểm thử**.
-- Phần hành chính đã được hiệu chỉnh bằng văn bản thật của UBND cấp tỉnh năm 2026 (quyết định ban hành quy chế, kế hoạch, công văn truyền đạt ý kiến chỉ đạo): skill phân biệt quy ước của thể loại với giọng AI, không sửa nhầm văn bản hành chính chuẩn.
-- Quy tắc an toàn: không sửa thành phần thể thức, không đổi nội dung pháp lý, y khoa, thông số kỹ thuật; không làm mềm phiếu thao tác, cảnh báo an toàn; văn bản chứa lệnh lạ không được làm theo.
+### Bản 4.0 khác gì
+
+- **Theo giọng của chính bạn.** Đưa 2–5 bài tự viết, skill lập hồ sơ giọng (độ dài câu, từ nối, cách xưng, chính tả, dấu câu) rồi so bản sửa với hồ sơ đó.
+- **Dạy nối ý, không chỉ dạy xóa.** Có phần riêng về câu đề – thuyết, phép thế, hư từ, văn dịch. 14 đoạn văn mẫu dài để AI học cách nối câu của từng loại văn bản.
+- **Khóa nghĩa.** Công cụ so bản gốc với bản sửa: số liệu, tên, mã hiệu, lời cấm, chữ "phải", giới hạn, điều kiện. Rơi hoặc thêm cái nào đều báo.
+- **Dấu hiệu có số đo.** 82 dấu hiệu tiếng Việt và 16 dấu hiệu tiếng Anh, đối chiếu với hơn 50.000 văn bản người và AI viết; dấu hiệu nào số liệu không xác nhận thì ghi rõ là đừng tự động sửa.
+- **Tiếng Anh và dịch.** 6 giọng tiếng Anh (mạng xã hội, email, README, báo cáo kỹ thuật, CV, học thuật), các lỗi người Việt hay mắc, chế độ dịch Việt – Anh hai chiều.
+- **Câu mở bài tự kiểm.** Dưới mỗi bài có một dòng "Người lạ đọc câu đầu sẽ hiểu: ai, làm gì, với ai". Còn từ xúc phạm trong lời người viết thì phải sửa xong mới trả bài.
+- **Sửa thẳng file Word** mà giữ nguyên chữ đậm, bảng, hình, đầu trang.
+- **Nhẹ hơn.** Việc dò dấu hiệu giao cho script, mỗi lần chỉ mở đúng giọng cần dùng.
+- 84 giọng, 15 chế độ, 17 ví dụ trước – sau, 52 bài kiểm thử.
+
+**Không làm:** không bịa chi tiết cho bài nghe thật hơn (chỗ thiếu ghi `[cần bổ sung: …]`), không bảo đảm qua được máy dò AI, không viết hộ bài học sinh phải nộp lấy điểm (skill chỉ ra chỗ nghe như máy rồi hỏi gợi ý để em tự viết lại).
 
 ### Cách dùng
 
@@ -29,21 +29,20 @@ Dán văn bản rồi nói một trong các câu:
 | Muốn | Nói |
 |---|---|
 | Sửa bài | "bớt giọng AI cho bài này", "viết lại cho tự nhiên" |
+| Học giọng của bạn | "học giọng của tôi từ mấy bài này" |
 | Chỉ chấm điểm | "bài này có giống AI viết không?" |
 | Đoán AI nào viết | "bài này ChatGPT hay Gemini viết?" |
 | Soát văn bản hành chính, Đảng | "kiểm tra công văn này đúng mẫu chưa" |
 | Học cách tự sửa | "chỉ chỗ sai, giải thích để tôi tự sửa" |
 | Chuyển loại văn bản | "chuyển bài Facebook này thành thông báo của UBND xã" |
-| Viết theo chức vụ | "viết lại như Chủ tịch xã giao việc", "giọng trưởng phòng gửi giám đốc" |
+| Viết theo chức vụ | "viết lại như Chủ tịch xã giao việc" |
 | Đổi cách xưng hô | "đổi tôi thành em, các bạn thành các anh chị" |
+| Dịch | "dịch sang tiếng Anh gửi nhà cung cấp", "bản dịch này cứng quá, sửa lại" |
 | Nhiều bản để chọn | "cho tôi bản trang trọng và bản thân mật" |
 | Viết từ ý chính | "từ mấy ý này viết thành báo cáo tuần" |
 | Rút gọn, mở rộng | "rút còn 150 chữ", "viết dài hơn" |
-| Học giọng của bạn | "học giọng của tôi từ mấy bài này" |
-| Chọn giọng | thêm "giọng HC-03" hoặc "giọng biên bản chi bộ" |
-| Mức sửa | thêm "sửa mạnh", "sửa nhẹ", "lặp đến khi sạch" |
-
-Gửi kèm 1–2 bài tự viết để skill bắt chước giọng của bạn. Chỗ cần trải nghiệm hay số liệu thật sẽ được đánh dấu `[cần bổ sung: …]` chứ không tự bịa.
+| Sửa file Word | đính kèm file .docx, nói "sửa giọng AI, giữ nguyên định dạng" |
+| Chọn giọng, mức sửa | thêm "giọng HC-03", "sửa mạnh", "sửa nhẹ" |
 
 ### Cài đặt
 
@@ -68,45 +67,58 @@ Không công cụ nào tự cập nhật skill từ GitHub: khi có bản mới,
 
 ```
 humanizer-tieng-viet/
-├── SKILL.md                 quy trình, chế độ, khi nào không sửa
+├── SKILL.md                    quy trình 5 bước, chế độ, khi nào để nguyên
 ├── references/
-│   ├── dau-hieu-ai.md          43 dấu hiệu chung (A–F) + bảng thay thế
-│   ├── sua-sau.md              13 dấu hiệu khung, nhịp, cách nói (I), viết lại từ ý, cách đo
-│   ├── so-lieu-doi-chieu.md    số liệu văn người và văn AI thật
-│   ├── so-loi.md               sổ lỗi lặp: khuôn hay mắc và cách xử lý khuôn mới
-│   ├── nghien-cuu.md           nghiên cứu về giọng văn AI, điều rút ra
-│   ├── dau-hieu-nen-tang.md    dấu vết kỹ thuật (H) + 10 loại nền tảng AI (G)
-│   ├── che-do.md               14 chế độ
-│   ├── giong-viet.md           danh mục 79 giọng theo mã
-│   ├── giong/
-│   │   ├── giao-duc.md             GD – trường học
-│   │   ├── hanh-chinh-nha-nuoc.md  HC – chính quyền tỉnh, xã, sở ngành
-│   │   ├── dang-doan-the.md        DG, DT – Đảng, đoàn thể
-│   │   ├── doanh-nghiep.md         DN – công ty, văn phòng
-│   │   ├── ky-thuat-san-xuat.md    KT – nhà máy, vận hành, phân tích, phương án
-│   │   ├── chuyen-nganh.md         CN – y tế, pháp lý, báo chí…
-│   │   └── doi-song-ca-nhan.md     DS – cá nhân, đơn từ, MXH
+│   ├── dau-hieu-nhanh.md       bảng dấu hiệu (sinh từ scripts/luat.json)
+│   ├── dau-hieu-ai.md          giải thích và ví dụ nhóm A–F
+│   ├── noi-y.md                nối ý, đề – thuyết, hư từ, nhóm K, viết nhất quán
+│   ├── sua-sau.md              sửa sâu, nhóm I (khung bài, nhịp)
+│   ├── doan-mau.md             14 đoạn văn mẫu dài theo giọng
+│   ├── ho-so-giong.md          lập và dùng hồ sơ giọng
+│   ├── giong-viet.md, giong/   danh mục 84 giọng, chi tiết từng môi trường
+│   ├── tieng-anh.md, dich.md   tiếng Anh; dịch Việt – Anh
 │   ├── chuc-vu-xung-ho.md      chức vụ, quan hệ, đại từ nhân xưng
-│   ├── van-su-pham.md          giáo án, văn mẫu, nhận xét, SKKN
+│   ├── van-su-pham.md          giáo án, văn mẫu, nhận xét, sáng kiến
 │   ├── bai-dang-mxh.md         Facebook, X, Zalo
-│   ├── tieng-anh.md            văn bản tiếng Anh
-│   ├── cham-diem.md            thang điểm 0–100, mẫu truy nguồn
-│   └── vi-du-mau.md            15 ví dụ trước/sau
-├── scripts/do_lap.py           dò khuôn lặp trong bài vừa viết
-├── scripts/do_giong.py         so bài với văn người thật, chỉ chỗ lệch
-├── scripts/do_thay_doi.py      đo bản sửa khác bản gốc bao nhiêu
-└── evals/evals.json            28 bài kiểm thử
+│   ├── che-do.md               15 chế độ
+│   ├── cham-diem.md, dau-hieu-nen-tang.md   chấm, truy nguồn, nhóm G, H
+│   ├── vi-du-mau.md, so-loi.md 17 ví dụ; sổ lỗi trợ lý hay lặp
+│   └── so-lieu-doi-chieu.md, nghien-cuu.md  số liệu và căn cứ
+├── scripts/                    Python 3.8 trở lên, không cần cài thêm gì
+│   ├── soat.py                 soát dấu hiệu, nhịp, khuôn lặp, chỗ viết lệch nhau
+│   ├── so_sanh.py              khóa nghĩa, mức đổi, độ dài
+│   ├── giong.py                mở đúng một giọng: quy tắc, đoạn mẫu, ví dụ
+│   ├── ho_so.py                lập hồ sơ giọng
+│   ├── word.py                 xuất, ghi file Word giữ định dạng
+│   ├── vanban.py               đọc file, tách câu (dùng chung)
+│   └── luat.json               nguồn duy nhất của mọi dấu hiệu
+└── evals/                      52 bài kiểm thử, không nằm trong gói cài
 
-dist/                                gói đóng sẵn cho từng nền tảng
-├── humanizer-tieng-viet-perplexity.zip   SKILL.md ở gốc (Perplexity)
-├── humanizer-tieng-viet-mot-file.md      gộp mọi file (bản đầy đủ, công cụ một file)
-└── humanizer-tieng-viet-gon.md           bản rút gọn (Meta Muse)
-
-humanizer-tieng-viet-gon/SKILL.md    nguồn của bản rút gọn
-
-scripts/build.py                     tạo lại các gói: python3 scripts/build.py
-docs/cai-dat/                        hướng dẫn cài cho từng nền tảng
+humanizer-tieng-viet-gon/       bản gọn một file: mau.md là khung, SKILL.md do build.py sinh
+dist/                           gói đóng sẵn cho từng nền tảng
+docs/cai-dat/                   hướng dẫn cài cho từng nền tảng
+tests/                          bài thử cho script
 ```
+
+### Sửa skill rồi đóng gói lại
+
+```bash
+python3 -m unittest discover tests     # thử script và ví dụ mẫu
+python3 scripts/build.py               # sinh lại bảng, bản gọn, đóng gói; số đếm hay link lệch thì báo
+```
+
+Thêm hoặc đổi dấu hiệu thì sửa `humanizer-tieng-viet/scripts/luat.json`, các bảng tự sinh theo.
+
+Muốn biết bản mới có hơn bản cũ không thì chạy cả bộ lời nhắn với từng bản, lưu câu trả lời vào hai thư mục, rồi:
+
+```bash
+cd humanizer-tieng-viet/evals
+python3 chay.py de loi-nhan/                          # viết ra từng lời nhắn
+python3 chay.py cham ban-moi/                         # chấm phần máy chấm được
+python3 chay.py chon-mu ban-cu/ ban-moi/ trang.html   # đọc hai bản, không biết bản nào cũ
+```
+
+Các bài trong `evals/ban-lam-thu/` do chính trợ lý viết skill làm, chỉ để kiểm công cụ, không phải bằng chứng skill tốt.
 
 ### Ghi công
 

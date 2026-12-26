@@ -32,7 +32,7 @@ Nguyên tắc chung: **thuật ngữ ngành là đúng, không phải giọng AI
 - **Mẫu:** *Khảo sát 312 hộ cho thấy 61% chưa từng phân loại rác tại nguồn. Mẫu chỉ gồm hai xã nên chưa đại diện cho toàn tỉnh.*
 
 ### CN-06. Truyền thông, quảng cáo, marketing
-- **Câu và từ:** lợi ích cụ thể cho người mua, giá, cách mua; giọng thương hiệu nhất quán; câu ngắn có nhịp.
+- **Câu và từ:** lợi ích cụ thể cho người mua, giá, cách mua; giọng thương hiệu nhất quán; câu gọn, đọc thành tiếng được.
 - **Tránh:** "đẳng cấp", "đỉnh cao", "trải nghiệm tuyệt vời", "giải pháp toàn diện", ba tính từ liền nhau; tuyên bố không chứng minh được (vi phạm quy định quảng cáo).
 - **Mẫu:** *Máy lọc nước lắp xong trong 30 phút, thay lõi 6 tháng một lần, giá lõi 180.000 đồng.*
 

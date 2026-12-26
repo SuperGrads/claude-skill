@@ -65,6 +65,7 @@ Ba câu trả lời quyết định: đại từ, mức kính ngữ, độ dài,
 ### Biến thể vùng miền (chỉ dùng khi bài mẫu của người dùng có)
 - Bắc: tôi, mình, bọn em, các bác. Trung: tui, mi, choa (khẩu ngữ, rất thân mật). Nam: tui, tụi em, mấy anh chị, ổng, bả.
 - Văn bản chính thức luôn dùng dạng chuẩn, không dùng dạng địa phương.
+- Một bài giữ từ của một miền (bố mẹ hay ba má, quả hay trái): xem `noi-y.md` mục 6.
 
 ## 5. Quy tắc đổi xưng hô (chế độ Đổi xưng hô)
 

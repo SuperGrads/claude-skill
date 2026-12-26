@@ -1,6 +1,6 @@
 # Dấu hiệu theo nền tảng AI và dấu vết kỹ thuật
 
-Bổ sung cho `dau-hieu-ai.md` (nhóm A–F). File này có hai nhóm:
+Đọc khi Chấm, Truy nguồn, hoặc khi bài có dấu hiệu rõ của một nền tảng. Nhóm H `soat.py` tự tìm. File này có hai nhóm:
 
 - **Nhóm H – Dấu vết kỹ thuật (mạnh nhất):** thứ người viết thật gần như không bao giờ để lại. Thấy một lần là biết văn bản đi qua công cụ AI và chưa được rà.
 - **Nhóm G – Thói quen theo nền tảng:** mỗi nhà làm AI có "tật" riêng. Dùng để sửa cho trúng và, ở chế độ **Truy nguồn**, để đoán nghiêng về nền tảng nào.
@@ -55,10 +55,10 @@ Mỗi mục: dấu hiệu tiếng Việt thường gặp → cách sửa chính.
 - Xưng "mình – bạn" ngay cả khi viết văn bản công việc.
 - Đề mục kèm emoji (📌 ✅ 👉 💡 🔥), gạch đầu dòng dày, in đậm nhãn đầu dòng.
 - Phép phủ định song song dùng rất nhiều: "không chỉ… mà còn", "không phải X mà là Y" (A1).
-- Dấu gạch ngang dài (—) dày đặc (B6).
+- Dấu gạch ngang dài (—) dày đặc, rõ nhất khi viết tiếng Anh.
 - Khối "Tóm lại:", "Gợi ý:", "Mẹo nhỏ:", "Lưu ý:" ở cuối.
-- Tiếng Anh: *delve, tapestry, testament, realm, crucial*.
-Sửa: bỏ lời mở và lời mời (H4/E1), bỏ emoji đề mục, viết lại A1, thay gạch dài.
+- Tiếng Anh: *leverage, robust, enhance, underscore, crucial*; đuôi *, highlighting…*.
+Sửa: bỏ lời mở và lời mời (H4/E1), bỏ emoji đề mục, viết lại A1; bài tiếng Anh thì thay bớt gạch dài.
 
 ### G2. Gemini (Google) và Google AI Overview
 - Mở bằng một câu trả lời ngắn in đậm, rồi lập tức chuyển sang danh sách hoặc bảng.
@@ -81,6 +81,7 @@ Sửa: hạ giọng theo bối cảnh, bỏ emoji và tiếng lóng trong văn b
 - Đưa nhiều phương án, cân nhắc hai mặt kể cả khi người đọc chỉ cần một kết luận (F3).
 - Câu dài, nhiều dấu phẩy, ngoặc đơn chú thích.
 - Kết bằng một câu hỏi lại người dùng.
+- Câu nhãn ngắn mở đoạn, câu chuyển ý cụt (I13); khi được nhờ "bớt giọng AI" thì hay cắt cụt bài.
 - Đời mới: từ ngữ khá sạch, gần như không có dấu hiệu nhóm A, C; lộ ở khung bài (nhóm I trong `sua-sau.md`): đoạn cùng khuôn, câu chốt gọn cuối đoạn, hai vế cân nhau, ví dụ không của ai.
 Sửa: dùng Sửa sâu, không vá từng từ; chốt kết luận trước, cắt rào đón thừa (B5), bỏ câu hỏi cuối trong văn bản thành phẩm.
 
@@ -108,12 +109,12 @@ Sửa: bỏ dấu trích, viết lại thành một giọng, giữ nguồn thậ
 
 ### G9. Văn dịch máy (Google Dịch, AI dịch từ tiếng Anh)
 - Trật tự câu tiếng Anh: "Điều này là quan trọng để…", "Nó là cần thiết rằng…".
-- Bị động "được" và "bởi" thừa (B7); "một cách" + tính từ (C3).
+- Bị động "được" và "bởi" thừa (B7); "một cách" + tính từ (C3); "cho phép bạn…", "Bằng cách…" (K8).
 - Đại từ "nó" chỉ đồ vật, tổ chức; "bạn" dịch từ "you" trong văn bản hành chính.
 - "Của" chồng nhiều tầng: "kết quả của việc thực hiện của kế hoạch".
 - Số nhiều thừa: "các những", "tất cả các".
 - Giữ hoa kiểu tiếng Anh, đơn vị và ngày tháng kiểu Mỹ (12/10/2026 nghĩa là 10 tháng 12).
-Sửa: đảo lại trật tự tiếng Việt, bỏ "nó"/"bạn" sai vai, gỡ "của" chồng, kiểm tra ngày tháng.
+Sửa: viết lại theo trật tự đề – thuyết (`noi-y.md`), bỏ "nó"/"bạn" sai vai, gỡ "của" chồng, kiểm tra ngày tháng. Bảng câu dịch cứng và cách nói thường: `dich.md`.
 
 ### G10. Văn "content SEO" (nhiều công cụ viết bài tự động)
 - Lặp từ khóa ở mọi đoạn ("dịch vụ sửa biến tần uy tín tại Thanh Hóa").
@@ -127,7 +128,7 @@ Sửa: giảm lặp từ khóa, đề mục nói thẳng nội dung, kết bằn
 
 | Thấy nhiều | Nghiêng về |
 |---|---|
-| Lời khen mở đầu + lời mời cuối + emoji đề mục + "mình–bạn" + gạch dài | ChatGPT |
+| Lời khen mở đầu + lời mời cuối + emoji đề mục + "mình–bạn" | ChatGPT |
 | Câu đầu in đậm + bảng/danh sách dày + khuyến cáo chung + "cực kỳ" | Gemini / AI Overview |
 | Giọng khiêu khích, tiếng lóng, emoji mỉa, hot take | Grok |
 | Rào đón dày, nhiều phương án, câu dài nhiều phẩy, câu hỏi cuối | Claude |

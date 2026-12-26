@@ -5,7 +5,7 @@
 ## Quy tắc an toàn khi sửa văn bản kỹ thuật (bắt buộc)
 
 - **Không đổi** mã thiết bị, mã tín hiệu, mã cảnh báo, thông số, đơn vị, giá trị cài đặt, tên khối logic, số hiệu quy trình, số bản vẽ.
-- **Không làm mềm, không rút gọn, không đảo thứ tự** các bước trong phiếu thao tác, phiếu công tác, quy trình an toàn, biện pháp cách ly, cảnh báo. Chỉ được sửa chính tả và chỉ ra chỗ khó hiểu để người có thẩm quyền quyết định.
+- **Không làm mềm, không rút gọn, không đảo thứ tự** các bước trong phiếu thao tác, phiếu công tác, quy trình an toàn, biện pháp cách ly, cảnh báo. Mặc định chỉ sửa chính tả, bỏ câu mở và câu kết thừa quanh các bước, và chỉ ra chỗ khó hiểu để người có thẩm quyền quyết định. Người dùng nhờ viết lại cho dễ hiểu thì đổi được câu chữ, còn từng bước, thứ tự, lời cấm, điều kiện, con số giữ nguyên mức; chạy `so_sanh.py` và nhắc họ cho người có thẩm quyền duyệt lại trước khi dùng.
 - Thuật ngữ tiếng Anh ngành dùng quen (trip, interlock, setpoint, bypass, alarm, reset) giữ nguyên nếu bản gốc dùng.
 - Thiếu số liệu thì đánh dấu `[cần bổ sung: …]`, không tự điền.
 
@@ -23,7 +23,7 @@
 ---
 
 ### KT-01. Báo cáo sự cố
-- **Câu và từ:** trình tự thời gian; mỗi câu một sự kiện; thời điểm – hiện tượng – mã cảnh báo – thông số – xử lý – kết quả – nguyên nhân (đã xác định hay đang phân tích) – kiến nghị.
+- **Câu và từ:** trình tự thời gian, các việc liền nhau nối trong một câu; thời điểm – hiện tượng – mã cảnh báo – thông số – xử lý – kết quả – nguyên nhân (đã xác định hay đang phân tích) – kiến nghị.
 - **Mẫu:** *14h20 biến tần báo quá nhiệt cell A3, tải 72%. Mở tủ thấy lưới lọc bị bít. Vệ sinh lưới lọc, chạy lại lúc 15h05, nhiệt độ cell về 48 °C.*
 
 ### KT-02. Nhật ký vận hành, sổ giao nhận ca
@@ -52,7 +52,7 @@
 
 ### KT-07. Bài chia sẻ kinh nghiệm trong nhóm kỹ thuật
 - **Xưng hô:** mình/anh em; tổ mình.
-- **Câu và từ:** chuyện thật, có thiết bị, triệu chứng, cách tìm ra lỗi, bài học; câu hỏi cụ thể cho đồng nghiệp.
+- **Câu và từ:** kể như kể cho anh em nghe: thiết bị, triệu chứng, đoán sai chỗ nào, tìm ra ở đâu; câu hỏi cụ thể cho đồng nghiệp.
 - **Tránh:** "chia sẻ kinh nghiệm quý báu", emoji, hashtag.
 - **Mẫu:** *Biến tần trung thế nhà máy mình hay báo quá nhiệt mùa hè, mà nguyên nhân phần lớn không nằm ở tải.*
 

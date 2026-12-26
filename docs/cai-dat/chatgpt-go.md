@@ -8,7 +8,7 @@ Bảng giá của ChatGPT ghi gói Go có Skills, nhưng có tài khoản Go v�
 
 | | Có thẻ Skills: Cách 1 | Không có: Cách 2 (Project) |
 |---|---|---|
-| Bản dùng | Bản đầy đủ: 14 chế độ, 79 giọng | Bản gọn: 10 chế độ chính, các giọng hay dùng (trường học, hành chính, Đảng, công ty, kỹ thuật, mạng xã hội) |
+| Bản dùng | Bản đầy đủ: 15 chế độ, 84 giọng | Bản gọn: các chế độ chính, các giọng hay dùng (trường học, hành chính, Đảng, công ty, kỹ thuật, mạng xã hội) |
 | Dùng ở đâu | Ứng dụng ChatGPT trên máy tính | Web và điện thoại, trong Project bạn tạo |
 
 ## Cách 1: tải lên thẻ Skills
@@ -32,12 +32,15 @@ Giao diện tiếng Việt có thể gọi Project là "Dự án".
 
 5. Khi cần sửa văn, mở cuộc trò chuyện mới trong Project này rồi dán bài vào. Cuộc trò chuyện nằm ngoài Project sẽ không dùng file.
 
+## Cho bài giống bạn hơn
+Thêm vào Project (hoặc dán ngay trong cuộc trò chuyện) 2–3 bài bạn tự viết, chưa qua AI, cùng loại với bài hay nhờ sửa, rồi nhắn "học giọng của tôi từ mấy bài này". Lưu phần hồ sơ giọng ChatGPT trả về thành một file trong Project để lần sau khỏi làm lại.
+
 ## Cập nhật
 - Cách 1: xóa skill cũ trong thẻ Skills, tải file zip mới lên.
 - Cách 2: xóa file cũ trong Project, thêm file mới. Phần Instructions giữ nguyên.
 
 ## Lỗi thường gặp
 - *Đã làm theo Cách 2 mà ChatGPT vẫn sửa như trước:* xem lại cuộc trò chuyện có nằm trong Project không, rồi nhắc thẳng "đọc hết file humanizer-tieng-viet-gon.md và sửa lại bài này theo file".
-- *Bản gọn thiếu loại văn bản bạn cần:* thay bằng [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) và sửa tên file trong phần Instructions. File này dài khoảng 37.000 chữ nên ChatGPT có thể đọc sót; khi nhờ, hãy nói rõ loại văn bản cần viết.
+- *Bản gọn thiếu loại văn bản bạn cần:* thay bằng [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) và sửa tên file trong phần Instructions. File này dài khoảng 40.000 chữ nên ChatGPT có thể đọc sót; khi nhờ, hãy nói rõ loại văn bản cần viết.
 
 Tham khảo: [Build skills – OpenAI](https://learn.chatgpt.com/docs/build-skills), [Bảng giá ChatGPT](https://chatgpt.com/pricing) (xem tháng 12/2026).

@@ -122,7 +122,7 @@ Rút từ văn bản thật đã ký ban hành năm 2026 của UBND cấp tỉnh
 ### HC-10. Bài phát biểu của lãnh đạo chính quyền
 - **Dùng khi:** khai mạc, chỉ đạo, bế mạc hội nghị; phát biểu ngày lễ; gặp mặt.
 - **Xưng hô:** "Kính thưa các đồng chí", "Kính thưa bà con"; "tôi" (cá nhân), "chúng ta" (cả hội nghị).
-- **Câu và từ:** nói được thành tiếng, câu vừa phải, nhấn vào 3–4 việc cụ thể; có thể có một chi tiết, con số gây ấn tượng.
+- **Câu và từ:** nói được thành tiếng, câu dài xen câu ngắn như lời nói thật, nhấn vào 3–4 việc cụ thể; có thể có một chi tiết, con số gây ấn tượng.
 - **Tránh:** chuỗi khẩu hiệu nối nhau, lặp "đồng thời", kết bằng ba lời chúc dài.
 - **Mẫu:** *Năm nay xã ta làm xong 4 km đường bê tông nội đồng, bà con không phải gánh lúa qua bờ ruộng nữa. Việc còn lại là giữ cho đường sạch và bền.*
 

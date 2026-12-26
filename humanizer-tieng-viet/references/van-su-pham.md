@@ -10,6 +10,7 @@ Bối cảnh mặc định: Ngữ văn THCS (lớp 6–9), chương trình GDPT 
 
 ### Phải giữ nguyên
 - Khung theo mẫu Phụ lục IV Công văn 5512 (hoặc khung trường đang dùng): **I. Mục tiêu** (năng lực, phẩm chất) – **II. Thiết bị dạy học và học liệu** – **III. Tiến trình dạy học**, với các hoạt động Mở đầu (Khởi động) / Hình thành kiến thức mới / Luyện tập / Vận dụng; mỗi hoạt động có a) Mục tiêu, b) Nội dung, c) Sản phẩm, d) Tổ chức thực hiện (chuyển giao – thực hiện – báo cáo, thảo luận – kết luận, nhận định).
+- Chính tả theo sách giáo khoa: *kĩ năng, lí do, kỉ niệm, tỉ lệ, hi vọng* (Quyết định 1989/QĐ-BGDĐT năm 2018); AI gần như luôn viết *kỹ, lý*. `soat.py --giong GD-02` báo chỗ lệch. Trường hay người dùng quen viết *y* thì theo họ, miễn cả bài một kiểu.
 - Thuật ngữ chuyên môn: năng lực đặc thù, năng lực chung, phẩm chất, phiếu học tập, kỹ thuật khăn trải bàn, mảnh ghép, KWL, sơ đồ tư duy, đọc hiểu, tri thức ngữ văn, thực hành tiếng Việt…
 - Tên bài, tên văn bản, tên tác giả, số tiết, câu hỏi trong SGK.
 
@@ -20,7 +21,7 @@ Không "làm tự nhiên" bằng cách xóa mục, đổi tên mục hay gộp c
 **1. Mục tiêu viết chung chung, sao chép được cho mọi bài**
 - Trước: *HS hiểu được giá trị nội dung và nghệ thuật sâu sắc của văn bản.*
 - Sau: *HS chỉ ra được cách tác giả dùng ngôi kể thứ nhất để Dế Mèn tự kể lại lỗi lầm của mình.*
-Quy tắc: mục tiêu bắt đầu bằng động từ quan sát được (nêu, chỉ ra, nhận xét, so sánh, viết, trình bày) và gắn với văn bản cụ thể.
+Quy tắc: chi tiết lấy từ chính văn bản đang dạy; mục tiêu bắt đầu bằng động từ quan sát được (nêu, chỉ ra, nhận xét, so sánh, viết, trình bày) và gắn với văn bản cụ thể.
 
 **2. Lời dẫn của giáo viên như đọc diễn văn**
 - Trước: *Các em thân mến, văn học là một thế giới vô cùng kỳ diệu, nơi mỗi tác phẩm là một cánh cửa mở ra những chân trời mới. Hôm nay, chúng ta sẽ cùng nhau bước vào hành trình khám phá…*
@@ -66,13 +67,13 @@ Mở bài – thân bài – kết bài. "Tự nhiên" không có nghĩa bỏ b�
 **1. Mở bài sáo**
 - Trước: *Văn học là tấm gương phản chiếu cuộc sống. Trong kho tàng văn học Việt Nam, có rất nhiều tác phẩm để lại ấn tượng sâu sắc trong lòng người đọc, trong đó có…*
 - Sau (trực tiếp): *Đọc "Bài học đường đời đầu tiên" của Tô Hoài, em nhớ nhất cảnh Dế Mèn đứng trước nấm mồ Dế Choắt.*
-- Sau (gián tiếp, vẫn cụ thể): *Có lần em trêu một bạn trong lớp đến phát khóc, rồi cả buổi chiều không dám nhìn bạn. Vì thế khi đọc đến cảnh Dế Mèn đứng trước nấm mồ Dế Choắt, em hiểu cảm giác ấy.* (Chỉ dùng kỷ niệm khi đề hoặc người dùng cho phép bài mẫu có trải nghiệm giả định; đánh dấu cho người dùng biết đây là chi tiết giả định.)
+- Sau (gián tiếp): *[cần bổ sung: một lần em làm bạn buồn], nên đọc đến cảnh Dế Mèn đứng trước nấm mồ Dế Choắt, em hiểu cảm giác ấy.* Kỷ niệm phải của học sinh. Giáo viên muốn bài mẫu có sẵn một kỷ niệm giả định thì viết, và ghi rõ là giả định.
 
 **2. Thân bài: phân tích không dẫn chứng**
 Mỗi luận điểm phải có ít nhất một dẫn chứng (trích ngắn hoặc kể lại chi tiết) và một câu nhận xét của chính học sinh về dẫn chứng đó.
 
 **3. Cảm xúc khai báo**
-"Em vô cùng xúc động", "em cảm thấy rất thương". Thay bằng phản ứng: "đọc đến đây em phải dừng lại", "em đọc lại câu ấy mấy lần".
+"Em vô cùng xúc động", "em cảm thấy rất thương". Hỏi: đọc đến đó em làm gì, nghĩ tới ai? Mỗi bài một phản ứng riêng; đừng để cả lớp cùng "phải dừng lại" hay "đọc lại mấy lần".
 
 **4. Kết bài chép lại thân bài + hô hào**
 - Trước: *Tóm lại, qua văn bản, tác giả đã gửi gắm bài học quý giá. Mỗi chúng ta hãy biết sống khiêm tốn và yêu thương mọi người.*
@@ -82,7 +83,7 @@ Mỗi luận điểm phải có ít nhất một dẫn chứng (trích ngắn ho
 "thi pháp", "diễn ngôn", "liên văn bản", "tầng sâu ý nghĩa" ở bài lớp 6–7. Thay bằng cách nói học sinh dùng thật.
 
 ### Ranh giới
-Bài văn mẫu là tài liệu tham khảo cho giáo viên/học sinh học cách viết. Nếu người dùng muốn văn bản để học sinh nộp thay bài làm thật, nhắc nhẹ một câu và vẫn tập trung vào bản tham khảo.
+Bài văn mẫu là tài liệu để giáo viên dạy cách viết. Người dùng nói rõ đây là bài học sinh phải nộp lấy điểm thì chuyển sang chế độ **Học viết** (`che-do.md`): chỉ chỗ, hỏi ý của em, để em tự viết.
 
 ---
 

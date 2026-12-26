@@ -1,83 +1,140 @@
 # Số liệu đối chiếu: văn người và văn AI tiếng Việt
 
-Đo tháng 12/2026. Dùng để biết dấu hiệu nào đáng tin, dấu hiệu nào chỉ là thành kiến.
+Đo tháng 12/2026. Đọc khi phân vân một từ có phải giọng AI không, hoặc khi người dùng hỏi căn cứ.
 
-- **Báo:** 6.000 bài người viết và 6.000 bài AI viết lại cùng nội dung (GPT-4o mini, Gemini 1.5 Flash, Llama, DeepSeek), lấy từ bộ ICCIES-2025-DetectAI/vietnamese_news_human_ai (CC BY 4.0).
-- **Facebook:** khoảng 2.500 bài đăng năm 2020, trước khi có ChatGPT (bộ NICS20). Phần lớn là tin dịch bệnh, thời sự chép lại, ít giọng cá nhân.
-- **Diễn đàn:** 12.000 bài Tinh tế trước 2022, người viết xưng mình, em, tôi (bộ another-symato/tinhte-raw).
-- **Bài trade:** khoảng 20 bài tiếng Việt trên X, Binance Square, TradingView, phần lớn trước 2022 hoặc viết tắt đậm. Đọc bằng mắt, quá ít để tính tỷ lệ.
+| Bộ | Gồm | Nguồn |
+|---|---|---|
+| Báo | bài người viết và bài AI viết lại cùng nội dung (GPT-4o mini, Gemini 1.5 Flash, Llama, DeepSeek), mỗi bên 4.000–8.000 bài | ICCIES-2025-DetectAI/vietnamese_news_human_ai, CC BY 4.0 |
+| Khóa luận | 5.181 đoạn người viết, 6.517 đoạn AI viết (GPT, Gemini, DeepSeek, Llama), 10.162 đoạn người viết rồi AI sửa | ngocminhta/FAIDSet, MIT |
+| Báo 2026 | 2.080 bài người, 1.048 bài AI, không rõ mô hình; chỉ dùng để kiểm lại | kngann2201/vietnamese_news_ai_human |
+| Diễn đàn | 8.000 bài Tinh tế, người viết xưng mình, em, tôi | another-symato/tinhte-raw |
+| Hành chính | 5.447 chỉ thị, quyết định, công văn đã ban hành | th1nhng0/vietnamese-legal-documents, CC BY 4.0 |
 
-**Giới hạn:** bộ này không có văn Claude và các mô hình mới, không có giáo án hay công văn. Coi đây là mốc tham khảo, không phải luật.
+**Giới hạn:** không có văn Claude và các mô hình cuối 2026, không có giáo án, email, tin nhắn. Đây là mốc tham khảo.
 
-## Dấu hiệu được số liệu xác nhận (AI dùng gấp mấy lần báo người viết)
+## Dấu hiệu lặp lại ở cả ba bộ
+
+AI dùng gấp mấy lần người, tính theo số bài có mặt: báo / khóa luận / báo 2026.
 
 | Dấu hiệu | Gấp |
 |---|---|
-| "không chỉ… mà còn" | 13,6 |
-| "Việc…" đứng đầu câu | 6,4 |
-| "bước ngoặt", "đánh dấu", "khẳng định vị thế" | 5,3 |
-| "trong bối cảnh", "kỷ nguyên" | 4,7 |
-| "đóng vai trò" | 4,3 |
-| "Điều này…" đứng đầu câu | 4,2 |
-| "góp phần" | 4,0 |
-| "điều đáng nói", "đáng chú ý" | 3,4 |
-| "nhằm" | 3,3 |
-| "thể hiện", "phản ánh" | 3,1 |
-| "hành trình", "bức tranh", "dấu ấn"… | 3,0 |
-| "sâu sắc", "ý nghĩa" | 2,9 |
-| "sự" + động từ, tính từ | 2,8 |
-| "một cách" | 2,3 |
+| "vào ngày 12 tháng 3" (người viết "ngày 12/3") | trên 100 / 2 / trên 100 |
+| "… này không chỉ…" | 51 / 43 / 10 |
+| "nhấn mạnh rằng, nhấn mạnh sự, nhấn mạnh tầm…" | 39 / 28 / 24 |
+| "cho thấy sự, cho thấy rằng" | 19 / 19 / 15 |
+| "đòi hỏi sự" | 17 / 23 / 11 |
+| "tầm quan trọng của" | 14 / 16 / 18 |
+| "then chốt" | 13 / 90 / 6 |
+| "không chỉ… mà còn" | 11 / 21 / 4 |
+| "chỉ ra rằng" | 8 / 7 / 10 |
+| đuôi ", góp phần / thể hiện / khẳng định…" | 7 / 12 / 3 |
+| "đáng kể" | 7 / 8 / 4 |
+| "trong việc" | 5 / 7 / 3 |
+| "sâu sắc" | 5 / 10 / 3 |
+| "đóng vai trò" | 4 / 9 / 2 |
+| "trở thành một" | 4 / 7 / 6 |
+| đuôi ", giúp / từ đó / nhằm…" | 3 / 4 / 2 |
+| "một cách" + tính từ | 3 / 2 / 4 |
 
-Cụm AI hay viết mà danh mục cũ chưa có: "minh chứng (rõ nét) cho", "nhấn mạnh rằng", "tầm quan trọng của", "không chỉ đơn thuần là", "thu hút sự chú ý", "tạo nên một", "đòi hỏi sự", "nỗ lực không ngừng", "nền tảng vững chắc", "sự phát triển bền vững".
+Đếm theo 1.000 chữ, "sự" gấp 2,9 lần ở báo và 2,4 lần ở khóa luận; "việc" gấp 2,2 và 3,0.
 
-## Dấu hiệu KHÔNG được xác nhận: đừng tự động sửa
+## Thứ người viết có mà AI bỏ
+
+| Trên 1.000 chữ | Báo người | Báo AI | Khóa luận người | Khóa luận AI | Diễn đàn |
+|---|---|---|---|---|---|
+| "thì" | 1,64 | 0,23 | 0,76 | 0,03 | 10,24 |
+| câu mở bằng đề rồi "thì" | 0,35 | 0,02 | 0,14 | 0,01 | 3,10 |
+| "vì" | 1,46 | 0,75 | 0,84 | 0,10 | 2,17 |
+| "vậy" | 0,75 | 0,35 | 0,57 | 0,06 | 1,82 |
+| "nếu" | 1,00 | 0,53 | 0,51 | 0,10 | 1,88 |
+| từ cuối câu (nhé, rồi, thôi, đấy…) | 0,57 | 0,13 | 0,05 | 0,01 | 3,83 |
+| dấu ngoặc đơn | 4,15 | 1,00 | 8,17 | 1,30 | 6,51 |
+| dấu hai chấm | 4,83 | 1,02 | 5,85 | 0,43 | 6,87 |
+
+Từ người viết dùng nhiều hơn AI ở cả ba bộ: *vì thế, rồi, gì, thế nào, lắm, đấy, nào đó, xong, bất cứ, rất nhiều, kiểu, khá, hẳn, đâu*.
+
+## AI sửa bài của người để lại vết gì
+
+So đoạn khóa luận người viết với đoạn cùng loại đã nhờ AI sửa, trên 1.000 chữ (GPT / Gemini sửa):
+
+| | Người viết | Sau khi AI sửa |
+|---|---|---|
+| đuôi ", giúp / góp phần / từ đó…" | 1,04 | 3,02 / 3,54 |
+| "đồng thời" | 0,25 | 1,04 / 1,43 |
+| "việc" | 3,72 | 7,15 / 6,43 |
+| "này" | 4,43 | 6,47 / 7,14 |
+| "được" | 8,77 | 11,86 / 12,13 |
+| "cho phép" | 0,68 | 1,46 / 1,82 |
+| "thì" | 0,76 | 0,14 / 0,14 |
+
+Trợ lý sửa bài xong nên soi lại đúng bảy chỗ này ở bản của mình.
+
+## Không được xác nhận: đừng tự động sửa
 
 | Thứ hay bị coi là giọng AI | Thực tế |
 |---|---|
 | "rất" | Người dùng gấp 2,3–2,7 lần AI |
 | "vô cùng", "hết sức", "cực kỳ" | Báo người viết dùng nhiều hơn AI |
 | "chứ không" | Người dùng gấp 4 lần AI |
-| Dấu hai chấm, ngoặc đơn | Người dùng gấp 4–6 lần AI |
-| Dấu "…", dấu chấm than | Người dùng nhiều hơn hẳn |
-| "tiến hành", "thực hiện" | Người dùng nhiều hơn |
-| "tóm lại", "nhìn chung", "có thể nói", "sở hữu", "được… bởi" | Ngang nhau |
+| Dấu hai chấm, ngoặc đơn, "…", chấm than | Người dùng nhiều hơn hẳn |
+| Gạch ngang dài trong văn tiếng Việt | Báo người viết gấp gần 4 lần báo AI |
+| "có thể nói", "tóm lại", "sở hữu", "được… bởi" | Ngang nhau |
+| "đối với", "Với…" mở câu, "các", loại từ (cái, con, chiếc) | Ngang nhau |
+| "em rất xúc động" | Ngang nhau; vẫn nên kể phản ứng cụ thể vì văn hay hơn |
 
 Xóa sạch những thứ này làm bài **giống AI hơn**, vì văn AI vốn nhẵn.
 
 ## Nhịp câu
 
-| | Báo người | Báo AI | Facebook người |
+Hai dòng đầu chỉ tính bài từ 5 câu và 80 chữ.
+
+| | Báo người | Báo AI | Khóa luận người | Khóa luận AI | Diễn đàn |
+|---|---|---|---|---|---|
+| Độ lệch độ dài câu, bài ở giữa | 0,48 | 0,29 | 0,38 | 0,17–0,23 | 0,55 |
+| Mốc 1/10 thấp nhất | 0,31 | 0,20 | 0,22 | 0,10–0,15 | 0,36 |
+| Câu từ 35 chữ trở lên | 30% | 41% | 43% | 26–49% | 16% |
+| Câu dưới 7 chữ | 7% | 1% | 2% | dưới 1% | 14% |
+
+Khác biệt nằm ở **độ lệch**, không ở độ ngắn. Chặt mọi câu xuống 10–20 chữ là đổi từ kiểu đều này sang kiểu đều khác. Trong 13.000 bài diễn đàn có từ ba đoạn trở lên, quá nửa không có đoạn nào mở bằng câu dưới 9 chữ.
+
+## Mật độ số liệu
+
+Số con số trên 100 chữ, bài từ 120 chữ trở lên: 95% bài diễn đàn dưới 8,7; 99% bài báo tài chính người viết (238 bài) dưới 8,2; 99% đoạn khóa luận dưới 12,5. Đơn vị (USD, đồng, phần trăm, %) lặp quá 4,5 lần trên 100 chữ thì gần như không gặp ở bài người viết. Bài nhận định do AI viết hay vượt cả hai mức; người trong nghề nêu đơn vị một lần rồi thôi.
+
+Từ đệm, từ nối kiểu nói (mà, rồi, thì, hẳn, chứ, đâu, mấy, luôn, đấy, ấy) trên 1.000 chữ, mức mà 99% bài người viết nằm dưới: bài diễn đàn 84 (80–150 chữ), 73 (150–250), 63 (từ 250); bài báo 35; đoạn khóa luận 24 (80–150), 19 (từ 150). Một từ đệm như *hẳn, ngay, luôn, cứ* lặp ba lần trong một đoạn gặp ở 1% bài diễn đàn, 0,1% bài báo và khóa luận. Hai mức này chặn chiều ngược lại của giọng máy: bài được dặn "viết cho giống người" nên nêm quá tay.
+
+Chặn từ nặng và nền tảng làm người (E5, I8): báo nhầm 0,2% bài báo, dưới 0,1% văn bản hành chính, 1,3% bài diễn đàn (phần lớn là "em ngu", "cho em hỏi ngu"), 1,1% đoạn khóa luận (gần hết do chữ vỡ khi trích từ PDF, như "ngu ồn"). Bắt sót thì nhiều: thử 19 câu hỏng mới viết, máy bắt 3/5 câu kiểu "Facebook chửi", 2/10 câu xúc phạm, 0/4 câu tối nghĩa. Vì vậy bước đọc lại và dòng "Người lạ đọc câu đầu sẽ hiểu" mới là phần chính, máy chỉ đỡ một phần.
+
+## `soat.py` phân biệt tới đâu
+
+Chạy trên phần dữ liệu không dùng để đặt mốc, mỗi bộ 569–1.500 bài. "Mã" gồm dấu hiệu mạnh, vừa và các chỗ lệch nhịp, khuôn. Cột cuối là công cụ của bản 3.7.1 trên cùng những bài ấy.
+
+| Bộ | Từ 3 mã | Từ 4 mã | Bản 3.7.1 |
 |---|---|---|---|
-| Độ lệch độ dài câu (càng cao càng không đều) | 0,51 | **0,31** | 0,57 |
-| Câu từ 35 chữ trở lên | 34% | 44% | khoảng 20–24% |
-| Câu dưới 7 chữ | 7% | **1%** | 10% |
+| Báo, người viết | 13% | 5% | 9% |
+| Báo, AI viết lại | 87% | 75% | 73% |
+| Báo 2026, người viết | 16% | 6% | 3% |
+| Báo 2026, AI viết | 57% | 36% | 29% |
+| Khóa luận, người viết | 6% | 2% | 5% |
+| Khóa luận, GPT / Gemini / DeepSeek / Llama | 93 / 73 / 75 / 77% | 82 / 51 / 53 / 53% | 83 / 53 / 58 / 39% |
+| Khóa luận người viết, GPT sửa / Gemini sửa | 13 / 8% | 4 / 2% | chưa đo |
+| Diễn đàn, người viết | 6% | 3% | 4% |
+| Văn bản hành chính thật (chạy với giọng HC) | 0% | 0% | 3% |
 
-**Câu ngắn mở đoạn:** trong 13.000 bài diễn đàn có từ ba đoạn trở lên, từ một nửa trở lên không có đoạn nào mở bằng câu dưới 9 chữ; chỉ khoảng 1/10 số bài mở từ 80% đoạn theo kiểu đó. Người Việt vẫn viết câu ngắn, nhưng không đặt đều ở đầu mỗi đoạn.
+Đọc bảng theo hai chiều. Máy bỏ sót một phần tư báo AI đời 2025 và gần hai phần ba báo AI năm 2026. Bài người viết rồi nhờ AI sửa thì gần như không thấy: tỷ lệ báo động ngang với bài người viết nguyên vẹn.
 
-Khác biệt nằm ở **độ lệch**, không ở độ ngắn. Người viết có câu rất dài lẫn câu rất ngắn. Chặt mọi câu xuống 10–20 chữ là đổi từ kiểu đều này sang kiểu đều khác.
+## Từ hai miền và chính tả
 
-## Công cụ `do_giong.py` phân biệt tới đâu
+Trong số bài có từ riêng của một miền, tỷ lệ bài lẫn cả hai miền là 8% ở báo người, 8% ở báo AI, 3% ở diễn đàn. Lẫn miền vì vậy không phải dấu hiệu AI, nhưng người viết ít khi lẫn nên vẫn đáng hỏi lại. "kĩ" có mặt ở 28% bài diễn đàn có dùng một trong hai cách viết kĩ/kỹ, ở báo AI chưa tới 1%.
 
-Tỷ lệ bài lệch từ 2 chỗ trở lên: báo AI 58%, báo người 9% (mốc báo); bài diễn đàn người viết 2% (mốc bài cá nhân, đo trên 6.000 bài chưa dùng để lấy mốc). Vẫn bỏ sót nhiều bài AI. Các bài nhận định coin do Claude viết mà người dùng chê nặng giọng AI đều **không bị báo lệch chỗ nào**. Đạt phép đo không có nghĩa là đã ổn.
+## Dân trade Việt viết khác bài AI ở đâu
 
-## Từ khẩu ngữ
-
-"thì, mà, còn, rồi, đấy, nhé, chứ…" trên 1.000 chữ:
-
-| | Trung bình | 1/10 thấp nhất | 1/10 cao nhất |
-|---|---|---|---|
-| Bài diễn đàn tự viết | 34 | dưới 9 | trên 62 |
-| Báo người viết | thấp hơn nhiều | | trên 20 |
-
-**Đính chính:** bản 3.5.0 ghi quá 38 là "giả giọng nói chuyện". Mốc đó lấy từ bộ Facebook gồm nhiều tin chép lại nên sai: nó sẽ báo nhầm gần 4/10 bài người thật. Người Việt viết bài cá nhân dùng những từ này rất nhiều. Bài khô, gần như không có từ nào, mới đáng ngờ.
-
-## Dân trade Việt viết khác bài AI ở đâu (quan sát, không phải thống kê)
+Quan sát bằng mắt khoảng 20 bài, không phải thống kê.
 
 | Người thật | Bài AI cùng loại |
 |---|---|
 | Nói thẳng hướng: sẽ hồi về 43k2 rồi giảm tiếp | Hai kịch bản cân nhau: vượt A thì lên, mất B thì xuống |
-| Nhắc lệnh đang giữ, nhắc nhận định hôm trước đúng hay trật | Không có quá khứ, bài nào cũng như bài đầu tiên |
+| Nhắc lệnh đang giữ, nhắc nhận định hôm trước đúng hay trật | Bài nào cũng như bài đầu tiên |
 | Giá viết tắt: 51k7, 28kxx, vùng 7x | Giá đủ số lẻ, đủ "USD" |
 | Than, tiếc, khen nến đẹp, bảo người khác đứng ngoài | Trung tính từ đầu tới cuối |
 | Thiếu phần này phần kia | Đủ bộ: bối cảnh, chỉ báo, vào lệnh, dừng lỗ, tỷ lệ, câu hỏi |
-| Ít khi hỏi người đọc ở cuối | Hay kết bằng "đây là A hay B?" |

@@ -2,21 +2,21 @@
 
 Quy tắc chi tiết cho giáo án, bài văn mẫu, nhận xét: xem `../van-su-pham.md`. Văn bản hành chính của nhà trường (công văn, báo cáo gửi cấp trên) theo thể thức Nghị định 30/2020/NĐ-CP: dùng thêm `hanh-chinh-nha-nuoc.md`.
 
-Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh** · **Mẫu**.
+Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh** · **Mẫu**. Đoạn dài để học cách nối câu: `../doan-mau.md`.
 
 ---
 
 ### GD-01. Giáo viên giảng trên lớp
 - **Dùng khi:** lời dẫn, câu hỏi, lời chốt trong giáo án; kịch bản giảng; lời dặn học sinh.
 - **Xưng hô:** cô/thầy – các em, theo cách người dùng xưng.
-- **Câu và từ:** câu ngắn 8–18 chữ, đọc thành tiếng trong một hơi; ví dụ từ đời sống học sinh (lớp học, sân trường, việc nhà, quê).
+- **Câu và từ:** câu nói được thành tiếng, phần lớn 8–25 chữ, lúc kể chuyện thì dài hơn; ví dụ từ đời sống học sinh (lớp học, sân trường, việc nhà, quê).
 - **Tránh:** giọng diễn văn, ẩn dụ đặt sẵn, đùa trong phần chốt kiến thức.
 - **Mẫu:** *Các em đã bao giờ làm sai rồi day dứt mãi chưa? Hôm nay ta đọc chuyện một chú dế cũng từng như thế.*
 
 ### GD-02. Giáo án và văn bản chuyên môn của tổ, trường
 - **Dùng khi:** mục tiêu, tiến trình, sản phẩm trong giáo án; kế hoạch tổ; sáng kiến kinh nghiệm; báo cáo chuyên đề.
 - **Xưng hô:** GV – HS; "tôi" trong sáng kiến kinh nghiệm; "tổ chuyên môn" làm chủ ngữ trong báo cáo tổ.
-- **Câu và từ:** gọn, khẳng định, động từ quan sát được (nêu, chỉ ra, so sánh, viết, trình bày); thuật ngữ GDPT 2018 và Công văn 5512; số liệu thay tính từ.
+- **Câu và từ:** gọn, khẳng định, động từ quan sát được (nêu, chỉ ra, so sánh, viết, trình bày); thuật ngữ GDPT 2018 và Công văn 5512; số liệu thay tính từ; chính tả theo sách đang dạy (*kĩ năng, lí do*).
 - **Tránh:** "vượt trội", "rõ rệt", "sâu sắc" không có số liệu; câu mở chính sách chung.
 - **Mẫu:** *HS chỉ ra được cách tác giả dùng ngôi kể thứ nhất để Dế Mèn tự kể lại lỗi lầm của mình.*
 
@@ -30,9 +30,9 @@ Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh**
 ### GD-04. Học sinh lớp 6–7
 - **Dùng khi:** bài văn mẫu, đoạn văn mẫu lớp 6–7.
 - **Xưng hô:** em (hoặc "tôi" khi đề yêu cầu nhập vai).
-- **Câu và từ:** phần lớn câu đơn và câu ghép ngắn; thuật ngữ cơ bản (so sánh, nhân hóa, ngôi kể); cảm nhận trực tiếp.
+- **Câu và từ:** câu giản dị, nối bằng thì, mà, nên, vì như lời kể; thuật ngữ cơ bản (so sánh, nhân hóa, ngôi kể); cảm nhận trực tiếp.
 - **Tránh:** "thi pháp", "tầng sâu ý nghĩa"; câu nhiều mệnh đề; văn mẫu sáo.
-- **Mẫu:** *Em thích nhất đoạn Dế Mèn đứng trước mộ Dế Choắt. Đọc đến đó em thấy thương cả hai.*
+- **Mẫu:** *Em thích nhất đoạn Dế Mèn đứng trước mộ Dế Choắt, vì đọc đến đó thì em thấy thương cả hai chứ không chỉ thương Dế Choắt.*
 
 ### GD-05. Học sinh lớp 8–9
 - **Dùng khi:** nghị luận văn học, nghị luận xã hội, bài thi vào lớp 10.
@@ -53,7 +53,7 @@ Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh**
 - **Xưng hô:** cô/thầy (hoặc "tôi") – quý phụ huynh / anh chị; gọi học sinh là "cháu", "con" hoặc tên.
 - **Câu và từ:** lịch sự, rõ việc, rõ hạn; một tin nhắn một việc; mềm khi báo điều chưa tốt, có đề nghị cụ thể.
 - **Tránh:** giọng ra lệnh, phê phán học sinh trước nhóm chung, lời chúc dài, emoji tràn lan.
-- **Mẫu:** *Kính gửi quý phụ huynh lớp 7A, thứ Bảy này (14/12) lớp họp phụ huynh lúc 7h30 tại phòng 205. Nhờ anh chị sắp xếp thời gian đến dự giúp cô.*
+- **Mẫu:** *Kính gửi quý phụ huynh lớp 7A, thứ Bảy này (12/12) lớp họp phụ huynh lúc 7h30 tại phòng 205. Nhờ anh chị sắp xếp thời gian đến dự giúp cô.*
 
 ### GD-08. Nhà trường gửi cấp trên, gửi xã
 - **Dùng khi:** báo cáo, tờ trình, công văn của trường gửi Sở GDĐT hoặc UBND xã.

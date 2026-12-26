@@ -1,0 +1,7 @@
+=====
+Động cơ bơm rung bất thường: [cần bổ sung: trị số rung, vị trí đo, mức tải lúc đo, ngưỡng cho phép]. Nguyên nhân chưa xác định, có ba khả năng phải kiểm tra và chưa khả năng nào được loại trừ:
+- Mất cân bằng: [cần bổ sung: kết quả đo phổ rung]
+- Lệch tâm: [cần bổ sung: kết quả kiểm tra đồng tâm]
+- Hư hỏng ổ bi: [cần bổ sung: nhiệt độ, tiếng kêu, số giờ đã chạy]
+Có kết quả ba mục này thì mới đề xuất được phương án xử lý.
+=====

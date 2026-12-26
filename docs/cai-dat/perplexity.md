@@ -5,7 +5,7 @@
 ## Cần có
 - Gói dịch vụ có Perplexity Computer.
 - Tài khoản tổ chức: quản trị viên phải cho phép tải skill lên.
-- Giới hạn của Perplexity: file zip tối đa 20 MB và 100 file. Gói này khoảng 75 KB, 19 file.
+- Giới hạn của Perplexity: file zip tối đa 20 MB và 100 file. Gói này khoảng 140 KB, 34 file.
 
 ## Các bước
 1. Tải file `humanizer-tieng-viet-perplexity.zip`.

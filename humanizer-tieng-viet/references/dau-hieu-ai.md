@@ -1,6 +1,8 @@
-# Danh mục dấu hiệu văn AI tiếng Việt
+# Dấu hiệu văn AI tiếng Việt: giải thích và ví dụ
 
-43 dấu hiệu chung, chia 6 nhóm A–F, xếp từ mạnh đến yếu. Dấu vết kỹ thuật (nhóm H) và thói quen theo nền tảng AI (nhóm G) ở `dau-hieu-nen-tang.md`; dấu hiệu cấu trúc (nhóm I) ở `sua-sau.md`.
+Mở file này khi cần hiểu kỹ một mã; danh sách gọn của mọi nhóm ở `dau-hieu-nhanh.md`, còn `soat.py` tự tìm phần dò được. File có 43 dấu hiệu nhóm A–F. Nhóm H (dấu vết kỹ thuật) và G (nền tảng) ở `dau-hieu-nen-tang.md`, nhóm I (khung bài) ở `sua-sau.md`, nhóm K (cú pháp) ở `noi-y.md`.
+
+Bản "Sau" trong các ví dụ chỉ dùng thông tin có ở bản "Trước", hoặc có trong chính tác phẩm đang bàn.
 
 - **Nhóm A (mạnh):** thấy một lần là sửa.
 - **Nhóm B–F:** sửa khi lặp lại hoặc đi kèm dấu hiệu khác.
@@ -27,19 +29,19 @@ Sửa: nói thẳng vế sau. Chỉ giữ phép đối khi vế phủ định s�
 "Đó mới là điều quan trọng.", "Hãy suy ngẫm.", "Và đó là bài học."; dãy câu cụt ("Không ồn ào. Không phô trương. Chỉ lặng lẽ."); câu sau ví dụ gọi tên điều ví dụ vừa cho thấy ("Điều này cho thấy tầm quan trọng của…"); cùng một kiểu câu kết sau mọi đoạn.
 Sửa: bỏ câu kết lặp ý. Gộp dãy câu cụt thành một câu có nội dung. Giữ câu ngắn khi nó mang thông tin mới.
 - Trước: *Người mẹ thức trắng đêm canh con sốt. Không than vãn. Không một lời kể lể. Đó chính là tình mẫu tử.*
-- Sau: *Người mẹ thức trắng đêm canh con sốt mà sáng ra không kể với ai.*
+- Sau: *Người mẹ thức trắng đêm canh con sốt mà không kể lể một lời.*
 
 ### A3. Câu nghe sâu sắc (châm ngôn giả)
 "Suy cho cùng", "Xét đến cùng", "Bản chất của vấn đề là", "Câu hỏi thật sự là", "Điều thực sự quan trọng là", "X là ngôn ngữ của Y", "X không phải công cụ mà là tấm gương".
 Sửa: thay câu châm ngôn bằng nhận định cụ thể.
 - Trước: *Suy cho cùng, kỷ luật chính là ngôn ngữ của thành công.*
-- Sau: *Bạn nào làm bài tập đều mỗi tối thường thi ổn hơn bạn chỉ học dồn.*
+- Sau: *Muốn thành công thì phải giữ được kỷ luật.* Có chất liệu thật thì thay bằng một người, một việc cụ thể.
 
 ### A4. Màn dạo đầu trước khi vào ý
 "Hãy cùng khám phá…", "Dưới đây là những điều bạn cần biết", "Chúng ta hãy cùng tìm hiểu", "Không để các bạn phải chờ lâu", "Thành thật mà nói?", "Nói thật nhé:", "Điều đáng nói là", "Phần khó nhất là…", "Điểm mấu chốt nằm ở chỗ".
 Sửa: bỏ màn dạo đầu, nói luôn ý. "Phần khó nhất là X" → nói X.
 - Trước: *Có đáng mua không? Thành thật mà nói? Còn tùy.*
-- Sau: *Đáng mua hay không tùy anh dùng nhiều hay ít.*
+- Sau: *Đáng mua hay không còn tùy [cần bổ sung: tùy vào điều gì].*
 
 ### A5. Cãi với người không có mặt
 "Nói vậy không có nghĩa là…", "Tôi không nói rằng…", "Cần nói rõ là…", "Có thể nhiều người sẽ nghĩ… nhưng", "Một cách dễ dãi là…".
@@ -54,7 +56,7 @@ Sửa: bỏ; nếu trong đó có một nhận định thật thì nói thẳng 
 "Văn học là tấm gương phản chiếu cuộc sống", "Từ xưa đến nay", "Mỗi người trong chúng ta ai cũng…", "Trong bối cảnh … ngày nay", "Trong thời đại 4.0", "Trong kỷ nguyên số".
 Sửa: vào thẳng đối tượng, hoặc mở bằng một hiện tượng/chi tiết cụ thể có thật.
 - Trước: *Trong bối cảnh xã hội hiện đại ngày nay, vấn đề nghiện điện thoại đang ngày càng nhức nhối.*
-- Sau: *Giờ ra chơi, nhiều nhóm học sinh ngồi cạnh nhau mà mỗi em nhìn một màn hình.*
+- Sau: *Nghiện điện thoại ngày càng nặng: [cần bổ sung: một cảnh hoặc số liệu có thật].*
 
 ### A8. Kết bằng tổng kết lặp lại và hô hào
 "Tóm lại", "Nhìn chung", "Như vậy, qua những phân tích trên", "Hãy cùng nhau…", "Mỗi chúng ta cần…", "Tương lai đang rộng mở phía trước".
@@ -66,7 +68,7 @@ Sửa: dừng ở ý mạnh nhất hoặc sự kiện cụ thể cuối cùng. B
 Lộ vì: câu chỉ báo hiệu "tôi đồng ý", không thêm thông tin; AI dùng nó làm câu đệm khi trả lời và khi viết bình luận. Hay đi kèm câu ngắn đều nhịp (B3).
 Sửa: bỏ câu đồng tình, vào thẳng ý mới. Nếu sự đồng tình là nội dung chính, gắn nó với lý do cụ thể trong cùng một câu.
 - Trước: *Đúng chuyện đó. Coin rời sàn thì áp lực bán giảm. Nhưng chưa chắc giá tăng. Cần thêm tín hiệu.*
-- Sau: *Coin rời sàn thì áp lực bán ngắn hạn nhẹ đi, nhưng chừng đó chưa đủ để nói giá sẽ tăng; mình còn chờ xem BTC có giữ được vùng 46.800 USD không.*
+- Sau: *Coin rời sàn thì áp lực bán giảm, nhưng chừng đó chưa đủ để nói giá sẽ tăng, còn phải chờ thêm tín hiệu.*
 Không tính là dấu hiệu: một lần "Đúng rồi anh," hay "Chuẩn, …" trong tin nhắn thân mật, nối liền với nội dung phía sau.
 
 ---
@@ -88,22 +90,22 @@ Có hai dạng, cùng một bệnh: độ dài và cấu trúc câu không thay 
 - **Ngắn đều:** chuỗi câu ngắn 3–8 chữ liên tiếp, cùng khuôn chủ – vị, không có câu phức, không có mệnh đề phụ ("Thị trường giảm. Nhà đầu tư lo. Dòng tiền rút ra. Cần thận trọng."). Đọc như gạch đầu dòng bị bỏ dấu gạch. Khác A2 ở chỗ không nhằm tạo kịch tính, chỉ là thiếu biến hóa; thường đi kèm A9.
 Cách đo nhanh: trong một đoạn từ 4 câu trở lên, nếu câu dài nhất không gấp đôi câu ngắn nhất là đáng ngờ.
 Sửa:
-- Dài đều: tách câu ở chỗ ý thật sự đổi, nối ở chỗ ý còn dính; không chen câu ngắn cho có nhịp (I13). **Giữ lại câu dài.** Người viết có câu trên 35 chữ ở khoảng một phần năm số câu; chặt hết thành câu 10–20 chữ là tạo ra một kiểu đều khác (I10).
-- Ngắn đều: gộp các câu cùng ý bằng quan hệ thật giữa chúng (vì, nên, nhưng, khi, nếu, để, mà); thêm câu phức có mệnh đề phụ; câu ngắn chỉ giữ khi tự nó là thông tin. Không gộp máy móc bằng dấu phẩy.
-- Trước: *BTC đang quanh 47.340 USD. Cá voi gom mạnh. Coin rời sàn. Áp lực bán giảm. Mình chờ tín hiệu.*
-- Sau: *BTC đang quanh 47.340 USD trong lúc cá voi gom mạnh và rút coin khỏi sàn, nên áp lực bán ngắn hạn nhẹ đi. Mình vẫn chờ. Giá phải giữ được đáy nhịp rơi sáng nay đã.*
+- Dài đều: tách câu ở chỗ ý thật sự đổi, nối ở chỗ ý còn dính; không chen câu ngắn cho có nhịp (I13). **Giữ lại câu dài.** Ở văn người viết, cứ 100 câu có 16 câu (diễn đàn) đến 43 câu (khóa luận) từ 35 chữ trở lên; chặt hết thành câu 10–20 chữ là tạo ra một kiểu đều khác (I10).
+- Ngắn đều: gộp các câu cùng ý bằng quan hệ thật giữa chúng (vì, nên, nhưng, khi, nếu, để, mà); thêm câu phức có mệnh đề phụ; câu ngắn chỉ giữ khi tự nó là thông tin. Không gộp máy móc bằng dấu phẩy. Năm cách nối: `noi-y.md` mục 2.
+- Trước: *Lớp vắng năm em. Trời mưa to. Bài mới khó. Cô cho ôn bài cũ. Các em làm tốt.*
+- Sau: *Trời mưa to, lớp vắng năm em, mà bài mới lại khó nên cô cho ôn bài cũ. Các em làm tốt.*
 
 ### B4. Từ nối dày đặc ở đầu câu
 "Bên cạnh đó", "Ngoài ra", "Hơn thế nữa", "Đồng thời", "Không những vậy", "Trước hết… Tiếp theo… Cuối cùng", "Qua đó", "Từ đó", "Nhờ vậy".
-Sửa: bỏ quá nửa. Ý nối với nhau bằng nội dung.
+Sửa: bỏ quá nửa, rồi nối lại bằng nội dung (`noi-y.md`). Bỏ mà không nối lại thì thành văn cụt.
 
 ### B5. Rào đón chồng chất (*yếu*)
 "có thể phần nào", "ở một mức độ nhất định", "trong một số trường hợp có lẽ", "dường như có thể".
 Sửa: giữ một lời rào đúng chỗ khi thật sự chưa chắc. Giữ nguyên phạm vi áp dụng, cảnh báo an toàn, điều kiện kỹ thuật.
 
-### B6. Dấu gạch ngang dài (—) làm mối nối vạn năng (*yếu một lần*)
-Tiếng Việt ít dùng dấu này giữa câu.
-Sửa: thay bằng dấu phẩy, hai chấm, ngoặc đơn hoặc tách câu. Nếu bài mẫu của người dùng có dùng thì giữ ở mức tương tự. Không động đến dấu gạch trong mã, đường dẫn, mã hiệu thiết bị.
+### B6. Dấu gạch ngang dài (—) làm mối nối vạn năng (*không xác nhận với tiếng Việt*)
+*[số liệu: báo người viết dùng gạch dài gấp gần 4 lần báo AI. Với tiếng Anh thì ngược lại, xem `tieng-anh.md`.]*
+Sửa: theo bài mẫu và nơi đăng. Câu nào cũng có một gạch dài thì thay bớt bằng dấu phẩy, hai chấm, ngoặc đơn. Không động đến dấu gạch trong mã, đường dẫn, mã hiệu thiết bị.
 
 ### B7. Bị động "được… bởi", câu giấu người làm (*yếu*, không xác nhận)
 - Trước: *Bài thơ được sáng tác bởi Xuân Quỳnh vào năm 1967.*
@@ -117,6 +119,7 @@ Văn bản hành chính, biên bản kỹ thuật được giữ bị động kh
 Sự kiện bên dưới thường đúng. Giữ sự kiện, bỏ phần trang trí.
 
 ### C1. "Đóng vai trò quan trọng/then chốt/không thể thiếu"
+*[số liệu: "then chốt" gấp 13 lần ở báo, 90 lần ở khóa luận.]*
 Sửa: nói nó làm gì.
 - Trước: *Chi tiết chiếc lá cuối cùng đóng vai trò vô cùng quan trọng trong truyện.*
 - Sau: *Chiếc lá cuối cùng là thứ giữ Giôn-xi lại với sự sống.*
@@ -155,11 +158,11 @@ Sửa: nói rõ quan hệ (ông là người sáng lập / là tác giả / làm
 - Sau: *Ngôi đình sơn đỏ và vàng.* (Giữ phần ý nghĩa chỉ khi nguồn có nói.)
 
 ### C9. Giọng quảng cáo
-"nằm ẩn mình", "tọa lạc tại", "điểm đến không thể bỏ qua", "trải nghiệm tuyệt vời", "đẳng cấp", "đậm đà bản sắc", "thiên nhiên tươi đẹp", "đột phá".
+"nằm ẩn mình", "tọa lạc tại", "điểm đến không thể bỏ qua", "trải nghiệm tuyệt vời", "đẳng cấp", "đậm đà bản sắc", "thiên nhiên tươi đẹp".
 Sửa: nói thứ đó là gì, ở đâu, có gì.
 
 ### C10. Mượn uy tín
-"các chuyên gia cho rằng", "nhiều nghiên cứu chỉ ra", "theo các nhà phê bình", danh sách báo đài đã đưa tin.
+"các chuyên gia cho rằng", "nhiều nghiên cứu chỉ ra", "theo các nhà phê bình", danh sách báo đài đã đưa tin; động từ dẫn lời "nhấn mạnh rằng", "chỉ ra rằng" *[gấp 39 và 8 lần ở báo]* thay cho "nói", "bảo", "viết".
 Sửa: biết nguồn thật thì nêu tên và nội dung. Không biết thì bỏ phần dựa dẫm hoặc bỏ nhận định. Thiếu trích nguồn không phải là dấu hiệu.
 
 ### C11. Né "là" và "có" (*yếu*)
@@ -220,6 +223,11 @@ Sửa: bỏ; nói về đối tượng chứ không nói về bài. Giữ ghi ch
 Bài văn mẫu học sinh xưng "tôi" giọng người lớn; bài đăng cá nhân xưng "chúng ta" như diễn giả; giáo án gọi học sinh là "các bạn" khi người dùng quen gọi "các em".
 Sửa: theo vai người viết (xem `giong-viet.md` và `chuc-vu-xung-ho.md`).
 
+### E5. Câu đầu đọc riêng dễ hiểu lầm, từ nặng
+"Facebook chửi thầy B vì thầy bảo bắt học thuộc là 'ngu'". Người lướt chỉ thấy hai dòng đầu, và câu này hỏng hai chỗ: Facebook không biết chửi, còn hai chữ nặng làm người ta tưởng chính người đăng đang chửi. Chữ viết tắt cũng dễ hại câu mở: "TS." đứng sau "chửi" đọc liền thành câu tục. Trợ lý hay viết vậy khi cố cho thân mật, có chính kiến; trong 8.000 bài diễn đàn người viết không bài nào để nền tảng "chửi", "chê" ai.
+Từ xúc phạm trong lời người viết và nền tảng làm người bị chặn ở mọi loại bài, không riêng bài đăng; `soat.py` in "PHẢI SỬA TRƯỚC KHI TRẢ BÀI".
+Sửa: điền thử ai, làm gì, với ai, vì sao; nói rõ ai trách ai; học hàm viết đủ chữ; chữ nặng đổi đi, hoặc để đoạn sau, trong ngoặc kép, nói rõ ai nói. *"Nhiều phụ huynh trách thầy B sau câu thầy nói về chuyện học thuộc, nhưng bản ghi được chia sẻ thiếu mất phần đầu."*
+
 ---
 
 ## F. Lập luận, giọng điệu và người đọc
@@ -238,33 +246,7 @@ Sửa: chỉ giữ phản đề có nội dung.
 
 ### F4. Cảm xúc khai báo
 "Em vô cùng xúc động", "Tôi cảm thấy rất tự hào".
-Sửa: cho thấy cảm xúc qua phản ứng cụ thể nếu bài có sẵn chất liệu ("đọc đến đây em phải dừng lại"); không bịa.
+Sửa: kể phản ứng cụ thể của chính người viết nếu bài có sẵn chất liệu; không có thì hỏi. Đừng thay bằng một câu "rất người" có sẵn, học sinh nào cũng viết câu đó thì nó thành sáo mới.
 
 ### F5. Bài học ở cuối mọi đoạn
 Sửa: để bài học ở một chỗ, thường là cuối bài, hoặc để người đọc tự rút ra.
-
----
-
-## Bảng tra nhanh
-
-| Kiểu AI | Thử thay bằng |
-|---|---|
-| đóng vai trò quan trọng trong | giúp / quyết định / là lý do… (nói rõ) |
-| góp phần làm nổi bật | làm rõ / cho thấy |
-| mang đến cho người đọc | (bỏ, nói thẳng điều người đọc thấy) |
-| thể hiện một cách sâu sắc | cho thấy rõ |
-| được xem là / đóng vai trò là | là |
-| sở hữu / mang trong mình | có |
-| tiến hành / thực hiện việc | (động từ chính) |
-| nhằm mục đích | để |
-| bên cạnh đó / ngoài ra | (bỏ) / còn |
-| có thể nói rằng / không thể phủ nhận | (bỏ) |
-| tóm lại / nhìn chung | (bỏ, kết bằng ý mạnh) |
-| không chỉ… mà còn… | (nói thẳng vế sau) / và |
-| điều này cho thấy tầm quan trọng của | (bỏ) |
-| trong bối cảnh hiện nay | (bỏ, hoặc nêu hiện tượng cụ thể) |
-| giá trị nhân văn sâu sắc | (phát biểu giá trị đó) |
-| đánh dấu bước ngoặt | (bỏ, giữ sự kiện) |
-| các chuyên gia cho rằng | (nêu tên nguồn, hoặc bỏ) |
-| hãy cùng khám phá | (bỏ) |
-| Đúng chuyện đó. / Đúng vậy. / Chính xác. (câu riêng) | (bỏ, vào thẳng ý) |

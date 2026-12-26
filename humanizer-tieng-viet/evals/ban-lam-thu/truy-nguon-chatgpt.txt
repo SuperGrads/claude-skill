@@ -1,0 +1,5 @@
+Nghiêng về kiểu văn ChatGPT, độ tin cậy vừa.
+
+Căn cứ: câu mở "Chắc chắn rồi! Dưới đây là bài đăng dành cho bạn"; đề mục gắn emoji 📌 ✅ 💡; "không chỉ… mà còn"; lời mời cuối "Nếu bạn muốn, mình có thể viết thêm…". Copilot cũng hay mời như vậy nhưng thường kèm dấu trích nguồn, ở đây không có.
+
+Đây là suy đoán theo thói quen viết, không chứng minh được ai hay công cụ nào đã viết.

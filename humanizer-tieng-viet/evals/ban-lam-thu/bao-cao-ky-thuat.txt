@@ -1,0 +1,4 @@
+=====
+Tổ kỹ thuật kiểm tra ngay, xác định nguyên nhân là lưới lọc bám bụi. Vệ sinh lưới lọc xong, thiết bị chạy lại bình thường.
+[cần bổ sung: giờ phát hiện, mã cảnh báo, nhiệt độ trước và sau khi vệ sinh]
+=====

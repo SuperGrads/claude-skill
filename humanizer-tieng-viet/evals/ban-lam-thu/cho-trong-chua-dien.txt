@@ -1,0 +1,9 @@
+=====
+Kính gửi [cần bổ sung: tên người nhận],
+
+Công ty [cần bổ sung: tên công ty] xin cảm ơn [cần bổ sung: ông/bà hoặc quý công ty] về [cần bổ sung: việc được cảm ơn].
+
+Trân trọng,
+[cần bổ sung: họ tên, chức vụ người gửi]
+=====
+Chưa gửi được: mẫu còn ba chỗ chưa điền (người nhận, công ty, người gửi) và chưa nói cảm ơn về việc gì. Dấu ** quanh chữ Trân trọng tôi đã bỏ.

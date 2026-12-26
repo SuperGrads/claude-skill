@@ -1,0 +1,10 @@
+Từ ngữ: gần như sạch, khoảng 0–5/100.
+Khung và nhịp: khoảng 5/13, còn giọng máy.
+
+- I1: năm đoạn dài gần bằng nhau, mỗi đoạn một mặt (giá, khung 4 giờ, chiều xuống, phái sinh, kịch bản).
+- I2: đoạn nào cũng nêu một mốc rồi giải thích mốc ấy.
+- I6: hai kịch bản đứng cân nhau, đọc xong không biết người viết nghiêng về đâu.
+- I10: câu nào cũng ngắn và vừa vặn như nhau.
+- I12: không nhắc lệnh đang giữ hay nhận định hôm trước.
+
+Nhiều số liệu cụ thể không có nghĩa là người viết, vì AI được đưa dữ liệu cũng viết ra y như vậy. Muốn hết giọng máy thì cần thứ chỉ bạn mới có: bạn nghĩ nhịp này thật hay giả, đang cầm lệnh gì. Cho mình hai ý đó, mình sửa luôn nhé?
