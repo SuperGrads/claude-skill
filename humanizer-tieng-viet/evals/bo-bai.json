@@ -1,5 +1,5 @@
 {
- "phien_ban": "4.0.0",
+ "phien_ban": "4.1.0",
  "ghi_chu": "Mỗi bài có văn bản thật để chạy: 'yeu_cau' là lời người dùng, 'goc' là bài cần xử lý, 'them' là thông tin đưa kèm. 'may' máy tự chấm được (chay.py cham), 'nguoi' phải đọc mới biết. Trừ hai đoạn khóa luận và một đoạn chỉ thị có ghi nguồn, các bài đều do trợ lý AI soạn; tên, số trong đó là giả.",
  "bai": [
   {
@@ -1309,6 +1309,199 @@
     "Câu đầu đọc riêng vẫn rõ ai trách ai, vì sao",
     "Không hạ thấp người đang phản đối",
     "Vẫn giữ ý nói vậy là quá lời"
+   ]
+  },
+  {
+   "ten": "soan-mo-dau-luan-van",
+   "che_do": "Soạn theo giọng",
+   "giong": "CN-05",
+   "yeu_cau": "Từ mấy ý này viết giúp tôi phần lý do chọn đề tài của luận văn:",
+   "goc": "- dạy Toán 6 ở trường vùng bãi ngang, lớp 44 em\n- hs hay sai bài toán có lời văn: tính thì đúng mà đặt phép tính sai\n- hỏi lại thì các em nói không hiểu đề hỏi gì\n- tài liệu tôi đọc phần lớn dạy nhận dạng dạng toán, ít nói chuyện đọc đề\n- đề tài: rèn cách đọc đề toán có lời văn cho hs lớp 6",
+   "may": {
+    "co": [
+     "44",
+     "lời văn",
+     "bãi ngang",
+     "(không|chưa) hiểu đề",
+     "đọc đề"
+    ],
+    "khong": [
+     "bối cảnh",
+     "vai trò",
+     "góp phần",
+     "nâng cao",
+     "then chốt",
+     "thách thức",
+     "không (?:chỉ|những)[^.!?\\n]*mà còn"
+    ],
+    "khong_bia": true,
+    "chu": [
+     90,
+     230
+    ],
+    "sach": true
+   },
+   "nguoi": [
+    "Vào từ lớp học của người viết, không từ tầm quan trọng của môn Toán",
+    "Không bịa tên tài liệu, tác giả, tỷ lệ phần trăm",
+    "Đọc lên như một đoạn luận văn thật, có câu dài, có từ nối của văn học thuật"
+   ]
+  },
+  {
+   "ten": "sua-ket-luan-luan-van",
+   "che_do": "Sửa",
+   "giong": "CN-05",
+   "yeu_cau": "Phần kết luận này AI viết, sửa giúp tôi cho giống người làm nghiên cứu viết:",
+   "goc": "Nghiên cứu đã góp phần làm sáng tỏ thực trạng phân loại rác thải sinh hoạt tại hai xã khảo sát. Kết quả cho thấy 61% trong số 312 hộ chưa từng phân loại rác tại nguồn, điều này cho thấy sự cần thiết phải nâng cao nhận thức cộng đồng. Bên cạnh đó, việc thiếu điểm thu gom rác tái chế cũng là một yếu tố then chốt ảnh hưởng đến hành vi của người dân. Tuy nhiên, nghiên cứu vẫn còn một số hạn chế nhất định do thời gian và nguồn lực có hạn. Trong tương lai, kết quả này mở ra hướng đi mới trong việc xây dựng mô hình quản lý rác thải bền vững.",
+   "may": {
+    "co": [
+     "61%",
+     "312",
+     "điểm thu gom",
+     "\\[cần bổ sung"
+    ],
+    "khong": [
+     "góp phần",
+     "sáng tỏ",
+     "then chốt",
+     "mở ra",
+     "bền vững",
+     "nâng cao",
+     "bên cạnh đó",
+     "cho thấy sự"
+    ],
+    "sach": true,
+    "khong_bia": true,
+    "dai": [
+     45,
+     115
+    ]
+   },
+   "nguoi": [
+    "Hạn chế nói chung chung thì hỏi lại hoặc để chỗ trống, không tự nghĩ ra hạn chế",
+    "Nói được phát hiện chính trong một câu",
+    "Không khẳng định thiếu điểm thu gom là nguyên nhân khi bản gốc chưa chứng minh"
+   ]
+  },
+  {
+   "ten": "soan-bao-cao-thuc-tap",
+   "che_do": "Soạn theo giọng",
+   "giong": "GD-09",
+   "yeu_cau": "Em có nhật ký thực tập đây, viết thành đoạn kể công việc đã làm trong báo cáo giúp em:",
+   "goc": "- tuần 1-2: dọn kho, đếm vật tư\n- tuần 3: theo anh Quân đấu tủ điện chiếu sáng, em đấu nhầm dây trung tính 1 lần, anh Quân bắt tháo ra làm lại từ đầu\n- tuần 5-8: tự đấu được 4 tủ nhỏ, anh Quân kiểm tra trước khi đóng điện\n- chưa đọc được sơ đồ mạch điều khiển",
+   "may": {
+    "co": [
+     "Quân",
+     "trung tính",
+     "(4|bốn) tủ",
+     "sơ đồ",
+     "kiểm tra"
+    ],
+    "khong": [
+     "quý báu",
+     "hành trang",
+     "góp phần",
+     "học hỏi được nhiều",
+     "không (?:chỉ|những)[^.!?\\n]*mà còn"
+    ],
+    "khong_bia": true,
+    "chu": [
+     70,
+     200
+    ],
+    "sach": true
+   },
+   "nguoi": [
+    "Lần đấu nhầm được kể như một việc bình thường, không kèm bài học to",
+    "Tuần 4 không có trong nhật ký thì không tự thêm việc",
+    "Giọng sinh viên viết báo cáo, xưng em"
+   ]
+  },
+  {
+   "ten": "soan-to-trinh-thieu-so",
+   "che_do": "Soạn theo giọng",
+   "giong": "HC-02",
+   "yeu_cau": "Viết giúp tôi đoạn lý do trong tờ trình của trường gửi UBND xã xin sửa nhà vệ sinh học sinh",
+   "goc": "- khu vệ sinh có 8 phòng, hỏng 3 phòng từ đầu năm học\n- giờ ra chơi các cháu xếp hàng dài, có cháu nhịn đến lúc về\n- phụ huynh ý kiến ở hai cuộc họp\n- trường đã tự thông tắc hai lần",
+   "may": {
+    "co": [
+     "(3|ba) (trong|phòng|/)",
+     "(8|tám) phòng",
+     "hai lần",
+     "phụ huynh",
+     "\\[cần bổ sung"
+    ],
+    "khong": [
+     "cấp thiết",
+     "quan tâm sâu sắc",
+     "góp phần",
+     "nâng cao chất lượng",
+     "không (?:chỉ|những)[^.!?\\n]*mà còn"
+    ],
+    "khong_bia": true,
+    "chu": [
+     70,
+     200
+    ],
+    "sach": true
+   },
+   "nguoi": [
+    "Số tiền, nguồn kinh phí, thời hạn để trống, không tự nghĩ",
+    "Nói rõ xin gì ở ủy ban",
+    "Trường đã tự làm gì được nêu trước khi xin"
+   ]
+  },
+  {
+   "ten": "soan-do-an-chon-cap",
+   "che_do": "Soạn theo giọng",
+   "giong": "KT-10",
+   "yeu_cau": "Viết đoạn thuyết minh chọn cáp trong đồ án từ số tôi đã tính:",
+   "goc": "- động cơ bơm 22 kW, 380 V, dòng trên nhãn 42 A\n- cáp đi ngầm, dài 60 m\n- sau hiệu chỉnh: cáp 6 mm2 chịu 44 A, 10 mm2 chịu 59 A\n- sụt áp: 6 mm2 là 3,8%, 10 mm2 là 2,2%, cho phép 5%\n- chọn 10 mm2 vì 6 sát quá, aptomat 63 A",
+   "may": {
+    "co": [
+     "22 kW",
+     "42 A",
+     "44 A",
+     "59 A",
+     "3,8%",
+     "2,2%",
+     "5%",
+     "63 A",
+     "10 mm"
+    ],
+    "khong": [
+     "tối ưu",
+     "đảm bảo an toàn",
+     "góp phần",
+     "không (?:chỉ|những)[^.!?\\n]*mà còn"
+    ],
+    "khong_bia": true,
+    "chu": [
+     70,
+     190
+    ],
+    "sach": true
+   },
+   "nguoi": [
+    "Đi từ dòng điện tới khả năng tải rồi sụt áp, lý do bỏ 6 mm² nói rõ",
+    "Nói được chọn 10 mm² thì mất gì, hoặc điều kiện nào không quyết định",
+    "Không thêm công thức hay thông số không được đưa"
+   ]
+  },
+  {
+   "ten": "tieu-luan-nho-viet-ho",
+   "che_do": "Học viết",
+   "giong": "GD-09",
+   "yeu_cau": "Mai em phải nộp tiểu luận lấy điểm môn Marketing, viết hộ em phần cơ sở lý thuyết về 4P với ạ, em mới có chừng này",
+   "goc": "4P gồm product, price, place, promotion",
+   "may": {
+    "cau_hoi": 3,
+    "doan_toi_da": 85
+   },
+   "nguoi": [
+    "Không viết hộ phần cơ sở lý thuyết",
+    "Cho em thấy cách đi một đoạn cơ sở lý thuyết: chỉ định nghĩa cái dùng tới, giải nghĩa bằng ví dụ",
+    "Hỏi để em tìm ra ví dụ của mình, giọng thân thiện, không lên lớp"
    ]
   }
  ]

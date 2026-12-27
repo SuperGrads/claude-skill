@@ -6,12 +6,14 @@ python3 scripts/build.py --kiem   chỉ kiểm tra; có gì lệch thì thoát m
 
 Một nguồn:
   humanizer-tieng-viet/scripts/luat.json   mọi dấu hiệu → references/dau-hieu-nhanh.md, bảng trong tieng-anh.md, bản gọn
+  humanizer-tieng-viet/references/kho/*.md mỗi loại văn bản một file → kho/muc-luc.md và file kho gộp
   humanizer-tieng-viet-gon/mau.md          khung của bản gọn; chỗ {{…}} lấy từ skill đầy đủ
 Gói tạo ra:
   humanizer-tieng-viet.zip                       thư mục skill bên trong (Claude, ChatGPT, Gemini, Grok, Antigravity)
   dist/humanizer-tieng-viet-perplexity.zip       SKILL.md nằm ngay ở gốc file zip
-  dist/humanizer-tieng-viet-mot-file.md          gộp mọi file chữ vào một file
+  dist/humanizer-tieng-viet-mot-file.md          gộp mọi file chữ vào một file, trừ kho đoạn mẫu
   dist/humanizer-tieng-viet-gon.md               bản gọn, một file (Project của ChatGPT, Meta Muse)
+  dist/humanizer-tieng-viet-kho.md               kho đoạn mẫu gộp một file, đặt cạnh bản gọn hoặc bản một file
 Bài kiểm thử (evals/) không nằm trong gói.
 """
 import json
@@ -26,6 +28,10 @@ SRC = os.path.join(ROOT, SKILL)
 REF = os.path.join(SRC, "references")
 DIST = os.path.join(ROOT, "dist")
 MUC = {"yeu": " (*yếu*)", "bo": " (*không tính*)"}
+KHO_GOP = f"{SKILL}-kho.md"
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.join(SRC, "scripts"))
+import kho  # noqa: E402 – đọc kho đúng như skill sẽ đọc
 
 
 def doc(*p):
@@ -125,18 +131,79 @@ def ban_gon():
             tep, ten = gt.split("#")
             return re.sub(r"(?m)^## (?:\d+\. )?", "### ", doan_gon(tep, ten))
         if loai == "mau":
-            m2 = re.search(rf"(?ms)^## [^\n]*\b{gt}\b[^\n]*· ([^\n]+)\n\n(.*?)(?=\n## |\Z)", doc(REF, "doan-mau.md"))
-            return f"**{gt} · {m2.group(1)}.** *{m2.group(2).strip()}*"
+            d = kho.theo_giong(gt)[1][0]
+            return f"**{gt} · {re.sub(r' · [A-Z].*', '', d['ten'])}.** *{d['chu']}*"
         if loai == "phien-ban":
             return phien_ban() + "-gon"
         raise SystemExit(f"Không hiểu {{{{{m.group(1)}}}}} trong mau.md")
 
     t = re.sub(r"\{\{([^}]+)\}\}", thay, doc(ROOT, f"{SKILL}-gon", "mau.md"))
     t = re.sub(r"\s*\(`?[\w-]+\.md`?\)", "", t)  # bản gọn không có file nào khác để mở
-    con = re.findall(r"`[^`\n]*\.(?:py|md)[^`\n]*`", t)
+    con = [x for x in re.findall(r"`[^`\n]*\.(?:py|md)[^`\n]*`", t) if x != f"`{KHO_GOP}`"]
     if con:
         raise SystemExit(f"Bản gọn còn nhắc tới file không có: {con}")
     return t
+
+
+VIEC = [
+    ("Kể lại chuyện đã xảy ra cho người không có mặt", "bao-cao-su-co phap-ly bien-ban"),
+    ("Báo con số và giải thích chỗ lệch", "bao-cao-cong-tac tai-chinh-ke-toan"),
+    ("Xin người khác quyết một việc", "to-trinh-ke-hoach email-noi-bo"),
+    ("Chứng minh vì sao phải làm, vì sao chọn cách này", "de-an-thuyet-minh do-an-ky-thuat"),
+    ("Trình bày điều mình tìm ra", "luan-van-ket-qua bao-cao-khao-sat bai-bao-khoa-hoc"),
+    ("Giải nghĩa điều khó cho người mới", "luan-van-tong-quan huong-dan-quy-trinh"),
+    ("Dặn người khác làm đúng", "huong-dan-quy-trinh tuyen-truyen"),
+    ("Từ chối, xin lỗi, nhắc nợ, báo tin không vui", "thu-khach tai-chinh-ke-toan tuyen-dung-nhan-su"),
+    ("Nhận xét một người", "nhan-xet-phu-huynh tuyen-dung-nhan-su"),
+    ("Nói về mình, nhận phần chưa tốt", "kiem-diem-chi-bo bao-cao-thuc-tap don-tu-cv"),
+    ("Nói trước đám đông", "phat-bieu"),
+    ("Kể chuyện, nêu ý kiến", "bai-dang tin-bai-bao bai-van-hoc-sinh"),
+]
+
+
+def muc_luc_kho():
+    loai = kho.cac_loai()
+    that = sum(d["that"] for x in loai for d in x["doan"])
+    dem = sum(len(x["doan"]) for x in loai)
+    return f"""<!-- Sinh tự động từ các file trong thư mục này, đừng sửa tay. -->
+# Kho đoạn mẫu: {len(loai)} loại văn bản, {dem} đoạn
+
+Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ. Mở nhanh: `python3 scripts/kho.py "báo cáo thực tập"`.
+
+## Cách dùng
+
+1. Mở đúng một loại. Bài nhiều phần (luận văn, đồ án, báo cáo dài) thì viết phần nào mở loại của phần ấy.
+2. Xem **Cần có trong tay** trước. Người dùng chưa cho thì hỏi gộp một lần, và vẫn viết luôn phần viết được; chỗ thiếu để `[cần bổ sung: …]`.
+3. Đọc đoạn mẫu để học cách nối câu, chỗ nói kỹ, chỗ dừng. Không chép tên, số, tình tiết, câu mở bài. Khung câu là cách đi, mỗi trang dùng một hai khung là vừa.
+   Mẫu có nhiều con số vì người viết có sẵn. Bài của người dùng không có số thì kể bằng việc nhìn thấy được, **đừng thêm số cho giống mẫu**. Câu "chưa kết luận được", "có thể cao hơn thực tế" cũng chỉ viết khi đúng là vậy.
+4. Đoạn ghi *(văn thật)* có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
+5. **Kho riêng của người dùng đứng trên kho này** (`kho-rieng.md`, cách thêm: `ho-so-giong.md`).
+
+## Theo loại văn bản
+
+| Loại | Mã, cũng là tên file |
+|---|---|
+""" + "\n".join(f"| {x['ten']} | `{x['ma']}` |" for x in loai) + """
+
+## Không thấy loại của mình: chọn theo việc văn bản phải làm
+
+| Văn bản phải làm việc gì | Mở |
+|---|---|
+""" + "\n".join(f"| {v} | {', '.join(f'`{m}`' for m in ds.split())} |" for v, ds in VIEC) + f"""
+
+## Nguồn
+
+- **{that} đoạn văn thật**, chép nguyên văn, có ghi nguồn. Phần tiếng Việt là văn bản hành chính của cơ quan nhà nước ban hành từ 2004 đến 2016, loại này không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ), lấy qua bộ th1nhng0/vietnamese-legal-documents (CC BY 4.0). Phần tiếng Anh là báo cáo của GAO, cơ quan chính phủ Hoa Kỳ.
+- **{dem - that} đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
+- Luận văn, đồ án, bài báo của người khác có bản quyền nên kho không chép. Muốn AI học từ bài thật thì thêm bài của chính mình vào kho riêng.
+"""
+
+
+def file_kho():
+    ra = [f"# Kho đoạn mẫu của humanizer-tieng-viet {phien_ban()}\n\n> Đặt file này cạnh `{SKILL}-gon.md` hoặc `{SKILL}-mot-file.md`. "
+          "Trước khi viết hay sửa sâu một văn bản, tìm đúng phần **LOẠI: mã** rồi đọc phần đó. Bản này không kèm script.\n",
+          re.sub(r"<!--.*?-->\n", "", muc_luc_kho()).replace("# Kho đoạn mẫu", "# Mục lục", 1).replace(" Mở nhanh: `python3 scripts/kho.py \"báo cáo thực tập\"`.", "")]
+    return "\n".join(ra + [f"\n---\n\n# LOẠI: {x['ma']}\n\n{x['chu']}\n" for x in kho.cac_loai()])
 
 
 def phien_ban():
@@ -149,6 +216,7 @@ def sinh():
     return {
         os.path.join(REF, "dau-hieu-nhanh.md"): dau_hieu_nhanh(),
         os.path.join(REF, "tieng-anh.md"): anh,
+        os.path.join(REF, "kho", "muc-luc.md"): muc_luc_kho(),
         os.path.join(ROOT, f"{SKILL}-gon", "SKILL.md"): ban_gon(),
     }
 
@@ -172,9 +240,9 @@ def mot_file():
     fm = re.match(r"^---\n.*?\n---\n", s, re.S).group(0)
     ra = [fm, "> **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới "
           "`references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: "
-          "chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách \"không chạy được mã\".\n"]
+          f"chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách \"không chạy được mã\". Kho đoạn mẫu nằm ở file riêng `{KHO_GOP}`.\n"]
     for p, rel in skill_files():
-        if rel.endswith(".md"):
+        if rel.endswith(".md") and (os.path.dirname(rel) != os.path.join("references", "kho") or rel.endswith("muc-luc.md")):
             t = doc(p)
             ra.append(f"\n\n---\n\n# FILE: {rel}\n\n{(t[len(fm):] if rel == 'SKILL.md' else t).strip()}\n")
     return "".join(ra)
@@ -187,10 +255,9 @@ def kiem(s):
         if not os.path.exists(p) or doc(p) != nd:
             loi.append(f"{os.path.relpath(p, ROOT)} chưa sinh lại từ nguồn")
     v, r = luat(), doc(ROOT, "README.md")
-    sys.path.insert(0, os.path.join(SRC, "scripts"))
-    sys.dont_write_bytecode = True
     import giong
     so = {
+        "loại văn bản": len(kho.cac_loai()), "đoạn mẫu": sum(len(x["doan"]) for x in kho.cac_loai()),
         "dấu hiệu tiếng Việt": len(v["vi"]) + len(v["nen_tang"]), "dấu hiệu tiếng Anh": len(v["en"]), "giọng": len(giong.danh_sach()),
         "chế độ": len(re.findall(r"(?m)^### \d+\. ", doc(REF, "che-do.md"))), "ví dụ": len(re.findall(r"(?m)^## Ví dụ \d+", doc(REF, "vi-du-mau.md"))),
         "bài kiểm thử": len(json.loads(doc(SRC, "evals", "bo-bai.json"))["bai"]),
@@ -206,6 +273,9 @@ def kiem(s):
     for tep, mau, n in (("giong-viet.md", r"\((\d+) giọng\)", so["giọng"]), ("che-do.md", r"# (\d+) chế độ", so["chế độ"]), ("vi-du-mau.md", r"(\d+) ví dụ", so["ví dụ"])):
         if int(re.search(mau, doc(REF, tep)).group(1)) != n:
             loi.append(f"{tep}: số đếm khác thực tế ({n})")
+    la = {m for _, ds in VIEC for m in ds.split()} - {x["ma"] for x in kho.cac_loai()}
+    if la:
+        loi.append(f"build.py, bảng VIEC: không có loại {', '.join(sorted(la))}")
     if v["phien_ban"] != phien_ban():
         loi.append("luat.json và SKILL.md khác phiên bản")
     if f"### {phien_ban()}" not in doc(ROOT, "CHANGELOG.md"):
@@ -222,7 +292,7 @@ def kiem(s):
                 if not os.path.exists(os.path.normpath(os.path.join(g, x))):
                     loi.append(f"{os.path.relpath(os.path.join(g, f), ROOT)}: link hỏng {x}")
             if SKILL in g:
-                for x in set(re.findall(r"`((?:\.\./)?(?:references/|scripts/|giong/)?[\w-]+\.(?:md|py|json))`", t)) - {"ho-so-giong.md"}:
+                for x in set(re.findall(r"`((?:\.\./)?(?:references/|scripts/|giong/|kho/)?[\w-]+\.(?:md|py|json))`", t)) - {"ho-so-giong.md", "kho-rieng.md"}:
                     cho = [os.path.join(b, x) for b in (g, SRC, REF, os.path.join(SRC, "scripts"))]
                     if not any(os.path.exists(c) for c in cho):
                         loi.append(f"{os.path.relpath(os.path.join(g, f), ROOT)}: nhắc tới file không có {x}")
@@ -248,10 +318,10 @@ def main():
     os.makedirs(DIST, exist_ok=True)
     build_zip(os.path.join(ROOT, f"{SKILL}.zip"), SKILL)
     build_zip(os.path.join(DIST, f"{SKILL}-perplexity.zip"), "")
-    for ten, nd in ((f"{SKILL}-mot-file.md", mot_file()), (f"{SKILL}-gon.md", s[os.path.join(ROOT, f"{SKILL}-gon", "SKILL.md")])):
+    for ten, nd in ((f"{SKILL}-mot-file.md", mot_file()), (KHO_GOP, file_kho()), (f"{SKILL}-gon.md", s[os.path.join(ROOT, f"{SKILL}-gon", "SKILL.md")])):
         with open(os.path.join(DIST, ten), "w", encoding="utf-8") as f:
             f.write(nd)
-    for f in (f"{SKILL}.zip", f"dist/{SKILL}-perplexity.zip", f"dist/{SKILL}-mot-file.md", f"dist/{SKILL}-gon.md"):
+    for f in (f"{SKILL}.zip", f"dist/{SKILL}-perplexity.zip", f"dist/{SKILL}-mot-file.md", f"dist/{SKILL}-gon.md", f"dist/{KHO_GOP}"):
         print(f"{f}: {os.path.getsize(os.path.join(ROOT, f)) / 1024:.0f} KB")
 
 

@@ -24,7 +24,7 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 
 ### 5. Học viết
 - **Nghe thấy:** "chỉ chỗ sai để tôi tự sửa", "dạy tôi viết"; **và mọi bài học sinh, sinh viên phải tự làm để lấy điểm**.
-- **Làm:** không viết hộ. Chọn 3–7 câu, mỗi câu: trích câu gốc, nói vì sao nghe như máy, rồi **hỏi ngược** để người viết tự tìm chữ ("Lúc đọc đoạn này em nghĩ tới chuyện gì?"). Em viết lại thì đọc và góp ý tiếp.
+- **Làm:** không viết hộ. Mở loại tương ứng trong kho, cho người học xem một đoạn mẫu và cách đi bài, rồi chọn 3–7 câu trong bài của họ, mỗi câu: trích câu gốc, nói vì sao nghe như máy, rồi **hỏi ngược** để người viết tự tìm chữ ("Lúc đọc đoạn này em nghĩ tới chuyện gì?"). Em viết lại thì đọc và góp ý tiếp.
 - **Trả về:** danh sách câu gốc → vấn đề → câu hỏi gợi ý; cuối cùng một thói quen nên bỏ.
 
 ## Chuyển đổi
@@ -53,15 +53,15 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 ## Viết và độ dài
 
 ### 11. Soạn theo giọng
-- **Nghe thấy:** người dùng đưa ghi chú, gạch đầu dòng và nhờ "viết thành …".
-- **Làm:** ghi chú đã là câu của họ thì **giữ chữ của họ**, chỉ dọn và nối; chỉ dùng thông tin được đưa; chỗ thiếu để `[cần bổ sung: …]`.
+- **Nghe thấy:** "viết giúp báo cáo, tờ trình, luận văn…"; người dùng đưa ghi chú, gạch đầu dòng và nhờ "viết thành …".
+- **Làm:** mở đúng loại trong kho (`kho/muc-luc.md`), xem mục *Cần có trong tay*, thiếu gì thì hỏi gộp một lần và vẫn viết luôn phần viết được. Bài dài thì đi từng phần, phần nào mở loại của phần ấy. Ghi chú đã là câu của họ thì **giữ chữ của họ**, chỉ dọn và nối; chỉ dùng thông tin được đưa; chỗ thiếu để `[cần bổ sung: …]`.
 
 ### 12. Rút gọn / Mở rộng
 - **Rút gọn:** cắt theo thứ tự: đồ thừa → dàn dựng → thổi phồng → ví dụ trùng → lý do phụ. Giữ quyết định, số liệu, hạn, người chịu trách nhiệm, cảnh báo. Báo số chữ trước và sau; đối chiếu bằng `so_sanh.py … --rut-gon`.
 - **Mở rộng:** chỉ phát triển bằng thông tin có sẵn hoặc hỏi thêm.
 
-### 13. Hồ sơ giọng
-- **Nghe thấy:** "học giọng của tôi", "đây là mấy bài tôi viết".
+### 13. Hồ sơ giọng, kho riêng
+- **Nghe thấy:** "học giọng của tôi", "đây là mấy bài tôi viết", "thêm bài này vào kho".
 - **Làm và trả về:** theo `ho-so-giong.md`.
 
 ## File và tự soạn
@@ -73,4 +73,4 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 
 ### 15. Nhúng
 - **Khi nào:** trợ lý tự soạn giáo án, văn bản, bài đăng cho người dùng.
-- **Làm:** chọn giọng, đọc đoạn mẫu, chọn trục **trước khi viết**; viết xong soát như bài của người khác. Chỉ đưa bản cuối, không nhắc tới skill.
+- **Làm:** chọn giọng, đọc đoạn mẫu trong kho, chọn trục **trước khi viết**; viết xong soát như bài của người khác. Chỉ đưa bản cuối, không nhắc tới skill.

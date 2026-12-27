@@ -34,6 +34,21 @@ Lỗi hay cách viết riêng muốn giữ:
 
 Bài mẫu có vẻ đã qua AI (`ho_so.py` tự báo): hỏi lại trước khi lấy làm mẫu.
 
+## Kho riêng: giữ nguyên đoạn văn
+
+Hồ sơ ghi thói quen bằng số. Kho riêng giữ chính đoạn văn, xếp theo loại văn bản, và được đọc trước kho chung.
+
+```
+python3 scripts/kho.py them bao-cao-1.docx bao-cao-2.docx --loai "báo cáo sự cố" -o kho-rieng.md
+```
+
+- Mỗi bài lấy tối đa 6 đoạn văn xuôi. Tên người, đơn vị, địa danh cấp xã, số điện thoại, email được che; chuyện nội bộ thì thêm `--che-so` để che cả con số.
+- **Máy che theo khuôn nên còn sót.** Đọc lại file cùng người dùng trước khi cất.
+- Đoạn trông giống AI viết bị bỏ qua và báo số đoạn. Người dùng nói đúng là họ viết thì chạy lại với `--giu-ca`.
+- Lần sau có `kho-rieng.md` ở thư mục đang làm (hoặc `--rieng đường-dẫn`), `kho.py` in phần của đúng loại lên đầu.
+- Không chạy được mã: người dùng dán bài, trợ lý chọn 3–6 đoạn, thay tên bằng `[tên]`, ghi dưới dòng `## mã-loại` rồi đưa lại để họ cất.
+- File này là của người dùng: không gửi cho ai, không đưa lên GitHub. Bài của người khác thì hỏi họ đã được phép dùng chưa.
+
 ## Dùng hồ sơ
 
 1. Lấy **chữ và cách nối câu** từ bài mẫu; đừng bê chi tiết của bài mẫu sang bài mới.

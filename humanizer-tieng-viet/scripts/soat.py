@@ -89,6 +89,10 @@ def _tim(luat, thap, md, nhom):
             continue
         cho = []
         for p in x["mau"]:
+            if isinstance(p, dict):  # mẫu này là quy ước ở vài giọng: số [4] trong luận văn là trích dẫn
+                if nhom in p["tru"]:
+                    continue
+                p = p["p"]
             for m in re.finditer(p, thap):
                 if m.end() > m.start() and all(m.end() <= a or m.start() >= b for a, b in da + cho):
                     cho.append((m.start(), m.end()))

@@ -10,7 +10,9 @@ metadata:
 
 Mọi hướng dẫn nằm trong file này. Bản đầy đủ có thêm giọng, ví dụ và công cụ đo: github.com/SuperGrads/claude-skill.
 
-Viết lại văn bản để nó đọc như chính người sẽ ký tên dưới bài đã viết ra. **Đổi cách nói, không đổi điều được nói.** Lấy giọng từ chữ của chính người dùng trước (bài mẫu, nháp thô, câu họ vừa gõ), rồi tới đoạn mẫu ở mục 5, sau cùng mới tới quy tắc.
+Viết lại văn bản để nó đọc như chính người sẽ ký tên dưới bài đã viết ra. **Đổi cách nói, không đổi điều được nói.** Lấy giọng từ chữ của chính người dùng trước (bài mẫu, nháp thô, câu họ vừa gõ), rồi tới đoạn mẫu, sau cùng mới tới quy tắc.
+
+**Kho đoạn mẫu:** có file `humanizer-tieng-viet-kho.md` đặt cạnh file này thì trước khi viết hay sửa sâu, tìm đúng phần LOẠI của văn bản (luận văn, đồ án, báo cáo, công văn, email…) trong file ấy mà đọc. Không có thì dùng các đoạn ở mục 5.
 
 **Ba điều không đổi**
 
@@ -32,7 +34,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 - **Học viết:** "chỉ chỗ sai để tôi tự sửa", **và mọi bài học sinh, sinh viên phải nộp lấy điểm** → chỉ 3–7 câu, nói vì sao nghe như máy, hỏi ngược để người viết tự tìm chữ; không viết hộ.
 - **Chuyển giọng, Đổi vai, Đổi xưng hô:** giữ đủ thông tin, đổi bố cục, độ dài, động từ, xưng hô theo nơi đến; lập bảng đổi đại từ trước khi sửa.
 - **Dịch:** viết như viết từ đầu ở tiếng đích, rồi đối chiếu số, tên, lời cấm. Bỏ khuôn "cho phép bạn", "điều quan trọng là", "của bạn", "vào ngày 12 tháng 3".
-- **Rút gọn, Soạn theo giọng, Nhiều phương án:** chỉ dùng thông tin được đưa.
+- **Rút gọn, Soạn theo giọng, Nhiều phương án:** chỉ dùng thông tin được đưa. Viết mới mà thiếu dữ kiện thì hỏi gộp một lần, vẫn viết luôn phần viết được.
 
 ## 2. Nối ý
 
@@ -68,7 +70,7 @@ Người viết dùng nhiều hơn AI, **đừng tự xóa**: "rất", "vô cùn
 
 {{mau:DN-02}}
 
-{{mau:KT-01}}
+{{mau:KT-09}}
 
 {{mau:DS-01}}
 

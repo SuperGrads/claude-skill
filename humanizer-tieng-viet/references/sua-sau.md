@@ -50,7 +50,7 @@ Không rõ quy ước thì xin một bài người dùng thấy giống người
 1. **Tìm chữ của người viết trước:** hồ sơ giọng, bài mẫu, nháp thô. Chữ thật, kể cả hơi vụng, tốt hơn câu trợ lý viết hay.
 2. **Rút ý.** Ghi ra (không đưa người dùng) sự việc, số liệu, tên, nhận định, điều kiện.
 3. **Chọn trục.** Ý người đọc cần nhất lên đầu, các ý khác xoay quanh nó. Muốn bỏ ý nào thì đề xuất sau bản sửa.
-4. **Đọc đoạn mẫu của giọng,** rồi viết liền một mạch từ danh sách ý, không nhìn câu cũ, dài bằng bài họ hay viết. Có câu mở do người dùng tự gõ thì giữ nguyên.
+4. **Đọc đoạn mẫu cùng loại trong kho** (`kho/muc-luc.md`), rồi viết liền một mạch từ danh sách ý, không nhìn câu cũ, dài bằng bài họ hay viết. Có câu mở do người dùng tự gõ thì giữ nguyên.
 5. **Đối chiếu:** `python3 scripts/so_sanh.py goc.txt sua.txt --sua-sau`. Mục tiêu: tối đa 30% câu gần như y nguyên, tối đa 45% chữ giữ đúng thứ tự cũ, dài 75–120% bản gốc, phần KHÓA NGHĨA không còn dòng nào chưa giải thích được.
 6. **Đọc lại từng câu** và hỏi: câu này viết ra để nói điều gì, hay để nghe cho tự nhiên? Loại thứ hai thì bỏ.
 

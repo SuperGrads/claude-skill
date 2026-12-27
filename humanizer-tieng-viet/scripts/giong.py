@@ -2,13 +2,14 @@
 """Mở đúng một giọng thay vì đọc cả file.
 
 python3 giong.py                 danh sách mã
-python3 giong.py HC-01 [GD-07]   quy tắc của giọng, dấu hiệu AI riêng của nhóm, đoạn văn mẫu, một ví dụ trước và sau
+python3 giong.py HC-01 [GD-07]   quy tắc của giọng, dấu hiệu AI riêng của nhóm, đoạn mẫu trong kho, một ví dụ trước và sau
 """
 import glob
 import os
 import re
 import sys
 
+import kho
 import vanban  # noqa: F401 – để in được chữ Việt trên Windows
 
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "references")
@@ -44,10 +45,14 @@ def lay(ma):
     ra = [khoi]
     for m in re.finditer(r"(?ms)^## (?:Dấu hiệu AI|Quy ước không phải giọng AI|Đặc điểm của văn bản thật|Quy tắc an toàn).*?(?=^## |^---|\Z)", t):
         ra.append(m.group(0).strip())
-    for nhan, tep in (("ĐOẠN MẪU (học cách nối câu, không chép chi tiết)", "doan-mau.md"), ("VÍ DỤ SỬA", "vi-du-mau.md")):
-        m = re.search(rf"(?ms)^## [^\n]*\b{ma}\b[^\n]*\n.*?(?=^## |^---|\Z)", _doc(tep))
-        if m:
-            ra.append(nhan + "\n" + m.group(0).strip())
+    loai, doan = kho.theo_giong(ma)
+    if doan:
+        ra.append("ĐOẠN MẪU (học cách nối câu, không chép chi tiết)\n" + "\n\n".join(f"### {d['ten']}\n\n{d['chu']}" for d in doan[:2]))
+    if loai:
+        ra.append("Kho cho giọng này, có thêm đoạn mẫu và cách đi bài: " + "; ".join(f"python3 scripts/kho.py {x['ma']}" for x in loai))
+    m = re.search(rf"(?ms)^## [^\n]*\b{ma}\b[^\n]*\n.*?(?=^## |^---|\Z)", _doc("vi-du-mau.md"))
+    if m:
+        ra.append("VÍ DỤ SỬA\n" + m.group(0).strip())
     ra += [f"Đọc thêm khi cần: references/{tep} ({y})" for tep, (ds, y) in DOC_THEM.items() if ma in ds.split()]
     return f"[references/{ten}]\n" + "\n\n".join(ra)
 

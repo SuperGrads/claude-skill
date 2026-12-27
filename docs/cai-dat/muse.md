@@ -8,9 +8,10 @@
 |---|---|---|
 | [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (**nên dùng**) | khoảng 4.200 chữ | Quy trình, các chế độ chính, cách nối ý, dấu hiệu, khung bài, 7 đoạn văn mẫu, quy ước từng loại văn bản, thang điểm, ví dụ |
 | [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) | khoảng 40.000 chữ | Toàn bộ phần chữ của skill (84 giọng, 15 chế độ); dùng khi bản gọn thiếu loại văn bản bạn cần |
+| [humanizer-tieng-viet-kho.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-kho.md) | khoảng 29.000 chữ | Kho đoạn mẫu của 33 loại văn bản; đính kèm thêm khi nhờ viết mới báo cáo, luận văn, công văn |
 
 ## Các bước
-1. Tải một trong hai file trên.
+1. Tải bản gọn (hoặc bản một file), thêm file kho nếu cần.
 2. Mở cuộc trò chuyện với Muse, đính kèm file.
 3. Nhắn: *"Hãy dùng skill này mỗi khi tôi nhờ sửa văn cho bớt giọng AI, chấm giọng AI hoặc đổi văn phong, và ghi nhớ nó cho các lần sau."*
 

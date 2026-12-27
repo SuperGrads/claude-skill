@@ -1,11 +1,11 @@
 ---
 name: "humanizer-tieng-viet"
-description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
+description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.0.0"
+  version: "4.1.0"
 ---
-> **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới `references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách "không chạy được mã".
+> **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới `references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách "không chạy được mã". Kho đoạn mẫu nằm ở file riêng `humanizer-tieng-viet-kho.md`.
 
 
 ---
@@ -18,8 +18,8 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 
 Lấy giọng từ ba nguồn, nguồn trước thắng nguồn sau:
 
-1. **Chữ của chính người dùng:** hồ sơ giọng, bài mẫu, nháp thô, câu họ vừa gõ.
-2. **Đoạn mẫu của đúng loại văn bản** (`references/doan-mau.md`).
+1. **Chữ của chính người dùng:** hồ sơ giọng, kho riêng, bài mẫu, nháp thô, câu họ vừa gõ.
+2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
 3. Các quy tắc còn lại trong skill.
 
 Văn AI nghe như máy vì nó chọn cách nói hợp với mọi người đọc. Người thật viết cho một người, về một chuyện, từ một chỗ đứng, nên câu dài ngắn lệch nhau, ý này nói nhiều ý kia bỏ qua. Bỏ từ sáo mới được nửa việc, nửa còn lại là **nối ý lại** theo cách người Việt nói.
@@ -38,7 +38,9 @@ Xác định loại văn bản, ai viết cho ai, đăng hay gửi ở đâu, r�
 
 **Có hồ sơ giọng hoặc bài mẫu thì đọc trước mọi thứ khác.** Chưa có mà bài mang giọng một người cụ thể: xin 2–3 bài họ tự viết ngay ở lượt đầu, và **vẫn đưa luôn bản sửa**. Cách lập và dùng: `references/ho-so-giong.md`.
 
-Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn văn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`) và đoạn cùng mã trong `references/doan-mau.md`.
+Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`).
+
+**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
 
 | Nhóm | Dùng cho |
 |---|---|
@@ -69,7 +71,7 @@ Quyết định độ sâu:
 
 1. Ghi ra danh sách ý, số liệu, tên, điều kiện của bản gốc.
 2. Chọn ý người đọc cần nhất, đưa lên đầu; các ý khác xoay quanh nó.
-3. Đọc đoạn mẫu của giọng, rồi viết liền mạch từng đoạn theo cách nối câu ấy. Ý dính nhau thì nằm chung một câu, nối bằng vì, nên, mà, thì, để; ý đổi thì chấm. Đang nói về cái gì thì đặt cái đó lên đầu câu (`references/noi-y.md`).
+3. Đọc đoạn mẫu trong kho, rồi viết liền mạch từng đoạn theo cách nối câu ấy; không chép tên, số, tình tiết, câu mở bài của mẫu. Ý dính nhau thì nằm chung một câu, nối bằng vì, nên, mà, thì, để; ý đổi thì chấm. Đang nói về cái gì thì đặt cái đó lên đầu câu (`references/noi-y.md`).
 4. Nhận định chung gắn với một chi tiết có sẵn trong bài. Không có chi tiết thì để chỗ trống hoặc bỏ nhận định.
 5. Đúng vai: động từ, độ dài, xưng hô theo người viết và người đọc (`references/chuc-vu-xung-ho.md`).
 6. Trình bày theo nơi dùng: Zalo không có `**`, loa đọc không có viết tắt, văn xuôi không in đậm.
@@ -106,8 +108,9 @@ Mặc định là **Sửa**. Chi tiết 15 chế độ: `references/che-do.md`.
 | "chuyển thành công văn / bài Facebook" | Chuyển giọng | |
 | "viết như Chủ tịch xã", "đổi tôi thành em" | Đổi vai, Đổi xưng hô | `chuc-vu-xung-ho.md` |
 | "dịch cho tự nhiên" | Dịch | `dich.md` |
-| "rút còn 150 chữ", "từ mấy ý này viết thành…" | Rút gọn, Soạn theo giọng | |
-| "học giọng của tôi" | Hồ sơ giọng | `ho-so-giong.md` |
+| "rút còn 150 chữ" | Rút gọn | |
+| "viết giúp báo cáo…", "từ mấy ý này viết thành…" | Soạn theo giọng | `kho/` đúng loại |
+| "học giọng của tôi", "thêm bài này vào kho" | Hồ sơ giọng, kho riêng | `ho-so-giong.md` |
 | đưa file .docx | Sửa file: `scripts/word.py` giữ nguyên định dạng | `che-do.md` mục 14 |
 | "kiểm tra thể thức" | Soát thể thức | `giong/hanh-chinh-nha-nuoc.md` |
 
@@ -115,7 +118,7 @@ Mở thêm khi cần: giáo án, văn mẫu, sáng kiến → `van-su-pham.md`; 
 
 ## Bài học sinh, sinh viên phải tự làm
 
-Khi người dùng nói đây là bài để nộp lấy điểm (bài kiểm tra, bài về nhà, tiểu luận, khóa luận), dùng chế độ **Học viết**: chỉ chỗ nghe như máy, hỏi em nghĩ gì ở chỗ đó, gợi ý hướng, em viết lại thì đọc giúp tiếp. Giáo viên xin bài mẫu, đề, đáp án, nhận xét thì làm bình thường. Người dùng không nói gì về việc nộp bài thì cứ sửa, không tra hỏi.
+Khi người dùng nói đây là bài để nộp lấy điểm (bài kiểm tra, bài về nhà, tiểu luận, khóa luận), dùng chế độ **Học viết**: chỉ chỗ nghe như máy, hỏi em nghĩ gì ở chỗ đó, cho em xem đoạn mẫu cùng loại trong kho để thấy cách đi, em viết lại thì đọc giúp tiếp. Luận văn, đồ án, báo cáo thực tập mà người viết đưa ý, số liệu của chính mình thì giúp diễn đạt từng phần, không thêm kết quả hay nguồn trích, và nhắc một câu là trường có thể có quy định về dùng AI. Giáo viên xin bài mẫu, đề, đáp án, nhận xét thì làm bình thường. Người dùng không nói gì về việc nộp bài thì cứ sửa, không tra hỏi.
 
 ## Khi nào để nguyên
 
@@ -327,7 +330,7 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 
 ### 5. Học viết
 - **Nghe thấy:** "chỉ chỗ sai để tôi tự sửa", "dạy tôi viết"; **và mọi bài học sinh, sinh viên phải tự làm để lấy điểm**.
-- **Làm:** không viết hộ. Chọn 3–7 câu, mỗi câu: trích câu gốc, nói vì sao nghe như máy, rồi **hỏi ngược** để người viết tự tìm chữ ("Lúc đọc đoạn này em nghĩ tới chuyện gì?"). Em viết lại thì đọc và góp ý tiếp.
+- **Làm:** không viết hộ. Mở loại tương ứng trong kho, cho người học xem một đoạn mẫu và cách đi bài, rồi chọn 3–7 câu trong bài của họ, mỗi câu: trích câu gốc, nói vì sao nghe như máy, rồi **hỏi ngược** để người viết tự tìm chữ ("Lúc đọc đoạn này em nghĩ tới chuyện gì?"). Em viết lại thì đọc và góp ý tiếp.
 - **Trả về:** danh sách câu gốc → vấn đề → câu hỏi gợi ý; cuối cùng một thói quen nên bỏ.
 
 ## Chuyển đổi
@@ -356,15 +359,15 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 ## Viết và độ dài
 
 ### 11. Soạn theo giọng
-- **Nghe thấy:** người dùng đưa ghi chú, gạch đầu dòng và nhờ "viết thành …".
-- **Làm:** ghi chú đã là câu của họ thì **giữ chữ của họ**, chỉ dọn và nối; chỉ dùng thông tin được đưa; chỗ thiếu để `[cần bổ sung: …]`.
+- **Nghe thấy:** "viết giúp báo cáo, tờ trình, luận văn…"; người dùng đưa ghi chú, gạch đầu dòng và nhờ "viết thành …".
+- **Làm:** mở đúng loại trong kho (`kho/muc-luc.md`), xem mục *Cần có trong tay*, thiếu gì thì hỏi gộp một lần và vẫn viết luôn phần viết được. Bài dài thì đi từng phần, phần nào mở loại của phần ấy. Ghi chú đã là câu của họ thì **giữ chữ của họ**, chỉ dọn và nối; chỉ dùng thông tin được đưa; chỗ thiếu để `[cần bổ sung: …]`.
 
 ### 12. Rút gọn / Mở rộng
 - **Rút gọn:** cắt theo thứ tự: đồ thừa → dàn dựng → thổi phồng → ví dụ trùng → lý do phụ. Giữ quyết định, số liệu, hạn, người chịu trách nhiệm, cảnh báo. Báo số chữ trước và sau; đối chiếu bằng `so_sanh.py … --rut-gon`.
 - **Mở rộng:** chỉ phát triển bằng thông tin có sẵn hoặc hỏi thêm.
 
-### 13. Hồ sơ giọng
-- **Nghe thấy:** "học giọng của tôi", "đây là mấy bài tôi viết".
+### 13. Hồ sơ giọng, kho riêng
+- **Nghe thấy:** "học giọng của tôi", "đây là mấy bài tôi viết", "thêm bài này vào kho".
 - **Làm và trả về:** theo `ho-so-giong.md`.
 
 ## File và tự soạn
@@ -376,7 +379,7 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 
 ### 15. Nhúng
 - **Khi nào:** trợ lý tự soạn giáo án, văn bản, bài đăng cho người dùng.
-- **Làm:** chọn giọng, đọc đoạn mẫu, chọn trục **trước khi viết**; viết xong soát như bài của người khác. Chỉ đưa bản cuối, không nhắc tới skill.
+- **Làm:** chọn giọng, đọc đoạn mẫu trong kho, chọn trục **trước khi viết**; viết xong soát như bài của người khác. Chỉ đưa bản cuối, không nhắc tới skill.
 
 
 ---
@@ -1043,80 +1046,11 @@ Nhớ thêm: bỏ "các", "những", "một" khi tiếng Việt tự hiểu số
 
 ---
 
-# FILE: references/doan-mau.md
-
-# Đoạn văn mẫu theo giọng
-
-Mỗi giọng một đoạn dài, để thấy câu nối với câu ra sao: câu nào dài, câu nào dừng sớm, ý nào được nói nhiều hơn. Đọc đoạn của đúng giọng trước khi viết, học **cách nối**, đừng chép chi tiết hay cách mở bài.
-
-Các đoạn này do trợ lý AI soạn rồi chỉnh theo số liệu văn người viết; tên người, địa danh, con số đều giả. **Đoạn thật của chính người dùng luôn thắng.** Có đoạn thật, được phép dùng, thì thay vào đây.
-
-Mở nhanh đúng một đoạn: `python3 scripts/giong.py GD-07`.
-
-## GD-01 · Lời giảng trên lớp
-
-Hôm qua cô đi chợ, thấy hai đứa nhỏ tranh nhau một con diều, giằng qua giằng lại một lúc thì diều rách. Đứa lớn đứng nhìn cái diều, chưa biết nói gì, còn đứa bé khóc ầm lên. Cô kể vậy vì bài hôm nay cũng có một nhân vật làm hỏng chuyện rồi mới biết mình dại. Các em mở sách, đọc thầm đoạn đầu trong ba phút, vừa đọc vừa gạch chân những câu cho thấy Dế Mèn nghĩ gì về mình. Chưa cần đúng sai. Lát nữa cô hỏi em gạch câu nào, vì sao chọn câu ấy mà không chọn câu bên cạnh.
-
-## GD-02, GD-08 · Văn xuôi trong sáng kiến, báo cáo chuyên đề
-
-Đầu năm học, tôi cho lớp 7A viết một đoạn mười câu không báo trước. Thu về 38 bài thì 11 bài bỏ dở, phần lớn dừng ở câu thứ tư, thứ năm, hỏi ra thì các em không biết viết gì tiếp chứ không phải hết giờ. Từ kết quả ấy tôi đổi cách giao bài: phát một phiếu có bốn câu hỏi, em nào trả lời xong phiếu là đã đủ ý cho đoạn văn, việc còn lại chỉ là nối các câu trả lời với nhau. Cách này tốn thêm chừng mười phút mỗi tiết. Nó cũng không hợp với những em vốn viết tốt, các em ấy thấy phiếu gò bó, nên từ tháng thứ hai tôi để phiếu ở bàn đầu, ai cần thì lên lấy.
-
-## GD-04, GD-05, GD-06 · Bài văn học sinh
-
-Lần đầu đọc, em chỉ thấy Dế Mèn đáng ghét. Nó khỏe, nó biết là nó khỏe, nên nghĩ cả xóm phải nể mình. Nhưng đến đoạn Dế Choắt nằm đó mà vẫn khuyên bạn thì em không ghét nổi nữa, vì em nhận ra Dế Mèn lúc ấy cũng sợ, chỉ khác là trước giờ nó không chịu nói. Tác giả để Dế Mèn tự kể chuyện của mình, kể cả chỗ hèn nhất là chui tọt vào hang khi chị Cốc nổi giận. Nếu có người khác kể hộ, chắc em sẽ nghĩ người ấy nói xấu nó. Đằng này nó tự nói ra, nên lời ân hận ở cuối truyện em tin.
-
-## GD-07 · Giáo viên chủ nhiệm nhắn phụ huynh
-
-Chị Hoa ơi, em là Lan, chủ nhiệm lớp cháu Nam. Tuần này cháu đến lớp muộn ba buổi, hai buổi không làm bài tập Toán, mà trước giờ cháu là đứa chăm nên em hơi lo. Em có hỏi riêng thì cháu bảo dạo này thức khuya, còn thức làm gì thì cháu không nói. Em chưa báo lên nhóm lớp, chỉ nhắn cho chị thôi. Tối nay hoặc trưa mai chị rảnh lúc nào gọi lại cho em nhé, em muốn nghe xem ở nhà cháu có chuyện gì không, rồi hai chị em mình tính cách giúp cháu.
-
-## HC-02, HC-03, DG-02 · Báo cáo của cơ quan, cấp ủy
-
-Đến ngày 30/11/2026, xã đã giải ngân 14,2 tỷ đồng vốn đầu tư công, bằng 71% kế hoạch, thấp hơn cùng kỳ 6 điểm phần trăm. Phần chậm tập trung ở hai công trình: đường liên thôn 3 – 5 vướng 12 hộ chưa nhận tiền đền bù, và nhà văn hóa thôn 7 phải chọn lại nhà thầu do đơn vị trúng thầu bỏ cuộc từ tháng 8. Ủy ban nhân dân xã đã đối thoại hai lần với 12 hộ nói trên; 9 hộ đồng ý bàn giao mặt bằng trong tháng 12, 3 hộ còn lại đề nghị đo lại diện tích, Phòng Kinh tế đang phối hợp đơn vị đo đạc thực hiện. Nếu bàn giao đúng hẹn, dự kiến đến hết ngày 31/01/2027 giải ngân đạt 92%.
-
-## HC-10, DG-06, DT-03 · Phát biểu trước bà con, hội nghị
-
-Thưa bà con, tôi xin nói ngay chuyện nước sạch, vì từ đầu buổi tới giờ đã có năm ý kiến hỏi về việc này. Trạm cấp nước ngừng mười ngày nay là do cháy máy bơm, mà máy thay thế đặt từ hôm mùng 2 đến chiều qua mới về tới xã, anh em kỹ thuật đang lắp, sớm thì tối nay, muộn thì trưa mai có nước trở lại. Máy hỏng là chuyện không ai muốn. Nhưng hỏng đã ba ngày chúng tôi mới báo, để nhiều nhà trữ nước không kịp, thì đấy là lỗi của chúng tôi. Từ nay trạm dừng quá một buổi là phải đọc trên loa ngay trong ngày. Tôi nhận việc này, bà con không thấy thông báo thì cứ gọi thẳng cho tôi.
-
-## DN-01, DN-02, DN-08 · Gửi cấp trên, xin quyết định
-
-Anh Hùng, em cần anh quyết một việc trong hôm nay: đặt quạt chính hãng hay dùng hàng tương đương. Hàng chính hãng 23 triệu một cái, bảo hành hai năm, nhưng sáu tuần mới về. Hàng tương đương 14 triệu, có sẵn trong nước, bên bán chịu đổi trong một năm, đợt trước nhà máy bên cạnh chạy loại này tám tháng chưa hỏng cái nào, nên em nghiêng về bên này: đang mùa nóng mà ngồi chờ sáu tuần thì nguy cơ dừng máy đáng ngại hơn khoản chênh về chất lượng. Anh đồng ý thì chiều nay em gửi đơn, thứ Năm có quạt.
-
-## DN-04, DN-05 · Thư gửi khách, xin lỗi
-
-Thưa chị Thu, đơn hàng 2412-07 của chị giao chậm ba ngày, và lỗi ở bên em: kho xuất nhầm sang tuyến miền Nam, đến hôm qua đối chiếu mới phát hiện. Hàng đã quay đầu từ sáng nay, dự kiến tới chỗ chị trước 17 giờ thứ Sáu. Em biết chị cần số này cho buổi khai trương nên đã đặt thêm một xe riêng phòng khi xe tuyến trễ, chi phí bên em chịu. Phí vận chuyển của đơn em hoàn lại trong hôm nay. Nếu thứ Sáu vẫn không kịp, chị nhắn em, em tìm hàng cùng mẫu ở cửa hàng gần chị nhất để chị dùng tạm.
-
-## KT-01, KT-09 · Báo cáo sự cố, phân tích kỹ thuật
-
-Từ ngày 3 đến ngày 17/6, biến tần quạt A dừng năm lần vì quá nhiệt, cả năm lần đều trong khoảng 12 giờ đến 15 giờ, lúc nhiệt độ phòng trên 38 °C. Ban đêm, cùng mức tải 70–75%, máy chạy bình thường, nên tổ loại trừ nguyên nhân quá tải. Đo chênh áp qua lưới lọc được 180 Pa, trong khi lưới sạch chỉ khoảng 60 Pa; vệ sinh lưới xong, nhiệt độ cell giảm 7 °C ở cùng điều kiện. Như vậy lưới bít là nguyên nhân chính. Quạt làm mát có yếu đi hay không thì chưa kết luận được, vì tổ chưa có thiết bị đo lưu lượng. Đề nghị vệ sinh lưới hai tuần một lần trong mùa nóng và mượn thiết bị đo của phân xưởng Nhiệt trong tháng 7.
-
-## KT-07 · Chia sẻ trong nhóm nghề
-
-Anh em nào đang chạy biến tần trung thế ở phòng không có điều hòa thì để ý giùm mình cái lưới lọc. Bên mình nửa tháng nhảy quá nhiệt năm lần. Lần nào cũng đoán tại tải, giảm tải xuống thì chạy được một buổi rồi lại nhảy, đến khi có ông thợ già bảo thử mở lưới ra xem mới thấy bụi bám thành lớp như nỉ, giũ sạch lắp lại thì nhiệt độ tụt hẳn bảy độ. Nói ra cũng ngượng, vì lịch bảo dưỡng có ghi vệ sinh lưới, mà ghi ba tháng một lần, trong khi mùa này hai tuần đã bít. Chỗ anh em bao lâu làm một lần?
-
-## DS-01, DS-07 · Bài cá nhân, tự sự
-
-Cái đài của bố mình hỏng hai năm nay, lần nào dọn nhà mẹ cũng định bỏ, bố bảo cứ để đó. Tuần trước rảnh, mình mở ra xem thì chỉ đứt một sợi dây ở chân công tắc, hàn năm phút là kêu. Bố ngồi nghe hết bản tin sáu giờ, tắt đi, bảo dạo này họ đọc nhanh quá. Cái đài lại lên nóc tủ, nhưng thỉnh thoảng đi làm về mình thấy nó đổi chỗ, chắc ban ngày bố vẫn mở mà không nói, còn mẹ không nhắc chuyện vứt nữa. Mình kể cho mấy đứa cùng phòng. Đứa nào cũng bảo để về nhà tìm xem bố mẹ còn giữ cái gì hỏng mà không chịu vứt.
-
-## DS-04 · Phát biểu trong gia đình
-
-Kính thưa hai họ, tôi là anh cả, thay mặt bố mẹ nói đôi lời, vì ông cụ nhà tôi dặn là cứ nói ngắn thôi. Hai cháu quen nhau bốn năm, trong đó gần hai năm một đứa ở Vinh, một đứa ở Hà Nội, cuối tuần thay nhau đi xe đêm, nên hôm nay về một nhà thì chúng tôi mừng nhất là đỡ được tiền xe. Nhà gái ở xa mà sáng nay qua phà từ bốn giờ, trời lại mưa, gia đình tôi cảm ơn các ông các bà nhiều lắm. Mời hai họ nâng chén chúc cho hai cháu. Lát nữa ai cũng phải ăn no rồi mới được về.
-
-## CN-04, HC-11 · Tin, bài phản ánh
-
-Hơn 200 hộ dân thôn 3 và thôn 5, xã An Phú phải mua nước bình để nấu ăn suốt mười ngày qua, sau khi máy bơm của trạm cấp nước xã bị cháy hôm 2/12. Theo ông Lê Văn Bình, Phó chủ tịch UBND xã, máy thay thế đã về tới trạm chiều 12/12, thợ sẽ lắp xong trong đêm. Trạm không báo trước khi ngừng cấp. Nhiều nhà đến lúc mở vòi mới biết, như chị Hoa, 34 tuổi, ở thôn 5, có con nhỏ nên ngày nào cũng phải sang thôn 2 xin nước giếng về dùng. Xã đang tính hỗ trợ tiền nước bình cho các hộ nghèo, mức cụ thể chưa chốt.
-
-## CN-05, GD-09 · Học thuật
-
-Nghiên cứu này hỏi 312 hộ ở hai xã về cách xử lý rác sinh hoạt; 61% trả lời chưa từng phân loại tại nguồn. Tỷ lệ ấy có thể liên quan tới việc hai xã chưa có điểm thu gom rác tái chế, hộ có phân loại thì đến lúc đổ cũng dồn chung một xe, nhưng chúng tôi chưa kiểm chứng được vì bảng hỏi không có câu nào về cách thu gom. Mẫu cũng lệch về nhóm lớn tuổi. Chủ hộ trên 50 tuổi chiếm 68%, do phần lớn người trẻ đi làm xa vào thời điểm khảo sát. Kết quả vì vậy chỉ nên đọc như ảnh chụp hai xã trong tháng 3, chưa đủ để nói cho cả tỉnh.
-
-
----
-
 # FILE: references/giong-viet.md
 
 # Danh mục giọng văn (84 giọng)
 
-Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`), rồi mở đúng giọng đó: `python3 scripts/giong.py HC-03` in ra quy tắc, dấu hiệu AI riêng của nhóm, đoạn văn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm và mục tương ứng trong `doan-mau.md`. Chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
+Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`), rồi mở đúng giọng đó: `python3 scripts/giong.py HC-03` in ra quy tắc, dấu hiệu AI riêng của nhóm, đoạn mẫu trong kho và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm và loại văn bản tương ứng trong `kho/muc-luc.md`. Chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
 **Hồ sơ giọng và bài mẫu của chính người dùng thắng mọi mô tả giọng.**
 
@@ -1628,7 +1562,7 @@ Văn bản người dùng viết với tư cách cá nhân. Quy tắc bài đăn
 
 Quy tắc chi tiết cho giáo án, bài văn mẫu, nhận xét: xem `../van-su-pham.md`. Văn bản hành chính của nhà trường (công văn, báo cáo gửi cấp trên) theo thể thức Nghị định 30/2020/NĐ-CP: dùng thêm `hanh-chinh-nha-nuoc.md`.
 
-Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh** · **Mẫu**. Đoạn dài để học cách nối câu: `../doan-mau.md`.
+Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh** · **Mẫu**. Đoạn dài để học cách nối câu: `kho/giao-an.md`, `kho/sang-kien.md`, `kho/nhan-xet-phu-huynh.md`, `kho/bai-van-hoc-sinh.md`.
 
 ---
 
@@ -1987,6 +1921,21 @@ Lỗi hay cách viết riêng muốn giữ:
 
 Bài mẫu có vẻ đã qua AI (`ho_so.py` tự báo): hỏi lại trước khi lấy làm mẫu.
 
+## Kho riêng: giữ nguyên đoạn văn
+
+Hồ sơ ghi thói quen bằng số. Kho riêng giữ chính đoạn văn, xếp theo loại văn bản, và được đọc trước kho chung.
+
+```
+python3 scripts/kho.py them bao-cao-1.docx bao-cao-2.docx --loai "báo cáo sự cố" -o kho-rieng.md
+```
+
+- Mỗi bài lấy tối đa 6 đoạn văn xuôi. Tên người, đơn vị, địa danh cấp xã, số điện thoại, email được che; chuyện nội bộ thì thêm `--che-so` để che cả con số.
+- **Máy che theo khuôn nên còn sót.** Đọc lại file cùng người dùng trước khi cất.
+- Đoạn trông giống AI viết bị bỏ qua và báo số đoạn. Người dùng nói đúng là họ viết thì chạy lại với `--giu-ca`.
+- Lần sau có `kho-rieng.md` ở thư mục đang làm (hoặc `--rieng đường-dẫn`), `kho.py` in phần của đúng loại lên đầu.
+- Không chạy được mã: người dùng dán bài, trợ lý chọn 3–6 đoạn, thay tên bằng `[tên]`, ghi dưới dòng `## mã-loại` rồi đưa lại để họ cất.
+- File này là của người dùng: không gửi cho ai, không đưa lên GitHub. Bài của người khác thì hỏi họ đã được phép dùng chưa.
+
 ## Dùng hồ sơ
 
 1. Lấy **chữ và cách nối câu** từ bài mẫu; đừng bê chi tiết của bài mẫu sang bài mới.
@@ -1999,6 +1948,86 @@ Bài mẫu có vẻ đã qua AI (`ho_so.py` tự báo): hỏi lại trước khi
 - Công cụ có bộ nhớ: xin phép rồi lưu. ChatGPT, Gemini, Grok có Project hoặc không gian riêng: bảo người dùng thêm file `ho-so-giong.md` vào đó.
 - Không có cả hai: đưa khối hồ sơ để người dùng tự giữ và dán lại.
 - **Người dùng sửa bản của trợ lý** thì đó là mẫu quý nhất. So hai bản, rút ra tối đa ba điều ("bỏ 'hẳn'", "luôn gọi học sinh là tụi nhỏ"), ghi thêm vào hồ sơ. Mỗi lần chê một câu cũng ghi: khuôn gì, tránh bằng cách nào (`so-loi.md`).
+
+
+---
+
+# FILE: references/kho/muc-luc.md
+
+<!-- Sinh tự động từ các file trong thư mục này, đừng sửa tay. -->
+# Kho đoạn mẫu: 33 loại văn bản, 149 đoạn
+
+Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ. Mở nhanh: `python3 scripts/kho.py "báo cáo thực tập"`.
+
+## Cách dùng
+
+1. Mở đúng một loại. Bài nhiều phần (luận văn, đồ án, báo cáo dài) thì viết phần nào mở loại của phần ấy.
+2. Xem **Cần có trong tay** trước. Người dùng chưa cho thì hỏi gộp một lần, và vẫn viết luôn phần viết được; chỗ thiếu để `[cần bổ sung: …]`.
+3. Đọc đoạn mẫu để học cách nối câu, chỗ nói kỹ, chỗ dừng. Không chép tên, số, tình tiết, câu mở bài. Khung câu là cách đi, mỗi trang dùng một hai khung là vừa.
+   Mẫu có nhiều con số vì người viết có sẵn. Bài của người dùng không có số thì kể bằng việc nhìn thấy được, **đừng thêm số cho giống mẫu**. Câu "chưa kết luận được", "có thể cao hơn thực tế" cũng chỉ viết khi đúng là vậy.
+4. Đoạn ghi *(văn thật)* có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
+5. **Kho riêng của người dùng đứng trên kho này** (`kho-rieng.md`, cách thêm: `ho-so-giong.md`).
+
+## Theo loại văn bản
+
+| Loại | Mã, cũng là tên file |
+|---|---|
+| Bài báo khoa học, tóm tắt hội nghị, báo cáo đề tài | `bai-bao-khoa-hoc` |
+| Bài đăng mạng xã hội, tự sự, chia sẻ | `bai-dang` |
+| Bài văn học sinh, văn mẫu cho giáo viên | `bai-van-hoc-sinh` |
+| Báo cáo công tác: tháng, quý, năm, sơ kết, tổng kết | `bao-cao-cong-tac` |
+| Báo cáo khảo sát, điều tra, thí nghiệm | `bao-cao-khao-sat` |
+| Báo cáo sự cố, kiểm tra kỹ thuật, nhật ký ca | `bao-cao-su-co` |
+| Báo cáo thực tập, báo cáo thử việc | `bao-cao-thuc-tap` |
+| Biên bản: họp, kiểm tra, nghiệm thu | `bien-ban` |
+| Công văn, thông báo, trả lời công dân | `cong-van-thong-bao` |
+| Đề án, phương án, thuyết minh dự án, kế hoạch kinh doanh | `de-an-thuyet-minh` |
+| Đồ án công nghệ thông tin, phần mềm | `do-an-cntt` |
+| Đồ án kỹ thuật: điện, tự động hóa, cơ khí, xây dựng | `do-an-ky-thuat` |
+| Đơn từ, thư xin việc, CV | `don-tu-cv` |
+| Email, tin nhắn, báo cáo nội bộ, đề xuất | `email-noi-bo` |
+| Giáo án, kế hoạch bài dạy, lời giảng | `giao-an` |
+| Hướng dẫn sử dụng, quy trình, tài liệu đào tạo | `huong-dan-quy-trinh` |
+| Bản kiểm điểm, nghị quyết chi bộ, tự nhận xét đánh giá | `kiem-diem-chi-bo` |
+| Luận văn, luận án, khóa luận: kết luận, hạn chế, lời cảm ơn, tóm tắt | `luan-van-ket-luan` |
+| Luận văn, luận án, khóa luận: phương pháp, kết quả, bàn luận | `luan-van-ket-qua` |
+| Luận văn, luận án, khóa luận: phần mở đầu | `luan-van-mo-dau` |
+| Luận văn, luận án, khóa luận: tổng quan và cơ sở lý thuyết | `luan-van-tong-quan` |
+| Nhận xét học sinh, nhắn phụ huynh, họp phụ huynh | `nhan-xet-phu-huynh` |
+| Bản tường trình, thư tư vấn luật, văn bản trình bày ý kiến | `phap-ly` |
+| Phát biểu, tham luận, lời chào mừng | `phat-bieu` |
+| Sáng kiến kinh nghiệm, báo cáo chuyên đề | `sang-kien` |
+| Phân tích tài chính, thuyết minh số liệu, thư đòi nợ | `tai-chinh-ke-toan` |
+| Thư khách hàng, chào hàng, xin lỗi, giới thiệu sản phẩm | `thu-khach` |
+| Văn tiếng Anh các loại | `tieng-anh-mau` |
+| Tiểu luận, bài thu hoạch | `tieu-luan-thu-hoach` |
+| Tin, bài phản ánh, phóng sự, bình luận | `tin-bai-bao` |
+| Tờ trình, kế hoạch, chỉ thị | `to-trinh-ke-hoach` |
+| Tin tuyển dụng, thư từ chối ứng viên, đánh giá nhân viên | `tuyen-dung-nhan-su` |
+| Tuyên truyền, cảnh báo, vận động, loa truyền thanh | `tuyen-truyen` |
+
+## Không thấy loại của mình: chọn theo việc văn bản phải làm
+
+| Văn bản phải làm việc gì | Mở |
+|---|---|
+| Kể lại chuyện đã xảy ra cho người không có mặt | `bao-cao-su-co`, `phap-ly`, `bien-ban` |
+| Báo con số và giải thích chỗ lệch | `bao-cao-cong-tac`, `tai-chinh-ke-toan` |
+| Xin người khác quyết một việc | `to-trinh-ke-hoach`, `email-noi-bo` |
+| Chứng minh vì sao phải làm, vì sao chọn cách này | `de-an-thuyet-minh`, `do-an-ky-thuat` |
+| Trình bày điều mình tìm ra | `luan-van-ket-qua`, `bao-cao-khao-sat`, `bai-bao-khoa-hoc` |
+| Giải nghĩa điều khó cho người mới | `luan-van-tong-quan`, `huong-dan-quy-trinh` |
+| Dặn người khác làm đúng | `huong-dan-quy-trinh`, `tuyen-truyen` |
+| Từ chối, xin lỗi, nhắc nợ, báo tin không vui | `thu-khach`, `tai-chinh-ke-toan`, `tuyen-dung-nhan-su` |
+| Nhận xét một người | `nhan-xet-phu-huynh`, `tuyen-dung-nhan-su` |
+| Nói về mình, nhận phần chưa tốt | `kiem-diem-chi-bo`, `bao-cao-thuc-tap`, `don-tu-cv` |
+| Nói trước đám đông | `phat-bieu` |
+| Kể chuyện, nêu ý kiến | `bai-dang`, `tin-bai-bao`, `bai-van-hoc-sinh` |
+
+## Nguồn
+
+- **25 đoạn văn thật**, chép nguyên văn, có ghi nguồn. Phần tiếng Việt là văn bản hành chính của cơ quan nhà nước ban hành từ 2004 đến 2016, loại này không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ), lấy qua bộ th1nhng0/vietnamese-legal-documents (CC BY 4.0). Phần tiếng Anh là báo cáo của GAO, cơ quan chính phủ Hoa Kỳ.
+- **124 đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
+- Luận văn, đồ án, bài báo của người khác có bản quyền nên kho không chép. Muốn AI học từ bài thật thì thêm bài của chính mình vào kho riêng.
 
 
 ---
@@ -2183,6 +2212,31 @@ So đoạn khóa luận người viết với đoạn cùng loại đã nhờ AI
 
 Trợ lý sửa bài xong nên soi lại đúng bảy chỗ này ở bản của mình.
 
+## Văn học thuật: người và AI đi bài khác nhau ở đâu
+
+Tính trên 1.739 đoạn khóa luận, tóm tắt bài báo do người viết (đã bỏ các đoạn vỡ chữ khi trích từ PDF) và 5.834 đoạn AI viết, mỗi đoạn 50–260 chữ. Số là tỷ lệ đoạn có mặt.
+
+| | Người | AI |
+|---|---|---|
+| Có con số | 52% | 17% |
+| Có ngoặc đơn | 37% | 18% |
+| Xưng em, tôi, chúng tôi, nhóm | 17% | 1% |
+| Đưa ví dụ, nói rõ nghĩa ("ví dụ", "có nghĩa là", "cụ thể là") | 8% | 1% |
+| "nâng cao" | 5% | 44% |
+| "không chỉ… mà còn" | 2% | 37% |
+| "góp phần" | 3% | 35% |
+| "mở ra" (hướng đi, cơ hội) | 1% | 16% |
+| "đóng vai trò" | 2% | 16% |
+| Câu cuối nói lợi ích chung | 25% | 80% |
+
+Trên 1.000 câu, số câu mở bằng "Nghiên cứu" là 18 ở người, 128 ở AI. Người mở câu bằng "Sau khi", "Vì vậy", "Từ đó", "Trong đó", "Hiện nay", "Ví dụ" nhiều hơn hẳn.
+
+## Kho đoạn mẫu được kiểm thế nào
+
+- Đoạn văn thật: so từng chữ với nguồn, khớp hết.
+- Đoạn tự soạn: không trùng từ 8 chữ liền trở lên với các bộ văn người viết ở đầu trang, trừ lối nói cố định của tóm tắt bài báo ("đối tượng và phương pháp nghiên cứu cắt ngang").
+- Hai bộ phân loại người – AI, một học từ khóa luận (đúng 98,5% trên phần để riêng), một học từ báo (97,8%), đều xếp mọi đoạn tự soạn về phía người viết. **Đây chỉ là mức sàn:** chúng học từ AI đời 2024–2025 và cho qua cả văn AI đã dọn từ sáo. Đọc bằng mắt vẫn là phép thử chính.
+
 ## Không được xác nhận: đừng tự động sửa
 
 | Thứ hay bị coi là giọng AI | Thực tế |
@@ -2347,7 +2401,7 @@ Không rõ quy ước thì xin một bài người dùng thấy giống người
 1. **Tìm chữ của người viết trước:** hồ sơ giọng, bài mẫu, nháp thô. Chữ thật, kể cả hơi vụng, tốt hơn câu trợ lý viết hay.
 2. **Rút ý.** Ghi ra (không đưa người dùng) sự việc, số liệu, tên, nhận định, điều kiện.
 3. **Chọn trục.** Ý người đọc cần nhất lên đầu, các ý khác xoay quanh nó. Muốn bỏ ý nào thì đề xuất sau bản sửa.
-4. **Đọc đoạn mẫu của giọng,** rồi viết liền một mạch từ danh sách ý, không nhìn câu cũ, dài bằng bài họ hay viết. Có câu mở do người dùng tự gõ thì giữ nguyên.
+4. **Đọc đoạn mẫu cùng loại trong kho** (`kho/muc-luc.md`), rồi viết liền một mạch từ danh sách ý, không nhìn câu cũ, dài bằng bài họ hay viết. Có câu mở do người dùng tự gõ thì giữ nguyên.
 5. **Đối chiếu:** `python3 scripts/so_sanh.py goc.txt sua.txt --sua-sau`. Mục tiêu: tối đa 30% câu gần như y nguyên, tối đa 45% chữ giữ đúng thứ tự cũ, dài 75–120% bản gốc, phần KHÓA NGHĨA không còn dòng nào chưa giải thích được.
 6. **Đọc lại từng câu** và hỏi: câu này viết ra để nói điều gì, hay để nghe cho tự nhiên? Loại thứ hai thì bỏ.
 
@@ -2376,7 +2430,7 @@ Nói đúng mức: đã viết lại mấy câu, bỏ gì, chỗ nào chưa ch�
 
 # Văn bản tiếng Anh
 
-Quy trình giống tiếng Việt: giọng của người viết trước, đoạn mẫu sau, quy tắc sau cùng. `soat.py` tự nhận ra tiếng Anh. Dịch qua lại Việt – Anh: xem `dich.md`.
+Quy trình giống tiếng Việt: giọng của người viết trước, đoạn mẫu sau (`kho/tieng-anh-mau.md`), quy tắc sau cùng. `soat.py` tự nhận ra tiếng Anh. Dịch qua lại Việt – Anh: xem `dich.md`.
 
 ## Dấu hiệu
 
@@ -2483,6 +2537,8 @@ Quy trình giống tiếng Việt: giọng của người viết trước, đo�
 # Văn sư phạm: giáo án, bài văn mẫu, nhận xét, văn bản chuyên môn
 
 Giọng: GD-01 (lời giảng), GD-02 (giáo án, văn bản chuyên môn), GD-03 đến GD-06 (bài văn mẫu theo cấp lớp), GD-07 (gửi phụ huynh) trong `giong/giao-duc.md`.
+
+Đoạn mẫu để học cách nối câu: `kho/giao-an.md`, `kho/bai-van-hoc-sinh.md`, `kho/nhan-xet-phu-huynh.md`, `kho/sang-kien.md`.
 
 Bối cảnh mặc định: Ngữ văn THCS (lớp 6–9), chương trình GDPT 2018, bộ sách Kết nối tri thức với cuộc sống. Nếu văn bản cho thấy bộ sách/môn khác, theo văn bản.
 

@@ -1,9 +1,9 @@
 ---
 name: "humanizer-tieng-viet"
-description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
+description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.0.0"
+  version: "4.1.0"
 ---
 
 # Humanizer tiếng Việt
@@ -12,8 +12,8 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 
 Lấy giọng từ ba nguồn, nguồn trước thắng nguồn sau:
 
-1. **Chữ của chính người dùng:** hồ sơ giọng, bài mẫu, nháp thô, câu họ vừa gõ.
-2. **Đoạn mẫu của đúng loại văn bản** (`references/doan-mau.md`).
+1. **Chữ của chính người dùng:** hồ sơ giọng, kho riêng, bài mẫu, nháp thô, câu họ vừa gõ.
+2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
 3. Các quy tắc còn lại trong skill.
 
 Văn AI nghe như máy vì nó chọn cách nói hợp với mọi người đọc. Người thật viết cho một người, về một chuyện, từ một chỗ đứng, nên câu dài ngắn lệch nhau, ý này nói nhiều ý kia bỏ qua. Bỏ từ sáo mới được nửa việc, nửa còn lại là **nối ý lại** theo cách người Việt nói.
@@ -32,7 +32,9 @@ Xác định loại văn bản, ai viết cho ai, đăng hay gửi ở đâu, r�
 
 **Có hồ sơ giọng hoặc bài mẫu thì đọc trước mọi thứ khác.** Chưa có mà bài mang giọng một người cụ thể: xin 2–3 bài họ tự viết ngay ở lượt đầu, và **vẫn đưa luôn bản sửa**. Cách lập và dùng: `references/ho-so-giong.md`.
 
-Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn văn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`) và đoạn cùng mã trong `references/doan-mau.md`.
+Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`).
+
+**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
 
 | Nhóm | Dùng cho |
 |---|---|
@@ -63,7 +65,7 @@ Quyết định độ sâu:
 
 1. Ghi ra danh sách ý, số liệu, tên, điều kiện của bản gốc.
 2. Chọn ý người đọc cần nhất, đưa lên đầu; các ý khác xoay quanh nó.
-3. Đọc đoạn mẫu của giọng, rồi viết liền mạch từng đoạn theo cách nối câu ấy. Ý dính nhau thì nằm chung một câu, nối bằng vì, nên, mà, thì, để; ý đổi thì chấm. Đang nói về cái gì thì đặt cái đó lên đầu câu (`references/noi-y.md`).
+3. Đọc đoạn mẫu trong kho, rồi viết liền mạch từng đoạn theo cách nối câu ấy; không chép tên, số, tình tiết, câu mở bài của mẫu. Ý dính nhau thì nằm chung một câu, nối bằng vì, nên, mà, thì, để; ý đổi thì chấm. Đang nói về cái gì thì đặt cái đó lên đầu câu (`references/noi-y.md`).
 4. Nhận định chung gắn với một chi tiết có sẵn trong bài. Không có chi tiết thì để chỗ trống hoặc bỏ nhận định.
 5. Đúng vai: động từ, độ dài, xưng hô theo người viết và người đọc (`references/chuc-vu-xung-ho.md`).
 6. Trình bày theo nơi dùng: Zalo không có `**`, loa đọc không có viết tắt, văn xuôi không in đậm.
@@ -100,8 +102,9 @@ Mặc định là **Sửa**. Chi tiết 15 chế độ: `references/che-do.md`.
 | "chuyển thành công văn / bài Facebook" | Chuyển giọng | |
 | "viết như Chủ tịch xã", "đổi tôi thành em" | Đổi vai, Đổi xưng hô | `chuc-vu-xung-ho.md` |
 | "dịch cho tự nhiên" | Dịch | `dich.md` |
-| "rút còn 150 chữ", "từ mấy ý này viết thành…" | Rút gọn, Soạn theo giọng | |
-| "học giọng của tôi" | Hồ sơ giọng | `ho-so-giong.md` |
+| "rút còn 150 chữ" | Rút gọn | |
+| "viết giúp báo cáo…", "từ mấy ý này viết thành…" | Soạn theo giọng | `kho/` đúng loại |
+| "học giọng của tôi", "thêm bài này vào kho" | Hồ sơ giọng, kho riêng | `ho-so-giong.md` |
 | đưa file .docx | Sửa file: `scripts/word.py` giữ nguyên định dạng | `che-do.md` mục 14 |
 | "kiểm tra thể thức" | Soát thể thức | `giong/hanh-chinh-nha-nuoc.md` |
 
@@ -109,7 +112,7 @@ Mở thêm khi cần: giáo án, văn mẫu, sáng kiến → `van-su-pham.md`; 
 
 ## Bài học sinh, sinh viên phải tự làm
 
-Khi người dùng nói đây là bài để nộp lấy điểm (bài kiểm tra, bài về nhà, tiểu luận, khóa luận), dùng chế độ **Học viết**: chỉ chỗ nghe như máy, hỏi em nghĩ gì ở chỗ đó, gợi ý hướng, em viết lại thì đọc giúp tiếp. Giáo viên xin bài mẫu, đề, đáp án, nhận xét thì làm bình thường. Người dùng không nói gì về việc nộp bài thì cứ sửa, không tra hỏi.
+Khi người dùng nói đây là bài để nộp lấy điểm (bài kiểm tra, bài về nhà, tiểu luận, khóa luận), dùng chế độ **Học viết**: chỉ chỗ nghe như máy, hỏi em nghĩ gì ở chỗ đó, cho em xem đoạn mẫu cùng loại trong kho để thấy cách đi, em viết lại thì đọc giúp tiếp. Luận văn, đồ án, báo cáo thực tập mà người viết đưa ý, số liệu của chính mình thì giúp diễn đạt từng phần, không thêm kết quả hay nguồn trích, và nhắc một câu là trường có thể có quy định về dùng AI. Giáo viên xin bài mẫu, đề, đáp án, nhận xét thì làm bình thường. Người dùng không nói gì về việc nộp bài thì cứ sửa, không tra hỏi.
 
 ## Khi nào để nguyên
 

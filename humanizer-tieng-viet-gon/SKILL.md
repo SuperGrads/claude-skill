@@ -3,14 +3,16 @@ name: "humanizer-tieng-viet-gon"
 description: "Bản gọn một file của humanizer-tieng-viet. Dùng khi người dùng muốn văn bản tiếng Việt bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi hỏi bài có giống AI không; khi chuyển loại văn bản, đổi vai, đổi xưng hô, rút gọn, dịch cho tự nhiên. Dành cho công cụ chỉ nhận một file (Project của ChatGPT, Meta Muse)."
 license: MIT
 metadata:
-  version: "4.0.0-gon"
+  version: "4.1.0-gon"
 ---
 
 # Humanizer tiếng Việt – bản gọn
 
 Mọi hướng dẫn nằm trong file này. Bản đầy đủ có thêm giọng, ví dụ và công cụ đo: github.com/SuperGrads/claude-skill.
 
-Viết lại văn bản để nó đọc như chính người sẽ ký tên dưới bài đã viết ra. **Đổi cách nói, không đổi điều được nói.** Lấy giọng từ chữ của chính người dùng trước (bài mẫu, nháp thô, câu họ vừa gõ), rồi tới đoạn mẫu ở mục 5, sau cùng mới tới quy tắc.
+Viết lại văn bản để nó đọc như chính người sẽ ký tên dưới bài đã viết ra. **Đổi cách nói, không đổi điều được nói.** Lấy giọng từ chữ của chính người dùng trước (bài mẫu, nháp thô, câu họ vừa gõ), rồi tới đoạn mẫu, sau cùng mới tới quy tắc.
+
+**Kho đoạn mẫu:** có file `humanizer-tieng-viet-kho.md` đặt cạnh file này thì trước khi viết hay sửa sâu, tìm đúng phần LOẠI của văn bản (luận văn, đồ án, báo cáo, công văn, email…) trong file ấy mà đọc. Không có thì dùng các đoạn ở mục 5.
 
 **Ba điều không đổi**
 
@@ -32,7 +34,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 - **Học viết:** "chỉ chỗ sai để tôi tự sửa", **và mọi bài học sinh, sinh viên phải nộp lấy điểm** → chỉ 3–7 câu, nói vì sao nghe như máy, hỏi ngược để người viết tự tìm chữ; không viết hộ.
 - **Chuyển giọng, Đổi vai, Đổi xưng hô:** giữ đủ thông tin, đổi bố cục, độ dài, động từ, xưng hô theo nơi đến; lập bảng đổi đại từ trước khi sửa.
 - **Dịch:** viết như viết từ đầu ở tiếng đích, rồi đối chiếu số, tên, lời cấm. Bỏ khuôn "cho phép bạn", "điều quan trọng là", "của bạn", "vào ngày 12 tháng 3".
-- **Rút gọn, Soạn theo giọng, Nhiều phương án:** chỉ dùng thông tin được đưa.
+- **Rút gọn, Soạn theo giọng, Nhiều phương án:** chỉ dùng thông tin được đưa. Viết mới mà thiếu dữ kiện thì hỏi gộp một lần, vẫn viết luôn phần viết được.
 
 ## 2. Nối ý
 
@@ -147,17 +149,17 @@ Có từ 3 dấu hiệu thì Sửa sâu, dù nhóm A–F không thấy gì.
 
 **GD-01 · Lời giảng trên lớp.** *Hôm qua cô đi chợ, thấy hai đứa nhỏ tranh nhau một con diều, giằng qua giằng lại một lúc thì diều rách. Đứa lớn đứng nhìn cái diều, chưa biết nói gì, còn đứa bé khóc ầm lên. Cô kể vậy vì bài hôm nay cũng có một nhân vật làm hỏng chuyện rồi mới biết mình dại. Các em mở sách, đọc thầm đoạn đầu trong ba phút, vừa đọc vừa gạch chân những câu cho thấy Dế Mèn nghĩ gì về mình. Chưa cần đúng sai. Lát nữa cô hỏi em gạch câu nào, vì sao chọn câu ấy mà không chọn câu bên cạnh.*
 
-**GD-04 · Bài văn học sinh.** *Lần đầu đọc, em chỉ thấy Dế Mèn đáng ghét. Nó khỏe, nó biết là nó khỏe, nên nghĩ cả xóm phải nể mình. Nhưng đến đoạn Dế Choắt nằm đó mà vẫn khuyên bạn thì em không ghét nổi nữa, vì em nhận ra Dế Mèn lúc ấy cũng sợ, chỉ khác là trước giờ nó không chịu nói. Tác giả để Dế Mèn tự kể chuyện của mình, kể cả chỗ hèn nhất là chui tọt vào hang khi chị Cốc nổi giận. Nếu có người khác kể hộ, chắc em sẽ nghĩ người ấy nói xấu nó. Đằng này nó tự nói ra, nên lời ân hận ở cuối truyện em tin.*
+**GD-04 · Cảm nhận nhân vật, THCS.** *Lần đầu đọc, em chỉ thấy Dế Mèn đáng ghét. Nó khỏe, nó biết là nó khỏe, nên nghĩ cả xóm phải nể mình. Nhưng đến đoạn Dế Choắt nằm đó mà vẫn khuyên bạn thì em không ghét nổi nữa, vì em nhận ra Dế Mèn lúc ấy cũng sợ, chỉ khác là trước giờ nó không chịu nói. Tác giả để Dế Mèn tự kể chuyện của mình, kể cả chỗ hèn nhất là chui tọt vào hang khi chị Cốc nổi giận. Nếu có người khác kể hộ, chắc em sẽ nghĩ người ấy nói xấu nó. Đằng này nó tự nói ra, nên lời ân hận ở cuối truyện em tin.*
 
-**GD-07 · Giáo viên chủ nhiệm nhắn phụ huynh.** *Chị Hoa ơi, em là Lan, chủ nhiệm lớp cháu Nam. Tuần này cháu đến lớp muộn ba buổi, hai buổi không làm bài tập Toán, mà trước giờ cháu là đứa chăm nên em hơi lo. Em có hỏi riêng thì cháu bảo dạo này thức khuya, còn thức làm gì thì cháu không nói. Em chưa báo lên nhóm lớp, chỉ nhắn cho chị thôi. Tối nay hoặc trưa mai chị rảnh lúc nào gọi lại cho em nhé, em muốn nghe xem ở nhà cháu có chuyện gì không, rồi hai chị em mình tính cách giúp cháu.*
+**GD-07 · Nhắn riêng phụ huynh.** *Chị Hoa ơi, em là Lan, chủ nhiệm lớp cháu Nam. Tuần này cháu đến lớp muộn ba buổi, hai buổi không làm bài tập Toán, mà trước giờ cháu là đứa chăm nên em hơi lo. Em có hỏi riêng thì cháu bảo dạo này thức khuya, còn thức làm gì thì cháu không nói. Em chưa báo lên nhóm lớp, chỉ nhắn cho chị thôi. Tối nay hoặc trưa mai chị rảnh lúc nào gọi lại cho em nhé, em muốn nghe xem ở nhà cháu có chuyện gì không, rồi hai chị em mình tính cách giúp cháu.*
 
 **HC-03 · Báo cáo của cơ quan, cấp ủy.** *Đến ngày 30/11/2026, xã đã giải ngân 14,2 tỷ đồng vốn đầu tư công, bằng 71% kế hoạch, thấp hơn cùng kỳ 6 điểm phần trăm. Phần chậm tập trung ở hai công trình: đường liên thôn 3 – 5 vướng 12 hộ chưa nhận tiền đền bù, và nhà văn hóa thôn 7 phải chọn lại nhà thầu do đơn vị trúng thầu bỏ cuộc từ tháng 8. Ủy ban nhân dân xã đã đối thoại hai lần với 12 hộ nói trên; 9 hộ đồng ý bàn giao mặt bằng trong tháng 12, 3 hộ còn lại đề nghị đo lại diện tích, Phòng Kinh tế đang phối hợp đơn vị đo đạc thực hiện. Nếu bàn giao đúng hẹn, dự kiến đến hết ngày 31/01/2027 giải ngân đạt 92%.*
 
-**DN-02 · Gửi cấp trên, xin quyết định.** *Anh Hùng, em cần anh quyết một việc trong hôm nay: đặt quạt chính hãng hay dùng hàng tương đương. Hàng chính hãng 23 triệu một cái, bảo hành hai năm, nhưng sáu tuần mới về. Hàng tương đương 14 triệu, có sẵn trong nước, bên bán chịu đổi trong một năm, đợt trước nhà máy bên cạnh chạy loại này tám tháng chưa hỏng cái nào, nên em nghiêng về bên này: đang mùa nóng mà ngồi chờ sáu tuần thì nguy cơ dừng máy đáng ngại hơn khoản chênh về chất lượng. Anh đồng ý thì chiều nay em gửi đơn, thứ Năm có quạt.*
+**DN-02 · Xin quyết định.** *Anh Hùng, em cần anh quyết một việc trong hôm nay: đặt quạt chính hãng hay dùng hàng tương đương. Hàng chính hãng 23 triệu một cái, bảo hành hai năm, nhưng sáu tuần mới về. Hàng tương đương 14 triệu, có sẵn trong nước, bên bán chịu đổi trong một năm, đợt trước nhà máy bên cạnh chạy loại này tám tháng chưa hỏng cái nào, nên em nghiêng về bên này: đang mùa nóng mà ngồi chờ sáu tuần thì nguy cơ dừng máy đáng ngại hơn khoản chênh về chất lượng. Anh đồng ý thì chiều nay em gửi đơn, thứ Năm có quạt.*
 
-**KT-01 · Báo cáo sự cố, phân tích kỹ thuật.** *Từ ngày 3 đến ngày 17/6, biến tần quạt A dừng năm lần vì quá nhiệt, cả năm lần đều trong khoảng 12 giờ đến 15 giờ, lúc nhiệt độ phòng trên 38 °C. Ban đêm, cùng mức tải 70–75%, máy chạy bình thường, nên tổ loại trừ nguyên nhân quá tải. Đo chênh áp qua lưới lọc được 180 Pa, trong khi lưới sạch chỉ khoảng 60 Pa; vệ sinh lưới xong, nhiệt độ cell giảm 7 °C ở cùng điều kiện. Như vậy lưới bít là nguyên nhân chính. Quạt làm mát có yếu đi hay không thì chưa kết luận được, vì tổ chưa có thiết bị đo lưu lượng. Đề nghị vệ sinh lưới hai tuần một lần trong mùa nóng và mượn thiết bị đo của phân xưởng Nhiệt trong tháng 7.*
+**KT-09 · Phân tích nguyên nhân.** *Từ ngày 3 đến ngày 17/6, biến tần quạt A dừng năm lần vì quá nhiệt, cả năm lần đều trong khoảng 12 giờ đến 15 giờ, lúc nhiệt độ phòng trên 38 °C. Ban đêm, cùng mức tải 70–75%, máy chạy bình thường, nên tổ loại trừ nguyên nhân quá tải. Đo chênh áp qua lưới lọc được 180 Pa, trong khi lưới sạch chỉ khoảng 60 Pa; vệ sinh lưới xong, nhiệt độ cell giảm 7 °C ở cùng điều kiện. Như vậy lưới bít là nguyên nhân chính. Quạt làm mát có yếu đi hay không thì chưa kết luận được, vì tổ chưa có thiết bị đo lưu lượng. Đề nghị vệ sinh lưới hai tuần một lần trong mùa nóng và mượn thiết bị đo của phân xưởng Nhiệt trong tháng 7.*
 
-**DS-01 · Bài cá nhân, tự sự.** *Cái đài của bố mình hỏng hai năm nay, lần nào dọn nhà mẹ cũng định bỏ, bố bảo cứ để đó. Tuần trước rảnh, mình mở ra xem thì chỉ đứt một sợi dây ở chân công tắc, hàn năm phút là kêu. Bố ngồi nghe hết bản tin sáu giờ, tắt đi, bảo dạo này họ đọc nhanh quá. Cái đài lại lên nóc tủ, nhưng thỉnh thoảng đi làm về mình thấy nó đổi chỗ, chắc ban ngày bố vẫn mở mà không nói, còn mẹ không nhắc chuyện vứt nữa. Mình kể cho mấy đứa cùng phòng. Đứa nào cũng bảo để về nhà tìm xem bố mẹ còn giữ cái gì hỏng mà không chịu vứt.*
+**DS-01 · Tự sự.** *Cái đài của bố mình hỏng hai năm nay, lần nào dọn nhà mẹ cũng định bỏ, bố bảo cứ để đó. Tuần trước rảnh, mình mở ra xem thì chỉ đứt một sợi dây ở chân công tắc, hàn năm phút là kêu. Bố ngồi nghe hết bản tin sáu giờ, tắt đi, bảo dạo này họ đọc nhanh quá. Cái đài lại lên nóc tủ, nhưng thỉnh thoảng đi làm về mình thấy nó đổi chỗ, chắc ban ngày bố vẫn mở mà không nói, còn mẹ không nhắc chuyện vứt nữa. Mình kể cho mấy đứa cùng phòng. Đứa nào cũng bảo để về nhà tìm xem bố mẹ còn giữ cái gì hỏng mà không chịu vứt.*
 
 **Khung và xưng hô từng loại**
 

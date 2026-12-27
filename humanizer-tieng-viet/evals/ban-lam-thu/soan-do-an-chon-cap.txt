@@ -1,0 +1,5 @@
+=====
+Động cơ bơm có công suất 22 kW, điện áp 380 V, dòng điện ghi trên nhãn là 42 A. Tuyến cáp đi ngầm, dài 60 m. Sau khi hiệu chỉnh, cáp 6 mm² chịu được 44 A, chỉ nhỉnh hơn dòng của động cơ nên gần như không còn dự phòng, trong khi cáp 10 mm² chịu được 59 A. Về sụt áp, cả hai loại đều nằm trong mức cho phép 5%, cáp 6 mm² là 3,8% và cáp 10 mm² là 2,2%, vì vậy sụt áp không phải điều kiện quyết định. Đồ án chọn cáp 10 mm² và aptomat 63 A.
+=====
+Người lạ đọc câu đầu sẽ hiểu: đang chọn cáp cho động cơ bơm 22 kW, dòng 42 A.
+Cần xem lại một chỗ trước khi nộp: aptomat 63 A đang lớn hơn dòng cho phép của cáp 10 mm² (59 A). Bạn kiểm tra lại, hoặc nói rõ phần bảo vệ quá tải do rơ le nhiệt đảm nhận.

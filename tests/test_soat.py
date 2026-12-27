@@ -3,7 +3,7 @@ import json, os, re, subprocess, sys, tempfile, unittest
 GOC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "humanizer-tieng-viet")
 S = os.path.join(GOC, "scripts")
 sys.path.insert(0, S)
-import soat, so_sanh, ho_so, giong
+import soat, so_sanh, ho_so, giong, kho
 
 AI = """Trong bối cảnh xã hội hiện đại ngày nay, việc đọc sách đóng vai trò vô cùng quan trọng. Đọc sách không chỉ giúp chúng ta mở mang kiến thức mà còn bồi dưỡng tâm hồn. Bên cạnh đó, đọc sách còn rèn luyện tư duy, khả năng tập trung và trí tưởng tượng. Tóm lại, mỗi chúng ta hãy hình thành thói quen đọc sách mỗi ngày."""
 NGUOI = """Sáng nay xe hỏng giữa đường liên xã, dắt bộ gần cây số mới tới tiệm. Ông thợ bảo bugi đen sì, thay cái mới 50 nghìn. Đến trường muộn mất tiết một."""
@@ -33,6 +33,13 @@ class DauHieu(unittest.TestCase):
         self.assertIn("K7", ma("Hội thảo diễn ra vào ngày 12 tháng 3 tại Hà Nội."))
         self.assertIn("K2", ma("Nhà trường có vai trò lớn trong việc giảm rác thải."))
         self.assertIn("K8", ma("Phần mềm cho phép giáo viên chấm bài trên máy."))
+
+    def test_trich_dan_so_trong_van_hoc_thuat(self):
+        t = "Về thời gian đọc ở nhà, [4] và [9] cho cùng kết quả, riêng [7] thì khác."
+        for g in ("CN-05", "GD-09", "EN-06"):
+            self.assertEqual(soat.soat(t, giong=g)["chan"], [], g)
+        self.assertTrue(soat.soat(t, giong="DS-01")["chan"])  # bài đăng mà còn [4] là chép sót từ công cụ
+        self.assertTrue(soat.soat(t + " Kết quả này đã rõ【3†source】.", giong="CN-05")["chan"])
 
     def test_dau_vet_ky_thuat(self):
         t = "Chắc chắn rồi! Kính gửi [Tên người nhận], **trân trọng** cảm ơn. Nếu bạn muốn, mình có thể viết thêm bản ngắn."
@@ -103,8 +110,7 @@ class NhipVaKhuon(unittest.TestCase):
         self.assertTrue(co(day))
         self.assertIn("mà", co(day)[0])
         self.assertTrue(co(day + "\n\n" + day, "CN-04"))  # bài báo còn ít hơn nữa
-        mau = open(os.path.join(GOC, "references", "doan-mau.md"), encoding="utf-8").read()
-        doan = mau.split("## DS-01, DS-07")[1].split("\n", 1)[1].split("\n## ")[0]
+        doan = kho.theo_giong("DS-01")[1][0]["chu"]
         self.assertEqual(co(doan), [])
         self.assertLess(soat.mat_do_khau_ngu(doan)[0], 45)  # đoạn mẫu phải ở mức thường gặp, người dùng sẽ viết theo nó
 

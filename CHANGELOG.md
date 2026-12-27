@@ -2,6 +2,22 @@
 
 ## humanizer-tieng-viet
 
+### 4.1.0 (2026-12-27)
+
+**Mới**
+
+- **Kho đoạn mẫu** (`references/kho/`): 33 loại văn bản, 149 đoạn, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng. Mỗi loại một file gồm cách người viết đi bài, điều cần hỏi trước khi viết, khung câu, đoạn mẫu, chỗ AI hay lộ. Loại không có trong kho thì chọn theo việc văn bản phải làm (`kho/muc-luc.md`). Thay `doan-mau.md`; 14 đoạn cũ nằm trong kho.
+- 25 đoạn là văn thật: 23 đoạn từ văn bản hành chính ban hành 2004–2016, 2 đoạn tiếng Anh từ báo cáo GAO, đều ghi nguồn. 124 đoạn do AI soạn, trong đó email, giáo án, biên bản, nhận xét học sinh chưa có bộ văn người viết để đối chiếu số đo; đã kiểm không trùng câu với các bộ khóa luận, báo, diễn đàn dùng để đo.
+- **Kho riêng** (`scripts/kho.py them`): thêm bài thật của người dùng, tự che tên người, đơn vị, địa danh cấp xã, số liên lạc; đoạn trông giống AI viết thì bỏ qua và báo.
+- `dist/humanizer-tieng-viet-kho.md`: kho gộp một file, đặt cạnh bản gọn hoặc bản một file.
+- Chế độ Soạn theo giọng nhận cả "viết giúp báo cáo, luận văn…": hỏi gộp điều còn thiếu một lần, viết từng phần, không thêm kết quả hay nguồn trích.
+- Thêm 6 bài kiểm thử về viết mới (58 bài), bài thử tự động cho kho.
+- Số liệu mới: văn học thuật của người và AI khác nhau ở cách đi bài (`so-lieu-doi-chieu.md`).
+
+**Sửa**
+
+- `soat.py` coi trích dẫn số như [4] trong luận văn, bài báo là vết của công cụ AI và chặn trả bài. Nay chỉ tính ở các loại văn bản khác.
+
 ### 4.0.0 (2026-12-26)
 
 **Mới**

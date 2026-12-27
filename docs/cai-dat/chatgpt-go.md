@@ -23,11 +23,11 @@ Giao diện tiếng Việt có thể gọi Project là "Dự án".
 
 1. Tải [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md). Bấm thẳng vào link chỉ mở ra trang chữ, nên trên máy tính hãy bấm chuột phải rồi chọn lưu liên kết (**Save link as…**), còn trên điện thoại thì nhấn giữ link rồi chọn tải xuống.
 2. Ở thanh bên của ChatGPT, rê chuột vào **Projects** rồi bấm dấu **+** (trên điện thoại chỉ cần bấm **+**), đặt tên, ví dụ "Sửa văn", và chọn **Create project**.
-3. Thêm file vừa tải vào Project.
+3. Thêm file vừa tải vào Project. Hay viết báo cáo, luận văn, công văn thì thêm cả [humanizer-tieng-viet-kho.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-kho.md), kho đoạn mẫu của 33 loại văn bản.
 4. Mở menu **•••** ở góc trên bên phải → **Project settings**, dán đoạn sau vào ô **Instructions**:
 
    ```text
-   Khi tôi nhờ sửa văn cho bớt giọng AI, chấm giọng AI, chuyển loại văn bản, đổi vai hoặc đổi xưng hô, hãy đọc hết file humanizer-tieng-viet-gon.md trong Project này rồi làm theo. Giữ đúng sự việc, số liệu và tên riêng trong bài của tôi. Chỗ nào thiếu thông tin thì ghi [cần bổ sung: …], không tự bịa.
+   Khi tôi nhờ sửa văn cho bớt giọng AI, chấm giọng AI, chuyển loại văn bản, đổi vai hoặc đổi xưng hô, hãy đọc hết file humanizer-tieng-viet-gon.md trong Project này rồi làm theo. Có file humanizer-tieng-viet-kho.md thì trước khi viết, tìm đúng phần LOẠI của văn bản đó mà đọc. Giữ đúng sự việc, số liệu và tên riêng trong bài của tôi. Chỗ nào thiếu thông tin thì ghi [cần bổ sung: …], không tự bịa.
    ```
 
 5. Khi cần sửa văn, mở cuộc trò chuyện mới trong Project này rồi dán bài vào. Cuộc trò chuyện nằm ngoài Project sẽ không dùng file.

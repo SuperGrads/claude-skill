@@ -69,6 +69,31 @@ So đoạn khóa luận người viết với đoạn cùng loại đã nhờ AI
 
 Trợ lý sửa bài xong nên soi lại đúng bảy chỗ này ở bản của mình.
 
+## Văn học thuật: người và AI đi bài khác nhau ở đâu
+
+Tính trên 1.739 đoạn khóa luận, tóm tắt bài báo do người viết (đã bỏ các đoạn vỡ chữ khi trích từ PDF) và 5.834 đoạn AI viết, mỗi đoạn 50–260 chữ. Số là tỷ lệ đoạn có mặt.
+
+| | Người | AI |
+|---|---|---|
+| Có con số | 52% | 17% |
+| Có ngoặc đơn | 37% | 18% |
+| Xưng em, tôi, chúng tôi, nhóm | 17% | 1% |
+| Đưa ví dụ, nói rõ nghĩa ("ví dụ", "có nghĩa là", "cụ thể là") | 8% | 1% |
+| "nâng cao" | 5% | 44% |
+| "không chỉ… mà còn" | 2% | 37% |
+| "góp phần" | 3% | 35% |
+| "mở ra" (hướng đi, cơ hội) | 1% | 16% |
+| "đóng vai trò" | 2% | 16% |
+| Câu cuối nói lợi ích chung | 25% | 80% |
+
+Trên 1.000 câu, số câu mở bằng "Nghiên cứu" là 18 ở người, 128 ở AI. Người mở câu bằng "Sau khi", "Vì vậy", "Từ đó", "Trong đó", "Hiện nay", "Ví dụ" nhiều hơn hẳn.
+
+## Kho đoạn mẫu được kiểm thế nào
+
+- Đoạn văn thật: so từng chữ với nguồn, khớp hết.
+- Đoạn tự soạn: không trùng từ 8 chữ liền trở lên với các bộ văn người viết ở đầu trang, trừ lối nói cố định của tóm tắt bài báo ("đối tượng và phương pháp nghiên cứu cắt ngang").
+- Hai bộ phân loại người – AI, một học từ khóa luận (đúng 98,5% trên phần để riêng), một học từ báo (97,8%), đều xếp mọi đoạn tự soạn về phía người viết. **Đây chỉ là mức sàn:** chúng học từ AI đời 2024–2025 và cho qua cả văn AI đã dọn từ sáo. Đọc bằng mắt vẫn là phép thử chính.
+
 ## Không được xác nhận: đừng tự động sửa
 
 | Thứ hay bị coi là giọng AI | Thực tế |

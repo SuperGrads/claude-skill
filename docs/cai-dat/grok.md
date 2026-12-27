@@ -16,7 +16,7 @@
 - Skill dùng được trong mọi cuộc trò chuyện của tài khoản.
 
 ## Nếu Grok không nhận file zip
-Import file [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) (bản đầy đủ gộp một file) hoặc [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (bản gọn).
+Import file [humanizer-tieng-viet-mot-file.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-mot-file.md) (bản đầy đủ gộp một file) hoặc [humanizer-tieng-viet-gon.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-gon.md) (bản gọn). Hai bản này không có kho đoạn mẫu; cần thì đính kèm [humanizer-tieng-viet-kho.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-kho.md) vào cuộc trò chuyện.
 
 ## Cập nhật
 Xóa skill cũ, import bản mới.

@@ -1,6 +1,6 @@
 # Danh mục giọng văn (84 giọng)
 
-Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`), rồi mở đúng giọng đó: `python3 scripts/giong.py HC-03` in ra quy tắc, dấu hiệu AI riêng của nhóm, đoạn văn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm và mục tương ứng trong `doan-mau.md`. Chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
+Chọn **một** giọng ở Bước 1 bằng mã (ví dụ `HC-03`), rồi mở đúng giọng đó: `python3 scripts/giong.py HC-03` in ra quy tắc, dấu hiệu AI riêng của nhóm, đoạn mẫu trong kho và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm và loại văn bản tương ứng trong `kho/muc-luc.md`. Chức vụ người viết và cách xưng hô chỉnh tiếp theo `chuc-vu-xung-ho.md`.
 
 **Hồ sơ giọng và bài mẫu của chính người dùng thắng mọi mô tả giọng.**
 

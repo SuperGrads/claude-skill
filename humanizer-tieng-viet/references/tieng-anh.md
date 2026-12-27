@@ -1,6 +1,6 @@
 # Văn bản tiếng Anh
 
-Quy trình giống tiếng Việt: giọng của người viết trước, đoạn mẫu sau, quy tắc sau cùng. `soat.py` tự nhận ra tiếng Anh. Dịch qua lại Việt – Anh: xem `dich.md`.
+Quy trình giống tiếng Việt: giọng của người viết trước, đoạn mẫu sau (`kho/tieng-anh-mau.md`), quy tắc sau cùng. `soat.py` tự nhận ra tiếng Anh. Dịch qua lại Việt – Anh: xem `dich.md`.
 
 ## Dấu hiệu
 

@@ -2,7 +2,7 @@
 
 Quy tắc chi tiết cho giáo án, bài văn mẫu, nhận xét: xem `../van-su-pham.md`. Văn bản hành chính của nhà trường (công văn, báo cáo gửi cấp trên) theo thể thức Nghị định 30/2020/NĐ-CP: dùng thêm `hanh-chinh-nha-nuoc.md`.
 
-Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh** · **Mẫu**. Đoạn dài để học cách nối câu: `../doan-mau.md`.
+Mỗi giọng: **Dùng khi** · **Xưng hô** · **Câu và từ** · **Tránh** · **Mẫu**. Đoạn dài để học cách nối câu: `kho/giao-an.md`, `kho/sang-kien.md`, `kho/nhan-xet-phu-huynh.md`, `kho/bai-van-hoc-sinh.md`.
 
 ---
 
