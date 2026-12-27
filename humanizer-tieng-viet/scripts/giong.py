@@ -47,7 +47,8 @@ def lay(ma):
         ra.append(m.group(0).strip())
     loai, doan = kho.theo_giong(ma)
     if doan:
-        ra.append("ĐOẠN MẪU (học cách nối câu, không chép chi tiết)\n" + "\n\n".join(f"### {d['ten']}\n\n{d['chu']}" for d in doan[:2]))
+        chon = doan[:2] + [d for d in reversed(doan[2:]) if d["that"]][:2]  # hai đoạn trong file loại, hai đoạn văn thật cùng giọng
+        ra.append("ĐOẠN MẪU (học cách nối câu, không chép chi tiết)\n" + "\n\n".join(f"### {d['ten']}\n\n{d['chu']}" for d in chon))
     if loai:
         ra.append("Kho cho giọng này, có thêm đoạn mẫu và cách đi bài: " + "; ".join(f"python3 scripts/kho.py {x['ma']}" for x in loai))
     m = re.search(rf"(?ms)^## [^\n]*\b{ma}\b[^\n]*\n.*?(?=^## |^---|\Z)", _doc("vi-du-mau.md"))

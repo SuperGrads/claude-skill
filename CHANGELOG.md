@@ -2,6 +2,29 @@
 
 ## humanizer-tieng-viet
 
+### 4.3.0 (2026-12-28)
+
+**Kho văn thật rộng gấp 10**
+
+- Nhập thêm 1.469 đoạn người viết thật, tất cả viết trước ngày 30/11/2022. Kho có 1.618 đoạn, trong đó 1.494 đoạn văn thật, đủ 33 loại văn bản, 25 môi trường. File cũ trong kho giữ nguyên, phần thêm nằm ở `references/kho/them/`.
+- Đoạn nào cũng ghi nguồn, giấy phép và nơi ra đời; địa chỉ đầy đủ ở `docs/nguon-kho.tsv`. Tên người đã che, lỗi gõ thấy rõ đã sửa, còn lại chép nguyên văn.
+- `kho.py --ve "bệnh viện"` lấy đúng đoạn của môi trường ấy; không nói gì thì mỗi nơi một đoạn. `giong.py` in thêm hai đoạn văn thật cùng giọng. Mục lục có bảng môi trường cho AI không chạy được mã.
+- `scripts/nhap_kho.py`: nhập một mẻ văn thật. Kiểm từng đoạn về nguồn, giấy phép, năm, tên riêng, độ dài, trùng lặp; sai một đoạn thì gọi tên đoạn đó và không ghi gì. Đây là cửa duy nhất vào kho chung.
+- Bài thêm vào kho riêng ghi được nơi nó ra đời (`--moi-truong "điện lực"`), để sau tìm theo nơi.
+
+**Kiểm trên mọi mẫu**
+
+- `tests/test_toan_kho.py` chạy qua từng đoạn trong kho, từng loại, từng file, từng mục trong sổ cái, thay cho cách thử trên một đoạn đại diện. Thêm đoạn mới thì đoạn đó tự được kiểm.
+- 59 bài kiểm thử: nay bài nào cũng phải có bản làm thử, và bản làm thử nào cũng phải đạt.
+
+**Sửa, nhờ chạy trên mọi mẫu mới thấy**
+
+- `soat.py` chặn nhầm người viết: "dữ liệu huấn luyện", "là một mô hình ngôn ngữ" trong đồ án; chữ Nhật, chữ Hán trong ngoặc; "hy vọng bài viết giúp ích" của người viết blog; "nếu bạn cần tài liệu mình sẽ gửi" trong thư; "câu hỏi hay thắc mắc"; "chỉ tiêu [22]". Luật có thêm ô `khong`: từ dùng đúng nghĩa đen ("ngọn lửa" trong báo cáo cháy, "thiết bị giám sát hành trình") thì bỏ qua. Đo lại trên sáu bộ bài AI viết (báo và khóa luận), mức bắt được gần như giữ nguyên (lệch nhiều nhất nửa điểm phần trăm).
+- Che tên trong kho riêng: chữ thường bị che nhầm thành tên ("em đã gửi" thành "em [tên] gửi"), chữ cuối đoạn trước nối với chữ đầu đoạn sau, tên ngành sau "Công ty" bị cắt đôi ("Công ty Xi măng…").
+- `kho.py them` làm rơi dấu "[…]" đứng riêng trong bài người dùng.
+- `build.py` sập khi mất đoạn mẫu mà bản gọn đang dùng; nay gọi tên đoạn bị mất.
+- Gói cho Perplexity giữ dưới 100 file, là mức Perplexity cho phép.
+
 ### 4.2.0 (2026-12-27)
 
 **Sửa lỗi làm mất dữ liệu**

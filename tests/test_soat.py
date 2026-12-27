@@ -68,6 +68,56 @@ class DauHieu(unittest.TestCase):
         self.assertEqual(soat.soat("...\n!!!")["lech"], [])
 
 
+class KhongBaoNham(unittest.TestCase):
+    """Chỗ người viết thật bị báo nhầm, tìm thấy khi chạy bộ soát trên cả kho văn thật. Mỗi mã có câu người viết phải được để yên và câu AI vẫn phải bị bắt."""
+    NGUOI = [
+        ("H3", None, "Người nộp thuế khai sai chỉ tiêu [22] thuế giá trị gia tăng còn được khấu trừ kỳ trước."),
+        ("H3", "KT-07", "Tên file nằm ở sys.argv[0], còn c[1] = a ^ msg[1] thì tính sau."),
+        ("H4", "KT-07", "Shift_JIS vẫn là một phần của cuộc sống. Hy vọng bài viết giúp ích cho các bạn trong công việc."),
+        ("H4", "DN-05", "Nếu bạn cần tài liệu mình sẽ gửi cho bạn nhé."),
+        ("H4", "DN-01", "Bạn có muốn mình ghi ra mấy chỗ hay lỗi không?"),
+        ("H5", "GD-09", "Em hỏi là lúc anh tạo dữ liệu huấn luyện thì mình dùng thư viện nào ạ?"),
+        ("H5", "GD-09", "BERT là một mô hình ngôn ngữ do Google đưa ra năm 2018."),
+        ("H5", "HC-03", "Tỉnh đã số hóa xong dữ liệu đến năm 2020, phần còn lại làm tiếp trong quý 3."),
+        ("H6", "DS-06", "Sau đó là màn giới thiệu bản thân （自己紹介）, nhiều người bảo đây là phần quan trọng."),
+        ("H6", "CN-05", "Chữ 生 nghĩa là sinh sống, sinh đẻ."),
+        ("A1", "CN-05", "Tỷ lệ thấp còi ở nhóm chứng không những không giảm mà còn tăng 0,9%."),
+        ("A1", "DS-07", "Thất vọng không phải là nó không đẹp mà là do mình tưởng tượng quá mức."),
+        ("A8", "GD-09", "Sóng không bao giờ đổi quá 6 cấp. Như vậy khi dự báo trước 12 giờ cần phải dùng biên độ 6 cấp."),
+        ("A8", "KT-07", "Lời khuyên là đừng làm như vậy, hãy bỏ ngay ý tưởng ấy."),
+        ("C4", "KT-08", "Khi phát hiện cháy thì ngọn lửa đã bùng lên dữ dội."),
+        ("C4", "HC-03", "Xe khách phải lắp thiết bị giám sát hành trình trước ngày 01/7."),
+        ("C4", "GD-02", "Học sinh quan sát bức tranh trong SGK rồi kể lại."),
+        ("C4", "KT-07", "Loại switch này có hành trình phím ngắn, lực ấn nhẹ."),
+        ("C4", "KT-04", "Đặt dây sát cạnh trên của các viên gạch rồi mới trát mạch vữa."),
+        ("C4", "HC-03", "Vỏ cây không chịu nổi nhiệt độ cao từ ngọn lửa táp trực tiếp vào thân."),
+        ("C8", "GD-08", "Giám khảo không được ghi, ký, đánh dấu hiệu trên bài thi."),
+        ("C10", "CN-05", "Trái lại, Card và Krueger chỉ ra rằng tăng lương tối thiểu không làm mất việc."),
+        ("E1", "KT-07", "Các bạn có câu hỏi hay thắc mắc thì để lại ở dưới."),
+        ("EN13", "EN-01", "The fix is in the last commit. Please let me know if it still fails on your side. I hope this helps."),
+        ("EN13", "EN-02", "I think a great question for us would be how long the old service has to stay up."),
+    ]
+    MAY = [
+        ("H3", "HC-03", "Tỷ lệ này tăng 12% so với năm trước [3]."), ("H4", "HC-10", "Nếu bạn muốn, mình có thể viết lại ngắn hơn."), ("H4", "HC-10", "Bạn có muốn mình soạn thêm bản cho phụ huynh không?"),
+        ("H4", None, "Hy vọng thông tin trên hữu ích cho bạn."), ("H5", None, "Là một mô hình ngôn ngữ, tôi không có ý kiến riêng."), ("H5", None, "Theo dữ liệu huấn luyện của tôi, giá là 5 triệu."),
+        ("H5", None, "Kiến thức của tôi chỉ cập nhật đến tháng 6/2024."), ("H6", None, "Nhà trường cần 提高 hiệu quả dạy học trong năm nay."),
+        ("A1", None, "Đọc sách không chỉ mở mang kiến thức mà còn nuôi dưỡng tâm hồn."), ("A1", None, "Thành công không phải là đích đến mà là hành trình."), ("A8", None, "Tóm lại, mỗi chúng ta cần phải giữ gìn môi trường."),
+        ("A8", None, "Như vậy, mỗi học sinh cần phải đọc sách mỗi ngày."), ("C4", None, "Thầy cô là người thắp lên ngọn lửa đam mê trong mỗi học trò."), ("C4", None, "Hành trình chinh phục tri thức còn dài."),
+        ("C4", None, "Kỷ luật là chìa khóa mở cánh cửa thành công."), ("C4", None, "Những viên gạch đầu tiên xây nên nền móng tri thức."), ("C5", None, "Hy vọng bài viết hữu ích với bạn."), ("C8", None, "Trường khánh thành thư viện, đánh dấu lần đầu tiên học sinh có chỗ đọc."), ("C10", None, "Nhiều nghiên cứu chỉ ra rằng ngủ sớm tốt cho sức khỏe."),
+        ("E1", None, "Câu hỏi hay! Máy bơm cần thay bi."), ("EN13", None, "Great question! The pump needs a new bearing."), ("EN13", "EN-02", "The report covers the second quarter. Let me know if you'd like me to adjust the tone."),
+    ]
+
+    def test_cau_nguoi_viet_duoc_de_yen(self):
+        for m, g, t in self.NGUOI:
+            with self.subTest(m, cau=t):
+                self.assertNotIn(m, ma(t, giong=g))
+
+    def test_cau_ai_van_bi_bat(self):
+        for m, g, t in self.MAY:
+            with self.subTest(m, cau=t):
+                self.assertIn(m, ma(t, giong=g))
+
+
 class NhipVaKhuon(unittest.TestCase):
     DEU = "\n\n".join("Nhà trường tổ chức buổi họp vào sáng thứ hai hằng tuần. Giáo viên trình bày kết quả giảng dạy của từng lớp học. "
                       "Tổ trưởng ghi lại ý kiến góp ý của các thành viên. Hiệu trưởng kết luận những nội dung cần thực hiện ngay." for _ in range(2))

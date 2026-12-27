@@ -158,7 +158,7 @@ class KhoRieng(Co):
         self.addCleanup(os.chdir, os.getcwd())
         os.chdir(self.d)
         with mock.patch.object(kho.os, "access", return_value=False):
-            self.assertEqual(kho.noi_ghi("gui-len/kho-rieng.md", None, None), "kho-rieng.md")
+            self.assertEqual(kho.noi_ghi("gui-len/kho-rieng.md", None), "kho-rieng.md")
         self.assertEqual(byte("kho-rieng.md"), byte("gui-len/kho-rieng.md"))
 
     def test_ghi_vao_file_da_co_van_keo_du_kho_gui_len(self):
@@ -242,7 +242,7 @@ class KhoLon(Co):
         mo = self.chay("kho.py", "bao-cao-su-co")
         self.assertIn("than ướt quá", mo)
         self.assertIn("ổ bi kẹt cứng", mo)
-        self.assertNotIn("--so", mo)
+        self.assertNotIn("--so", mo.split("=" * 40)[0])  # phần kho riêng, trước vạch
 
     def test_xem_them_doan(self):
         khoi = "\n\n".join(f"### bai-{i}, đoạn 1\n\nTuần {i} tôi đi kiểm tra kho số {i}, thấy thiếu {i} bao, hỏi ra thì hôm trước tổ khác mượn mà chưa ghi sổ, nên tôi ghi bù rồi báo lại cho người giữ kho biết." for i in range(1, 31))
@@ -390,6 +390,23 @@ class SoCai(Co):
         self.assertIn("đoạn này trùng ý", [x["vi"] for x in self.so()["da_bo"]])
         self.build("--kiem")
 
+    def test_mat_doan_ma_ban_gon_dang_dung_cung_goi_ten(self):
+        """Bản gọn lấy đoạn mẫu từ kho. Mất hết đoạn của giọng nó cần thì vẫn phải nói mất đoạn nào, không được sập giữa chừng."""
+        ma = re.findall(r"\{\{mau:([A-Z]{2}-\d\d)\}\}", doc(self.r, "humanizer-tieng-viet-gon", "mau.md"))[0]
+        ten = []
+        for g, _, fs in os.walk(self.kho):
+            for f in fs:
+                nd = doc(g, f)
+                khoi = [m for m in re.finditer(r"(?ms)^### .+?\n.*?(?=^### |^## |\Z)", nd) if ma in m.group(0).split("\n")[0]] if f != "muc-luc.md" else []
+                ten += [m.group(0).split("\n")[0][4:] for m in khoi]
+                for m in reversed(khoi):
+                    nd = nd[:m.start()] + nd[m.end():]
+                self.viet(os.path.join(g, f), nd)
+        self.assertTrue(ten)
+        ra = self.build("--kiem", ma=1)
+        self.assertNotIn("Traceback", ra)
+        self.assertTrue([t for t in ten if t in ra], ra)
+
     def test_viet_de_len_mot_doan_cung_la_mat(self):
         tep = "humanizer-tieng-viet/references/kho/bao-cao-su-co.md"
         self.sua(tep, "02 giờ 14", "03 giờ 15")
@@ -434,30 +451,30 @@ class SoCai(Co):
 
     def test_them_vao_kho_chung_chi_la_them_file(self):
         self.viet("bom.txt", BOM)
-        self.viet("quat.txt", QUAT)
         cu = {os.path.join(g, f): byte(os.path.join(g, f)) for g, _, fs in os.walk(self.kho) for f in fs if f != "muc-luc.md"}
-        n = int(re.search(r"(\d+) đoạn mẫu", doc(self.r, "README.md")).group(1))
-        goc = os.path.join(self.r, "humanizer-tieng-viet")
-        them = os.path.join(self.kho, "them")
-        ra = self.chay("kho.py", "them", "bom.txt", "--loai", "bao-cao-su-co", "-o", them + os.sep, ma=2, goc=goc)
-        self.assertIn("--nguon", ra)  # kho chung: đoạn nào cũng phải ghi nguồn
-        for f in ("bom.txt", "quat.txt"):
-            self.chay("kho.py", "them", f, "--loai", "bao-cao-su-co", "-o", them + os.sep, "--nguon", "Báo cáo số 12/BC-X, 2015", goc=goc)
+        dem = lambda: int(re.search(r"([\d.]+) đoạn mẫu", doc(self.r, "README.md")).group(1).replace(".", ""))
+        n, goc = dem(), os.path.join(self.r, "humanizer-tieng-viet")
+        ra = self.chay("kho.py", "them", "bom.txt", "--loai", "bao-cao-su-co", "-o", os.path.join(self.kho, "them") + os.sep, ma=2, goc=goc)
+        self.assertIn("nhap_kho.py", ra)  # kho chung chỉ có một cửa vào: cửa ấy đòi nguồn, giấy phép, môi trường và kiểm từng đoạn
+        for i, chu in enumerate((BOM, QUAT)):  # hai lần nhập, mỗi lần là file mới
+            d = {"loai": "bao-cao-su-co", "ten": f"Ghi ca thứ {i + 1}", "giong": "KT-01", "moi_truong": "nhà máy, an toàn lao động", "nguon": "Báo cáo số 12/BC-X, 2015",
+                 "dia_chi": "Báo cáo số 12/BC-X năm 2015", "giay_phep": "văn bản nhà nước", "nam": 2015, "chu": chu}
+            subprocess.run([sys.executable, "-B", os.path.join(self.r, "scripts", "nhap_kho.py"), self.viet(f"me-{i}.jsonl", json.dumps(d, ensure_ascii=False))], check=True, stdout=subprocess.DEVNULL)
         for p, b in cu.items():
             self.assertEqual(byte(p), b, p)
-        self.assertIn("than ướt quá", self.chay("kho.py", "bao-cao-su-co", goc=goc))
+        self.assertIn("than ướt quá", self.chay("kho.py", "bao-cao-su-co", "--ve", "than ùn ở phễu băng tải", goc=goc))
         self.build()
-        self.assertIn(f"{n + 2} đoạn mẫu", doc(self.r, "README.md"))
+        self.assertEqual(dem(), n + 2)
         self.build("--kiem")
         with zipfile.ZipFile(os.path.join(self.r, "humanizer-tieng-viet.zip")) as z:  # trong gói cài: gộp mỗi loại một file, để không vượt số file cho phép
             goi = [x for x in z.namelist() if "/kho/them/" in x]
-            self.assertEqual(len(goi), 1)
-            self.assertIn("ổ bi kẹt cứng", z.read(goi[0]).decode("utf-8"))
+            self.assertEqual(len(goi), len(set(goi)))
+            self.assertLessEqual(len(goi), len(self.so()["ma_loai"]))
+            self.assertIn("ổ bi kẹt cứng", z.read("humanizer-tieng-viet/references/kho/them/bao-cao-su-co.md").decode("utf-8"))
             z.extractall(self.p("cai"))
-        mo = self.chay("kho.py", "bao-cao-su-co", goc=self.p("cai", "humanizer-tieng-viet"))
+        mo = self.chay("kho.py", "bao-cao-su-co", "--ve", "quạt tủ điều khiển kẹt ổ bi", goc=self.p("cai", "humanizer-tieng-viet"))
         self.assertIn("ổ bi kẹt cứng", mo)
-        self.assertIn("Báo cáo số 12/BC-X", mo)
-        self.assertIn("ổ bi kẹt cứng", doc(self.r, "dist", "humanizer-tieng-viet-kho.md"))
+        self.assertIn("Báo cáo số 12/BC-X, 2015. Môi trường: nhà máy, an toàn lao động", mo)
 
     def test_kho_rieng_lot_vao_goi_thi_chan(self):
         with open(os.path.join(self.r, "humanizer-tieng-viet", "kho-rieng.md"), "w", encoding="utf-8") as f:

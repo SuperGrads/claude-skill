@@ -28,7 +28,7 @@ class BoBai(unittest.TestCase):
 
     def test_ban_lam_thu_dat(self):
         kq = chay.ket_qua(os.path.join(E, "ban-lam-thu"))
-        self.assertGreaterEqual(len(kq), 20)
+        self.assertEqual(set(kq), {b["ten"] for b in chay.bo_bai()}, "bài nào cũng phải có bản làm thử để kiểm")
         for b in chay.bo_bai():
             if b["ten"] in kq:
                 self.assertEqual([(mo, ct) for ok, mo, ct in chay.kiem(b, *kq[b["ten"]]) if not ok], [], b["ten"])

@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet"
 description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.2.0"
+  version: "4.3.0"
 ---
 > **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới `references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách "không chạy được mã". Kho đoạn mẫu nằm ở file riêng `humanizer-tieng-viet-kho.md`.
 
@@ -19,7 +19,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 Lấy giọng từ ba nguồn, nguồn trước thắng nguồn sau:
 
 1. **Chữ của chính người dùng:** hồ sơ giọng, kho riêng, bài mẫu, nháp thô, câu họ vừa gõ.
-2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại văn bản, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
+2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại văn bản, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng; 1.494 đoạn văn thật ở 25 môi trường, từ trường học, bệnh viện tới nhà máy, tòa án, diễn đàn).
 3. Các quy tắc còn lại trong skill.
 
 Văn AI nghe như máy vì nó chọn cách nói hợp với mọi người đọc. Người thật viết cho một người, về một chuyện, từ một chỗ đứng, nên câu dài ngắn lệch nhau, ý này nói nhiều ý kia bỏ qua. Bỏ từ sáo mới được nửa việc, nửa còn lại là **nối ý lại** theo cách người Việt nói.
@@ -40,7 +40,7 @@ Xác định loại văn bản, ai viết cho ai, đăng hay gửi ở đâu, r�
 
 Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`).
 
-**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Người dùng có kho riêng thì thêm `--rieng kho-rieng.md --ve bai.txt`: script chọn vài đoạn của họ gần bài đang viết nhất. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
+**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Thêm `--ve` để lấy đoạn văn thật gần bài nhất: tên nơi bài ra đời (`--ve "bệnh viện"`), vài chữ về việc đang viết, hoặc file (`--ve bai.txt`). Người dùng có kho riêng thì thêm `--rieng kho-rieng.md`, đoạn của họ đứng trước. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì xem `references/kho/muc-luc.md`: ở đó có cách chọn file và đọc vài đoạn văn thật đúng môi trường.
 
 | Nhóm | Dùng cho |
 |---|---|
@@ -1936,6 +1936,7 @@ python3 scripts/kho.py gop kho-rieng.md kho-may-khac.md -o kho-chung.md
 **Thêm**
 
 - **Hỏi kho cũ trước.** Người dùng đã có kho mà chưa gửi vào cuộc trò chuyện này thì xin file; đưa cho họ một file chỉ có bài mới mà không nói gì thì họ dễ lưu đè, mất phần cũ. Chưa có kho thì bỏ `--rieng`: script lập file mới mang tên theo ngày giờ, lần sau có hai file thì gộp.
+- Biết bài viết ở đâu thì thêm `--moi-truong "điện lực"` (tên lấy trong bảng môi trường của `kho/muc-luc.md`), sau này gõ `--ve "điện lực"` là ra đúng bài ở nơi ấy.
 - Mỗi bài lấy tối đa 6 đoạn văn xuôi, viết nối vào cuối file. Phần đã có, kể cả ghi chú người dùng tự gõ, giữ nguyên. Script in "trước N, nay M đoạn", báo lại con số ấy khi đưa file cho họ cất. Kho gửi lên chỉ đọc được thì script làm trên bản chép ở thư mục đang đứng.
 - Tên người, đơn vị, địa danh cấp xã, số điện thoại, email được che; chuyện nội bộ thì thêm `--che-so` để che cả con số. **Máy che theo khuôn nên còn sót**, đọc lại file cùng người dùng trước khi cất. Đoạn họ đã che thêm bằng tay thì lần sau thêm lại bài ấy cũng không bị đè.
 - Đoạn trông giống AI viết bị bỏ qua và báo số đoạn. Người dùng nói đúng là họ viết thì chạy lại với `--giu-ca`.
@@ -1972,7 +1973,7 @@ python3 scripts/kho.py gop kho-rieng.md kho-may-khac.md -o kho-chung.md
 # FILE: references/kho/muc-luc.md
 
 <!-- Sinh tự động từ các file trong thư mục này, đừng sửa tay. -->
-# Kho đoạn mẫu: 33 loại văn bản, 149 đoạn
+# Kho đoạn mẫu: 33 loại văn bản, 1.618 đoạn
 
 Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ. Mở nhanh: `python3 scripts/kho.py "báo cáo thực tập"`.
 
@@ -2023,6 +2024,42 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 | Tin tuyển dụng, thư từ chối ứng viên, đánh giá nhân viên | `tuyen-dung-nhan-su` |
 | Tuyên truyền, cảnh báo, vận động, loa truyền thanh | `tuyen-truyen` |
 
+## Văn thật theo môi trường
+
+Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.469 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
+
+- Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy"`. Sau `--ve` là tên môi trường, vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi nơi một đoạn.
+- Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất. Đừng đọc cả file.
+- Đúng loại mà không có đúng nơi thì lấy đoạn cùng loại ở nơi gần nhất, rồi đổi từ ngữ theo nơi của người dùng.
+
+| Môi trường | Số đoạn | Nằm nhiều nhất ở |
+|---|---|---|
+| công nghệ thông tin | 207 | `email-noi-bo` 82, `bai-dang` 32, `bao-cao-su-co` 25, `huong-dan-quy-trinh` 16, `tieng-anh-mau` 14, `thu-khach` 8 |
+| đại học, nghiên cứu | 162 | `do-an-cntt` 28, `luan-van-ket-qua` 25, `luan-van-mo-dau` 24, `do-an-ky-thuat` 14, `luan-van-ket-luan` 13, `tieng-anh-mau` 13 |
+| trường học | 102 | `giao-an` 19, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `nhan-xet-phu-huynh` 9, `cong-van-thong-bao` 8 |
+| nông nghiệp, nông thôn | 90 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `bien-ban` 4, `cong-van-thong-bao` 4 |
+| bệnh viện, y tế | 74 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `de-an-thuyet-minh` 4 |
+| cộng đồng mạng | 73 | `bai-dang` 26, `email-noi-bo` 26, `tieng-anh-mau` 21 |
+| gia đình, đời sống | 68 | `bai-dang` 44, `huong-dan-quy-trinh` 10, `don-tu-cv` 9, `tai-chinh-ke-toan` 2, `bao-cao-thuc-tap` 1, `kiem-diem-chi-bo` 1 |
+| doanh nghiệp, thương mại | 63 | `tai-chinh-ke-toan` 17, `bao-cao-cong-tac` 8, `luan-van-tong-quan` 8, `bien-ban` 6, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 4 |
+| thuế, hải quan | 62 | `thu-khach` 34, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 5, `don-tu-cv` 5, `phap-ly` 5, `tai-chinh-ke-toan` 4 |
+| xây dựng, nhà đất | 57 | `huong-dan-quy-trinh` 12, `cong-van-thong-bao` 8, `bao-cao-cong-tac` 7, `bien-ban` 7, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 5 |
+| giao thông, vận tải | 54 | `tieng-anh-mau` 18, `bao-cao-su-co` 7, `bien-ban` 7, `huong-dan-quy-trinh` 5, `cong-van-thong-bao` 4, `de-an-thuyet-minh` 4 |
+| cơ quan nhà nước | 51 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `bien-ban` 6, `tuyen-dung-nhan-su` 5, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
+| môi trường, thiên tai | 47 | `bao-cao-khao-sat` 12, `bao-cao-su-co` 12, `de-an-thuyet-minh` 6, `cong-van-thong-bao` 3, `huong-dan-quy-trinh` 3, `bao-cao-cong-tac` 2 |
+| văn hóa, du lịch, thể thao | 47 | `bai-dang` 13, `de-an-thuyet-minh` 7, `bao-cao-cong-tac` 5, `to-trinh-ke-hoach` 5, `bao-cao-khao-sat` 4, `tin-bai-bao` 4 |
+| ngân hàng, tài chính | 45 | `tai-chinh-ke-toan` 17, `cong-van-thong-bao` 7, `huong-dan-quy-trinh` 5, `bao-cao-cong-tac` 4, `luan-van-tong-quan` 2, `phap-ly` 2 |
+| tòa án, tư pháp | 43 | `phap-ly` 26, `bao-cao-cong-tac` 4, `bien-ban` 2, `cong-van-thong-bao` 2, `tuyen-dung-nhan-su` 2, `bao-cao-khao-sat` 1 |
+| lao động, bảo hiểm | 42 | `bao-cao-khao-sat` 7, `cong-van-thong-bao` 7, `thu-khach` 7, `tuyen-dung-nhan-su` 5, `kiem-diem-chi-bo` 3, `huong-dan-quy-trinh` 2 |
+| công an, quân đội, chữa cháy | 38 | `bao-cao-su-co` 10, `huong-dan-quy-trinh` 8, `bao-cao-khao-sat` 6, `bao-cao-cong-tac` 3, `phap-ly` 2, `tin-bai-bao` 2 |
+| nhà máy, an toàn lao động | 27 | `bao-cao-su-co` 10, `bao-cao-khao-sat` 6, `bao-cao-cong-tac` 2, `cong-van-thong-bao` 2, `de-an-thuyet-minh` 2, `huong-dan-quy-trinh` 2 |
+| xã, phường, thôn | 27 | `bao-cao-khao-sat` 9, `kiem-diem-chi-bo` 4, `phap-ly` 3, `tuyen-dung-nhan-su` 3, `huong-dan-quy-trinh` 2, `cong-van-thong-bao` 1 |
+| điện lực, năng lượng | 22 | `de-an-thuyet-minh` 4, `huong-dan-quy-trinh` 4, `bao-cao-khao-sat` 3, `bao-cao-su-co` 3, `bao-cao-cong-tac` 2, `do-an-ky-thuat` 2 |
+| báo chí, xuất bản | 19 | `bai-bao-khoa-hoc` 3, `tieng-anh-mau` 3, `to-trinh-ke-hoach` 3, `de-an-thuyet-minh` 2, `tuyen-truyen` 2, `bao-cao-khao-sat` 1 |
+| văn học | 18 | `bai-van-hoc-sinh` 18 |
+| chi bộ, Đảng | 16 | `kiem-diem-chi-bo` 6, `huong-dan-quy-trinh` 4, `bao-cao-khao-sat` 2, `bao-cao-cong-tac` 1, `cong-van-thong-bao` 1, `phat-bieu` 1 |
+| công đoàn, đoàn thể | 15 | `bao-cao-khao-sat` 3, `bao-cao-cong-tac` 2, `cong-van-thong-bao` 2, `tuyen-truyen` 2, `huong-dan-quy-trinh` 1, `kiem-diem-chi-bo` 1 |
+
 ## Không thấy loại của mình: chọn theo việc văn bản phải làm
 
 | Văn bản phải làm việc gì | Mở |
@@ -2042,9 +2079,9 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 ## Nguồn
 
-- **25 đoạn văn thật**, chép nguyên văn, có ghi nguồn. Phần tiếng Việt là văn bản hành chính của cơ quan nhà nước ban hành từ 2004 đến 2016, loại này không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ), lấy qua bộ th1nhng0/vietnamese-legal-documents (CC BY 4.0). Phần tiếng Anh là báo cáo của GAO, cơ quan chính phủ Hoa Kỳ.
+- **1.494 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
 - **124 đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
-- Luận văn, đồ án, bài báo của người khác có bản quyền nên kho không chép. Muốn AI học từ bài thật thì thêm bài của chính mình vào kho riêng.
+- Văn có bản quyền mà tác giả chưa cho phép thì kho không chép: đa số luận văn, bài báo, bài đăng cá nhân, văn bản nội bộ công ty. Muốn AI học từ những bài ấy thì thêm bài của chính mình vào kho riêng.
 
 
 ---

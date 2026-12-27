@@ -79,8 +79,9 @@ def chon_moc(giong, t):
     return "mxh" if re.search(r"\b(?:mình|tụi|anh em|mọi người ơi)\b", t.lower()) or EMOJI.search(t) else "bao"
 
 
-def _tim(luat, thap, md, nhom):
-    """Các chỗ khớp luật; một đoạn chữ chỉ tính cho một dấu hiệu, dấu hiệu mạnh được tính trước."""
+def _tim(luat, thap, md, nhom, goc=None):
+    """Các chỗ khớp luật; một đoạn chữ chỉ tính cho một dấu hiệu, dấu hiệu mạnh được tính trước.
+    khong: chữ quanh chỗ khớp cho thấy từ ấy dùng đúng nghĩa đen (ngọn lửa trong báo cáo cháy) thì bỏ qua."""
     da, ra = [], []
     for x in sorted(luat, key=lambda x: THU_TU[x["muc"]]):
         if not x["mau"] or (md and x.get("khong_md")) or any(nhom and (nhom == g or nhom.split("-")[0] == g) for g in x.get("tru", ())):
@@ -94,7 +95,8 @@ def _tim(luat, thap, md, nhom):
                     continue
                 p = p["p"]
             for m in re.finditer(p, thap):
-                if m.end() > m.start() and all(m.end() <= a or m.start() >= b for a, b in da + cho):
+                quanh = (goc or thap)[max(0, m.start() - 40):m.end() + 40]
+                if m.end() > m.start() and all(m.end() <= a or m.start() >= b for a, b in da + cho) and not any(re.search(k, quanh) for k in x.get("khong", ())):
                     cho.append((m.start(), m.end()))
         if len(cho) >= x.get("nguong", 1):
             da += cho
@@ -321,7 +323,7 @@ def soat(t, giong=None, md=False, truoc=()):
     f, moc = dem(doan), chon_moc(giong, t) if viet else "en"
     mo_dau = " ".join(" ".join(f["cau"]).split()[:DAU_BAI]) if viet else ""
     dau_hieu = []
-    for x, cho in _tim(LUAT["vi" if viet else "en"], thap, md, (giong or "").upper()):
+    for x, cho in _tim(LUAT["vi" if viet else "en"], thap, md, (giong or "").upper(), sach):
         dau_hieu.append({"ma": x["ma"], "ten": x["ten"], "muc": x["muc"], "sua": x["sua"], "cho": [
             {"doan": len([d for d in sach[:a].split("\n") if d.strip()]) + (0 if sach[:a].split("\n")[-1].strip() else 1), "dau": a, "cuoi": b, "trich": _trich(t, a, b)} for a, b in cho]})
     lech = _trinh_bay(sach, md)

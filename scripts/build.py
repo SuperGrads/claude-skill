@@ -43,6 +43,8 @@ SO_CAI = os.path.join(ROOT, "tests", "so-cai.json")
 SUA_O = {"dau-hieu-nhanh.md": "scripts/luat.json", "tieng-anh.md": "scripts/luat.json (bảng), ngoài bảng thì sửa thẳng", "muc-luc.md": "các file trong references/kho/",
          "SKILL.md": f"{SKILL}-gon/mau.md"}
 TOI_DA_GOI = 450, 45, 24  # số file, MB cả gói, MB mỗi file; ChatGPT nhận tối đa 500 file, 50 MB, 25 MB
+TOI_DA_PERPLEXITY = 90, 18, 18  # Perplexity nhận tối đa 100 file, 20 MB
+THEM_MOT_FILE = 5  # bản một file phải vừa sức công cụ chỉ đọc được một file: mỗi loại lấy chừng ấy đoạn thêm, mỗi đoạn một môi trường
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(SRC, "scripts"))
 import kho  # noqa: E402 – đọc kho đúng như skill sẽ đọc
@@ -145,7 +147,9 @@ def ban_gon():
             tep, ten = gt.split("#")
             return re.sub(r"(?m)^## (?:\d+\. )?", "### ", doan_gon(tep, ten))
         if loai == "mau":
-            d = kho.theo_giong(gt)[1][0]
+            d = next(iter(kho.theo_giong(gt)[1]), None)
+            if not d:
+                raise SystemExit(f"Bản gọn cần một đoạn mẫu giọng {gt} mà kho không còn đoạn nào; thêm đoạn mới, hoặc bỏ {{{{mau:{gt}}}}} trong {SKILL}-gon/mau.md")
             return f"**{gt} · {re.sub(r' · [A-Z].*', '', d['ten'])}.** *{d['chu']}*"
         if loai == "phien-ban":
             return phien_ban() + "-gon"
@@ -186,12 +190,25 @@ def doan_kho():
     return [d for x in kho.cac_loai() for d in x["doan"] + them[x["ma"]]]
 
 
+def viet_so(n):
+    return f"{n:,}".replace(",", ".")
+
+
+def bang_moi_truong(them):
+    """Mỗi môi trường có bao nhiêu đoạn văn thật, nằm nhiều ở loại nào."""
+    noi = {}
+    for ma, ds in them.items():
+        for d in ds:
+            noi.setdefault(d["mt"], Counter())[ma] += 1
+    return "| Môi trường | Số đoạn | Nằm nhiều nhất ở |\n|---|---|---|\n" + "\n".join(
+        f"| {m} | {sum(c.values())} | {', '.join(f'`{ma}` {n}' for ma, n in c.most_common(6))} |" for m, c in sorted(noi.items(), key=lambda x: (-sum(x[1].values()), x[0])) if m)
+
+
 def muc_luc_kho():
-    loai, doan = kho.cac_loai(), doan_kho()
+    loai, doan, them = kho.cac_loai(), doan_kho(), doan_them()
     that, dem = sum(d["that"] for d in doan), len(doan)
-    them = ", ".join(f"`{ma}`" for ma, ds in doan_them().items() if ds)
     return f"""<!-- Sinh tự động từ các file trong thư mục này, đừng sửa tay. -->
-# Kho đoạn mẫu: {len(loai)} loại văn bản, {dem} đoạn
+# Kho đoạn mẫu: {len(loai)} loại văn bản, {viet_so(dem)} đoạn
 
 Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ. Mở nhanh: `python3 scripts/kho.py "báo cáo thực tập"`.
 
@@ -208,7 +225,17 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 | Loại | Mã, cũng là tên file |
 |---|---|
-""" + "\n".join(f"| {x['ten']} | `{x['ma']}` |" for x in loai) + (f"\n\nCó đoạn thêm trong thư mục `them/`, xem mục `## mã` ở đó: {them}." if them else "") + """
+""" + "\n".join(f"| {x['ten']} | `{x['ma']}` |" for x in loai) + (f"""
+
+## Văn thật theo môi trường
+
+Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có {viet_so(sum(map(len, them.values())))} đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
+
+- Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy"`. Sau `--ve` là tên môi trường, vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi nơi một đoạn.
+- Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất. Đừng đọc cả file.
+- Đúng loại mà không có đúng nơi thì lấy đoạn cùng loại ở nơi gần nhất, rồi đổi từ ngữ theo nơi của người dùng.
+
+{bang_moi_truong(them)}""" if any(them.values()) else "") + """
 
 ## Không thấy loại của mình: chọn theo việc văn bản phải làm
 
@@ -218,9 +245,9 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 ## Nguồn
 
-- **{that} đoạn văn thật**, chép nguyên văn, có ghi nguồn. Phần tiếng Việt là văn bản hành chính của cơ quan nhà nước ban hành từ 2004 đến 2016, loại này không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ), lấy qua bộ th1nhng0/vietnamese-legal-documents (CC BY 4.0). Phần tiếng Anh là báo cáo của GAO, cơ quan chính phủ Hoa Kỳ.
-- **{dem - that} đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
-- Luận văn, đồ án, bài báo của người khác có bản quyền nên kho không chép. Muốn AI học từ bài thật thì thêm bài của chính mình vào kho riêng.
+- **{viet_so(that)} đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
+- **{viet_so(dem - that)} đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
+- Văn có bản quyền mà tác giả chưa cho phép thì kho không chép: đa số luận văn, bài báo, bài đăng cá nhân, văn bản nội bộ công ty. Muốn AI học từ những bài ấy thì thêm bài của chính mình vào kho riêng.
 """
 
 
@@ -232,8 +259,9 @@ def file_kho():
     for x in kho.cac_loai():
         ds = them[x["ma"]]
         ra.append(f"\n---\n\n# LOẠI: {x['ma']}\n\n{x['chu']}\n")
-        if ds:  # bản một file phải vừa sức công cụ chỉ đọc được một file: mỗi loại thêm tối đa 10 đoạn mới nhất
-            ra.append("\n## Đoạn thêm" + (f" (10 trong {len(ds)} đoạn, đủ thì xem gói zip)" if len(ds) > 10 else "") + "\n\n" + "\n\n".join(map(kho.viet_doan, ds[-10:])) + "\n")
+        if ds:
+            chon = kho.gan_nhat(ds, "", THEM_MOT_FILE)
+            ra.append("\n## Văn thật thêm" + (f" ({len(chon)} trong {len(ds)} đoạn, đủ thì xem gói zip)" if len(ds) > len(chon) else "") + "\n\n" + "\n\n".join(map(kho.viet_doan, chon)) + "\n")
     return "\n".join(ra)
 
 
@@ -260,18 +288,26 @@ def skill_files():
     return sorted(out, key=lambda x: (x[1] != "SKILL.md", x[1]))
 
 
-def build_zip(path, prefix):
+def goi_them(moi_file):
+    """Đoạn thêm trong gói cài: gộp moi_file loại vào một file, mã các loại nằm trong tên file."""
+    co = [(ma, ds) for ma, ds in doan_them().items() if ds]
+    for i in range(0, len(co), moi_file):
+        nhom = co[i:i + moi_file]
+        yield f"references/kho/them/{'+'.join(ma for ma, _ in nhom)}.md", "\n\n".join(f"## {ma}\n\n" + "\n\n".join(map(kho.viet_doan, ds)) for ma, ds in nhom) + "\n"
+
+
+def build_zip(path, prefix, moi_file=1, toi_da=TOI_DA_GOI):
     goi = []
     for p, rel in skill_files():
         with open(p, "rb") as f:
             goi.append((rel, f.read()))
-    goi += [(f"references/kho/them/{ma}.md", (f"## {ma}\n\n" + "\n\n".join(map(kho.viet_doan, ds)) + "\n").encode()) for ma, ds in doan_them().items() if ds]
+    goi += [(ten, nd.encode()) for ten, nd in goi_them(moi_file)]
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for rel, b in goi:
             z.writestr(zipfile.ZipInfo(f"{prefix}/{rel}" if prefix else rel, (2026, 1, 1, 0, 0, 0)), b, zipfile.ZIP_DEFLATED)
     do = len(goi), os.path.getsize(path) / 2 ** 20, max(len(b) for _, b in goi) / 2 ** 20
-    if any(a > b for a, b in zip(do, TOI_DA_GOI)):
-        raise SystemExit(f"{os.path.basename(path)}: {do[0]} file, {do[1]:.0f} MB, file nặng nhất {do[2]:.0f} MB; quá mức {TOI_DA_GOI} thì có công cụ không nhận gói")
+    if any(a > b for a, b in zip(do, toi_da)):
+        raise SystemExit(f"{os.path.basename(path)}: {do[0]} file, {do[1]:.0f} MB, file nặng nhất {do[2]:.0f} MB; quá mức {toi_da} thì có công cụ không nhận gói")
 
 
 def mot_file():
@@ -301,13 +337,12 @@ def phan_sinh(t):
 def hien_co():
     """Mọi thứ đang có, mỗi thứ một dòng."""
     l, ra = luat(), []
-    may_viet = {p for p, nd in sinh().items() if phan_sinh(nd) == nd}
     ra += [f"dấu hiệu {x['ma']}" for nhom in ("vi", "en", "nen_tang") for x in l[nhom]]
     ra += [f"bài kiểm thử {b['ten']}" for b in json.loads(doc(SRC, "evals", "bo-bai.json"))["bai"]]
     ra += [f"đoạn mẫu {d['ten']} [{bam(d['chu'])}]" for d in doan_kho()]
     for p, rel in skill_files():
         ra.append(f"file {rel}")
-        if rel.endswith(".md") and p not in may_viet and os.path.dirname(rel) != "references/kho":
+        if rel.endswith(".md") and not re.match(r"<!-- Sinh tự động", doc(p)) and os.path.dirname(rel) != "references/kho":
             ra += [f"đề mục {rel} › {h}" for h in re.findall(r"(?m)^#{2,3} (.+?)\s*$", doc(p))]
     dem, kq = Counter(), []
     for x in ra:  # hai đề mục trùng tên trong một file thì đánh số, mất một cái vẫn biết
@@ -327,7 +362,7 @@ def so_dem():
     import giong
     v = luat()
     return {
-        "loại văn bản": len(kho.cac_loai()), "đoạn mẫu": len(doan_kho()),
+        "loại văn bản": len(kho.cac_loai()), "đoạn mẫu": len(doan_kho()), "đoạn văn thật": sum(d["that"] for d in doan_kho()), "môi trường": len({d["mt"] for d in doan_kho()} - {""}),
         "dấu hiệu tiếng Việt": len(v["vi"]) + len(v["nen_tang"]), "dấu hiệu tiếng Anh": len(v["en"]), "giọng": len(giong.danh_sach()),
         "chế độ": len(re.findall(r"(?m)^### \d+\. ", doc(REF, "che-do.md"))), "ví dụ": len(re.findall(r"(?m)^## Ví dụ \d+", doc(REF, "vi-du-mau.md"))),
         "bài kiểm thử": len(json.loads(doc(SRC, "evals", "bo-bai.json"))["bai"]),
@@ -341,7 +376,7 @@ def doi_so(cu, moi):
     for p in tep:
         t = nd = doc(p)
         for ten, n in moi.items():
-            nd = re.sub(rf"\b{cu.get(ten, n)} {ten}\b", f"{n} {ten}", nd)
+            nd = re.sub(rf"(?<![\d.]){re.escape(viet_so(cu.get(ten, n)))} {ten}\b", f"{viet_so(n)} {ten}", nd)
         if nd != t:
             with open(p, "w", encoding="utf-8") as f:
                 f.write(nd)
@@ -368,12 +403,15 @@ def da_ghi(so):
     return set(so["con"]) | (tung_co() - {m for x in so["da_bo"] for m in x["muc"]})
 
 
-def bi_mat(so, s):
-    """(mục từng có mà nay không thấy, file máy sinh đã bị sửa tay)"""
-    co = set(hien_co())
+def bi_mat(so):
+    """Những mục từng có mà nay không thấy."""
+    return sorted(da_ghi(so) - set(hien_co()))
+
+
+def sua_tay(so, s):
+    """Những file máy sinh đã bị sửa tay."""
     ten = lambda p: os.path.relpath(p, ROOT).replace(os.sep, "/")
-    tay = [ten(p) for p, nd in s.items() if os.path.exists(p) and phan_sinh(doc(p)) != phan_sinh(nd) and so["sinh"].get(ten(p), "") not in ("", bam(phan_sinh(doc(p))))]
-    return sorted(da_ghi(so) - co), tay
+    return [ten(p) for p, nd in s.items() if os.path.exists(p) and phan_sinh(doc(p)) != phan_sinh(nd) and so["sinh"].get(ten(p), "") not in ("", bam(phan_sinh(doc(p))))]
 
 
 def bao_mat(mat, tay):
@@ -409,8 +447,8 @@ def kiem(s, so_cai):
             if re.match(r"kho-rieng|ho-so-giong", os.path.basename(rel)) and rel != "references/ho-so-giong.md"]
     v, r, so = luat(), doc(ROOT, "README.md"), so_dem()
     for ten, n in so.items():
-        if not re.search(rf"\b{n} {ten}\b", r):
-            loi.append(f"README.md chưa ghi \"{n} {ten}\"")
+        if not re.search(rf"(?<![\d.]){re.escape(viet_so(n))} {ten}\b", r):
+            loi.append(f"README.md chưa ghi \"{viet_so(n)} {ten}\"")
     for f in sorted(os.listdir(os.path.join(ROOT, "docs", "cai-dat"))):
         for ten in ("giọng", "chế độ"):
             sai = [x for x in re.findall(rf"\b(\d+) {ten}\b", doc(ROOT, "docs", "cai-dat", f)) if int(x) != so[ten]]
@@ -453,10 +491,16 @@ def main():
         ly_do = " ".join(sys.argv[sys.argv.index("--bo") + 1:]).strip()
         if not ly_do:
             raise SystemExit("Ghi lý do: python3 scripts/build.py --bo \"vì sao bỏ\"")
-    so = doc_so()
+    so, mat = doc_so(), []
     try:
+        mat = bi_mat(so)  # xem mất gì trước đã: thứ bị mất có thể là thứ mà việc dựng gói cần tới
         s = sinh()
-        mat, tay = bi_mat(so, s)
+        tay = sua_tay(so, s)
+    except SystemExit:
+        if mat and not ly_do:
+            bao_mat(mat, [])
+            sys.exit(1)
+        raise
     except FileNotFoundError as e:  # thiếu đúng file mà việc dựng gói cần tới: gọi tên được file nào thì gọi
         bao_mat(sorted(m for m in da_ghi(so) if m.startswith("file ") and not os.path.exists(os.path.join(SRC, m[5:]))) or [str(e)], [])
         sys.exit(1)
@@ -483,7 +527,7 @@ def main():
         return
     os.makedirs(DIST, exist_ok=True)
     build_zip(os.path.join(ROOT, f"{SKILL}.zip"), SKILL)
-    build_zip(os.path.join(DIST, f"{SKILL}-perplexity.zip"), "")
+    build_zip(os.path.join(DIST, f"{SKILL}-perplexity.zip"), "", moi_file=3, toi_da=TOI_DA_PERPLEXITY)
     for ten, nd in ((f"{SKILL}-mot-file.md", mot_file()), (KHO_GOP, file_kho()), (f"{SKILL}-gon.md", s[os.path.join(ROOT, f"{SKILL}-gon", "SKILL.md")])):
         with open(os.path.join(DIST, ten), "w", encoding="utf-8") as f:
             f.write(nd)

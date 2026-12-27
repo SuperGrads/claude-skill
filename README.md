@@ -2,18 +2,25 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v4.2.0
+## humanizer-tieng-viet · v4.3.0
 
 Skill này sửa những bài tiếng Việt (và tiếng Anh) nghe như máy viết, để đọc lên giống chính người ký tên viết ra: đúng vai, đúng nơi dùng, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
 ### Kho để AI học cách viết như người
 
-Kho có 33 loại văn bản, 149 đoạn mẫu: luận văn, đồ án kỹ thuật, đồ án CNTT, bài báo khoa học, tiểu luận, báo cáo công tác, thực tập, sự cố, khảo sát, đề án, công văn, tờ trình, biên bản, kiểm điểm, phát biểu, giáo án, sáng kiến, email, thư khách, đơn từ, CV, tin bài, bài đăng, văn tiếng Anh. Trước khi viết loại nào, AI mở đúng file của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, đoạn mẫu ra sao và chỗ nào AI hay lộ.
+Kho có 33 loại văn bản, 1.618 đoạn mẫu, trong đó 1.494 đoạn văn thật lấy từ 25 môi trường: trường học, đại học, bệnh viện, điện lực, nhà máy, công trường, ruộng vườn, hải quan, ngân hàng, tòa án, công an, xã phường, chi bộ, tòa soạn, nhóm lập trình, diễn đàn, gia đình… Trước khi viết loại nào, AI mở phần của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, chỗ nào AI hay lộ, rồi đọc vài đoạn người ta viết thật ở nơi giống nơi của bạn.
 
-- **Đoạn ghi "văn thật"** chép nguyên văn từ văn bản của cơ quan nhà nước, có nguồn. Các đoạn còn lại do AI soạn: phần luận văn, đồ án, báo cáo theo cách đi bài và số đo của văn người viết, còn email, giáo án, biên bản thì chưa có dữ liệu để đối chiếu. Số đoạn từng phần: [mục lục kho](humanizer-tieng-viet/references/kho/muc-luc.md). Luận văn, đồ án của người khác có bản quyền nên kho không chép.
+- **Văn thật là văn người viết trước khi có ChatGPT** (30/11/2022). Đoạn nào cũng ghi nguồn, giấy phép; tên người và tên đơn vị nhỏ đã che. Kho chỉ chép thứ được phép chép: văn bản và tin của cơ quan nhà nước, thảo luận và báo cáo để mở trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, tác phẩm hết hạn bảo hộ. Địa chỉ từng đoạn: [nguon-kho.tsv](docs/nguon-kho.tsv). Số đoạn từng nơi: [mục lục kho](humanizer-tieng-viet/references/kho/muc-luc.md).
+- **Chỗ còn mỏng.** Báo cáo thực tập, bài thu hoạch, sáng kiến, nhận xét học sinh, phát biểu mới có từ ba đến mười đoạn thật mỗi loại. Email mới có của dân lập trình và người viết Wikipedia, chưa có email công ty. Bài văn của học sinh và văn bản nội bộ công ty chưa có nguồn nào được phép chép. Bạn viết những loại này thì thêm bài của mình vào kho riêng, AI học từ đó tốt hơn.
 - **Kho riêng của bạn.** Đưa vài bài tự viết, nói "thêm bài này vào kho của tôi": tên người, đơn vị, số điện thoại được che, lần sau AI đọc phần này trước. File do bạn giữ, không lên GitHub.
 
-### Mới ở bản 4.2: thêm bao nhiêu cũng không đè lên cái cũ
+### Mới ở bản 4.3
+
+- **Văn thật từ 25 lên 1.494 đoạn,** loại văn bản nào cũng có. Nói với AI nơi bài ra đời ("báo cáo sự cố ở nhà máy", "hướng dẫn cho người bệnh ở bệnh viện"), nó mở đúng đoạn viết ở nơi ấy; loại nào chưa có đoạn ở nơi bạn nói thì nó báo là chưa có.
+- **Kiểm trên mọi đoạn, không kiểm trên một đoạn mẫu.** Từng đoạn, từng file, từng dấu hiệu, từng đề mục đều được thử: tìm lại có ra không, cất vào kho riêng có rơi chữ nào không, bỏ đi hay viết đè lên thì sổ cái có gọi đúng tên không. Thêm đoạn mới thì đoạn ấy cũng tự bị kiểm.
+- **Bớt báo nhầm người viết.** Chạy bộ soát trên cả kho và hơn 23.000 đoạn người viết chưa qua chọn lọc, chỗ nào bắt oan thì sửa luật: "ngọn lửa" trong báo cáo cháy, "dữ liệu huấn luyện" trong đồ án, chữ Nhật trong ngoặc, câu "hy vọng bài viết giúp ích" của người viết blog.
+
+### Thêm bao nhiêu cũng không đè lên cái cũ
 
 - **Chỉ viết nối thêm.** Thêm bài vào kho riêng thì phần đã có, kể cả ghi chú bạn tự gõ, giữ nguyên từng chữ. Lập lại hồ sơ giọng thì phần điền tay được chép sang, bản cũ cất riêng.
 - **Kho lớn vẫn đọc gọn.** Mỗi lần viết, AI chỉ mở vài đoạn gần bài nhất. Thử với 10.000 đoạn thì mở chưa tới một giây, lượng chữ AI phải đọc vẫn như kho 100 đoạn.
@@ -91,7 +98,7 @@ humanizer-tieng-viet/
 │   ├── noi-y.md                nối ý, đề – thuyết, hư từ, nhóm K, viết nhất quán
 │   ├── sua-sau.md              sửa sâu, nhóm I (khung bài, nhịp)
 │   ├── kho/                    kho đoạn mẫu, mỗi loại văn bản một file; muc-luc.md chọn loại
-│   │   └── them/               đoạn thêm sau, mỗi lần một file mới; chưa thêm lần nào thì chưa có
+│   │   └── them/               văn thật thêm sau, mỗi lần nhập là những file mới
 │   ├── ho-so-giong.md          lập và dùng hồ sơ giọng, kho riêng
 │   ├── giong-viet.md, giong/   danh mục 84 giọng, chi tiết từng môi trường
 │   ├── tieng-anh.md, dich.md   tiếng Anh; dịch Việt – Anh
@@ -116,7 +123,9 @@ humanizer-tieng-viet/
 humanizer-tieng-viet-gon/       bản gọn một file: mau.md là khung, SKILL.md do build.py sinh
 dist/                           gói đóng sẵn cho từng nền tảng
 docs/cai-dat/                   hướng dẫn cài cho từng nền tảng
-tests/                          bài thử cho script; so-cai.json ghi mọi thứ đang có, mau-cu/ giữ file dạng cũ
+docs/nguon-kho.tsv              địa chỉ, giấy phép, năm của từng đoạn văn thật
+scripts/                        build.py đóng gói; nhap_kho.py nhập một mẻ văn thật vào kho
+tests/                          bài thử chạy trên mọi đoạn, mọi file; so-cai.json ghi mọi thứ đang có, mau-cu/ giữ file dạng cũ
 AGENTS.md                       quy tắc khi sửa repo, cho người và AI
 ```
 
@@ -124,7 +133,7 @@ AGENTS.md                       quy tắc khi sửa repo, cho người và AI
 
 ```bash
 python3 scripts/build.py               # sinh lại bảng, bản gọn, số đếm trong README, đóng gói; mất mục nào thì dừng và báo
-python3 -m unittest discover tests     # thử script và ví dụ mẫu
+python3 -m unittest discover tests     # thử script, ví dụ mẫu và từng đoạn trong kho, mất vài phút
 ```
 
 Thêm gì ở đâu, điều gì không được làm: xem [AGENTS.md](AGENTS.md). Báo **MẤT** mà không cố ý thì lấy lại bằng git; cố ý bỏ thì chạy `python3 scripts/build.py --bo "lý do"`.
@@ -144,4 +153,6 @@ Các bài trong `evals/ban-lam-thu/` do chính trợ lý viết skill làm, ch�
 
 Tham khảo hướng dẫn "Signs of AI writing" của WikiProject AI Cleanup (Wikipedia), skill [blader/humanizer](https://github.com/blader/humanizer) của Siqi Chen và [Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) (đều giấy phép MIT).
 
-Giấy phép: MIT. Lịch sử thay đổi: [CHANGELOG.md](CHANGELOG.md).
+Văn thật trong kho lấy thẳng từ nơi ghi trong [nguon-kho.tsv](docs/nguon-kho.tsv), hoặc qua các bộ dữ liệu mở [vietnamese-legal-documents](https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents) (CC BY 4.0), [FineWeb-2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2) (ODC-BY 1.0), [Common Pile](https://huggingface.co/common-pile) và [TyDiP](https://github.com/Genius1237/TyDiP).
+
+Giấy phép: MIT cho mã, hướng dẫn và các đoạn tự soạn. Từng đoạn văn thật giữ giấy phép riêng ghi ở dòng nguồn của nó. Lịch sử thay đổi: [CHANGELOG.md](CHANGELOG.md).

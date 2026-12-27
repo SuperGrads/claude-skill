@@ -4,9 +4,11 @@
 python3 kho.py                                danh sách loại
 python3 kho.py "báo cáo thực tập" [--ve bai.txt] [--so 8]
                                               mở loại khớp nhất; gõ mã hay tên thường gọi, có dấu hay không đều được
-                                              --ve: bài đang viết (file hoặc vài chữ), để chọn đoạn mẫu gần nhất; --so: số đoạn in ra
-python3 kho.py them bai1.docx bai2.txt --loai "báo cáo sự cố" [--rieng kho-rieng.md] [-o nơi-ghi] [--che-so] [--giu-ca]
+                                              --ve: bài đang viết (file hoặc vài chữ), hay tên môi trường ("bệnh viện", "nhà máy"),
+                                              để chọn đoạn mẫu gần nhất; --so: số đoạn in ra
+python3 kho.py them bai1.docx bai2.txt --loai "báo cáo sự cố" [--rieng kho-rieng.md] [-o nơi-ghi] [--moi-truong "nhà máy"] [--che-so] [--giu-ca]
                                               thêm bài thật của người dùng vào kho riêng, tự che tên, số điện thoại, email…
+                                              --moi-truong: nơi bài ra đời, để sau tìm được theo nơi
 python3 kho.py gop may-nha.md may-co-quan.md [-o kho-chung.md]
                                               gộp nhiều bản kho riêng; các bản đưa vào giữ nguyên
 
@@ -34,8 +36,12 @@ SKILL = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__))
 THU_MUC = os.path.join(SKILL, "references", "kho")
 THEM = os.path.join(THU_MUC, "them")  # đoạn thêm sau vào kho chung: mỗi lần một file mới, file của từng loại giữ nguyên
 TOI_DA = 6  # số đoạn lấy từ mỗi bài: rải từ đầu tới cuối bài, đủ học cách viết mà mở ra vẫn gọn
-IN_RIENG, IN_CHUNG = 4, 3  # số đoạn in ra mỗi lần mở: kho có vài đoạn hay vài nghìn đoạn thì AI cũng chỉ đọc chừng ấy
+IN_RIENG, IN_CHUNG = 4, 5  # số đoạn in ra mỗi lần mở: kho có vài đoạn hay vài nghìn đoạn thì AI cũng chỉ đọc chừng ấy
 DAI = 260  # chữ; đoạn dán tay dài hơn thì tách theo từng đoạn văn
+MOI_TRUONG = ["trường học", "đại học, nghiên cứu", "bệnh viện, y tế", "điện lực, năng lượng", "nhà máy, an toàn lao động", "xây dựng, nhà đất", "giao thông, vận tải",
+              "nông nghiệp, nông thôn", "môi trường, thiên tai", "thuế, hải quan", "ngân hàng, tài chính", "doanh nghiệp, thương mại", "lao động, bảo hiểm", "tòa án, tư pháp",
+              "công an, quân đội, chữa cháy", "chi bộ, Đảng", "công đoàn, đoàn thể", "xã, phường, thôn", "cơ quan nhà nước", "báo chí, xuất bản", "văn hóa, du lịch, thể thao",
+              "công nghệ thông tin", "cộng đồng mạng", "gia đình, đời sống", "văn học"]  # nơi đoạn văn ra đời; thêm tên mới thì viết nối vào cuối
 
 
 # ---------- đọc kho ----------
@@ -46,8 +52,9 @@ def _doan(khoi):
     for x in re.split(r"(?m)^### ", khoi)[1:]:
         ten, _, than = x.partition("\n")
         cac = [b.strip() for b in than.strip().split("\n\n") if b.strip()]
-        ghi = [b for b in cac if re.match(r"\*(?:Nguồn|Để ý)\b", b)]
-        ra.append({"ten": ten.strip(), "giong": re.findall(r"\b[A-Z]{2}-\d\d\b", ten), "that": "(văn thật)" in ten,
+        ghi = [b for b in cac if re.match(r"\*(?:Nguồn|Để ý|Môi trường)\b", b)]
+        mt = re.search(r"Môi trường: ([^.*\n]+)", "\n".join(ghi))
+        ra.append({"ten": ten.strip(), "giong": re.findall(r"\b[A-Z]{2}-\d\d\b", ten), "that": "(văn thật)" in ten, "mt": mt.group(1).strip() if mt else "",
                    "chu": "\n\n".join(b for b in cac if b not in ghi), "ghi": "\n".join(ghi)})
     return ra
 
@@ -67,9 +74,9 @@ def cac_loai():
 
 
 def theo_giong(ma):
-    """(các loại dùng giọng này, các đoạn gắn đúng mã này)"""
-    loai = cac_loai()
-    return [x for x in loai if ma in x["giong"] or any(ma in d["giong"] for d in x["doan"])], [d for x in loai for d in x["doan"] if ma in d["giong"]]
+    """(các loại dùng giọng này, các đoạn gắn đúng mã này: đoạn trong file loại trước, đoạn thêm sau)"""
+    loai, them = cac_loai(), [d for m in doc_kho(THEM) for d in _doan(m["chu"])]
+    return [x for x in loai if ma in x["giong"] or any(ma in d["giong"] for d in x["doan"])], [d for ds in [x["doan"] for x in loai] + [them] for d in ds if ma in d["giong"]]
 
 
 # ---------- tìm ----------
@@ -138,18 +145,34 @@ def cac_doan(muc, ma, tach=True):
     return [d for d in ra if d["chu"]]
 
 
+def moi_truong(hoi):
+    """Tên môi trường đúng như trong MOI_TRUONG, từ mấy chữ người ta gõ; không có thì None."""
+    h = _kd(hoi)
+    khop = [m for m in MOI_TRUONG if h and (h == _kd(m) or h in [_kd(x) for x in m.split(",")])] or [m for m in MOI_TRUONG if h and h in _kd(m)]
+    return khop[0] if khop else None
+
+
+@lru_cache(20000)
+def _tach(s):
+    w = _kd(s).split()
+    return w + [f"{a} {b}" for a, b in zip(w, w[1:])]
+
+
 def gan_nhat(ds, ve, n):
-    """n đoạn gần bài đang viết nhất (BM25 trên chữ bỏ dấu và từng cặp chữ liền nhau).
-    Không biết đang viết về gì thì lấy đoạn thêm sau cùng, mỗi bài một đoạn trước."""
+    """n đoạn gần bài đang viết nhất (BM25 trên tên đoạn, môi trường và chữ, bỏ dấu, tính cả từng cặp chữ liền nhau).
+    Không biết đang viết về gì thì mỗi môi trường, mỗi bài một đoạn trước, đoạn thêm sau cùng đứng đầu."""
     if len(ds) <= n:
         return ds
+    mt = moi_truong(ve) if ve and len(ve) < 60 else None
+    dung = [d for d in ds if mt and d.get("mt") == mt]
+    if dung:  # gõ đúng tên một nơi: lấy đoạn của nơi ấy trước, rải từ đầu tới cuối; thiếu thì thêm đoạn gần nhất ở nơi khác
+        if len(dung) >= n:
+            return [dung[i * len(dung) // n] for i in range(n)]
+        return dung + gan_nhat([d for d in ds if d.get("mt") != mt], " ".join(d["ten"] for d in dung), n - len(dung))
     if ve:
-        def tach(s):
-            w = _kd(s).split()
-            return w + [f"{a} {b}" for a, b in zip(w, w[1:])]
-        hoi, dem, dai = set(tach(ve)), [], []
+        hoi, dem, dai = set(_tach(ve)), [], []
         for d in ds:
-            w = tach(d["chu"])
+            w = _tach(f"{d['ten']} {d.get('mt', '')}") + _tach(d["chu"])
             dem.append(Counter(t for t in w if t in hoi))
             dai.append(len(w))
         co, tb = Counter(t for c in dem for t in c), sum(dai) / len(dai)
@@ -158,20 +181,31 @@ def gan_nhat(ds, ve, n):
         xep = sorted(range(len(ds)), key=lambda i: -diem[i])
         if diem[xep[0]]:
             return [ds[i] for i in xep[:n]]
-    dau, con, bai = [], [], set()
+    dau, con, da_co = [], [], set()
     for d in reversed(ds):
-        (con if d["ten"].split(", đoạn")[0] in bai else dau).append(d)
-        bai.add(d["ten"].split(", đoạn")[0])
+        noi = d.get("mt") or d["ten"].split(", đoạn")[0]
+        (con if noi in da_co else dau).append(d)
+        da_co.add(noi)
     return (dau + con)[:n]
 
 
 # ---------- che tên ----------
 
 CHUC = "Bí|Chủ|Phó|Hiệu|Giám|Trưởng|Tổ|Thường|Ủy|Bộ|Đảng|Thủ|Tổng|Quản|Cục|Sở|Phòng|Ban"
-HOA, THUONG = "A-ZĐÀ-ỸƠƯ", "a-zà-ỹđơư"
+# Liệt kê từng chữ: trong Unicode chữ hoa và chữ thường có dấu nằm xen nhau, viết gọn À-Ỹ là dính cả đ, ấ, ơ… ("em đã" thành "em [tên]")
+HOA = "A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ"
+THUONG = "a-z" + HOA[3:].lower()
+XUNG = "Em|Anh|Chị|Ông|Bà|Cô|Thầy|Bạn|Cháu|Con|Tôi|Mình"
 TU = rf"[{HOA}][{THUONG}]+"
-TINH = ("Hồ Chí Minh|Thái Bình|Thái Nguyên|Hà Nội|Hà Tĩnh|Hà Giang|Hà Nam|Cao Bằng|Lâm Đồng|Ninh Bình|Ninh Thuận|Lý Thường Kiệt|Trần Hưng Đạo|"
-        "Lê Lợi|Đinh Tiên Hoàng|Hà Nội")
+KHONG_CHE = ("Hồ Chí Minh|Thái Bình|Thái Nguyên|Hà Nội|Hà Tĩnh|Hà Giang|Hà Nam|Hà Đông|Hà Tây|Cao Bằng|Lâm Đồng|Ninh Bình|Ninh Thuận|Lý Thường Kiệt|"
+             "Trần Hưng Đạo|Lê Lợi|Đinh Tiên Hoàng|Hồ Tây|Hồ Gươm|Hồ Hoàn Kiếm|Phan Thiết|Phan Rang|Lý Sơn|Thái Lan|Hà Lan|Vũ Hán|Châu (?:Á|Âu|Mỹ|Phi|Úc|Đại Dương)|"
+             "Đoàn (?:Thanh niên|Thanh tra|Kiểm tra|Đại biểu|Luật sư|Chủ tịch)")  # mở đầu giống họ người nhưng là tên nước, tỉnh, tổ chức
+CHUNG = "Nhà nước|Thế giới|Trung ương|Dự trữ|Chính sách|Nông nghiệp|Công thương|Công Thương|Ngoại thương|Phát triển|Đầu tư|Việt Nam|TNHH|MTV|CP"
+KIEU_FILE = "Word|Excel|PDF|PowerPoint|Windows|Android|iOS|Việt|Anh|Pháp|Nhật|Hán|Nôm"
+NGANH = "|".join(f"[{c[0]}{c[0].lower()}]{c[1:]}" for c in (
+    "Xi măng|Cao su|Nhiệt điện|Thủy điện|Thuỷ điện|Điện lực|Điện tử|Điện|Cấp nước|Nước sạch|Than|Gang thép|Thép|Dược phẩm|Dược|Bảo hiểm|Du lịch|Xây dựng|Xây lắp|Lắp máy|"
+    "Cơ khí|Giấy|Sữa|Vận tải|Môi trường đô thị|Môi trường|Thủy sản|Thuỷ sản|Lương thực|Phân bón|Hóa chất|Hoá chất|Lâm nghiệp|Viễn thông|Công trình đô thị|Công trình|Dệt may|Chế biến|Nông nghiệp|Dịch vụ|Muối|NN|TM|DV|SX|XD|XNK").split("|"))  # chữ chỉ ngành: giữ lại, chỉ che tên riêng đứng sau
+NOI = "(?:\\s+(?:học|nghệ|phạm|tế|thuật|nghiệp|khoa|dân|thông|lâm|hóa|hoá|chính|hội|lợi|sản|ngữ|mại|tải|trúc|dựng|nhiên))?"  # Khoa học, Công nghệ, Sư phạm…
 
 
 def _ho():
@@ -186,23 +220,26 @@ LUAT_CHE = [  # thứ tự có ý nghĩa: thứ cụ thể trước, tên ngư�
     (r"(?<!\d)(?:\+?84|0)(?:[ .-]?\d){8,9}(?!\d)", "[số điện thoại]"),
     (r"\b\d{2}[A-Z]\d?[ -]?\d{3}\.?\d{2}\b", "[biển số]"),
     (r"(?<![\d.,])\d{7,}(?![\d.,]\d)", "[dãy số]"),
+    (rf"((?:[Tt]rường|TRƯỜNG)\s+(?:[Đđ]ại học|[Cc]ao đẳng))\s+{TU}{NOI}(?:\s+{TU}{NOI})*", r"\1 [tên]"),
     (rf"((?:[Tt]rường|TRƯỜNG)\s+(?:PTDTNT |PTDT )?(?:THCS|THPT|TH&THCS|TH|MN|[Tt]iểu học|[Mm]ầm non|[Đđ]ại học|[Cc]ao đẳng)(?:\s+và THCS)?)\s+(?:{TU}|[{HOA}]+|\d+)(?:\s+(?:{TU}|\d+))*", r"\1 [tên]"),
-    (rf"((?:[Cc]ông ty|CÔNG TY|[Nn]hà máy|[Tt]ập đoàn|[Nn]gân hàng|[Bb]ệnh viện|[Xx]í nghiệp|[Hh]ợp tác xã|[Dd]oanh nghiệp)(?:\s+(?:TNHH|MTV|CP|[Cc]ổ phần|[Mm]ột thành viên|[Tt]hương mại|[Đđ]a khoa))*)\s+(?:{TU}|[{HOA}]{{2,}})(?:\s+(?:{TU}|[{HOA}]{{2,}}|\d+))*", r"\1 [tên]"),
-    (rf"\b((?:[Xx]ã|[Pp]hường|[Tt]hị trấn|[Tt]hị xã|[Hh]uyện|[Qq]uận|[Tt]hôn|[Xx]óm|[Ấấ]p|[Bb]ản))\s+(?:{TU}|\d+)(?:\s+{TU}){{0,2}}", r"\1 [địa danh]"),
-    (rf"\b((?:[Đđ]ồng chí|đ/c|[Aa]nh|[Cc]hị|[Ôô]ng|[Bb]à|[Cc]ô|[Tt]hầy|[Bb]ác|[Cc]hú|[Ee]m|[Cc]háu|[Bb]ạn))\s+(?!(?:{CHUC})\b){TU}(?:\s+(?!(?:{CHUC})\b){TU}){{0,3}}", r"\1 [tên]"),
-    (rf"\b(?!(?:{TINH})\b)(?:{HO_THUONG})(?:\s+{TU}){{1,3}}\b", "[tên]"),
+    (rf"((?:[Cc]ông ty|CÔNG TY|[Nn]hà máy|[Tt]ập đoàn|[Nn]gân hàng|[Bb]ệnh viện|[Xx]í nghiệp|[Hh]ợp tác xã|HTX|DNTN|[Dd]oanh nghiệp)(?:\s+(?:TNHH|MTV|CP|[Cc]ổ phần|[Mm]ột thành viên|[Tt]rách nhiệm hữu hạn|[Tt]hương mại|[Đđ]a khoa|{NGANH}))*)\s+(?!(?:{CHUNG}|{NGANH})\b)(?:{TU}|[{HOA}]{{2,}})(?:\s+(?:{TU}|[{HOA}]{{2,}}|\d+))*", r"\1 [tên]"),
+    (rf"\b((?:[Xx]ã|[Pp]hường|[Tt]hị trấn|[Tt]hị xã|[Hh]uyện|[Qq]uận|[Tt]hôn|[Xx]óm|[Ấấ]p))\s+(?:{TU}|\d+)(?:\s+{TU}){{0,2}}", r"\1 [địa danh]"),
+    (rf"(?<!phiên )(?<!văn )(?<!biên )(?<!cơ )(?<!kịch )(?<!nguyên )\b([Bb]ản)\s+(?!(?:{KIEU_FILE})\b){TU}(?:\s+{TU}){{0,2}}", r"\1 [địa danh]"),
+    (rf"\b((?:[Đđ]ồng chí|đ/c|[Aa]nh|[Cc]hị|[Ôô]ng|[Bb]à|[Cc]ô|[Tt]hầy|[Bb]ác|[Cc]hú|[Ee]m|[Cc]háu|[Bb]ạn))\s+(?!(?:{CHUC}|{XUNG})\b){TU}(?:\s+(?!(?:{CHUC})\b){TU}){{0,3}}", r"\1 [tên]"),
+    (rf"\b(?!(?:{KHONG_CHE})\b)(?:{HO_THUONG})(?:\s+{TU}){{1,3}}\b", "[tên]"),
     (rf"\b(?:{HO_HOA})(?:\s+[{HOA}]{{2,}}){{1,3}}\b", "[tên]"),
 ]
 
 
 def che(t, che_so=False):
     """Che tên người, đơn vị, địa danh cấp xã, số liên lạc. Trả về (chữ đã che, những gì đã che)."""
-    da = []
+    da, doan = [], re.split(r"(\n\s*\n)", t)  # từng đoạn văn một: chữ cuối đoạn trước và chữ đầu đoạn sau không làm thành một cái tên
     for mau, thay in LUAT_CHE:
         def f(m, thay=thay):
             da.append(m.group(0))
             return m.expand(thay)
-        t = re.sub(mau, f, t)
+        doan = [re.sub(mau, f, x) for x in doan]
+    t = "".join(doan)
     if che_so:
         t = re.sub(r"\d", "x", t)
     return t, da
@@ -221,7 +258,7 @@ def ten_moi():
     return f"{goc}{f'-{i}' if i > 1 else ''}.md"
 
 
-def noi_ghi(cu, ra, nguon):
+def noi_ghi(cu, ra):
     """Ghi vào đâu. cu: kho người dùng đưa, ra: nơi được dặn. Hai nơi khác nhau thì kho cũ được chép sang trước rồi mới thêm."""
     if cu and not os.path.exists(cu):
         raise v.LoiDoc(f"Không thấy kho riêng ở {cu}")
@@ -233,7 +270,7 @@ def noi_ghi(cu, ra, nguon):
     if cu and not ra:
         ra = cu if os.access(cu, os.W_OK) else os.path.basename(cu)  # file người dùng gửi lên thường chỉ đọc được
     ra = ra or ten_moi()
-    _cho_ghi(ra, nguon)
+    _cho_ghi(ra)
     if cu and os.path.realpath(cu) != os.path.realpath(ra):
         if os.path.isfile(cu) and not os.path.exists(ra):
             shutil.copyfile(cu, ra)
@@ -284,17 +321,15 @@ def _noi(ra, muc, them):
     v.noi_file(ra, khoi)
 
 
-def _cho_ghi(ra, nguon):
-    that, chung = os.path.realpath(ra), os.path.realpath(THEM)
-    if that == chung:
-        if not nguon:
-            raise v.LoiDoc("Đây là kho chung, đoạn nào cũng phải ghi nguồn: thêm --nguon \"tên văn bản, nơi ban hành, năm\". Chỉ nhận văn bản được phép chép.")
-    elif that.startswith(SKILL + os.sep):
+def _cho_ghi(ra):
+    that = os.path.realpath(ra)
+    if that == os.path.realpath(THEM):
+        raise v.LoiDoc("Đây là kho chung của skill, ai cũng đọc được. Nhập bằng scripts/nhap_kho.py ở gốc repo: đoạn nào cũng phải có nguồn, giấy phép, môi trường, và được kiểm trước khi ghi.")
+    if that.startswith(SKILL + os.sep):
         raise v.LoiDoc("Đừng cất kho riêng trong thư mục skill: cập nhật skill là thay cả thư mục, file để trong đó sẽ mất. "
                        "Thêm -o với đường dẫn ở chỗ khác, ví dụ -o ~/kho-rieng.md")
-    elif not (ra.endswith(("/", os.sep, ".md", ".txt")) or os.path.isdir(ra)):
+    if not (ra.endswith(("/", os.sep, ".md", ".txt")) or os.path.isdir(ra)):
         raise v.LoiDoc(f"Kho riêng là file .md; muốn dùng thư mục thì viết {ra}/")
-    return that == chung
 
 
 def _dem(muc):
@@ -306,12 +341,17 @@ def viet_doan(d):
     return f"### {d['ten']}\n\n{d['chu']}" + (f"\n\n{d['ghi']}" if d["ghi"] else "")
 
 
-def them(cac_file, x, ra, che_so=False, giu_ca=False, nguon=None):
-    chung, lap_moi = _cho_ghi(ra, nguon), not os.path.exists(ra)
+def ghi_nguon(nguon, mt=None):
+    return "*" + " ".join(x for x in (nguon and f"Nguồn: {nguon}.", mt and f"Môi trường: {mt}.") if x) + "*" if nguon or mt else ""
+
+
+def them(cac_file, x, ra, che_so=False, giu_ca=False, mt=None):
+    _cho_ghi(ra)
+    lap_moi = not os.path.exists(ra)
     muc = doc_kho(ra)
-    co, moi, bo, trung, da = DaCo(cac_doan(muc, x["ma"], tach=False) + (x["doan"] if chung else [])), [], 0, [], []
+    co, moi, bo, trung, da = DaCo(cac_doan(muc, x["ma"], tach=False)), [], 0, [], []
     for p in cac_file:
-        doan = [d for d in (" ".join(c) for c in v.doan_xuoi(v.doc(p))) if 35 <= len(v.chu(d)) <= DAI]
+        doan = [d for d in v.doan_chu(v.doc(p)) if 35 <= len(v.chu(d)) <= DAI]
         nguoi = []
         for d in doan:
             r = soat.soat(d, giong=x["giong"][0])
@@ -322,7 +362,7 @@ def them(cac_file, x, ra, che_so=False, giu_ca=False, nguon=None):
         ten = che(os.path.splitext(os.path.basename(p))[0])[0]
         for i, d in enumerate(_chon(nguoi), 1):
             d, c = che(d, che_so)
-            d = {"ten": f"{ten}, đoạn {i}" + (" (văn thật)" if nguon else ""), "chu": d, "ghi": f"*Nguồn: {nguon}.*" if nguon else ""}
+            d = {"ten": f"{ten}, đoạn {i}", "chu": d, "ghi": ghi_nguon(None, mt)}
             if d in co:
                 trung.append(d["ten"])
             else:
@@ -333,7 +373,7 @@ def them(cac_file, x, ra, che_so=False, giu_ca=False, nguon=None):
         truoc = _dem(muc)
         _noi(ra, muc, [(x["ma"], "\n\n".join(map(viet_doan, moi)))])
         print(f"Đã thêm {len(moi)} đoạn vào {ra}, loại {x['ma']} ({x['ten']}). Kho trước {truoc}, nay {_dem(doc_kho(ra))} đoạn.")
-        if lap_moi and not chung:
+        if lap_moi:
             print(f"KHO MỚI, chỉ có bài vừa thêm. Người dùng đã có kho từ trước thì đừng để file này thay file cũ: xin file cũ rồi chạy python3 kho.py gop <file cũ> {ra}")
     else:
         print("Không thêm được đoạn nào.")
@@ -351,7 +391,7 @@ def them(cac_file, x, ra, che_so=False, giu_ca=False, nguon=None):
 
 def gop(cac_file, ra):
     """Gộp các bản kho vào ra: đoạn hay ghi chú nào chưa có thì viết nối thêm."""
-    _cho_ghi(ra, None)
+    _cho_ghi(ra)
     muc = doc_kho(ra)
     co = {ma: DaCo(cac_doan(muc, ma, tach=False)) for ma in {m["ma"] for m in muc if m["ma"]}}
     ghi_chu, nhom, trung = {tuple(v.chu(m["chu"])) for m in muc if not m["ma"]}, [], 0
@@ -394,7 +434,9 @@ def _in_doan(dau, ds, ve, n):
         if chon and dai > 1500 * n:
             break
         chon.append(d)
-    con = f": {len(chon)} trong {len(ds)} đoạn, {'gần bài đang viết nhất' if ve else 'mới thêm nhất'}. Xem thêm: --so {4 * len(chon)}" if len(chon) < len(ds) else ""
+    mt = Counter(d["mt"] for d in ds if d["mt"])
+    con = (f": {len(chon)} trong {len(ds)} đoạn, {'gần bài đang viết nhất' if ve else 'mỗi nơi một đoạn' if mt else 'mới thêm nhất'}. Xem thêm: --so {4 * len(chon)}"
+           + (f". Muốn đúng môi trường thì thêm --ve \"tên\": {'; '.join(m for m, _ in mt.most_common())}" if len(mt) > 1 and not ve else "")) if len(chon) < len(ds) else ""
     print(f"{dau}{con}\n\n" + "\n\n".join(map(viet_doan, chon)) + "\n")
 
 
@@ -424,11 +466,17 @@ def mo(x, rieng, ve, so):
     print(x["chu"])
     if chung:
         print()
+        mt = moi_truong(ve) if ve and len(ve) < 60 else None
+        if mt and not any(d["mt"] == mt for d in chung):
+            co = Counter(m["ma"] for m in doc_kho(THEM) for d in _doan(m["chu"]) if d["mt"] == mt)
+            print(f"Loại này chưa có đoạn nào ở \"{mt}\". Nơi ấy có ở: {', '.join(f'{ma} {n}' for ma, n in co.most_common(6))}. "
+                  f"Muốn nghe cách nói ở đó thì mở thêm một loại trong số này với --ve \"{mt}\". Dưới đây là đoạn cùng loại ở nơi khác.\n")
+            ve = ""
         _in_doan("ĐOẠN THÊM CỦA KHO CHUNG", chung, ve, so or IN_CHUNG)
 
 
 def main():
-    a, o = sys.argv[1:], dict.fromkeys(("--loai", "-o", "--rieng", "--ve", "--so", "--nguon"))
+    a, o = sys.argv[1:], dict.fromkeys(("--loai", "-o", "--rieng", "--ve", "--so", "--moi-truong"))
     for k in o:
         if k in a:
             i = a.index(k)
@@ -443,7 +491,10 @@ def main():
                 print("Cần ít nhất một file và --loai. Các loại đang có:\n")
                 danh_sach()
                 sys.exit(2)
-            them(a[1:], loai[0], noi_ghi(o["--rieng"], o["-o"], o["--nguon"]), "--che-so" in co, "--giu-ca" in co, o["--nguon"])
+            mt = moi_truong(o["--moi-truong"] or "")
+            if o["--moi-truong"] and not mt:
+                raise v.LoiDoc(f"Không có môi trường \"{o['--moi-truong']}\". Chọn một trong các tên sau.\n" + "\n".join(MOI_TRUONG))
+            them(a[1:], loai[0], noi_ghi(o["--rieng"], o["-o"]), "--che-so" in co, "--giu-ca" in co, mt)
             return
         if a[:1] == ["gop"] and a[1:]:
             gop(a[1:], o["-o"] or ten_moi())

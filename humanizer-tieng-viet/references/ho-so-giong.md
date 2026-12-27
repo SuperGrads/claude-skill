@@ -49,6 +49,7 @@ python3 scripts/kho.py gop kho-rieng.md kho-may-khac.md -o kho-chung.md
 **Thêm**
 
 - **Hỏi kho cũ trước.** Người dùng đã có kho mà chưa gửi vào cuộc trò chuyện này thì xin file; đưa cho họ một file chỉ có bài mới mà không nói gì thì họ dễ lưu đè, mất phần cũ. Chưa có kho thì bỏ `--rieng`: script lập file mới mang tên theo ngày giờ, lần sau có hai file thì gộp.
+- Biết bài viết ở đâu thì thêm `--moi-truong "điện lực"` (tên lấy trong bảng môi trường của `kho/muc-luc.md`), sau này gõ `--ve "điện lực"` là ra đúng bài ở nơi ấy.
 - Mỗi bài lấy tối đa 6 đoạn văn xuôi, viết nối vào cuối file. Phần đã có, kể cả ghi chú người dùng tự gõ, giữ nguyên. Script in "trước N, nay M đoạn", báo lại con số ấy khi đưa file cho họ cất. Kho gửi lên chỉ đọc được thì script làm trên bản chép ở thư mục đang đứng.
 - Tên người, đơn vị, địa danh cấp xã, số điện thoại, email được che; chuyện nội bộ thì thêm `--che-so` để che cả con số. **Máy che theo khuôn nên còn sót**, đọc lại file cùng người dùng trước khi cất. Đoạn họ đã che thêm bằng tay thì lần sau thêm lại bài ấy cũng không bị đè.
 - Đoạn trông giống AI viết bị bỏ qua và báo số đoạn. Người dùng nói đúng là họ viết thì chạy lại với `--giu-ca`.

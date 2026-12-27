@@ -163,10 +163,9 @@ def _noi_dong(t):
     return "\n\n".join(re.sub(r"\n(?!\s*(?:[-*•|#>]|\d+[.)]))", " ", d) for d in re.split(r"\n\s*\n", t))
 
 
-def doan_xuoi(t):
-    """Các đoạn văn xuôi, mỗi đoạn là danh sách câu. Bỏ bảng, khối mã, đề mục."""
+def _doan_va_cau(t):
+    """(đoạn văn nguyên chữ, danh sách câu) của từng đoạn văn xuôi. Bỏ bảng, khối mã, đề mục."""
     t = re.sub(r"(?ms)^\s*```.*?^\s*```\s*$", "", chuan(t))
-    ra = []
     for d in _noi_dong(t).split("\n"):
         s = d.strip()
         if not re.search(r"\w", s) or s.startswith(("|", "#")):
@@ -175,8 +174,17 @@ def doan_xuoi(t):
         if len(c) == 1 and len(chu(c[0])) <= 12 and not re.search(r"[.!?…:;,\"”]\s*$", s) and not DAU_DONG.match(d):
             continue  # dòng ngắn không dấu kết: đề mục
         if c:
-            ra.append(c)
-    return ra
+            yield " ".join(re.sub(r"^(?:[-*•+–>]\s+)+", "", s).split()), c
+
+
+def doan_xuoi(t):
+    """Các đoạn văn xuôi, mỗi đoạn là danh sách câu."""
+    return [c for _, c in _doan_va_cau(t)]
+
+
+def doan_chu(t):
+    """Các đoạn văn xuôi, giữ nguyên từng chữ, kể cả mặt cười hay dấu […] đứng riêng."""
+    return [d for d, _ in _doan_va_cau(t)]
 
 
 def la_tieng_viet(t):
