@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet"
 description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.1.0"
+  version: "4.2.0"
 ---
 
 # Humanizer tiếng Việt
@@ -13,7 +13,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 Lấy giọng từ ba nguồn, nguồn trước thắng nguồn sau:
 
 1. **Chữ của chính người dùng:** hồ sơ giọng, kho riêng, bài mẫu, nháp thô, câu họ vừa gõ.
-2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
+2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại văn bản, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
 3. Các quy tắc còn lại trong skill.
 
 Văn AI nghe như máy vì nó chọn cách nói hợp với mọi người đọc. Người thật viết cho một người, về một chuyện, từ một chỗ đứng, nên câu dài ngắn lệch nhau, ý này nói nhiều ý kia bỏ qua. Bỏ từ sáo mới được nửa việc, nửa còn lại là **nối ý lại** theo cách người Việt nói.
@@ -34,7 +34,7 @@ Xác định loại văn bản, ai viết cho ai, đăng hay gửi ở đâu, r�
 
 Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`).
 
-**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
+**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Người dùng có kho riêng thì thêm `--rieng kho-rieng.md --ve bai.txt`: script chọn vài đoạn của họ gần bài đang viết nhất. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
 
 | Nhóm | Dùng cho |
 |---|---|

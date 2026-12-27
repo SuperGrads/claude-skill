@@ -25,7 +25,7 @@ import so_sanh as ss
 import soat as st
 import vanban as v
 
-KHONG_CO_BAN_SUA = {"Chấm", "Truy nguồn", "Soát thể thức", "Học viết", "Nhiều phương án", "Sửa file"}
+KHONG_CO_BAN_SUA = {"Chấm", "Truy nguồn", "Soát thể thức", "Học viết", "Nhiều phương án", "Sửa file", "Kho riêng"}
 VACH = re.compile(r"(?m)^\s*={3,}\s*$")
 
 
@@ -144,8 +144,7 @@ def cham(thu_muc):
 def viet_de(thu_muc):
     os.makedirs(thu_muc, exist_ok=True)
     for b in bo_bai():
-        with open(os.path.join(thu_muc, b["ten"] + ".txt"), "w", encoding="utf-8") as f:
-            f.write(loi_nhan(b) + "\n")
+        v.thay_file(os.path.join(thu_muc, b["ten"] + ".txt"), (loi_nhan(b) + "\n").encode())  # trùng tên với file bài làm, không được đè
         if b.get("file"):
             shutil.copy(os.path.join(D, "files", b["file"]), thu_muc)
     print(f"Đã viết {len(bo_bai())} lời nhắn vào {thu_muc}")
@@ -194,8 +193,7 @@ def chon_mu(cu, moi, ra, hat=None):
     rd.shuffle(ds)
     with open(os.path.join(D, "chon-mu.html"), encoding="utf-8") as f:
         trang = f.read()
-    with open(ra, "w", encoding="utf-8") as f:
-        f.write(trang.replace("/*DU_LIEU*/[]", json.dumps(ds, ensure_ascii=False).replace("</", "<\\/")))
+    v.thay_file(ra, trang.replace("/*DU_LIEU*/[]", json.dumps(ds, ensure_ascii=False).replace("</", "<\\/")).encode())
     print(f"Đã ghi {ra}: {len(ds)} bài. Mở bằng trình duyệt, chọn xong thì bấm Chép kết quả.")
 
 

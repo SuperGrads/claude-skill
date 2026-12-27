@@ -44,14 +44,16 @@ class Kho(unittest.TestCase):
         for x in loai:
             with self.subTest(x["ma"]):
                 self.assertEqual(x["ma"] + ".md", os.path.basename(x["tep"]))
-                self.assertEqual(re.findall(r"(?m)^## (.+)$", x["chu"]), MUC)
+                self.assertEqual([m for m in re.findall(r"(?m)^## (.+)$", x["chu"]) if m in MUC], MUC)  # đủ năm mục, đúng thứ tự; sau này thêm mục khác thì khỏi phải viết lại mọi file
                 self.assertTrue(set(x["giong"]) <= giong_co, x["giong"])
                 self.assertLess(len(x["chu"].encode()), 9000)  # mở một loại không được tốn chỗ
                 self.assertGreaterEqual(len(x["doan"]), 3)
 
     def test_doan_mau_sach_va_noi_ro_nguon(self):
+        them = kho.doc_kho(kho.THEM)
+        self.assertEqual([m["ten"] for m in them if not m["ma"]], [])
         for x in kho.cac_loai():
-            for d in x["doan"]:
+            for d in x["doan"] + kho.cac_doan(them, x["ma"], tach=False):
                 with self.subTest(f"{x['ma']}: {d['ten']}"):
                     self.assertEqual(d["that"], "Nguồn:" in d["ghi"], "văn thật phải có nguồn, đoạn tự soạn thì không")
                     self.assertTrue(set(d["giong"]) <= set(giong.danh_sach()))

@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet"
 description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.1.0"
+  version: "4.2.0"
 ---
 > **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới `references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách "không chạy được mã". Kho đoạn mẫu nằm ở file riêng `humanizer-tieng-viet-kho.md`.
 
@@ -19,7 +19,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 Lấy giọng từ ba nguồn, nguồn trước thắng nguồn sau:
 
 1. **Chữ của chính người dùng:** hồ sơ giọng, kho riêng, bài mẫu, nháp thô, câu họ vừa gõ.
-2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
+2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại văn bản, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng).
 3. Các quy tắc còn lại trong skill.
 
 Văn AI nghe như máy vì nó chọn cách nói hợp với mọi người đọc. Người thật viết cho một người, về một chuyện, từ một chỗ đứng, nên câu dài ngắn lệch nhau, ý này nói nhiều ý kia bỏ qua. Bỏ từ sáo mới được nửa việc, nửa còn lại là **nối ý lại** theo cách người Việt nói.
@@ -40,7 +40,7 @@ Xác định loại văn bản, ai viết cho ai, đăng hay gửi ở đâu, r�
 
 Mở giọng đã chọn: `python3 scripts/giong.py GD-07` in quy tắc, dấu hiệu AI riêng của môi trường, đoạn mẫu và một ví dụ trước – sau. Không chạy được mã thì mở file của nhóm (ghi trong `references/giong-viet.md`).
 
-**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
+**Viết mới hoặc sửa sâu thì mở thêm kho:** `python3 scripts/kho.py "báo cáo thực tập"` in cách người ta đi bài loại ấy, điều cần hỏi trước khi viết, đoạn mẫu, chỗ AI hay lộ. Người dùng có kho riêng thì thêm `--rieng kho-rieng.md --ve bai.txt`: script chọn vài đoạn của họ gần bài đang viết nhất. Bài nhiều phần (luận văn, đồ án) thì viết phần nào mở loại của phần ấy. Không chạy được mã thì chọn file theo `references/kho/muc-luc.md`.
 
 | Nhóm | Dùng cho |
 |---|---|
@@ -1903,6 +1903,8 @@ Cần 2–5 bài tự viết, cùng loại với bài sắp sửa, tổng từ 3
 python3 scripts/ho_so.py bai1.txt bai2.docx bai3.txt -o ho-so-giong.md
 ```
 
+Lập lại lên file cũ thì đưa cả bài cũ lẫn bài mới, vì số đo tính lại từ đầu; phần điền tay được chép sang, bản cũ cất thành `ho-so-giong.cu-1.md`.
+
 Không chạy được mã thì tự đọc và ghi theo mẫu dưới. Máy chỉ đếm được; ba dòng cuối phải đọc hoặc hỏi mới biết.
 
 ```
@@ -1926,15 +1928,30 @@ Bài mẫu có vẻ đã qua AI (`ho_so.py` tự báo): hỏi lại trước khi
 Hồ sơ ghi thói quen bằng số. Kho riêng giữ chính đoạn văn, xếp theo loại văn bản, và được đọc trước kho chung.
 
 ```
-python3 scripts/kho.py them bao-cao-1.docx bao-cao-2.docx --loai "báo cáo sự cố" -o kho-rieng.md
+python3 scripts/kho.py them bao-cao-1.docx bao-cao-2.docx --loai "báo cáo sự cố" --rieng kho-rieng.md
+python3 scripts/kho.py "báo cáo sự cố" --rieng kho-rieng.md --ve bai.txt
+python3 scripts/kho.py gop kho-rieng.md kho-may-khac.md -o kho-chung.md
 ```
 
-- Mỗi bài lấy tối đa 6 đoạn văn xuôi. Tên người, đơn vị, địa danh cấp xã, số điện thoại, email được che; chuyện nội bộ thì thêm `--che-so` để che cả con số.
-- **Máy che theo khuôn nên còn sót.** Đọc lại file cùng người dùng trước khi cất.
+**Thêm**
+
+- **Hỏi kho cũ trước.** Người dùng đã có kho mà chưa gửi vào cuộc trò chuyện này thì xin file; đưa cho họ một file chỉ có bài mới mà không nói gì thì họ dễ lưu đè, mất phần cũ. Chưa có kho thì bỏ `--rieng`: script lập file mới mang tên theo ngày giờ, lần sau có hai file thì gộp.
+- Mỗi bài lấy tối đa 6 đoạn văn xuôi, viết nối vào cuối file. Phần đã có, kể cả ghi chú người dùng tự gõ, giữ nguyên. Script in "trước N, nay M đoạn", báo lại con số ấy khi đưa file cho họ cất. Kho gửi lên chỉ đọc được thì script làm trên bản chép ở thư mục đang đứng.
+- Tên người, đơn vị, địa danh cấp xã, số điện thoại, email được che; chuyện nội bộ thì thêm `--che-so` để che cả con số. **Máy che theo khuôn nên còn sót**, đọc lại file cùng người dùng trước khi cất. Đoạn họ đã che thêm bằng tay thì lần sau thêm lại bài ấy cũng không bị đè.
 - Đoạn trông giống AI viết bị bỏ qua và báo số đoạn. Người dùng nói đúng là họ viết thì chạy lại với `--giu-ca`.
-- Lần sau có `kho-rieng.md` ở thư mục đang làm (hoặc `--rieng đường-dẫn`), `kho.py` in phần của đúng loại lên đầu.
-- Không chạy được mã: người dùng dán bài, trợ lý chọn 3–6 đoạn, thay tên bằng `[tên]`, ghi dưới dòng `## mã-loại` rồi đưa lại để họ cất.
-- File này là của người dùng: không gửi cho ai, không đưa lên GitHub. Bài của người khác thì hỏi họ đã được phép dùng chưa.
+- Người dùng tự dán cũng được: một dòng `## báo cáo sự cố`, bên dưới là đoạn văn. Ghi chú kiểu "sếp không thích chữ khắc phục" thì để dưới một dòng `##` riêng, AI sẽ đọc.
+
+**Khi kho lớn dần**
+
+- Kho có vài nghìn đoạn thì mỗi lần cũng chỉ in 4 đoạn. `--ve` nhận file nháp hoặc vài chữ về bài sắp viết để chọn đoạn gần nhất; cần nhiều hơn thì `--so 12`.
+- Hai cuộc trò chuyện, hai máy mỗi nơi một bản: dùng `gop`, đừng chọn một bỏ một. Các bản đưa vào giữ nguyên.
+- Muốn mỗi lần thêm là một file mới (hợp với repo GitHub để riêng tư, có lịch sử từng lần) thì `-o kho-rieng/`, lúc đọc `--rieng kho-rieng/`.
+
+**Cất ở đâu**
+
+- Để ngoài thư mục skill. Cập nhật skill là thay cả thư mục, file trong đó sẽ mất.
+- File này là của người dùng: không gửi cho ai, không đưa lên nơi công khai. Bài của người khác thì hỏi họ đã được phép dùng chưa.
+- Không chạy được mã: người dùng dán bài, trợ lý chọn 3–6 đoạn, thay tên bằng `[tên]`, đưa **riêng phần mới** dưới dòng `## mã-loại` để họ dán vào cuối file. Đừng in lại cả kho: chép lại dài thế nào cũng rơi đoạn.
 
 ## Dùng hồ sơ
 

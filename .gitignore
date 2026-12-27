@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+*.tam
+*.cu-[0-9]*
+# file riêng của người dùng, không đưa lên repo công khai
+kho-rieng*
+/ho-so-giong*
+!tests/mau-cu/*

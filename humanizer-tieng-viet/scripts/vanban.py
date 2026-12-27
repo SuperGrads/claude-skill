@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Đọc văn bản, tách câu, đếm chữ. Phần dùng chung của các script khác, chỉ dùng thư viện chuẩn.
+"""Đọc văn bản, tách câu, đếm chữ, ghi file mà không đè lên bản cũ. Phần dùng chung của các script khác, chỉ dùng thư viện chuẩn.
 
 Xem thử một file được đọc và tách câu ra sao:  python3 vanban.py bai.docx
 """
+import os
 import re
 import signal
 import sys
@@ -71,6 +72,40 @@ def doc(duong_dan):
         raise LoiDoc(f"Không thấy file {duong_dan}")
     except (UnicodeDecodeError, zipfile.BadZipFile, KeyError, ET.ParseError, OSError) as e:
         raise LoiDoc(f"Không đọc được {duong_dan}: chỉ nhận .txt, .md (UTF-8) và .docx ({type(e).__name__})")
+
+
+def thay_file(p, b):
+    """Ghi cả file. Bản đang có mà khác thì cất thành .cu-1, .cu-2… chứ không đè. Trả về tên bản cất."""
+    cat = None
+    if os.path.exists(p):
+        with open(p, "rb") as f:
+            if f.read() == b:
+                return None
+    with open(p + ".tam", "wb") as f:
+        f.write(b)
+    if os.path.exists(p):
+        (goc, duoi), i = os.path.splitext(p), 1
+        while os.path.exists(f"{goc}.cu-{i}{duoi}"):
+            i += 1
+        cat = f"{goc}.cu-{i}{duoi}"
+        os.rename(p, cat)
+    os.replace(p + ".tam", p)
+    return cat
+
+
+def noi_file(p, chu):
+    """Viết nối vào cuối, không đụng byte nào đã có; theo bảng mã và kiểu xuống dòng của chính file đó."""
+    b = b""
+    if os.path.exists(p):
+        with open(p, "rb") as f:
+            b = f.read()
+    ma = {b"\xff\xfe": "utf-16-le", b"\xfe\xff": "utf-16-be"}.get(b[:2], "utf-8")
+    cu = b.decode(ma)
+    s = cu.replace("\r\n", "\n")
+    if s:
+        chu = "\n" * max(0, 2 - len(s) + len(s.rstrip("\n"))) + chu
+    with open(p, "ab") as f:
+        f.write((chu.replace("\n", "\r\n") if "\r\n" in cu else chu).encode(ma))
 
 
 def _het_cau(t, i, j):

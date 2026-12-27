@@ -2,16 +2,23 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v4.1.0
+## humanizer-tieng-viet · v4.2.0
 
 Skill này sửa những bài tiếng Việt (và tiếng Anh) nghe như máy viết, để đọc lên giống chính người ký tên viết ra: đúng vai, đúng nơi dùng, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
-### Mới ở bản 4.1: kho để AI học cách viết như người
+### Kho để AI học cách viết như người
 
 Kho có 33 loại văn bản, 149 đoạn mẫu: luận văn, đồ án kỹ thuật, đồ án CNTT, bài báo khoa học, tiểu luận, báo cáo công tác, thực tập, sự cố, khảo sát, đề án, công văn, tờ trình, biên bản, kiểm điểm, phát biểu, giáo án, sáng kiến, email, thư khách, đơn từ, CV, tin bài, bài đăng, văn tiếng Anh. Trước khi viết loại nào, AI mở đúng file của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, đoạn mẫu ra sao và chỗ nào AI hay lộ.
 
-- **25 đoạn là văn thật**, chép nguyên văn từ văn bản của cơ quan nhà nước, có ghi nguồn. 124 đoạn còn lại do AI soạn: phần luận văn, đồ án, báo cáo theo cách đi bài và số đo của văn người viết, còn email, giáo án, biên bản thì chưa có dữ liệu để đối chiếu. Luận văn, đồ án của người khác có bản quyền nên kho không chép.
+- **Đoạn ghi "văn thật"** chép nguyên văn từ văn bản của cơ quan nhà nước, có nguồn. Các đoạn còn lại do AI soạn: phần luận văn, đồ án, báo cáo theo cách đi bài và số đo của văn người viết, còn email, giáo án, biên bản thì chưa có dữ liệu để đối chiếu. Số đoạn từng phần: [mục lục kho](humanizer-tieng-viet/references/kho/muc-luc.md). Luận văn, đồ án của người khác có bản quyền nên kho không chép.
 - **Kho riêng của bạn.** Đưa vài bài tự viết, nói "thêm bài này vào kho của tôi": tên người, đơn vị, số điện thoại được che, lần sau AI đọc phần này trước. File do bạn giữ, không lên GitHub.
+
+### Mới ở bản 4.2: thêm bao nhiêu cũng không đè lên cái cũ
+
+- **Chỉ viết nối thêm.** Thêm bài vào kho riêng thì phần đã có, kể cả ghi chú bạn tự gõ, giữ nguyên từng chữ. Lập lại hồ sơ giọng thì phần điền tay được chép sang, bản cũ cất riêng.
+- **Kho lớn vẫn đọc gọn.** Mỗi lần viết, AI chỉ mở vài đoạn gần bài nhất. Thử với 10.000 đoạn thì mở chưa tới một giây, lượng chữ AI phải đọc vẫn như kho 100 đoạn.
+- **Gộp nhiều bản.** Thêm bài thì gửi kèm file kho đang có. Quên gửi thì AI lập file mới tên khác, không đè lên file cũ; lần sau gửi cả hai và nói "gộp hai bản kho này", đoạn trùng chỉ giữ một.
+- **Phát triển tiếp mà không đập đi làm lại.** Dữ liệu tách khỏi phần máy, thêm dữ liệu là thêm file. Sổ cái ghi mọi thứ đang có, mỗi lần đẩy lên GitHub tự soát, thiếu một đoạn là báo và gọi tên. Quy tắc cho người và AI sửa repo: [AGENTS.md](AGENTS.md).
 
 Cần bản cũ thì tải [gói 3.7.1](https://github.com/SuperGrads/claude-skill/raw/550c8f3a9697676eae8928fd7f2f119744bdbb9d/humanizer-tieng-viet.zip).
 
@@ -25,7 +32,7 @@ Cần bản cũ thì tải [gói 3.7.1](https://github.com/SuperGrads/claude-ski
 - **Câu mở bài tự kiểm.** Dưới mỗi bài có một dòng "Người lạ đọc câu đầu sẽ hiểu: ai, làm gì, với ai". Còn từ xúc phạm trong lời người viết thì phải sửa xong mới trả bài.
 - **Sửa thẳng file Word** mà giữ nguyên chữ đậm, bảng, hình, đầu trang.
 - **Nhẹ hơn.** Việc dò dấu hiệu giao cho script, mỗi lần chỉ mở đúng giọng cần dùng.
-- 84 giọng, 15 chế độ, 17 ví dụ trước – sau, 58 bài kiểm thử.
+- 84 giọng, 15 chế độ, 17 ví dụ trước – sau, 59 bài kiểm thử.
 
 **Không làm:** không bịa chi tiết cho bài nghe thật hơn (chỗ thiếu ghi `[cần bổ sung: …]`), không bảo đảm qua được máy dò AI, không viết hộ bài học sinh phải nộp lấy điểm (skill chỉ ra chỗ nghe như máy rồi hỏi gợi ý để em tự viết lại).
 
@@ -47,7 +54,7 @@ Dán văn bản rồi nói một trong các câu:
 | Dịch | "dịch sang tiếng Anh gửi nhà cung cấp", "bản dịch này cứng quá, sửa lại" |
 | Nhiều bản để chọn | "cho tôi bản trang trọng và bản thân mật" |
 | Viết mới từ ý của bạn | "từ mấy ý này viết thành phần mở đầu luận văn", "viết giúp báo cáo thực tập, đây là nhật ký của em" |
-| Thêm bài của bạn vào kho | "thêm hai báo cáo này vào kho của tôi" |
+| Thêm bài của bạn vào kho | "thêm hai báo cáo này vào kho của tôi", "gộp hai bản kho này" |
 | Rút gọn, mở rộng | "rút còn 150 chữ", "viết dài hơn" |
 | Sửa file Word | đính kèm file .docx, nói "sửa giọng AI, giữ nguyên định dạng" |
 | Chọn giọng, mức sửa | thêm "giọng HC-03", "sửa mạnh", "sửa nhẹ" |
@@ -71,7 +78,7 @@ Mỗi nền tảng có hướng dẫn riêng trong thư mục [`docs/cai-dat/`](
 
 Dùng bản gọn hoặc bản một file thì tải thêm [humanizer-tieng-viet-kho.md](https://github.com/SuperGrads/claude-skill/raw/main/dist/humanizer-tieng-viet-kho.md) để có kho đoạn mẫu. File zip và thư mục đã có sẵn kho.
 
-Không công cụ nào tự cập nhật skill từ GitHub: khi có bản mới, tải gói mới và cài lại.
+Không công cụ nào tự cập nhật skill từ GitHub: khi có bản mới, tải gói mới và cài lại. Kho riêng và hồ sơ giọng là file bạn giữ, để ngoài thư mục skill, nên cài lại không mất.
 
 ### Cấu trúc
 
@@ -84,6 +91,7 @@ humanizer-tieng-viet/
 │   ├── noi-y.md                nối ý, đề – thuyết, hư từ, nhóm K, viết nhất quán
 │   ├── sua-sau.md              sửa sâu, nhóm I (khung bài, nhịp)
 │   ├── kho/                    kho đoạn mẫu, mỗi loại văn bản một file; muc-luc.md chọn loại
+│   │   └── them/               đoạn thêm sau, mỗi lần một file mới; chưa thêm lần nào thì chưa có
 │   ├── ho-so-giong.md          lập và dùng hồ sơ giọng, kho riêng
 │   ├── giong-viet.md, giong/   danh mục 84 giọng, chi tiết từng môi trường
 │   ├── tieng-anh.md, dich.md   tiếng Anh; dịch Việt – Anh
@@ -98,27 +106,28 @@ humanizer-tieng-viet/
 │   ├── soat.py                 soát dấu hiệu, nhịp, khuôn lặp, chỗ viết lệch nhau
 │   ├── so_sanh.py              khóa nghĩa, mức đổi, độ dài
 │   ├── giong.py                mở đúng một giọng: quy tắc, đoạn mẫu, ví dụ
-│   ├── kho.py                  mở kho theo loại văn bản, thêm bài vào kho riêng (tự che tên)
+│   ├── kho.py                  mở kho theo loại văn bản; thêm, gộp kho riêng (tự che tên, chỉ viết nối)
 │   ├── ho_so.py                lập hồ sơ giọng
 │   ├── word.py                 xuất, ghi file Word giữ định dạng
 │   ├── vanban.py               đọc file, tách câu (dùng chung)
 │   └── luat.json               nguồn duy nhất của mọi dấu hiệu
-└── evals/                      58 bài kiểm thử, không nằm trong gói cài
+└── evals/                      59 bài kiểm thử, không nằm trong gói cài
 
 humanizer-tieng-viet-gon/       bản gọn một file: mau.md là khung, SKILL.md do build.py sinh
 dist/                           gói đóng sẵn cho từng nền tảng
 docs/cai-dat/                   hướng dẫn cài cho từng nền tảng
-tests/                          bài thử cho script
+tests/                          bài thử cho script; so-cai.json ghi mọi thứ đang có, mau-cu/ giữ file dạng cũ
+AGENTS.md                       quy tắc khi sửa repo, cho người và AI
 ```
 
 ### Sửa skill rồi đóng gói lại
 
 ```bash
+python3 scripts/build.py               # sinh lại bảng, bản gọn, số đếm trong README, đóng gói; mất mục nào thì dừng và báo
 python3 -m unittest discover tests     # thử script và ví dụ mẫu
-python3 scripts/build.py               # sinh lại bảng, bản gọn, đóng gói; số đếm hay link lệch thì báo
 ```
 
-Thêm hoặc đổi dấu hiệu thì sửa `humanizer-tieng-viet/scripts/luat.json`, các bảng tự sinh theo. Thêm một loại văn bản thì thêm một file vào `references/kho/` theo đúng năm mục của các file đang có, mục lục và file kho gộp tự sinh theo.
+Thêm gì ở đâu, điều gì không được làm: xem [AGENTS.md](AGENTS.md). Báo **MẤT** mà không cố ý thì lấy lại bằng git; cố ý bỏ thì chạy `python3 scripts/build.py --bo "lý do"`.
 
 Muốn biết bản mới có hơn bản cũ không thì chạy cả bộ lời nhắn với từng bản, lưu câu trả lời vào hai thư mục, rồi:
 

@@ -8,8 +8,10 @@
 3. python3 word.py ghi goc.docx bai.txt moi.docx
 
 Chữ giữ lại giữ định dạng cũ (đậm, nghiêng, màu); chữ mới lấy định dạng chính của đoạn.
+File đang có thì không bị đè: bản cũ cất thành bai.cu-1.txt, moi.cu-1.docx.
 """
 import html
+import io
 import os
 import re
 import sys
@@ -195,9 +197,11 @@ def ghi(goc, sua, moi):
         chinh = max(d["chu"], key=lambda c: len(c[1]))[0] if d["chu"] else ""
         ra += [f"<w:p>{d['ppr']}{_run(chinh, t)}</w:p>" for t in nd[1:]]
     ra.append(x[vi:])
-    with zipfile.ZipFile(goc) as a, zipfile.ZipFile(moi, "w", zipfile.ZIP_DEFLATED) as b:
+    goi = io.BytesIO()
+    with zipfile.ZipFile(goc) as a, zipfile.ZipFile(goi, "w", zipfile.ZIP_DEFLATED) as b:
         for n in a.infolist():
             b.writestr(n, "".join(ra).encode("utf-8") if n.filename == "word/document.xml" else a.read(n.filename))
+    kq["cat"] = v.thay_file(moi, goi.getvalue())
     return kq
 
 
@@ -206,13 +210,12 @@ def main():
     try:
         if len(a) == 3 and a[0] == "xuat":
             s = xuat(a[1])
-            with open(a[2], "w", encoding="utf-8") as f:
-                f.write(s)
+            cat = v.thay_file(a[2], s.encode())
             khoa = re.findall(r"(?m)^\[\[(\d+)=\]\]", s)
-            print(f"Đã ghi {a[2]}: {s.count(chr(10))} đoạn" + (f"; đoạn chỉ đọc: {', '.join(khoa)}" if khoa else ""))
+            print(f"Đã ghi {a[2]}: {s.count(chr(10))} đoạn" + (f"; đoạn chỉ đọc: {', '.join(khoa)}" if khoa else "") + (f". Bản đang sửa dở cất ở {cat}" if cat else ""))
         elif len(a) == 4 and a[0] == "ghi":
             r = ghi(a[1], a[2], a[3])
-            print(f"Đã ghi {a[3]}: sửa {r['da_sua']} đoạn, thêm {r['them']}, bỏ {r['bo']}.")
+            print(f"Đã ghi {a[3]}: sửa {r['da_sua']} đoạn, thêm {r['them']}, bỏ {r['bo']}." + (f" Bản cũ cất ở {r['cat']}." if r["cat"] else ""))
             if r["khoa"]:
                 print("Chưa sửa vì có hình, chú thích hoặc liên kết, báo người dùng sửa tay: đoạn " + ", ".join(map(str, r["khoa"])))
             if r["thieu"]:
@@ -220,7 +223,7 @@ def main():
         else:
             print(__doc__)
             sys.exit(2)
-    except v.LoiDoc as e:
+    except (v.LoiDoc, OSError) as e:
         print(e)
         sys.exit(2)
 

@@ -2,6 +2,24 @@
 
 ## humanizer-tieng-viet
 
+### 4.2.0 (2026-12-27)
+
+**Sửa lỗi làm mất dữ liệu**
+
+- `kho.py them` viết lại cả file kho riêng mỗi lần thêm, nên ghi chú và mục người dùng tự gõ bị mất (bản 4.1.0). Nay chỉ viết nối vào cuối, theo đúng bảng mã và kiểu xuống dòng của file.
+- `ho_so.py -o` đè lên hồ sơ cũ, mất phần điền tay (có từ 4.0.0). Nay chép phần đó sang, bản cũ cất thành `.cu-1`; lập lại từ ít bài hơn lần trước thì báo.
+- `word.py` và bộ kiểm thử không đè bản đang sửa dở, bài đã làm.
+
+**Mới**
+
+- **Kho lớn vẫn đọc gọn:** `--ve` chọn đoạn gần bài đang viết nhất, `--so` để xem thêm. Kho 10.000 đoạn (5 MB) mở dưới một giây, in ra khoảng 1.500 chữ, bằng kho 100 đoạn.
+- **`kho.py gop`:** gộp nhiều bản kho riêng, đoạn trùng chỉ giữ một, ghi chú giữ đủ. Cuộc trò chuyện mới mà chưa có kho cũ thì `them` lập file mang tên theo ngày giờ, để người dùng lưu về không đè lên kho đang cất.
+- Kho riêng có thể là một thư mục, mỗi lần thêm một file. Đoạn tự dán không có đề mục cũng đọc được; mục không rõ loại thì báo tên, không im lặng bỏ qua. Không cho cất kho riêng trong thư mục skill.
+- **Kho chung thêm bằng file mới** (`references/kho/them/`), file của từng loại giữ nguyên; trong gói cài gộp lại mỗi loại một file để không vượt số file công cụ cho phép.
+- **Sổ cái** (`tests/so-cai.json`): `build.py` dừng và gọi tên khi một đoạn mẫu, dấu hiệu, đề mục, bài kiểm thử hay file biến mất hoặc bị viết đè, và khi file do máy sinh bị sửa tay. Lập lại sổ từ đầu cũng bị báo, vì so với cả lịch sử git. GitHub tự chạy phần kiểm này mỗi lần có thay đổi được đẩy lên. Số đếm trong README và hướng dẫn cài tự đổi theo dữ liệu.
+- Thêm bài kiểm thử về việc người dùng quên gửi kho cũ (59 bài).
+- `AGENTS.md`: quy tắc cho người và AI sửa repo. `tests/mau-cu/`: mẫu file của từng đời, bản sau phải đọc được.
+
 ### 4.1.0 (2026-12-27)
 
 **Mới**

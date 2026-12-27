@@ -1,4 +1,4 @@
-# Kho đoạn mẫu của humanizer-tieng-viet 4.1.0
+# Kho đoạn mẫu của humanizer-tieng-viet 4.2.0
 
 > Đặt file này cạnh `humanizer-tieng-viet-gon.md` hoặc `humanizer-tieng-viet-mot-file.md`. Trước khi viết hay sửa sâu một văn bản, tìm đúng phần **LOẠI: mã** rồi đọc phần đó. Bản này không kèm script.
 

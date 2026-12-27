@@ -1,0 +1,14 @@
+# Mỗi lần có thay đổi được đẩy lên, GitHub tự soát: có mục nào mất so với sổ cái không, bài thử có chạy không.
+name: kiem-tra
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # cần cả lịch sử để so với mọi lần ghi sổ trước
+      - run: python3 scripts/build.py --kiem
+      - run: python3 -m unittest discover tests

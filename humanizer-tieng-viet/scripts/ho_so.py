@@ -3,10 +3,12 @@
 
 python3 ho_so.py bai1.txt bai2.docx bai3.md [-o ho-so-giong.md]
 
-Nên có 2–5 bài cùng loại với bài sắp sửa, tổng từ 300 chữ. File tạo ra vừa cho người đọc, vừa cho máy:
+Nên có 2–5 bài cùng loại với bài sắp sửa, tổng từ 300 chữ. Lập lại lên file cũ thì phần điền tay được chép sang,
+bản cũ cất thành ho-so-giong.cu-1.md. File tạo ra vừa cho người đọc, vừa cho máy:
   python3 soat.py bai.txt --ho-so ho-so-giong.md   so bài mới với chính số liệu của người viết.
 """
 import json
+import os
 import re
 import sys
 from collections import Counter
@@ -91,7 +93,19 @@ def so(h, t):
     return ra
 
 
-def viet(h):
+DAU_TAY = "Điền thêm bằng lời, máy không đo được:"
+TAY = """- Hay nghiêng về đâu, hay bênh hoặc chê cái gì:
+- Từ không bao giờ dùng:
+- Lỗi hay cách viết riêng muốn giữ:"""
+
+
+def phan_tay(t):
+    """Phần người dùng điền tay trong hồ sơ cũ, kể cả dòng viết thêm dưới cùng."""
+    m = re.search(rf"(?s){DAU_TAY}\n(.*?)\n```json.*?\n```(.*)", t)
+    return "\n\n".join(x.strip() for x in m.groups() if x.strip()) if m else TAY
+
+
+def viet(h, tay=TAY):
     so_viet = lambda k: f"{k:g}".replace(".", ",")
     n = sorted(((k, x) for x, k in h["noi"].items() if k >= 2), reverse=True)
     d = [f"{x} {so_viet(k)}" for x, k in h["dau"].items() if k]
@@ -109,11 +123,9 @@ Lập từ {h['so_bai']} bài, {h['so_chu']} chữ do người dùng tự viết
 - Cụm hay lặp: {', '.join(h['cum_rieng']) or 'chưa đủ bài để thấy'}.
 - Cách mở bài: {' | '.join(h['mo_bai'])}
 
-Điền thêm bằng lời, máy không đo được:
+{DAU_TAY}
 
-- Hay nghiêng về đâu, hay bênh hoặc chê cái gì:
-- Từ không bao giờ dùng:
-- Lỗi hay cách viết riêng muốn giữ:
+{tay}
 
 ```json
 {json.dumps(h, ensure_ascii=False)}
@@ -141,16 +153,22 @@ def main():
         print(__doc__)
         sys.exit(2)
     try:
-        bai = [v.doc(p) for p in a]
-    except v.LoiDoc as e:
+        bai, lap_moi = [v.doc(p) for p in a], ra and not os.path.exists(ra)
+        cu = "" if lap_moi or not ra else v.doc(ra)
+        h = lap(bai)
+        m = viet(h, phan_tay(cu))
+        cat = v.thay_file(ra, m.encode()) if ra else None
+    except (v.LoiDoc, OSError) as e:
         print(e)
         sys.exit(2)
     nghi = [p for p, t in zip(a, bai) if (r := s.soat(t))["dau_hieu"] and len([x for x in r["dau_hieu"] if x["muc"] in ("kt", "manh", "vua")]) >= 4]
-    m = viet(lap(bai))
     if ra:
-        with open(ra, "w", encoding="utf-8") as f:
-            f.write(m)
-        print(f"Đã ghi {ra}")
+        print(f"Đã ghi {ra}" + (f", giữ lại phần điền tay. Bản cũ cất ở {cat}" if cat else ""))
+        if lap_moi:
+            print("HỒ SƠ MỚI. Người dùng có hồ sơ cũ thì đừng để file này thay file cũ: xin file cũ, đặt đúng tên này rồi chạy lại, phần họ điền tay sẽ được chép sang.")
+        dem = re.search(r'"so_bai": (\d+), "so_chu": (\d+)', cu)
+        if dem and int(dem.group(2)) > h["so_chu"]:
+            print(f"Lưu ý: hồ sơ cũ lập từ {dem.group(1)} bài, {dem.group(2)} chữ; lần này chỉ có {h['so_bai']} bài, {h['so_chu']} chữ. Muốn thêm bài thì đưa cả bài cũ lẫn bài mới.")
     else:
         print(m)
     for p in nghi:
