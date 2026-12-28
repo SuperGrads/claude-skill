@@ -12,12 +12,6 @@ Trong suốt quá trình thực hiện bài tiểu luận này, nhóm đã rất
 
 *Nguồn: Báo cáo sinh viên trong dự án File-Data trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Lần đầu tự tay làm ra tấm bản đồ · GD-09 (văn thật)
-
-Bài tập lớn được thực hiện trong khoảng thời gian không quá ngắn. Bước đầu đi vào thực tế, tìm hiểu về cách thiết kế đồ hoạ và tạo ra được các bản đồ và các neo điểm cơ bản, kiến thức của em còn hạn chế và còn nhiều bỡ ngỡ. Do vậy, không tránh khỏi những thiếu sót là điều chắc chắn, em rất mong nhận được những ý kiến đóng góp quý báu của quý thầy và các bạn học cùng lớp để kiến thức của em trong lĩnh vực này được hoàn thiện hơn.
-
-*Nguồn: Báo cáo sinh viên trong dự án chuyen-de-1 trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
 ### Năm nhiều thiên tai mà gạo vẫn xuất hơn sáu triệu tấn · GD-09 (văn thật)
 
 Trong năm 2020, những diễn biến phức tạp của thời tiết và thiên tai, cũng như tình hình sản xuất kinh doanh bị đình trệ do dịch bệnh Covid-19, đã đặt ra cho ngành nông nghiệp nói chung và các hoạt động sản xuất lúa gạo nói riêng nhiều khó khăn và thách thức. Tuy nhiên, theo thống kê của Cục Chế biến và Phát triển thị trường Nông sản (Bộ Nông nghiệp và Phát triển Nông thôn), năm 2020, khối lượng gạo xuất khẩu vẫn đạt đến 6.15 triệu tấn, với giá trị lên đến 3.07 tỷ USD.

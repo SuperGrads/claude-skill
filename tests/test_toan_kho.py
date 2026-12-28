@@ -39,7 +39,7 @@ class TungDoan(unittest.TestCase):
         self.assertEqual(sai, [], f"{len(sai)} chỗ sai trên {len(ds)} đoạn")
 
     def test_kho_du_lon_va_trai_rong(self):
-        self.assertGreaterEqual(len(VAN_THAT), 1490)  # gấp 10 lần cả kho bản 4.2.0 (149 đoạn)
+        self.assertGreaterEqual(len(VAN_THAT), 1790)  # bản 4.4.0; kho chỉ dày thêm, mỗi lần thêm thì nâng số này lên
         self.assertEqual([ma for ma, ds in THEM.items() if not ds], [], "loại nào cũng phải có văn thật")
         noi = Counter(d["mt"] for _, d in DOAN_THEM)
         self.assertEqual([m for m in kho.MOI_TRUONG if noi[m] < 15], [], "môi trường nào cũng phải có từ 15 đoạn")
@@ -110,10 +110,26 @@ class TungDoan(unittest.TestCase):
             if b["giấy phép"] not in nhap_kho.GIAY_PHEP or not b["nguồn đầy đủ"].strip() or not 1900 < int(b["năm"]) <= nhap_kho.NAM_CUOI:
                 yield f"nguồn không dùng được: {b}"
             yield from (f"bảng nguồn còn tên người: {x}" for x in nhap_kho.ten_nguoi(b["nguồn đầy đủ"]))
+            yield from (f"không được chép từ {noi}: {vi}" for noi, vi in nhap_kho.KHONG_CHEP.items() if noi in b["nguồn đầy đủ"])
         self.moi(DOAN_THEM, viec)
 
 
 class TungLoai(unittest.TestCase):
+    def test_doan_dung_giong_cua_loai_dua_ra_truoc(self):
+        """Mở "bản kiểm điểm" từng ra chuyện thẻ bảo hiểm, giám định tư pháp: đúng kho mà sai giọng. Còn đoạn đúng giọng thì phải đưa ra trước, mở chung hay mở theo nơi cũng vậy."""
+        for x in LOAI:
+            hop = lambda ds: sum(bool(set(d["giong"]) & set(x["giong"])) for d in ds)
+            for ve in ("", *{d["mt"] for d in THEM[x["ma"]]}):
+                ds = [d for d in THEM[x["ma"]] if not ve or d["mt"] == ve]
+                ra = io.StringIO()
+                with self.subTest(x["ma"], ve=ve), contextlib.redirect_stdout(ra):
+                    kho.mo(x, [], ve, 0)
+                    in_ra = [d for d in ds if f"### {d['ten']}\n\n{d['chu']}" in ra.getvalue().split("ĐOẠN THÊM CỦA KHO CHUNG")[1]]
+                    self.assertEqual(hop(in_ra), min(len(in_ra), hop(ds)), [d["ten"] for d in in_ra])
+                    if not ve:  # loại gom nhiều giọng (công văn, thông báo, giấy mời…) thì mỗi giọng một đoạn, không để một giọng chiếm hết
+                        co = [g for g in x["giong"] if any(g in d["giong"] for d in ds)]
+                        self.assertGreaterEqual(len({g for d in in_ra for g in d["giong"]} & set(co)), min(len(in_ra), len(co)), [d["ten"] for d in in_ra])
+
     def test_mo_loai_nao_cung_thay_du_doan(self):
         for x in LOAI:
             with self.subTest(x["ma"]):
@@ -240,11 +256,12 @@ class GoiCai(BanChep):
                     self.assertEqual((ma, [d["ten"] for d in x["doan"] + THEM[x["ma"]] if d["chu"] not in ra]), (0, []), x["ma"])
         with open(os.path.join(self.r, "dist", "humanizer-tieng-viet-kho.md"), encoding="utf-8") as f:
             mot = f.read()
-        for x in LOAI:  # bản một file: đủ đoạn trong file loại, thêm vài đoạn, mỗi đoạn một nơi khi còn nơi khác để chọn
+        for x in LOAI:  # bản một file: đủ đoạn trong file loại, thêm vài đoạn, đoạn đúng giọng của loại được chọn trước
             co = [d for d in THEM[x["ma"]] if kho.viet_doan(d) in mot]
             self.assertEqual([d["ten"] for d in x["doan"] if d["chu"] not in mot], [], x["ma"])
             self.assertEqual(len(co), min(build.THEM_MOT_FILE, len(THEM[x["ma"]])), x["ma"])
-            self.assertEqual(len({d["mt"] for d in co}), min(build.THEM_MOT_FILE, len({d["mt"] for d in THEM[x["ma"]]})), x["ma"])
+            hop = lambda ds: sum(bool(set(d["giong"]) & set(x["giong"])) for d in ds)
+            self.assertEqual(hop(co), min(len(co), hop(THEM[x["ma"]])), x["ma"])
 
 
 class MatThiBao(BanChep):

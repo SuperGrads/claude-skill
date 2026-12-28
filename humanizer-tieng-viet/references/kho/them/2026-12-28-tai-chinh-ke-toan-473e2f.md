@@ -264,18 +264,6 @@ Thuế giao dịch bất động sản là một nguồn thu quan trọng đối
 
 *Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: thuế, hải quan.*
 
-### Mua bảo hiểm khi còn khỏe · CN-03 (văn thật)
-
-Bảo hiểm chỉ nhận giúp ta khi rủi ro chưa xảy ra và chưa có dấu hiệu của rủi ro; do đó ta chỉ mua bảo hiểm khi còn mạnh khoẻ, khi không còn khoẻ thì khó mua được bảo hiểm. Thuyền phải trang bị phao trước khi rời bến, chứ không nên đợi đến khi nước tràn vào mới tìm mua phao.
-
-*Nguồn: Blog lehboi, 2021; CC BY-SA 3.0. Môi trường: gia đình, đời sống.*
-
-### Ghi tuổi thọ từ chín mươi cho chắc · CN-03 (văn thật)
-
-Ghi tuổi thọ dự tính vào ô B4. Bạn nên ghi số này từ 90 đến 100 để chắc chắn rằng quỹ hưu sẽ đủ dùng khi bạn rất thọ. Nếu bạn không kịp dùng hết quỹ hưu này thì phần còn lại là gia tài cho con cháu hoặc làm từ thiện.
-
-*Nguồn: Blog lehboi, 2021; CC BY-SA 3.0. Môi trường: gia đình, đời sống.*
-
 ### Phân bổ hết giá trị vẫn phải theo dõi · CN-03 (văn thật)
 
 Công cụ, dụng cụ lao động được phân bổ giá trị vào chi phí sản xuất, kinh doanh của doanh nghiệp trong 1 hoặc 2 năm tuỳ tính chất và giá trị tài sản. Khi đã phân bổ hết giá trị nhưng vẫn còn sử dụng thì doanh nghiệp phải mở sổ theo dõi chi tiết để quản lý.

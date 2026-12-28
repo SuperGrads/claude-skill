@@ -7,12 +7,14 @@ Cho cả người lẫn AI. Skill lớn lên bằng cách thêm, không bằng c
 | Muốn thêm | Ở đâu (trong `humanizer-tieng-viet/`) | Cách |
 |---|---|---|
 | Đoạn mẫu có thật | `references/kho/them/` | `python3 scripts/nhap_kho.py me.jsonl`, một hay nhiều đoạn đều được; các ô cần điền ghi ở đầu file ấy. Mỗi lần là file mới, file cũ không đụng tới |
-| Môi trường | `MOI_TRUONG` trong `scripts/kho.py` | viết nối tên mới vào cuối, kèm ít nhất 15 đoạn văn thật |
+| Môi trường | `MOI_TRUONG` trong `scripts/kho.py` | viết nối tên mới vào cuối, kèm ít nhất 15 đoạn văn thật và những tên người ta hay gọi nơi ấy (`GOI_KHAC`) |
 | Loại văn bản | `references/kho/<mã>.md` | một file mới, đủ năm mục như các file đang có, thêm mục khác thì được |
 | Giọng | `references/giong/<nhóm>.md` | một mục `### MÃ. Tên` |
 | Dấu hiệu AI | `scripts/luat.json` | một mục có mã mới; các bảng tự sinh |
 | Bài kiểm thử | `evals/bo-bai.json` | một bài mới |
 | Tính năng cho script | `scripts/*.py` | viết bài thử trong `tests/` trước |
+
+Gỡ một đoạn khỏi kho chung (người viết đòi lại, hoặc hóa ra không có quyền chép): `python3 scripts/nhap_kho.py --go <mã>`, mã là cột đầu `docs/nguon-kho.tsv`; rồi `python3 scripts/build.py --bo "lý do"`. Gỡ vì giấy phép thì ghi nơi ấy vào `KHONG_CHEP` trong `scripts/nhap_kho.py`.
 
 Kho riêng và hồ sơ giọng của người dùng không bao giờ nằm trong repo này.
 
@@ -24,7 +26,7 @@ Kho riêng và hồ sơ giọng của người dùng không bao giờ nằm tron
 4. **Không sửa tay file do máy sinh:** `dau-hieu-nhanh.md`, `kho/muc-luc.md`, bảng trong `tieng-anh.md`, `humanizer-tieng-viet-gon/SKILL.md`, `dist/`, file zip. Sửa ở nguồn rồi chạy `build.py`.
 5. **Script không được đè file của người dùng.** Ghi qua `vanban.thay_file` (cất bản cũ sang tên khác) hoặc `vanban.noi_file` (viết nối vào cuối).
 6. **Dữ liệu nhiều thì vào kho,** đừng dồn vào `SKILL.md` (dưới 20.000 byte) hay file loại văn bản (dưới 9.000 byte). Script chỉ mở vài đoạn gần bài nhất.
-7. **Chỉ chép văn bản được phép chép,** bỏ tên người thật, số điện thoại, chuyện nội bộ. Văn thật phải viết trước ngày 30/11/2022 (ChatGPT ra mắt), có giấy phép nằm trong `GIAY_PHEP` của `scripts/nhap_kho.py`, và phải đọc hết đoạn trước khi nhập. Bài báo ký tên, bài phát biểu, thư của người dân đăng trên cổng thông tin nhà nước thì không chép.
+7. **Chỉ chép văn bản được phép chép,** bỏ tên người thật, số điện thoại, chuyện nội bộ. Văn thật phải viết trước ngày 30/11/2022 (ChatGPT ra mắt), có giấy phép nằm trong `GIAY_PHEP` của `scripts/nhap_kho.py`, và phải đọc hết đoạn trước khi nhập. Giấy phép phải do chính người viết đặt: file LICENSE đứng tên họ, hoặc ghi ngay dưới bài. LICENSE đi kèm mẫu giao diện, thư viện (Creative Tim, Truffle, Minimal Mistakes…) không cho phép chép chữ của người viết. Bài báo ký tên, bài phát biểu, thư của người dân đăng trên cổng thông tin nhà nước thì không chép.
 8. **Kiểm thử trên mọi mẫu, không lấy một mẫu làm đại diện.** Bài thử nào nói về đoạn mẫu, dấu hiệu, đề mục, file, bài kiểm thử thì phải chạy qua tất cả và nêu số đã chạy. Báo kết quả cho người dùng cũng nói rõ đã thử bao nhiêu trên bao nhiêu.
 9. **Dấu hiệu báo nhầm người viết thì sửa luật, đừng bỏ đoạn văn.** Thêm câu bị báo nhầm và một câu AI cùng loại vào `KhongBaoNham` trong `tests/test_soat.py`, rồi mới sửa `luat.json`.
 

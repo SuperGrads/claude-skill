@@ -1,6 +1,6 @@
 # Nhận xét học sinh, nhắn phụ huynh, họp phụ huynh
 
-- Mã: `nhan-xet-phu-huynh` · Giọng: GD-07
+- Mã: `nhan-xet-phu-huynh` · Giọng: GD-07, GD-09
 - Tìm theo: nhận xét học bạ, nhận xét cuối kỳ, lời phê, phiếu liên lạc, sổ liên lạc, nhắn phụ huynh, tin nhắn Zalo phụ huynh, họp phụ huynh, giáo viên chủ nhiệm
 
 ## Người viết đi thế nào

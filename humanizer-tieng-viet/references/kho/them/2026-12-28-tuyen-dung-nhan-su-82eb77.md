@@ -96,24 +96,6 @@ Hàng năm các cơ quan quản lý nhà nước khi lập kế hoạch biên ch
 
 *Nguồn: Quyết định 1873/2006/QĐ-UBND, thành phố Hải Phòng, 2006. Môi trường: cơ quan nhà nước.*
 
-### Ban chuyên môn cần người lì và chịu khó · DN-10 (văn thật)
-
-Không chỉ cần có tư duy “đỉnh kout”, thành viên ban Chuyên môn phải luôn luôn chăm chỉ tìm tòi và trau dồi kiến thức về lập trình, bảo mật, mang trong mình “độ lì” và “sức chịu đựng” đủ cao của một “hackerman”. Do tính đặc thù này mà sau khi đăng ký vào ban Chuyên môn, các bạn sẽ phải trải qua một bài test năng lực ngay sau vòng đơn.
-
-*Nguồn: Blog FPTU-Ethical-Hackers-Club, 2021; CC BY 4.0. Môi trường: công nghệ thông tin.*
-
-### Ban truyền thông tìm người biết chụp ảnh · DN-10 (văn thật)
-
-Thành viên ban Truyền thông mang trong mình một nhiệm vụ hết sức cao cả. Đó không chỉ là mang hình ảnh của EHC đến với cộng đồng bảo mật, mà còn giúp mọi người tiếp cận các vấn đề về ngành An ninh Mạng thông qua những bài post tươi vui, hài hước và “nhiều meme”, đúng như tôn chỉ “Make cyber security easier to learn” của EHC. Để trở thành một thành viên ban Truyền thông, bạn cần có các kĩ năng như design và edit ảnh, tạo content và viết bài, sẽ là điểm cộng tuyệt vời nếu bạn biết một chút về chụp ảnh.
-
-*Nguồn: Blog FPTU-Ethical-Hackers-Club, 2021; CC BY 4.0. Môi trường: công nghệ thông tin.*
-
-### Câu lạc bộ ít người biết và bước chuyển mình · DN-10 (văn thật)
-
-Tuy EHC cũng là một CLB học thuật như những người anh em khác tại ĐH FPT nhưng trước đây lại rất ít người biết đến sự tồn tại của chúng mình. Hiểu được điều đó nên EHC những năm gần đây đã thực hiện quá trình lột xác, “chui ra khỏi vỏ bọc của chính mình”. Và để thực hiện những bước chuyển mình đó thì ban Truyền Thông là ban không thể thiếu.
-
-*Nguồn: Blog FPTU-Ethical-Hackers-Club, 2021; CC BY 4.0. Môi trường: công nghệ thông tin.*
-
 ### Câu lạc bộ thành lập để làm gì · DN-11 (văn thật)
 
 MIM Python được thành lập vào mùa hè năm 2022 với mục đích hỗ trợ nâng cao kỹ năng lập trình Python của các bạn sinh viên Khoa Toán - Cơ - Tin học (MIM), Trường Đại học [tên], Đại học Quốc gia Hà Nội. Ngày nay, kỹ năng thuật toán và lập trình ngày càng trở nên quan trọng và trở thành những yếu tố quyết định với doanh nghiệp khi lựa chọn thực tập sinh hay tuyển dụng nhân sự. MIM Python mong muốn rằng, thông qua những hoạt động của mình, các bạn sinh viên sẽ có những cơ hội nghề nghiệp rộng mở hơn.

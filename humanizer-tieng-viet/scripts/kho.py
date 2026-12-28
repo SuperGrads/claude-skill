@@ -4,8 +4,8 @@
 python3 kho.py                                danh sách loại
 python3 kho.py "báo cáo thực tập" [--ve bai.txt] [--so 8]
                                               mở loại khớp nhất; gõ mã hay tên thường gọi, có dấu hay không đều được
-                                              --ve: bài đang viết (file hoặc vài chữ), hay tên môi trường ("bệnh viện", "nhà máy"),
-                                              để chọn đoạn mẫu gần nhất; --so: số đoạn in ra
+                                              --ve: bài đang viết (file hoặc vài chữ), hay tên nơi, gọi như ngoài đời ("nhà máy nhiệt điện",
+                                              "trạm y tế xã"), để chọn đoạn mẫu gần nhất; --so: số đoạn in ra
 python3 kho.py them bai1.docx bai2.txt --loai "báo cáo sự cố" [--rieng kho-rieng.md] [-o nơi-ghi] [--moi-truong "nhà máy"] [--che-so] [--giu-ca]
                                               thêm bài thật của người dùng vào kho riêng, tự che tên, số điện thoại, email…
                                               --moi-truong: nơi bài ra đời, để sau tìm được theo nơi
@@ -42,6 +42,33 @@ MOI_TRUONG = ["trường học", "đại học, nghiên cứu", "bệnh viện, 
               "nông nghiệp, nông thôn", "môi trường, thiên tai", "thuế, hải quan", "ngân hàng, tài chính", "doanh nghiệp, thương mại", "lao động, bảo hiểm", "tòa án, tư pháp",
               "công an, quân đội, chữa cháy", "chi bộ, Đảng", "công đoàn, đoàn thể", "xã, phường, thôn", "cơ quan nhà nước", "báo chí, xuất bản", "văn hóa, du lịch, thể thao",
               "công nghệ thông tin", "cộng đồng mạng", "gia đình, đời sống", "văn học"]  # nơi đoạn văn ra đời; thêm tên mới thì viết nối vào cuối
+GOI_KHAC = {  # người ta gọi nơi ấy bằng những tên này. So không dấu, tên dài thắng tên ngắn ("nhà máy nhiệt điện" thắng "nhà máy")
+    "trường học": "mầm non|mẫu giáo|tiểu học|thcs|thpt|trường mầm non|trường mẫu giáo|trường tiểu học|trường cấp 1|trường cấp 2|trường cấp 3|trường thcs|trường thpt|trường phổ thông|phòng giáo dục|sở giáo dục|phòng gd|sở gd",
+    "đại học, nghiên cứu": "trường đại học|trường cao đẳng|học viện|giảng đường|viện nghiên cứu|phòng thí nghiệm",
+    "bệnh viện, y tế": "bệnh viện|trạm y tế|phòng khám|trung tâm y tế|nhà thuốc|hiệu thuốc|sở y tế|khoa cấp cứu",
+    "điện lực, năng lượng": "nhà máy điện|nhà máy nhiệt điện|nhà máy thủy điện|nhiệt điện|thủy điện|điện gió|điện mặt trời|trạm biến áp|trạm điện|lưới điện|công ty điện lực|ngành điện|evn",
+    "nhà máy, an toàn lao động": "nhà máy|nhà xưởng|xưởng|phân xưởng|xí nghiệp|khu công nghiệp|mỏ than|hầm lò|dây chuyền sản xuất",
+    "xây dựng, nhà đất": "công trường|công trình xây dựng|chung cư|bất động sản|ban quản lý dự án|nhà thầu",
+    "giao thông, vận tải": "bến xe|sân bay|cảng biển|bến cảng|đường sắt|nhà ga|hãng tàu|hãng xe|hãng taxi|công ty vận tải",
+    "nông nghiệp, nông thôn": "hợp tác xã|htx|trang trại|trại chăn nuôi|trại lợn|trại gà|khuyến nông|nhà vườn",
+    "môi trường, thiên tai": "bãi rác|trạm xử lý nước thải|xử lý nước thải|phòng chống thiên tai|phòng chống lụt bão|đài khí tượng|vùng lũ",
+    "thuế, hải quan": "cục thuế|chi cục thuế|cơ quan thuế|cục hải quan|chi cục hải quan|cửa khẩu",
+    "ngân hàng, tài chính": "ngân hàng|quỹ tín dụng|phòng kế toán|phòng tài chính|sở tài chính|công ty chứng khoán|công ty kiểm toán|kho bạc",
+    "doanh nghiệp, thương mại": "công ty|văn phòng công ty|cửa hàng|siêu thị|khởi nghiệp|startup",
+    "lao động, bảo hiểm": "bảo hiểm xã hội|bhxh|trung tâm việc làm|trung tâm dịch vụ việc làm|xuất khẩu lao động|sở lao động",
+    "tòa án, tư pháp": "tòa án|viện kiểm sát|văn phòng luật sư|văn phòng luật|phòng công chứng|văn phòng công chứng|thi hành án|sở tư pháp",
+    "công an, quân đội, chữa cháy": "công an|đồn công an|bộ đội|đơn vị bộ đội|doanh trại|ban chỉ huy quân sự|đồn biên phòng|đội cứu hỏa|pccc",
+    "chi bộ, Đảng": "chi bộ|đảng bộ|đảng ủy|cấp ủy|huyện ủy|tỉnh ủy|thành ủy|thị ủy|ban tuyên giáo",
+    "công đoàn, đoàn thể": "công đoàn|đoàn thanh niên|chi đoàn|hội phụ nữ|hội nông dân|hội cựu chiến binh|hội chữ thập đỏ|hội khuyến học|mặt trận tổ quốc",
+    "xã, phường, thôn": "ubnd xã|ubnd phường|ubnd thị trấn|tổ dân phố|khu phố|trưởng thôn|loa phường|loa xã",
+    "cơ quan nhà nước": "ubnd tỉnh|ubnd huyện|ubnd quận|ubnd thành phố|cơ quan hành chính|văn phòng chính phủ|sở nội vụ",
+    "báo chí, xuất bản": "tòa soạn|tòa báo|nhà xuất bản|đài phát thanh|đài truyền hình|đài truyền thanh|báo điện tử",
+    "văn hóa, du lịch, thể thao": "khách sạn|khu du lịch|công ty du lịch|bảo tàng|nhà văn hóa|sân vận động|thư viện|lễ hội|nhà hát",
+    "công nghệ thông tin": "công ty phần mềm|công ty công nghệ|dự án phần mềm|github|phòng it|nhóm lập trình",
+    "cộng đồng mạng": "facebook|nhóm facebook|diễn đàn|mạng xã hội|nhóm zalo|tiktok|youtube",
+    "gia đình, đời sống": "ở nhà|họ hàng|đám cưới|đám tang|đám hỏi|đám giỗ|hàng xóm",
+    "văn học": "truyện ngắn|tiểu thuyết|tản văn|bút ký",
+}
 
 
 # ---------- đọc kho ----------
@@ -145,11 +172,36 @@ def cac_doan(muc, ma, tach=True):
     return [d for d in ra if d["chu"]]
 
 
-def moi_truong(hoi):
-    """Tên môi trường đúng như trong MOI_TRUONG, từ mấy chữ người ta gõ; không có thì None."""
+KEM_TEN = set("xa phuong thon quan huyen tinh thanh pho mien nui vung cao o tai cua nho lon moi cu tu nhan nha nuoc co phan tnhh mtv cap 1 2 3 dia khu vuc kv 110kv 220kv 500kv".split())
+
+
+@lru_cache(None)
+def _ten_noi():
+    return sorted(((_kd(t), m) for m, c in GOI_KHAC.items() for t in c.split("|")), key=lambda x: -len(x[0]))
+
+
+def tim_noi(hoi):
+    """(môi trường, chỗ thấy) trong mấy chữ người ta gõ. Chỗ thấy: "đúng" là chỉ gõ tên nơi ấy, "đầu" là tên nơi đứng đầu rồi tới chữ khác, "giữa" là nằm trong câu."""
+    hoi = unicodedata.normalize("NFC", hoi)
     h = _kd(hoi)
     khop = [m for m in MOI_TRUONG if h and (h == _kd(m) or h in [_kd(x) for x in m.split(",")])] or [m for m in MOI_TRUONG if h and h in _kd(m)]
-    return khop[0] if khop else None
+    if khop:
+        return khop[0], "đúng"
+    chu = re.findall(r"\w+", re.sub(r"(?i)[uủ][yỷ] ban( nhân dân)?", "UBND", hoi))
+    h = " ".join(map(_kd, chu))
+    for ten, m in _ten_noi():
+        if f" {ten} " in f" {h} ":
+            con = chu[len(ten.split()):]  # chữ đứng sau tên nơi: tên riêng, số, "huyện", "cổ phần" thì vẫn chỉ là gọi tên nơi ấy
+            if not f"{h} ".startswith(f"{ten} "):
+                return m, "giữa"
+            return m, "đúng" if all(re.match(rf"[{HOA}\d]", x) or _kd(x) in KEM_TEN for x in con) else "đầu"
+    return ("xã, phường, thôn", "đúng") if re.match(rf"\s*(?:[Xx]ã|[Pp]hường|[Tt]hị trấn|[Tt]hôn|[Xx]óm|[Ấấ]p|[Bb]uôn)\s+[{HOA}\d]", hoi) else (None, "")
+
+
+def moi_truong(hoi):
+    """Tên môi trường đúng như trong MOI_TRUONG, từ tên một nơi; không phải tên nơi nào thì None."""
+    m, cho = tim_noi(hoi)
+    return m if cho in ("đúng", "đầu") else None
 
 
 @lru_cache(20000)
@@ -158,17 +210,23 @@ def _tach(s):
     return w + [f"{a} {b}" for a, b in zip(w, w[1:])]
 
 
-def gan_nhat(ds, ve, n):
-    """n đoạn gần bài đang viết nhất (BM25 trên tên đoạn, môi trường và chữ, bỏ dấu, tính cả từng cặp chữ liền nhau).
-    Không biết đang viết về gì thì mỗi môi trường, mỗi bài một đoạn trước, đoạn thêm sau cùng đứng đầu."""
+def _rai(ds, n):
+    """n đoạn rải đều từ đầu tới cuối."""
+    return [ds[i * len(ds) // n] for i in range(n)] if len(ds) > n else ds
+
+
+def gan_nhat(ds, ve, n, giong=()):
+    """n đoạn gần bài đang viết nhất (BM25 trên tên đoạn, môi trường và chữ, bỏ dấu, tính cả từng cặp chữ liền nhau). giong: giọng của loại văn bản, đoạn đúng giọng được đưa ra trước.
+    Không biết đang viết về gì thì mỗi giọng một đoạn, rồi mỗi môi trường, mỗi bài một đoạn; đoạn thêm sau cùng đứng đầu."""
     if len(ds) <= n:
         return ds
-    mt = moi_truong(ve) if ve and len(ve) < 60 else None
-    dung = [d for d in ds if mt and d.get("mt") == mt]
-    if dung:  # gõ đúng tên một nơi: lấy đoạn của nơi ấy trước, rải từ đầu tới cuối; thiếu thì thêm đoạn gần nhất ở nơi khác
-        if len(dung) >= n:
-            return [dung[i * len(dung) // n] for i in range(n)]
-        return dung + gan_nhat([d for d in ds if d.get("mt") != mt], " ".join(d["ten"] for d in dung), n - len(dung))
+    hop = lambda d: bool(set(giong) & set(d["giong"]))
+    mt, cho = tim_noi(ve) if ve and len(ve) < 100 else (None, "")
+    dung = [d for d in ds if mt and cho == "đúng" and d.get("mt") == mt]
+    if dung:  # gõ đúng tên một nơi: lấy đoạn của nơi ấy trước; thiếu thì thêm đoạn gần nhất ở nơi khác
+        ra = _rai([d for d in dung if hop(d)], n)
+        ra += _rai([d for d in dung if not hop(d)], n - len(ra)) if len(ra) < n else []
+        return ra if len(ra) == n else ra + gan_nhat([d for d in ds if d.get("mt") != mt], " ".join(d["ten"] for d in dung), n - len(ra), giong)
     if ve:
         hoi, dem, dai = set(_tach(ve)), [], []
         for d in ds:
@@ -177,16 +235,26 @@ def gan_nhat(ds, ve, n):
             dai.append(len(w))
         co, tb = Counter(t for c in dem for t in c), sum(dai) / len(dai)
         hiem = {t: math.log(1 + (len(ds) - k + .5) / (k + .5)) for t, k in co.items()}
-        diem = [sum(hiem[t] * 2.2 * k / (k + .3 + .9 * n_chu / tb) for t, k in c.items()) for c, n_chu in zip(dem, dai)]
+        diem = [sum(hiem[t] * 2.2 * k / (k + .3 + .9 * n_chu / tb) for t, k in c.items()) * (2 if mt and d.get("mt") == mt else 1) * (1.15 if hop(d) else 1) for d, c, n_chu in zip(ds, dem, dai)]
         xep = sorted(range(len(ds)), key=lambda i: -diem[i])
         if diem[xep[0]]:
             return [ds[i] for i in xep[:n]]
-    dau, con, da_co = [], [], set()
-    for d in reversed(ds):
-        noi = d.get("mt") or d["ten"].split(", đoạn")[0]
-        (con if noi in da_co else dau).append(d)
-        da_co.add(noi)
-    return (dau + con)[:n]
+    noi = lambda d: d.get("mt") or d["ten"].split(", đoạn")[0]
+    ra, da_co, moi = [], set(), ds[::-1]
+    theo = [[d for d in moi if g in d["giong"]] for g in giong]
+    while len(ra) < n and any(theo):  # mỗi giọng của loại này một đoạn, hết lượt thì quay lại; trong một giọng thì lấy nơi chưa có trước
+        for i in range(len(theo)):
+            if theo[i]:
+                d = next((x for x in theo[i] if noi(x) not in da_co), theo[i][0])
+                ra.append(d)
+                da_co.add(noi(d))
+                theo = [[x for x in c if x is not d] for c in theo]
+    dau, con = [], []
+    for d in moi if len(ra) < n else ():
+        if not any(d is x for x in ra):
+            (con if noi(d) in da_co else dau).append(d)
+            da_co.add(noi(d))
+    return (ra + dau + con)[:n]
 
 
 # ---------- che tên ----------
@@ -197,14 +265,19 @@ HOA = "A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯẠẢẤẦẨẪẬẮ�
 THUONG = "a-z" + HOA[3:].lower()
 XUNG = "Em|Anh|Chị|Ông|Bà|Cô|Thầy|Bạn|Cháu|Con|Tôi|Mình"
 TU = rf"[{HOA}][{THUONG}]+"
-KHONG_CHE = ("Hồ Chí Minh|Thái Bình|Thái Nguyên|Hà Nội|Hà Tĩnh|Hà Giang|Hà Nam|Hà Đông|Hà Tây|Cao Bằng|Lâm Đồng|Ninh Bình|Ninh Thuận|Lý Thường Kiệt|"
+KHONG_CHE = ("Hồ Chí Minh|Hoàng Hà(?<=sông Hoàng Hà)|Thái Bình|Thái Nguyên|Hà Nội|Hà Tĩnh|Hà Giang|Hà Nam|Hà Đông|Hà Tây|Cao Bằng|Lâm Đồng|Ninh Bình|Ninh Thuận|Lý Thường Kiệt|"
              "Trần Hưng Đạo|Lê Lợi|Đinh Tiên Hoàng|Hồ Tây|Hồ Gươm|Hồ Hoàn Kiếm|Phan Thiết|Phan Rang|Lý Sơn|Thái Lan|Hà Lan|Vũ Hán|Châu (?:Á|Âu|Mỹ|Phi|Úc|Đại Dương)|"
              "Đoàn (?:Thanh niên|Thanh tra|Kiểm tra|Đại biểu|Luật sư|Chủ tịch)")  # mở đầu giống họ người nhưng là tên nước, tỉnh, tổ chức
-CHUNG = "Nhà nước|Thế giới|Trung ương|Dự trữ|Chính sách|Nông nghiệp|Công thương|Công Thương|Ngoại thương|Phát triển|Đầu tư|Việt Nam|TNHH|MTV|CP"
+CHUNG = "Nhà nước|Thế giới|Trung ương|Dự trữ|Chính sách|CSXH|Nông nghiệp|Công thương|Công Thương|Ngoại thương|Việt Nam|Tư nhân|Đại học|Quốc gia|Nhân dân|Công đoàn|Thành phố|Tập đoàn|Tổng công ty|Công ty|Nhà máy|Chi nhánh|Bệnh viện|TNHH|MTV|CP"
 KIEU_FILE = "Word|Excel|PDF|PowerPoint|Windows|Android|iOS|Việt|Anh|Pháp|Nhật|Hán|Nôm"
 NGANH = "|".join(f"[{c[0]}{c[0].lower()}]{c[1:]}" for c in (
     "Xi măng|Cao su|Nhiệt điện|Thủy điện|Thuỷ điện|Điện lực|Điện tử|Điện|Cấp nước|Nước sạch|Than|Gang thép|Thép|Dược phẩm|Dược|Bảo hiểm|Du lịch|Xây dựng|Xây lắp|Lắp máy|"
-    "Cơ khí|Giấy|Sữa|Vận tải|Môi trường đô thị|Môi trường|Thủy sản|Thuỷ sản|Lương thực|Phân bón|Hóa chất|Hoá chất|Lâm nghiệp|Viễn thông|Công trình đô thị|Công trình|Dệt may|Chế biến|Nông nghiệp|Dịch vụ|Muối|NN|TM|DV|SX|XD|XNK").split("|"))  # chữ chỉ ngành: giữ lại, chỉ che tên riêng đứng sau
+    "Cơ khí|Giấy|Sữa|Vận tải|Môi trường đô thị|Môi trường|Thủy sản|Thuỷ sản|Lương thực|Phân bón|Hóa chất|Hoá chất|Lâm nghiệp|Viễn thông|Công trình đô thị|Công trình|Dệt may|Chế biến|Nông nghiệp|Dịch vụ|Muối|NN|TM|DV|SX|XD|XNK|"
+    "Dầu khí|Xăng dầu|Lọc hóa dầu|Lọc hoá dầu|Lọc dầu|Hóa dầu|Hoá dầu|Công nghiệp|Công nghệ|Kỹ thuật|Sản xuất|Kinh doanh|Xuất nhập khẩu|Khai thác|Khoáng sản|Tuyển than|Phát điện|Truyền tải điện|Truyền tải|Mua bán điện|Mua bán|Cho thuê|Sửa chữa|Thí nghiệm điện|Thí nghiệm|Xử lý chất thải|Xử lý|"
+    "Tư vấn|Quản lý|Thiết bị|Vật tư|Vật liệu xây dựng|Vật liệu|Chế tạo|Đóng tàu|Giao thông|Đường sắt|Hàng không|Kho vận|Cấp thoát nước|Thoát nước|Đô thị|Bưu điện|Bưu chính|Truyền thông|Phần mềm|Tự động hóa|Tự động hoá|"
+    "Tài chính|Chứng khoán|Kiểm toán|Bất động sản|Thực phẩm|Bánh kẹo|Nước giải khát|Mía đường|Thuốc lá|Nông sản|Chăn nuôi|Giống cây trồng|Phân đạm|Phân lân|Bao bì|May mặc|May|Gốm sứ|Khách sạn|Quốc tế|Quân đội|Đầu tư|Phát triển|Nông thôn|Giáo dục|Đào tạo|Thủy lợi|Thuỷ lợi|Nông lâm|Vàng bạc đá quý|Vàng bạc|Thời trang|Mỹ phẩm|Gạch ngói|Tàu thủy|Xổ số kiến thiết|Tổng hợp|"
+    "Đa khoa|Nhi|Phổi|Mắt|Phụ sản|Ung bướu|Tâm thần|Nội tiết|Nhi đồng|Quân y|Nhiệt đới|Da liễu|Y học cổ truyền|Phục hồi chức năng").split("|"))  # chữ chỉ ngành: giữ lại, chỉ che tên riêng đứng sau
+KIEU_CONG_TY = "TNHH|MTV|TMCP|CP|[Cc]ổ phần|[Mm]ột thành viên|[Tt]rách nhiệm hữu hạn|[Tt]hương mại|[Ll]iên doanh"
 NOI = "(?:\\s+(?:học|nghệ|phạm|tế|thuật|nghiệp|khoa|dân|thông|lâm|hóa|hoá|chính|hội|lợi|sản|ngữ|mại|tải|trúc|dựng|nhiên))?"  # Khoa học, Công nghệ, Sư phạm…
 
 
@@ -222,10 +295,10 @@ LUAT_CHE = [  # thứ tự có ý nghĩa: thứ cụ thể trước, tên ngư�
     (r"(?<![\d.,])\d{7,}(?![\d.,]\d)", "[dãy số]"),
     (rf"((?:[Tt]rường|TRƯỜNG)\s+(?:[Đđ]ại học|[Cc]ao đẳng))\s+{TU}{NOI}(?:\s+{TU}{NOI})*", r"\1 [tên]"),
     (rf"((?:[Tt]rường|TRƯỜNG)\s+(?:PTDTNT |PTDT )?(?:THCS|THPT|TH&THCS|TH|MN|[Tt]iểu học|[Mm]ầm non|[Đđ]ại học|[Cc]ao đẳng)(?:\s+và THCS)?)\s+(?:{TU}|[{HOA}]+|\d+)(?:\s+(?:{TU}|\d+))*", r"\1 [tên]"),
-    (rf"((?:[Cc]ông ty|CÔNG TY|[Nn]hà máy|[Tt]ập đoàn|[Nn]gân hàng|[Bb]ệnh viện|[Xx]í nghiệp|[Hh]ợp tác xã|HTX|DNTN|[Dd]oanh nghiệp)(?:\s+(?:TNHH|MTV|CP|[Cc]ổ phần|[Mm]ột thành viên|[Tt]rách nhiệm hữu hạn|[Tt]hương mại|[Đđ]a khoa|{NGANH}))*)\s+(?!(?:{CHUNG}|{NGANH})\b)(?:{TU}|[{HOA}]{{2,}})(?:\s+(?:{TU}|[{HOA}]{{2,}}|\d+))*", r"\1 [tên]"),
-    (rf"\b((?:[Xx]ã|[Pp]hường|[Tt]hị trấn|[Tt]hị xã|[Hh]uyện|[Qq]uận|[Tt]hôn|[Xx]óm|[Ấấ]p))\s+(?:{TU}|\d+)(?:\s+{TU}){{0,2}}", r"\1 [địa danh]"),
+    (rf"((?:[Cc]ông ty|CÔNG TY|[Nn]hà máy|[Tt]ập đoàn|[Nn]gân hàng|[Bb]ệnh viện|[Xx]í nghiệp|[Hh]ợp tác xã|HTX|DNTN|[Dd]oanh nghiệp)(?:,?\s+(?:(?:và|&|-|–)\s+)?(?:{KIEU_CONG_TY}|{NGANH}))*)\s+(?!(?:{CHUNG}|{KIEU_CONG_TY}|{NGANH})\b)(?:{TU}|[{HOA}]{{2,}}\d*)(?:\s+(?!(?:{CHUNG})\b)(?:{TU}|[{HOA}]{{2,}}\d*|\d+))*", r"\1 [tên]"),
+    (rf"\b(?<![Nn]ông )((?:[Xx]ã|[Pp]hường|[Tt]hị trấn|[Tt]hị xã|[Hh]uyện|[Qq]uận|[Tt]hôn|[Xx]óm|[Ấấ]p))\s+(?:{TU}|\d+)(?:\s+{TU}){{0,2}}", r"\1 [địa danh]"),
     (rf"(?<!phiên )(?<!văn )(?<!biên )(?<!cơ )(?<!kịch )(?<!nguyên )\b([Bb]ản)\s+(?!(?:{KIEU_FILE})\b){TU}(?:\s+{TU}){{0,2}}", r"\1 [địa danh]"),
-    (rf"\b((?:[Đđ]ồng chí|đ/c|[Aa]nh|[Cc]hị|[Ôô]ng|[Bb]à|[Cc]ô|[Tt]hầy|[Bb]ác|[Cc]hú|[Ee]m|[Cc]háu|[Bb]ạn))\s+(?!(?:{CHUC}|{XUNG})\b){TU}(?:\s+(?!(?:{CHUC})\b){TU}){{0,3}}", r"\1 [tên]"),
+    (rf"\b((?:[Đđ]ồng chí|đ/c|[Aa]nh|[Cc]hị|[Ôô]ng|[Bb]à|[Cc]ô|[Tt]hầy|[Bb]ác|[Cc]hú|[Ee]m|[Cc]háu|[Bb]ạn))\s+(?!(?:{CHUC}|{XUNG}|Việt Nam|Hồ(?<=Bác Hồ))\b){TU}(?:\s+(?!(?:{CHUC})\b){TU}){{0,3}}", r"\1 [tên]"),
     (rf"\b(?!(?:{KHONG_CHE})\b)(?:{HO_THUONG})(?:\s+{TU}){{1,3}}\b", "[tên]"),
     (rf"\b(?:{HO_HOA})(?:\s+[{HOA}]{{2,}}){{1,3}}\b", "[tên]"),
 ]
@@ -427,15 +500,15 @@ def danh_sach(ds=None):
         print(f"{x['ma']:20} {x['ten']}")
 
 
-def _in_doan(dau, ds, ve, n):
+def _in_doan(dau, ds, ve, n, giong=()):
     chon, dai = [], 0
-    for d in gan_nhat(ds, ve, n):
+    for d in gan_nhat(ds, ve, n, giong):
         dai += len(d["chu"])
         if chon and dai > 1500 * n:
             break
         chon.append(d)
     mt = Counter(d["mt"] for d in ds if d["mt"])
-    con = (f": {len(chon)} trong {len(ds)} đoạn, {'gần bài đang viết nhất' if ve else 'mỗi nơi một đoạn' if mt else 'mới thêm nhất'}. Xem thêm: --so {4 * len(chon)}"
+    con = (f": {len(chon)} trong {len(ds)} đoạn, {'gần bài đang viết nhất' if ve else 'mỗi giọng, mỗi nơi một đoạn' if mt else 'mới thêm nhất'}. Xem thêm: --so {4 * len(chon)}"
            + (f". Muốn đúng môi trường thì thêm --ve \"tên\": {'; '.join(m for m, _ in mt.most_common())}" if len(mt) > 1 and not ve else "")) if len(chon) < len(ds) else ""
     print(f"{dau}{con}\n\n" + "\n\n".join(map(viet_doan, chon)) + "\n")
 
@@ -466,13 +539,13 @@ def mo(x, rieng, ve, so):
     print(x["chu"])
     if chung:
         print()
-        mt = moi_truong(ve) if ve and len(ve) < 60 else None
-        if mt and not any(d["mt"] == mt for d in chung):
+        mt, cho = tim_noi(ve) if ve and len(ve) < 60 else (None, "")
+        if cho in ("đúng", "đầu") and not any(d["mt"] == mt for d in chung):
             co = Counter(m["ma"] for m in doc_kho(THEM) for d in _doan(m["chu"]) if d["mt"] == mt)
             print(f"Loại này chưa có đoạn nào ở \"{mt}\". Nơi ấy có ở: {', '.join(f'{ma} {n}' for ma, n in co.most_common(6))}. "
                   f"Muốn nghe cách nói ở đó thì mở thêm một loại trong số này với --ve \"{mt}\". Dưới đây là đoạn cùng loại ở nơi khác.\n")
-            ve = ""
-        _in_doan("ĐOẠN THÊM CỦA KHO CHUNG", chung, ve, so or IN_CHUNG)
+            ve = "" if cho == "đúng" else ve
+        _in_doan("ĐOẠN THÊM CỦA KHO CHUNG", chung, ve, so or IN_CHUNG, x["giong"])
 
 
 def main():

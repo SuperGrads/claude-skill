@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Nhập một mẻ văn thật vào kho chung, mỗi loại văn bản một file mới trong references/kho/them.
 
-python3 scripts/nhap_kho.py me.jsonl
+python3 scripts/nhap_kho.py me.jsonl             nhập một mẻ
+python3 scripts/nhap_kho.py --go 1a2b3c4d ...    gỡ những đoạn có mã ấy (cột đầu docs/nguon-kho.tsv): người viết đòi lại, hoặc hóa ra không có quyền chép
 
 me.jsonl: mỗi dòng một đoạn, dạng JSON, đủ các ô:
   loai         mã loại văn bản (tên file trong references/kho)
@@ -32,8 +33,16 @@ import vanban as v  # noqa: E402
 BANG = os.path.join(ROOT, "docs", "nguon-kho.tsv")
 COT = ["mã", "loại", "tên đoạn", "môi trường", "năm", "giấy phép", "nguồn đầy đủ"]
 O = ("loai", "ten", "giong", "moi_truong", "nguon", "dia_chi", "giay_phep", "nam", "chu")
-GIAY_PHEP = {"văn bản nhà nước", "tin thời sự và văn bản của cơ quan nhà nước", "hết hạn bảo hộ", "public domain", "Unlicense", "CC0 1.0", "CC BY 3.0", "CC BY 4.0",
+GIAY_PHEP = {"văn bản nhà nước", "tin thời sự và văn bản của cơ quan nhà nước", "tin thời sự và văn bản của tổ chức chính trị, chính trị - xã hội, xã hội", "hết hạn bảo hộ", "public domain", "Unlicense", "CC0 1.0", "CC BY 3.0", "CC BY 4.0",
              "CC BY-SA 3.0", "CC BY-SA 4.0", "MIT", "Apache-2.0", "BSD", "BSD-2-Clause", "BSD-3-Clause", "người viết cho phép"}
+MAU = "file LICENSE là của mẫu giao diện, người viết chưa cho phép chép chữ của mình"
+KHONG_CHEP = {  # đã xét, không có quyền chép. Giấy phép phải do chính người viết đặt, đứng tên họ hoặc ghi ngay dưới bài
+    "lehboi.github.io": "trang ghi CC BY-NC-ND 4.0, cấm sửa và cấm dùng để kiếm tiền",
+    "FPTU-Ethical-Hackers-Club.github.io _tabs": "chỉ các bài đăng mới ghi CC BY 4.0, trang giới thiệu thì không",
+    **{f"github.com/{r}": MAU for r in (
+        "tuanlh/crowdfunding-dapp", "dungfly98/chuyen-de-1", "minhthongle12/PTTK-HTTT", "thanh9795/cdio_nuce", "thanhwins/DriverLessCarChallenge", "MrWhoz/skynet-paper", "chuongmep/chuongmepOld",
+        "cuonghapvn/cuonghapvn.github.io", "raphlee/raphlee.github.io", "ducdongmg/ducdongmg.github.io", "euclid1990/euclid1990.github.io", "truongnmt/truongnmt.github.io", "tatung/tatung.github.io")},
+}
 NAM_CUOI = 2022  # ChatGPT ra ngày 30/11/2022; văn viết sau đó không chắc là người viết
 IT, NHIEU = 40, kho.DAI
 GIONG_NHAU = .6  # hai đoạn chung nhau chừng ấy cụm năm chữ thì coi là một
@@ -102,6 +111,9 @@ def loi_cua(d, cac_ma, cac_giong):
             yield f"còn tên hay số liên lạc chưa che: {x}"
     for x in ten_nguoi(d["dia_chi"]):  # bảng nguồn nằm công khai: số văn bản là đủ để tìm lại, không cần tên người
         yield f"còn tên người trong địa chỉ nguồn: {x}"
+    for noi, vi in KHONG_CHEP.items():
+        if noi in d["dia_chi"]:
+            yield f"không được chép từ {noi}: {vi}"
     if re.search(r"(?m)^#|^\*(?:Nguồn|Để ý|Môi trường)", d["chu"]) or "\n" in d["ten"] or re.search(r"[*\n\t]", d["nguon"]) or re.search(r"[\n\t]", d["dia_chi"]):
         yield "có dấu # hoặc * đầu dòng, kho đọc sẽ nhầm"
 
@@ -137,7 +149,36 @@ def nhap(ds):
     return len(nhom)
 
 
+def go(cac_ma):
+    """Gỡ đoạn theo mã, cả trong kho lẫn trong bảng nguồn. Có một mã không thấy thì không gỡ gì."""
+    with open(BANG, encoding="utf-8") as f:
+        bang = f.read().splitlines()
+    thay, moi = set(), {}
+    for p in sorted(kho.glob.glob(os.path.join(kho.THEM, "*.md"))):
+        with open(p, encoding="utf-8", newline="") as f:
+            khoi = re.split(r"(?m)^(?=### )", f.read())
+        bo = {i: m for i, x in enumerate(khoi) for d in kho._doan(x) for m in [ma(d["chu"])] if m in cac_ma}
+        if bo:
+            thay |= set(bo.values())
+            con = [x for i, x in enumerate(khoi) if i not in bo]
+            moi[p] = "".join(con) if any(x.startswith("### ") for x in con) else None
+    la = sorted(set(cac_ma) - (thay & {x.split("\t")[0] for x in bang}))
+    if la:
+        raise SystemExit(f"Không thấy mã {', '.join(la)} trong kho hoặc bảng nguồn, chưa gỡ gì.")
+    for p, nd in moi.items():
+        if nd is None:
+            os.remove(p)
+            continue
+        with open(p, "w", encoding="utf-8", newline="") as f:
+            f.write(nd.rstrip("\n") + "\n")
+    with open(BANG, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(x for x in bang if x.split("\t")[0] not in cac_ma) + "\n")
+    print(f"Đã gỡ {len(thay)} đoạn. Ghi lý do vào sổ: python3 scripts/build.py --bo \"vì sao gỡ\"")
+
+
 def main():
+    if len(sys.argv) > 2 and sys.argv[1] == "--go":
+        return go(sys.argv[2:])
     if len(sys.argv) != 2 or sys.argv[1].startswith("-"):
         raise SystemExit(__doc__)
     with open(sys.argv[1], encoding="utf-8") as f:

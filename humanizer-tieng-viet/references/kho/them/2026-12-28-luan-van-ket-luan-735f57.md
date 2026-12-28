@@ -6,12 +6,6 @@ Mặc dù đã có nhiều cố gắng để thực hiện đề tài một các
 
 *Nguồn: Báo cáo sinh viên trong dự án final-project trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Mới chạy trên mạng thử vì thiếu kinh phí · GD-09 (văn thật)
-
-Phần hiện thực hệ thống hiện tại chỉ có thể thực hiện trên mạng testnet và trên một nút mạng, chưa thực hiện trên mạng công khai nhiều nút mạng thực tế do vấn đề kinh phí triển khai. Nhưng việc triển khai hợp đồng thông minh trên một nút mạng thành công thì việc triển khai trên nhiều nút mạng là hoàn toàn có thể.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
 ### Lời cảm ơn thầy hướng dẫn · GD-09 (văn thật)
 
 Chúng em xin chân thành cảm ơn Thầy [tên] đã tận tình hướng dẫn, chỉ bảo chúng em trong suốt thời gian thực hiện đồ án. Cảm ơn thầy vì tất cả những chỉ bảo và tài liệu mà thầy đã cung cấp cho chúng em để có thể hoàn thành được đề tài. Trong quá trình làm việc với Thầy, chúng em không những học hỏi được nhiều kiến thức bổ ích mà còn học được tinh thần làm việc, sự chuyên nghiệp trong công tác giảng dạy và kinh nghiệm nghiên cứu khoa học của Thầy.
@@ -24,23 +18,11 @@ Mặc dù đã có nhiều cố gắng thực hiện đề tài một cách hoà
 
 *Nguồn: Báo cáo sinh viên trong dự án LuanVan trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Cảm ơn thầy, mong được chỉ thêm · GD-09 (văn thật)
-
-Trong quá trình làm bài em còn nhiều thiếu sót rất mong được sự đóng góp và chỉ bảo của các thầy cô ạ. Em xin chân thành cảm ơn thầy [tên] đã tận tâm hướng dẫn chúng em qua từng buổi học trên lớp cũng như những buổi nói chuyện, thảo luận về lĩnh vực Neogeography. Nếu không có những lời hướng dẫn, dạy bảo của thầy thì em nghĩ bài tập lớn này của em rất khó có thể hoàn thiện được. Một lần nữa, em xin chân thành cảm ơn thầy.
-
-*Nguồn: Báo cáo sinh viên trong dự án chuyen-de-1 trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
 ### Việc cần làm tiếp với từng kiến trúc · GD-09 (văn thật)
 
 Trong tương lai, cần có thêm những nghiên cứu để tối ưu hoá các các tham số α với những kiến trúc khác nhau cho những hàm đã và đang hoạt động tốt như Leaky và ELU hay thậm chí là SELU, để có thể cho một kết quả khả quan hơn kết quả hiện tại. Thêm vào đó, rõ ràng cách khởi tạo trọng số nếu không cẩn thận cũng làm giảm hiệu quả của các hàm kích hoạt. Do đó cũng cần có phải thực nghiệm những cách khởi tạo trọng số với các hàm để chọn cho mình cách khởi tạo tốt nhất.
 
 *Nguồn: Báo cáo sinh viên trong dự án EE3063-SEM202-PROJECT trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Tóm tắt khóa luận về hoạt động từ thiện · GD-09 (văn thật)
-
-Hoạt động từ thiện lâu nay luôn được mọi người quan tâm, tuy nhiên niềm tin vào các hoạt động từ thiện chưa cao. Các hạn chế của hoạt động từ thiện hiện nay khiến mọi người chưa tin tưởng bao gồm: chưa công khai minh bạch, chưa đúng đối tượng, chưa tuyên truyền tốt, thiếu nguồn lực.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Tóm tắt khóa luận về học liên kết · CN-05 (văn thật)
 

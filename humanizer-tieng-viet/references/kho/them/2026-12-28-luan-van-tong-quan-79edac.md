@@ -18,12 +18,6 @@ Với việc lượng dữ liệu và thiết bị biên ngày càng tăng lên,
 
 *Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Bao nhiêu dự án gọi vốn thành công, bao nhiêu thất bại · GD-09 (văn thật)
-
-Theo một cuộc nghiên cứu về Kickstarter bắt đầu từ năm 2008 đến tháng 7 năm 2012 của một điều tra thì kết quả là có 48.526 nỗ lực kêu gọi dự án với 237 triệu cam kết, và có 23.719 dự án chiếm 48.1% là kêu gọi quỹ thành công. Kickstarter cũng đã công bố phân tích tổng thể danh sách 26.017 dự án thành công và 33.098 dự án thất bại.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
 ### Khả năng hai người trùng vân tay · GD-09 (văn thật)
 
 Nhà khoa học tài ba Sir Francis Galton đã tính toán được rằng xác suất để có hai dấu vân tay giống hệt nhau là 1/64 tỷ người. Nó có nghĩa là có 7.2 tỷ dấu vân tay khác nhau tồn tại trên hành tinh của chúng ta. Đặc điểm cá nhân hoá đó của dấu vân tay là điều được nghiên cứu và ứng dụng rất nhiều hiện nay. Do tính đặc thù như vậy nên dấu vân tay được ứng dụng rất nhiều trong các lĩnh vực khoa học khác nhau.

@@ -2,6 +2,31 @@
 
 ## humanizer-tieng-viet
 
+### 4.4.0 (2026-12-28)
+
+**Thêm văn thật ở những chỗ mỏng**
+
+- Nhập thêm 320 đoạn người viết thật, viết trước ngày 30/11/2022, dồn vào các loại và các nơi còn ít. Báo cáo thực tập 3 → 24 đoạn, phát biểu 10 → 29, bài thu hoạch 7 → 21, nhận xét học sinh và sinh viên 9 → 22, sáng kiến 9 → 18, bài báo khoa học 11 → 26, đồ án kỹ thuật 16 → 31. Điện lực 22 → 89, nhà máy 27 → 56, xã phường 27 → 55, công đoàn và đoàn thể 15 → 33, báo chí 19 → 34, chi bộ 16 → 31.
+- Lần đầu có văn thật cho chín giọng: nghị quyết chi bộ (DG-01), kiểm điểm (DG-04), bài thu hoạch nghị quyết (DG-07), quảng cáo, vận động (CN-06), quy định nội bộ (DN-06), phát biểu cộng đồng (DS-04), kịch bản video (DS-08), biên bản kiểm tra (HC-07), học sinh lớp 8–9 (GD-05).
+- Nhận thêm văn bản của Đảng, Mặt trận, công đoàn, đoàn thể, hội: theo Điều 8 Nghị định 17/2023/NĐ-CP, văn bản hành chính của các tổ chức này không thuộc đối tượng bảo hộ, như văn bản nhà nước.
+
+**Gỡ 23 đoạn không có quyền chép**
+
+- Soát lại từng nơi lấy văn trên GitHub và blog: ai đứng tên trong giấy phép, có phải người viết không. Gỡ 16 đoạn ở năm dự án sinh viên mà file LICENSE là của mẫu giao diện hoặc thư viện, 4 đoạn ở một blog ghi cấm sửa và cấm dùng kiếm tiền, 3 đoạn ở trang giới thiệu một câu lạc bộ chỉ cho phép chép các bài đăng. Các nơi này ghi trong `KHONG_CHEP`, `nhap_kho.py` sẽ từ chối nếu ai nhập lại.
+- Một đoạn còn sót tên nhà máy: che rồi nhập lại.
+- `nhap_kho.py --go <mã>`: gỡ một đoạn khi người viết đòi lại, các đoạn khác giữ nguyên từng chữ.
+
+**Mở kho ra thấy đúng thứ cần**
+
+- `kho.py` đưa đoạn đúng giọng của loại ra trước, mỗi giọng một đoạn, rồi mới tới đoạn khác. Bản cũ chỉ rải theo nơi: mở "bản kiểm điểm" ra chuyện thẻ bảo hiểm, mở "nhận xét học bạ" ra kế hoạch tuyển sinh. Bản một file cho AI không chạy được mã cũng chọn theo cách này.
+- `--ve` và `--moi-truong` hiểu tên nơi gọi như ngoài đời: "nhà máy nhiệt điện Nghi Sơn", "trạm y tế xã", "trường cấp 2", "tòa soạn". Bản cũ chỉ nhận đúng tên môi trường trong bảng. Gõ cả nơi lẫn việc thì xếp theo việc, đoạn ở nơi ấy được ưu tiên.
+
+**Che tên**
+
+- Chữ chỉ ngành không còn bị cắt đôi: "Tổng công ty Công nghiệp…" từng ra "Tổng công ty [tên] nghiệp…"; tương tự với Dầu khí, Phát điện, Công nghệ, Tự động hóa, Đa khoa và gần 100 chữ khác, phần lớn lấy từ tên đơn vị trong gần 32.000 văn bản thật.
+- Tên đứng sau hai chữ ngành nối bằng "và" ("Công ty Cổ phần Thương mại và Dịch vụ …") trước đây để lọt, nay che.
+- "Bác Hồ", "trẻ em Việt Nam", "sông Hoàng Hà", "Ngân hàng CSXH" không bị che nhầm nữa.
+
 ### 4.3.0 (2026-12-28)
 
 **Kho văn thật rộng gấp 10**

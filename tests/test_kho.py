@@ -5,6 +5,7 @@ import os
 import re
 import sys
 import tempfile
+import unicodedata
 import unittest
 from unittest import mock
 
@@ -144,6 +145,41 @@ class Kho(unittest.TestCase):
                         "Thu nhập của HTX NN và HTX Muối gắn với mùa vụ.": "Thu nhập của HTX NN và HTX Muối gắn với mùa vụ.", "Công ty CP TM DV Hoa Mai báo giá.": "Công ty CP TM DV [tên] báo giá."}.items():
             self.assertEqual(kho.che(cau)[0], ra)
 
+    def test_che_ten_khong_cat_doi_chu_chi_nganh(self):
+        """'Tổng công ty Công nghiệp…' từng ra 'Tổng công ty [tên] nghiệp…'. Các chữ dưới đây lấy từ tên đơn vị hay gặp nhất trong văn bản thật."""
+        for w in ("Dầu khí", "Xăng dầu", "Công nghiệp", "Công nghệ", "Thương mại", "Sản xuất", "Xuất nhập khẩu", "Khai thác", "Khoáng sản", "Tuyển than", "Tư vấn", "Thực phẩm", "Truyền tải điện",
+                  "Lọc hóa dầu", "Lọc dầu", "Thiết bị", "Vật tư", "Quản lý", "Giao thông", "Đường sắt", "Hàng không", "Đóng tàu", "Kho vận", "Cấp thoát nước", "Đô thị", "Bao bì", "Phân đạm", "Mía đường",
+                  "Kinh doanh", "Bưu điện", "Bưu chính", "Truyền thông", "Kỹ thuật", "Phần mềm", "Tài chính", "Chứng khoán", "Kiểm toán", "Bất động sản", "Nông sản", "Chăn nuôi", "Giống cây trồng", "Thuốc lá",
+                  "Chế tạo", "Bánh kẹo", "Nước giải khát", "May mặc", "May", "Phát điện", "Sửa chữa", "Thí nghiệm điện", "Mua bán điện", "Xử lý chất thải", "Cho thuê", "Tự động hóa", "Vật liệu xây dựng", "Cổ phần", "Trách nhiệm hữu hạn", "Liên doanh", "Quốc tế"):
+            for a, b in ((w, w), (w.lower(), w.lower()), (f"Cổ phần {w}", f"Cổ phần {w}")):
+                with self.subTest(a):
+                    self.assertEqual(kho.che(f"Hôm qua Công ty {a} Sao Mai báo giá.")[0], f"Hôm qua Công ty {b} [tên] báo giá.")
+                    self.assertEqual(kho.che(f"Tổng công ty {a} họp sáng nay.")[0], f"Tổng công ty {a} họp sáng nay.")
+        for w in ("Đa khoa", "Phụ sản", "Ung bướu", "Tâm thần", "Nội tiết", "Nhi đồng", "Quân y", "Y học cổ truyền", "Phục hồi chức năng"):
+            with self.subTest(w):
+                self.assertEqual(kho.che(f"Bệnh viện {w} Hoa Mai thiếu máy, Bệnh viện {w} tỉnh thì đủ.")[0], f"Bệnh viện {w} [tên] thiếu máy, Bệnh viện {w} tỉnh thì đủ.")
+
+    def test_che_ten_dung_sau_hai_nganh(self):
+        """'Công ty Cổ phần Thương mại và Dịch vụ X' từng để lọt X vì vướng chữ 'và'."""
+        for dau in ("Công ty Cổ phần Đầu tư và Phát triển", "Công ty TNHH Thương mại và Dịch vụ", "Công ty CP Xây dựng - Thương mại", "Công ty Đầu tư", "Công ty Tư vấn, Xây dựng & Môi trường", "HTX Dịch vụ và Thủy lợi",
+                    "Công ty Phân đạm và Hóa chất", "Công ty TNHH Giáo dục và Đào tạo", "công ty đầu tư và xây dựng"):
+            with self.subTest(dau):
+                self.assertEqual(kho.che(f"Hồ sơ của {dau} Sao Mai còn thiếu.")[0], f"Hồ sơ của {dau} [tên] còn thiếu.")
+                self.assertEqual(kho.che(f"{dau} chưa nộp hồ sơ.")[0], f"{dau} chưa nộp hồ sơ.")
+        for giu in ("Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam cho vay.", "Ngân hàng Đầu tư và Phát triển Việt Nam lãi cao.", "Ngân hàng Nông nghiệp và Phát triển nông thôn huyện cho vay.",
+                    "Các doanh nghiệp Nhà nước và Tập đoàn, Tổng công ty phải báo cáo.", "Bệnh viện Trung ương và Bệnh viện Đại học đều quá tải.", "Doanh nghiệp Tư nhân cũng được vay.", "Bệnh viện Nhi Trung ương nhận thêm ca nặng.", "Ngân hàng TMCP Công thương Việt Nam cho vay."):
+            with self.subTest(giu):
+                self.assertEqual(kho.che(giu), (giu, []))
+        self.assertEqual(kho.che("Nhà máy điện EVNGENCO3 và Công ty ABC2 báo giá.")[0], "Nhà máy điện [tên] và Công ty [tên] báo giá.")
+        self.assertEqual(kho.che("Công ty Sao Mai Chi nhánh Hà Nội và Bệnh viện Hoa Mai Trung ương cùng ký.")[0], "Công ty [tên] Chi nhánh Hà Nội và Bệnh viện [tên] Trung ương cùng ký.")
+
+    def test_che_ten_bo_qua_ten_ai_cung_biet(self):
+        for cau in ("Tổng công ty Công nghiệp Xi măng Việt Nam báo cáo.", "Tổng công ty Xây dựng Công nghiệp Việt Nam có 8 vụ.", "Vay ở Ngân hàng CSXH huyện thì lâu hơn.", "Học tập tư tưởng của Bác Hồ.",
+                    "Thay mặt trẻ em Việt Nam, chúng em xin hứa.", "Lưu vực sông Hoàng Hà có người ở từ rất sớm."):
+            with self.subTest(cau):
+                self.assertEqual(kho.che(cau), (cau, []))
+        self.assertEqual(kho.che("Bác Hồng gọi em Nam, bạn Việt, chị Hoàng Hà.")[0], "Bác [tên] gọi em [tên], bạn [tên], chị [tên].")
+
     def test_che_ten_khong_noi_hai_doan_van(self):
         """Đoạn trước dừng ở chữ "xã", đoạn sau mở bằng "Toàn huyện": đó không phải tên xã."""
         for t in ("Tổ thu gom rác tự quản ở xã\n\nToàn huyện có 12 tổ.", "Chuyến đi chia tay một người anh\n\nĐêm qua trời mưa.", "Nước sạch chưa đủ cho nhà máy\n\nHệ thống cũ quá."):
@@ -176,6 +212,73 @@ class Kho(unittest.TestCase):
         for m in noi:
             self.assertEqual({d["mt"] for d in kho.gan_nhat(ds, m, 5)}, {m})
         self.assertEqual({d["mt"] for d in kho.gan_nhat(ds, "", 4)}, set(noi))
+
+    def test_moi_giong_mot_doan(self):
+        """Loại có nhiều giọng thì lần mở đầu cho thấy đủ các giọng; đoạn mang hai giọng không bị đưa ra hai lần."""
+        ds = [{"ten": f"Đoạn {i}", "giong": g, "that": True, "chu": f"Chữ của đoạn {i}.", "ghi": "", "mt": m} for i, (g, m) in enumerate(
+            [(["HC-01"], "xã, phường, thôn")] * 6 + [(["HC-06"], "trường học"), (["HC-01", "HC-09"], "trường học"), (["KT-01"], "điện lực, năng lượng")])]
+        ra = kho.gan_nhat(ds, "", 4, ["HC-01", "HC-06", "HC-09"])
+        self.assertEqual(len({d["ten"] for d in ra}), 4)
+        self.assertEqual({g for d in ra for g in d["giong"]}, {"HC-01", "HC-06", "HC-09"})
+        self.assertEqual([d["ten"] for d in kho.gan_nhat(ds, "", 9, ["HC-01"])], [d["ten"] for d in ds] if len(ds) <= 9 else [])
+        self.assertIn("KT-01", {g for d in kho.gan_nhat(ds, "", 8, []) for g in d["giong"]})
+
+    def test_ten_goi_thuong_ngay_cua_tung_noi(self):
+        """Người dùng gõ "nhà máy nhiệt điện", "trạm y tế xã" chứ không gõ "điện lực, năng lượng"."""
+        goi = {
+            "trường học": "trường tiểu học, trường cấp 2, trường THCS, trường THPT, trường mầm non, phòng giáo dục, sở giáo dục",
+            "đại học, nghiên cứu": "trường đại học, trường cao đẳng, viện nghiên cứu, phòng thí nghiệm, giảng đường",
+            "bệnh viện, y tế": "trạm y tế, trạm y tế xã, phòng khám, trung tâm y tế, nhà thuốc, sở y tế",
+            "điện lực, năng lượng": "nhà máy điện, nhà máy nhiệt điện, nhiệt điện, nhà máy thủy điện, trạm biến áp, công ty điện lực, EVN, điện gió",
+            "nhà máy, an toàn lao động": "xưởng cơ khí, phân xưởng, xí nghiệp, khu công nghiệp, nhà máy xi măng, mỏ than, nhà xưởng",
+            "xây dựng, nhà đất": "công trường, công trường xây dựng, chung cư, bất động sản, ban quản lý dự án",
+            "giao thông, vận tải": "bến xe, sân bay, cảng biển, đường sắt, hãng tàu",
+            "nông nghiệp, nông thôn": "hợp tác xã, trang trại, trại chăn nuôi, khuyến nông, HTX",
+            "môi trường, thiên tai": "bãi rác, trạm xử lý nước thải, phòng chống thiên tai, đài khí tượng",
+            "thuế, hải quan": "cục thuế, chi cục thuế, cửa khẩu, cơ quan thuế",
+            "ngân hàng, tài chính": "quỹ tín dụng, phòng kế toán, công ty chứng khoán, kho bạc",
+            "doanh nghiệp, thương mại": "công ty, văn phòng công ty, cửa hàng, siêu thị, doanh nghiệp",
+            "lao động, bảo hiểm": "bảo hiểm xã hội, BHXH, trung tâm việc làm, xuất khẩu lao động",
+            "tòa án, tư pháp": "viện kiểm sát, văn phòng luật sư, phòng công chứng, thi hành án",
+            "công an, quân đội, chữa cháy": "đồn công an, công an phường, đơn vị bộ đội, doanh trại, đội cứu hỏa, PCCC",
+            "chi bộ, Đảng": "đảng ủy, cấp ủy, huyện ủy, tỉnh ủy",
+            "công đoàn, đoàn thể": "đoàn thanh niên, hội phụ nữ, hội nông dân, hội cựu chiến binh, mặt trận tổ quốc",
+            "xã, phường, thôn": "ủy ban xã, UBND xã, UBND phường, tổ dân phố, khu phố, xã Thọ Xuân, phường 5",
+            "cơ quan nhà nước": "UBND tỉnh, UBND huyện, ủy ban tỉnh, cơ quan hành chính",
+            "báo chí, xuất bản": "tòa soạn, nhà xuất bản, đài phát thanh, đài truyền hình, tòa báo",
+            "văn hóa, du lịch, thể thao": "khách sạn, khu du lịch, bảo tàng, nhà văn hóa, sân vận động",
+            "công nghệ thông tin": "công ty phần mềm, dự án phần mềm, GitHub, phòng IT, nhóm lập trình",
+            "cộng đồng mạng": "Facebook, diễn đàn, nhóm Facebook, mạng xã hội",
+            "gia đình, đời sống": "ở nhà, đám cưới, đám tang, họ hàng",
+            "văn học": "truyện ngắn, tiểu thuyết, tản văn",
+        }
+        self.assertEqual(list(goi), kho.MOI_TRUONG)
+        for noi, cac in goi.items():
+            for ten in cac.split(", "):
+                with self.subTest(ten):
+                    self.assertEqual(kho.moi_truong(ten), noi)
+        for viec in ("xây dựng kế hoạch năm học", "môi trường làm việc độc hại", "xã hội hóa giáo dục", "văn hóa doanh nghiệp", "bơm nước ngưng rung mạnh", "nợ lương công nhân ba tháng"):
+            with self.subTest(viec):
+                self.assertIsNone(kho.moi_truong(viec))
+
+    def test_ten_rieng_di_kem_van_la_ten_noi(self):
+        """"nhà máy nhiệt điện Nghi Sơn" vẫn chỉ là tên một nơi; thêm chuyện đã xảy ra thì mới tính là kể việc."""
+        for hoi, noi, cho in (("nhà máy nhiệt điện Nghi Sơn", "điện lực, năng lượng", "đúng"), ("trường THCS Xuân Giang", "trường học", "đúng"), ("Ủy ban nhân dân xã Thọ Xuân", "xã, phường, thôn", "đúng"),
+                              ("bệnh viện huyện Thọ Xuân", "bệnh viện, y tế", "đúng"), ("công ty cổ phần Sao Mai", "doanh nghiệp, thương mại", "đúng"), ("trạm biến áp 110kV Tĩnh Gia 2", "điện lực, năng lượng", "đúng"),
+                              ("nhà máy điện, rò nước ống áp lực", "điện lực, năng lượng", "đầu"), ("công ty nợ lương công nhân", "doanh nghiệp, thương mại", "đầu"),
+                              ("máy biến áp ở trạm điện bị sét đánh", "điện lực, năng lượng", "giữa"), ("cháy tủ điện ở nhà máy", "nhà máy, an toàn lao động", "giữa"), ("quạt kêu to rồi dừng", None, ""),
+                              (unicodedata.normalize("NFD", "nhà máy nhiệt điện Nghi Sơn"), "điện lực, năng lượng", "đúng"), ("THCS Xuân Giang", "trường học", "đúng")):
+            with self.subTest(hoi):
+                self.assertEqual(kho.tim_noi(hoi), (noi, cho))
+
+    def test_go_ca_noi_ca_viec(self):
+        """Gõ "nhà máy nhiệt điện Nghi Sơn" thì đoạn của ngành điện phải đứng đầu, gõ thêm việc thì đoạn đúng việc ấy đứng đầu."""
+        ds = [d for m in kho.doc_kho(kho.THEM) if m["ma"] == "bao-cao-su-co" for d in kho._doan(m["chu"])]
+        ra = kho.gan_nhat(ds, "nhà máy nhiệt điện Nghi Sơn", 5)
+        self.assertEqual([d["mt"] for d in ra], ["điện lực, năng lượng"] * 5)
+        self.assertIn("ống áp lực", kho.gan_nhat([d for m in kho.doc_kho(kho.THEM) if m["ma"] == "bien-ban" for d in kho._doan(m["chu"])], "nhà máy điện, rò nước ống áp lực", 1)[0]["chu"])
+        chu = chay("báo cáo thực tập", "--ve", "nhà máy nhiệt điện")[1]
+        self.assertIn('chưa có đoạn nào ở "điện lực, năng lượng"', chu)
 
     def test_kho_rieng_cung_ghi_duoc_moi_truong(self):
         """Bài của người dùng ghi được nơi nó ra đời, để sau tìm theo nơi."""

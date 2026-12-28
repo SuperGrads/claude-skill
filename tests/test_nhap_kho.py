@@ -1,6 +1,7 @@
 """Nhập một mẻ văn thật vào kho chung: đoạn nào cũng phải qua đủ cửa, sai một đoạn thì không ghi gì. Chạy: python3 -m unittest discover tests"""
 import json
 import os
+import pathlib
 import shutil
 import subprocess
 import sys
@@ -25,14 +26,21 @@ class NhapKho(unittest.TestCase):
         shutil.copytree(REPO, self.r, ignore=shutil.ignore_patterns(".git", "__pycache__", "*.zip", "dist", "them", "nguon-kho.tsv"))
         self.them, self.tsv = os.path.join(self.r, "humanizer-tieng-viet", "references", "kho", "them"), os.path.join(self.r, "docs", "nguon-kho.tsv")
 
+    def chay(self, *thams, ma=0):
+        r = subprocess.run([sys.executable, "-B", os.path.join(self.r, "scripts", "nhap_kho.py"), *thams], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+        ra = r.stdout.decode("utf-8")
+        self.assertEqual(r.returncode, ma, ra)
+        return ra
+
     def nhap(self, *ds, ma=0):
         p = os.path.join(self.tam.name, "me.jsonl")
         with open(p, "w", encoding="utf-8") as f:
             f.write("".join(json.dumps(d, ensure_ascii=False) + "\n" for d in ds))
-        r = subprocess.run([sys.executable, "-B", os.path.join(self.r, "scripts", "nhap_kho.py"), p], stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-        ra = r.stdout.decode("utf-8")
-        self.assertEqual(r.returncode, ma, ra)
-        return ra
+        return self.chay(p, ma=ma)
+
+    def ca_kho(self):
+        """Từng byte của mọi file kho và của bảng nguồn."""
+        return dict({f: pathlib.Path(self.them, f).read_bytes() for f in self.file()}, tsv=pathlib.Path(self.tsv).read_bytes())
 
     def file(self):
         return sorted(os.listdir(self.them)) if os.path.isdir(self.them) else []
@@ -52,16 +60,12 @@ class NhapKho(unittest.TestCase):
 
     def test_nhap_lan_hai_khong_dung_file_cu(self):
         self.nhap(DOAN)
-        cu = {f: open(os.path.join(self.them, f), "rb").read() for f in self.file()}
-        with open(self.tsv, "rb") as f:
-            tsv = f.read()
+        cu = self.ca_kho()
         self.nhap(THU)
-        for f, b in cu.items():
-            with open(os.path.join(self.them, f), "rb") as g:
-                self.assertEqual(g.read(), b)
-        with open(self.tsv, "rb") as f:
-            sau = f.read()
-        self.assertTrue(sau.startswith(tsv))
+        moi = self.ca_kho()
+        sau = moi["tsv"]
+        self.assertEqual({f: moi[f] for f in cu if f != "tsv"}, {f: b for f, b in cu.items() if f != "tsv"})
+        self.assertTrue(sau.startswith(cu["tsv"]))
         self.assertEqual([len(x.split(b"\t")) for x in sau.splitlines()], [7, 7, 7])
         self.assertIn("đã có", self.nhap(DOAN, ma=1))
 
@@ -75,6 +79,45 @@ class NhapKho(unittest.TestCase):
                 self.assertIn(noi, ra)
                 self.assertIn("đoạn 2", ra)
                 self.assertEqual((self.file(), os.path.exists(self.tsv)), ([], False))
+
+    def test_nhan_van_ban_cua_to_chuc_chinh_tri_xa_hoi(self):
+        """Nghị định 17/2023, Điều 8: văn bản của Đảng, Mặt trận, công đoàn, đoàn thể cũng không thuộc diện bảo hộ, như văn bản nhà nước."""
+        self.nhap(dict(DOAN, giay_phep="tin thời sự và văn bản của tổ chức chính trị, chính trị - xã hội, xã hội"))
+
+    def test_tu_choi_noi_khong_co_quyen_chep(self):
+        """Có nơi treo file LICENSE nhưng là của mẫu giao diện, hoặc trang ghi cấm sửa, cấm bán. Gỡ một lần rồi thì không để ai nhập lại."""
+        sys.path.insert(0, os.path.join(REPO, "scripts"))
+        import nhap_kho
+        self.assertGreaterEqual(len(nhap_kho.KHONG_CHEP), 7)
+        for noi, vi in nhap_kho.KHONG_CHEP.items():
+            with self.subTest(noi):
+                ra = self.nhap(dict(THU, dia_chi=f"https://{noi}/bai-viet.md"), ma=1)
+                self.assertIn(noi, ra)
+                self.assertIn(vi, ra)
+
+    def test_go_doan_theo_ma(self):
+        """Người viết đòi lại, hoặc hóa ra không có quyền chép: gỡ đúng đoạn ấy, mọi đoạn khác giữ nguyên từng chữ."""
+        ba = dict(DOAN, ten="Bơm nước ngưng rung mạnh", chu="Ca chiều bơm nước ngưng số 2 rung mạnh, đo được 9 mm/s trong khi mọi hôm chỉ 3. Dừng bơm, mở khớp nối ra thấy đệm cao su vỡ một góc. "
+                                                               "Thay đệm rồi căn lại tâm, chạy lại rung còn 2,6, theo dõi thêm hai ca chưa thấy tăng.")
+        self.nhap(DOAN, ba, THU)
+        truoc = self.ca_kho()
+        dong = truoc["tsv"].decode("utf-8").splitlines()
+        ma = {x.split("\t")[2]: x.split("\t")[0] for x in dong[1:]}
+        self.assertIn("deadbeef", self.chay("--go", ma[DOAN["ten"]], "deadbeef", ma=1))
+        self.assertEqual(self.ca_kho(), truoc)
+        self.assertIn("build.py --bo", self.chay("--go", ma[DOAN["ten"]]))
+        sau = self.ca_kho()
+        self.assertEqual(sau["tsv"].decode("utf-8").splitlines(), [x for x in dong if not x.startswith(ma[DOAN["ten"]])])
+        for f in self.file():
+            nd = sau[f].decode("utf-8")
+            if "bao-cao-su-co" in f:
+                self.assertEqual(nd, truoc[f].decode("utf-8").replace("### Quạt tủ điện" + truoc[f].decode("utf-8").split("### Quạt tủ điện")[1].split("### ")[0], ""))
+                self.assertIn("đệm cao su vỡ", nd)
+            else:
+                self.assertEqual(sau[f], truoc[f])
+        self.nhap(dict(DOAN, ten="Nhập lại bản đã sửa"))
+        self.chay("--go", ma[THU["ten"]])
+        self.assertEqual([f for f in self.file() if "email" in f], [], "file hết đoạn thì bỏ luôn file")
 
 
 if __name__ == "__main__":

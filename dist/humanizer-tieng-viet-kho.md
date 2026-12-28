@@ -1,8 +1,8 @@
-# Kho đoạn mẫu của humanizer-tieng-viet 4.3.0
+# Kho đoạn mẫu của humanizer-tieng-viet 4.4.0
 
 > Đặt file này cạnh `humanizer-tieng-viet-gon.md` hoặc `humanizer-tieng-viet-mot-file.md`. Trước khi viết hay sửa sâu một văn bản, tìm đúng phần **LOẠI: mã** rồi đọc phần đó. Bản này không kèm script.
 
-# Mục lục: 33 loại văn bản, 1.618 đoạn
+# Mục lục: 33 loại văn bản, 1.915 đoạn
 
 Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ.
 
@@ -55,39 +55,39 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 ## Văn thật theo môi trường
 
-Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.469 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
+Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.766 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
 
-- Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy"`. Sau `--ve` là tên môi trường, vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi nơi một đoạn.
-- Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất. Đừng đọc cả file.
+- Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy nhiệt điện"`. Sau `--ve` là tên nơi, gọi như ngoài đời cũng được, hoặc vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi giọng của loại ấy một đoạn.
+- Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất, đoạn mang mã giọng của loại ấy (dòng **Giọng** đầu file loại) đọc trước. Đừng đọc cả file.
 - Đúng loại mà không có đúng nơi thì lấy đoạn cùng loại ở nơi gần nhất, rồi đổi từ ngữ theo nơi của người dùng.
 
 | Môi trường | Số đoạn | Nằm nhiều nhất ở |
 |---|---|---|
-| công nghệ thông tin | 207 | `email-noi-bo` 82, `bai-dang` 32, `bao-cao-su-co` 25, `huong-dan-quy-trinh` 16, `tieng-anh-mau` 14, `thu-khach` 8 |
-| đại học, nghiên cứu | 162 | `do-an-cntt` 28, `luan-van-ket-qua` 25, `luan-van-mo-dau` 24, `do-an-ky-thuat` 14, `luan-van-ket-luan` 13, `tieng-anh-mau` 13 |
-| trường học | 102 | `giao-an` 19, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `nhan-xet-phu-huynh` 9, `cong-van-thong-bao` 8 |
-| nông nghiệp, nông thôn | 90 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `bien-ban` 4, `cong-van-thong-bao` 4 |
-| bệnh viện, y tế | 74 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `de-an-thuyet-minh` 4 |
-| cộng đồng mạng | 73 | `bai-dang` 26, `email-noi-bo` 26, `tieng-anh-mau` 21 |
-| gia đình, đời sống | 68 | `bai-dang` 44, `huong-dan-quy-trinh` 10, `don-tu-cv` 9, `tai-chinh-ke-toan` 2, `bao-cao-thuc-tap` 1, `kiem-diem-chi-bo` 1 |
-| doanh nghiệp, thương mại | 63 | `tai-chinh-ke-toan` 17, `bao-cao-cong-tac` 8, `luan-van-tong-quan` 8, `bien-ban` 6, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 4 |
+| đại học, nghiên cứu | 213 | `do-an-cntt` 27, `luan-van-ket-qua` 27, `luan-van-mo-dau` 24, `bai-bao-khoa-hoc` 21, `do-an-ky-thuat` 20, `luan-van-ket-luan` 14 |
+| công nghệ thông tin | 210 | `email-noi-bo` 82, `bai-dang` 32, `bao-cao-su-co` 25, `tieng-anh-mau` 14, `huong-dan-quy-trinh` 13, `thu-khach` 8 |
+| trường học | 127 | `giao-an` 19, `nhan-xet-phu-huynh` 18, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `sang-kien` 11 |
+| nông nghiệp, nông thôn | 91 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `bien-ban` 5, `cong-van-thong-bao` 4 |
+| điện lực, năng lượng | 89 | `huong-dan-quy-trinh` 21, `bien-ban` 17, `bao-cao-cong-tac` 9, `do-an-ky-thuat` 9, `de-an-thuyet-minh` 8, `bao-cao-khao-sat` 6 |
+| cộng đồng mạng | 82 | `bai-dang` 26, `email-noi-bo` 26, `tieng-anh-mau` 21, `tieu-luan-thu-hoach` 8, `bao-cao-thuc-tap` 1 |
+| bệnh viện, y tế | 78 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `bien-ban` 4 |
+| gia đình, đời sống | 71 | `bai-dang` 44, `huong-dan-quy-trinh` 10, `don-tu-cv` 9, `phat-bieu` 5, `bao-cao-khao-sat` 1, `bao-cao-thuc-tap` 1 |
+| doanh nghiệp, thương mại | 70 | `tai-chinh-ke-toan` 17, `bao-cao-cong-tac` 8, `luan-van-tong-quan` 8, `bien-ban` 7, `bao-cao-thuc-tap` 6, `to-trinh-ke-hoach` 6 |
 | thuế, hải quan | 62 | `thu-khach` 34, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 5, `don-tu-cv` 5, `phap-ly` 5, `tai-chinh-ke-toan` 4 |
-| xây dựng, nhà đất | 57 | `huong-dan-quy-trinh` 12, `cong-van-thong-bao` 8, `bao-cao-cong-tac` 7, `bien-ban` 7, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 5 |
-| giao thông, vận tải | 54 | `tieng-anh-mau` 18, `bao-cao-su-co` 7, `bien-ban` 7, `huong-dan-quy-trinh` 5, `cong-van-thong-bao` 4, `de-an-thuyet-minh` 4 |
-| cơ quan nhà nước | 51 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `bien-ban` 6, `tuyen-dung-nhan-su` 5, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
+| xây dựng, nhà đất | 58 | `huong-dan-quy-trinh` 12, `bien-ban` 8, `cong-van-thong-bao` 8, `bao-cao-cong-tac` 7, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 5 |
+| nhà máy, an toàn lao động | 56 | `bao-cao-su-co` 16, `bao-cao-khao-sat` 14, `cong-van-thong-bao` 5, `huong-dan-quy-trinh` 5, `bien-ban` 4, `de-an-thuyet-minh` 4 |
+| giao thông, vận tải | 55 | `tieng-anh-mau` 18, `bao-cao-su-co` 7, `bien-ban` 7, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 4, `de-an-thuyet-minh` 4 |
+| xã, phường, thôn | 55 | `bao-cao-khao-sat` 12, `phap-ly` 11, `huong-dan-quy-trinh` 8, `phat-bieu` 8, `kiem-diem-chi-bo` 4, `bao-cao-cong-tac` 3 |
+| cơ quan nhà nước | 53 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `bien-ban` 6, `tuyen-dung-nhan-su` 5, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
+| lao động, bảo hiểm | 52 | `thu-khach` 10, `bao-cao-khao-sat` 7, `cong-van-thong-bao` 7, `huong-dan-quy-trinh` 7, `tuyen-dung-nhan-su` 5, `kiem-diem-chi-bo` 3 |
+| văn hóa, du lịch, thể thao | 48 | `bai-dang` 13, `de-an-thuyet-minh` 7, `bao-cao-cong-tac` 5, `to-trinh-ke-hoach` 5, `bao-cao-khao-sat` 4, `tin-bai-bao` 4 |
 | môi trường, thiên tai | 47 | `bao-cao-khao-sat` 12, `bao-cao-su-co` 12, `de-an-thuyet-minh` 6, `cong-van-thong-bao` 3, `huong-dan-quy-trinh` 3, `bao-cao-cong-tac` 2 |
-| văn hóa, du lịch, thể thao | 47 | `bai-dang` 13, `de-an-thuyet-minh` 7, `bao-cao-cong-tac` 5, `to-trinh-ke-hoach` 5, `bao-cao-khao-sat` 4, `tin-bai-bao` 4 |
 | ngân hàng, tài chính | 45 | `tai-chinh-ke-toan` 17, `cong-van-thong-bao` 7, `huong-dan-quy-trinh` 5, `bao-cao-cong-tac` 4, `luan-van-tong-quan` 2, `phap-ly` 2 |
 | tòa án, tư pháp | 43 | `phap-ly` 26, `bao-cao-cong-tac` 4, `bien-ban` 2, `cong-van-thong-bao` 2, `tuyen-dung-nhan-su` 2, `bao-cao-khao-sat` 1 |
-| lao động, bảo hiểm | 42 | `bao-cao-khao-sat` 7, `cong-van-thong-bao` 7, `thu-khach` 7, `tuyen-dung-nhan-su` 5, `kiem-diem-chi-bo` 3, `huong-dan-quy-trinh` 2 |
 | công an, quân đội, chữa cháy | 38 | `bao-cao-su-co` 10, `huong-dan-quy-trinh` 8, `bao-cao-khao-sat` 6, `bao-cao-cong-tac` 3, `phap-ly` 2, `tin-bai-bao` 2 |
-| nhà máy, an toàn lao động | 27 | `bao-cao-su-co` 10, `bao-cao-khao-sat` 6, `bao-cao-cong-tac` 2, `cong-van-thong-bao` 2, `de-an-thuyet-minh` 2, `huong-dan-quy-trinh` 2 |
-| xã, phường, thôn | 27 | `bao-cao-khao-sat` 9, `kiem-diem-chi-bo` 4, `phap-ly` 3, `tuyen-dung-nhan-su` 3, `huong-dan-quy-trinh` 2, `cong-van-thong-bao` 1 |
-| điện lực, năng lượng | 22 | `de-an-thuyet-minh` 4, `huong-dan-quy-trinh` 4, `bao-cao-khao-sat` 3, `bao-cao-su-co` 3, `bao-cao-cong-tac` 2, `do-an-ky-thuat` 2 |
-| báo chí, xuất bản | 19 | `bai-bao-khoa-hoc` 3, `tieng-anh-mau` 3, `to-trinh-ke-hoach` 3, `de-an-thuyet-minh` 2, `tuyen-truyen` 2, `bao-cao-khao-sat` 1 |
-| văn học | 18 | `bai-van-hoc-sinh` 18 |
-| chi bộ, Đảng | 16 | `kiem-diem-chi-bo` 6, `huong-dan-quy-trinh` 4, `bao-cao-khao-sat` 2, `bao-cao-cong-tac` 1, `cong-van-thong-bao` 1, `phat-bieu` 1 |
-| công đoàn, đoàn thể | 15 | `bao-cao-khao-sat` 3, `bao-cao-cong-tac` 2, `cong-van-thong-bao` 2, `tuyen-truyen` 2, `huong-dan-quy-trinh` 1, `kiem-diem-chi-bo` 1 |
+| báo chí, xuất bản | 34 | `bao-cao-khao-sat` 8, `cong-van-thong-bao` 4, `de-an-thuyet-minh` 4, `bai-bao-khoa-hoc` 3, `tieng-anh-mau` 3, `to-trinh-ke-hoach` 3 |
+| công đoàn, đoàn thể | 33 | `bao-cao-cong-tac` 12, `tuyen-truyen` 7, `cong-van-thong-bao` 4, `bao-cao-khao-sat` 3, `huong-dan-quy-trinh` 2, `kiem-diem-chi-bo` 1 |
+| chi bộ, Đảng | 31 | `kiem-diem-chi-bo` 15, `bao-cao-cong-tac` 6, `huong-dan-quy-trinh` 4, `bao-cao-khao-sat` 2, `cong-van-thong-bao` 2, `phat-bieu` 1 |
+| văn học | 25 | `bai-van-hoc-sinh` 25 |
 
 ## Không thấy loại của mình: chọn theo việc văn bản phải làm
 
@@ -108,7 +108,7 @@ Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.46
 
 ## Nguồn
 
-- **1.494 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
+- **1.791 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, tổ chức Đảng, đoàn thể, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ, Điều 8 Nghị định 17/2023/NĐ-CP). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
 - **124 đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
 - Văn có bản quyền mà tác giả chưa cho phép thì kho không chép: đa số luận văn, bài báo, bài đăng cá nhân, văn bản nội bộ công ty. Muốn AI học từ những bài ấy thì thêm bài của chính mình vào kho riêng.
 
@@ -180,7 +180,7 @@ Nghiên cứu này hỏi 312 hộ ở hai xã về cách xử lý rác sinh ho�
 - Kết quả nào cũng đúng như giả thuyết.
 
 
-## Văn thật thêm (5 trong 11 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 26 đoạn, đủ thì xem gói zip)
 
 ### Chủ ngữ vắng mặt mà vẫn hiểu · CN-05 (văn thật)
 
@@ -276,25 +276,25 @@ Mình vẫn giữ lệnh short từ hôm qua, vào quanh 62, dừng lỗ để t
 - Nêm mà, thì, rồi quá dày cho giống người nói. Mức thường gặp: `so-lieu-doi-chieu.md`.
 
 
-## Văn thật thêm (5 trong 119 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 121 đoạn, đủ thì xem gói zip)
+
+### Đọc sách buổi tối bằng máy đọc · DS-01 (văn thật)
+
+Một ưu điểm khác của Kindle là đọc sách buổi tối không cần phải bật đèn quá sáng như đọc sách giấy và nhìn màn hình cũng không thấy mỏi mắt. Tôi đã đọc sách bằng Kindle như một liệu pháp vượt qua chứng khó ngủ trong giai đoạn burnout.
+
+*Nguồn: Blog japananh, 2022; MIT. Môi trường: gia đình, đời sống.*
+
+### Còn hai tuần nộp báo cáo, thầy cô cùng chữa cháy · DS-07 (văn thật)
+
+Hôm nay, đếm ngược còn 2 tuần nộp báo cáo. Thầy [tên] đã gửi mình source code của một phần demo, và bảo mình là chỉnh lại đoạn code này, nó sẽ ra được sản phẩm. Thầy đang cố gắng sửa lại đề tài sai kia và đang chữa cháy hộ mình. Mặc dù mình biết đoạn code này cũng có vẻ chưa ổn. Mặt khác cô [tên] có gọi mình lên và nói rằng: Em hãy cố gắng hoàn thành lý thuyết, vì lý thuyết là cách diễn giải đề tài của em, có được nó em nắm chắc 70% rồi, còn demo thì yên tâm đi, thầy [tên] có thể giúp được.
+
+*Nguồn: Blog nhcuongng, 2020; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Viết lại để lần sau khỏi tra · KT-07 (văn thật)
 
 Đã bao giờ bạn gặp khó khăn trong vấn đề coding và mỗi lần sử dụng chúng bạn đều phải search google mỗi lần? Cách tốt nhất là viết blog về nó để lần sau nếu cần tìm kiếm thì tôi biết nó ở đâu. Ngoài ra, blog còn giúp bạn cập nhật và theo dõi quá trình phát triển của bản thân. Nó vô cùng hữu ích để bạn xác định hướng đi tiếp theo trong tương lai dựa trên những lĩnh vực mình còn yếu hoặc chưa biết.
 
 *Nguồn: Blog thaycacac, 2022; MIT. Môi trường: công nghệ thông tin.*
-
-### Họp lớp mà phải ra cắm lại cọc trại · DS-07 (văn thật)
-
-Đây không phải lần đầu tiên tôi đi cắm trại nhưng chắc đây là lần tôi nhớ nhất - là lần họp lớp 11 đầu tiên từ khi tôi lên đại học. Thật sự buổi cắm trại ấy rất là vui, từ việc set-up, đi xin lửa ở mấy trại bên, rồi chơi trò thử thách, hay đi quẩy các trại khác. Và đặc biệt là tiền đề để tôi hẹn một buổi gặp mặt với người bạn thân trước kia đã xảy ra một chút hiểu nhầm. Đêm còn về kể chuyện ma xong đêm hôm đấy còn mưa gió nữa chứ, cứ thỉnh thoảng lại có thằng phải ra cắm lại cọc trại. Thật sự là rất vui!!!
-
-*Nguồn: Blog thaycacac, 2019; MIT. Môi trường: gia đình, đời sống.*
-
-### Chuyện chọn lọc vẫn khiến người ta tin · DS-07 (văn thật)
-
-Mặc dù các câu chuyện chọn lọc chưa chắc thực sự giúp giải mã bí quyết thành công, chúng lại có tác động rất lớn đến nhận thức của độc giả về cuộc sống và chi phối việc ra quyết định. Một nhóm các nhà khoa học ở Mĩ và Canada gần đây đã tiến hành một thử nghiệm trong đó những người tham gia được yêu cầu dự đoán một công ty startup có trở thành kỳ lân trị giá tỉ đô hay không và được trả tiền nếu phán đoán đúng.
-
-*Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Không học IT nên mới phải nhờ · DS-01 (văn thật)
 
@@ -364,7 +364,7 @@ Người lớn hay khuyên chúng em phải biết chấp nhận thất bại. E
 - Trích sai văn bản. Không có sách trong tay thì ghi `[cần kiểm tra: câu trích]`.
 
 
-## Văn thật thêm (5 trong 18 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 25 đoạn, đủ thì xem gói zip)
 
 ### Bếp nhà người ta đỏ lửa, bếp nhà mình lạnh · DS-07 (văn thật)
 
@@ -465,37 +465,37 @@ Qua theo dõi của ngành y tế từ năm 1976, đặc biệt là từ năm 19
 - Nguyên nhân chung chung rồi khép bằng quyết tâm.
 
 
-## Văn thật thêm (5 trong 83 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 111 đoạn, đủ thì xem gói zip)
 
-### Bệnh trâu bò đã hết, dịch lợn vẫn còn nhỏ lẻ · CN-09 (văn thật)
+### Chép quy ước mẫu cho có rồi cất đi · HC-03 (văn thật)
 
-Sau khi triển khai tiêm phòng vắc xin, bệnh VDNC trâu bò cơ bản đã được khống chế, hiện đã công bố hết dịch trên địa bàn toàn tỉnh. Riêng bệnh DTLCP do chưa có vắc xin để tiêm phòng nên đến nay vẫn còn xảy ra nhỏ lẻ ở vài nơi.
+Việc xây dựng và thực hiện quy ước ở một số địa phương vẫn còn nhiều hạn chế như: xem quy ước chỉ là chỉ tiêu nên xây dựng mang tính hình thức, chưa đảm bảo sự tham gia của người dân vào quá trình xây dựng quy ước; nội dung quy ước chưa đáp ứng yêu cầu tự quản ở cộng đồng dân cư, sao chép quy ước mẫu hoặc sao chép luật, thậm chí một số quy ước có nội dung trái pháp luật; quy ước không được thông qua, phê duyệt theo quy định; nhiều nơi sau khi quy ước được phê duyệt không tổ chức phổ biến đến các hộ dân, không đưa vào nội dung sinh hoạt, bình xét của tổ nhân dân tự quản.
 
-*Nguồn: Kế hoạch 2815/KH-UBND, tỉnh Quảng Bình, 2021. Môi trường: nông nghiệp, nông thôn.*
+*Nguồn: Chỉ thị 05/2009/CT-UBND, tỉnh Bến Tre, 2009. Môi trường: xã, phường, thôn.*
 
-### Thư viện vắng hơn vì dịch · CN-08 (văn thật)
+### Sinh hoạt chuyên đề nghèo nàn, bản đăng ký chung chung · DG-02 (văn thật)
 
-Năm 2020 do tình hình dịch bệnh COVID - 19 đã ảnh hưởng không nhỏ đến hoạt động của đơn vị, vì thế, số liệu có giảm sút hơn so với năm 2019. Tuy nhiên, chỉ so sánh riêng số liệu của năm 2020 và số liệu năm 2016 cũng cho thấy: Tổng lượt bạn đọc tăng 111%; Tổng lượt sách báo luân chuyển tăng 25%; Tổng thẻ cấp mới tăng 11%, không kể 270.000 Thẻ thư viện liên thông.
+Kết quả thực hiện một số nội dung, yêu cầu nêu trong Chỉ thị 03 còn hạn chế. Việc cụ thể hóa và tổ chức thực hiện các chuẩn mực đạo đức của cơ quan, đơn vị theo tư tưởng, tấm gương đạo đức Hồ Chí Minh còn chậm, nội dung còn dài. Tổ chức sinh hoạt chuyên đề tại các chi bộ còn hạn chế về nội dung, nghèo nàn về hình thức, hiệu quả tác động tới nhận thức, tình cảm, hành động của cán bộ, đảng viên chưa cao. Nội dung đăng ký học tập và làm theo tấm gương đạo đức Hồ Chí Minh của cán bộ, đảng viên còn chung chung, thiếu cụ thể; việc lựa chọn và tập trung giải quyết những vấn đề bức xúc, nổi cộm... ở một số nơi chưa thực sự tích cực, kiên quyết, kết quả chưa rõ. Việc đưa nội dung học tập và làm theo tấm gương đạo đức Hồ Chí Minh vào chương trình giáo dục, đào tạo trong nhà trường còn chậm.
 
-*Nguồn: Quyết định 3071/QĐ-UBND, thành phố Đà Nẵng, 2021. Môi trường: văn hóa, du lịch, thể thao.*
+*Nguồn: Báo cáo 20-BC/TW, Ban Chấp hành Trung ương, 2014. Môi trường: chi bộ, Đảng.*
 
-### Dự án nguồn điện chậm, nguy cơ thiếu điện · HC-03 (văn thật)
+### Ban nữ công thi nấu ăn, chia sẻ chuyện nhà · DT-01 (văn thật)
 
-Nhiều dự án nguồn và lưới điện chậm tiến độ dẫn đến nguy cơ thiếu điện trong những năm tới là hiện hữu. Nhiều báo cáo cho thấy có đến 35 dự án nguồn điện đang triển khai với tổng công suất 39.000 MW hiện đang chậm tiến độ trên 01 năm (mới tính các nguồn điện có quy mô công suất trên 200 MW), trong đó, EVN có 07 dự án chậm tiến độ. Đây là tồn tại chung cho cả ngành Điện và có trách nhiệm của Bộ Công Thương, Ủy ban Quản lý vốn nhà nước tại doanh nghiệp; EVN với vai trò nòng cốt có trách nhiệm cao nhất và có trách nhiệm nêu gương tìm biện pháp tháo gỡ.
+Trong năm, ngoài ngày 8/3 và ngày 20/10, ban nữ công của cơ quan Tỉnh Đoàn cũng đã thường xuyên tổ chức các hội thảo chuyên đề, tổ chức các hội thi nấu ăn, hội thao, hoặc tổ chức sinh hoạt chị em với nhau tạo sự gần gũi, thân thiện, giúp nhau về những kinh nghiệm trong cuộc sống, cũng như chia sẻ những tâm tư nguyện vọng của chị em phụ nữ trong cơ quan.
 
-*Nguồn: Thông báo 25/TB-VPCP, Văn phòng Chính phủ, 2020. Môi trường: điện lực, năng lượng.*
+*Nguồn: Trang tinhdoankhanhhoa.org.vn, 2010. Môi trường: công đoàn, đoàn thể.*
 
-### Chống bão lấy phòng là chính · HC-03 (văn thật)
+### Lương mới đã nhận, vài nơi còn tạm ứng · DT-02 (văn thật)
 
-Trong chỉ đạo chống bão đã quán triệt phương châm lấy phòng là chính, nên đã quyết liệt kêu gọi tàu thuyền trên biển về nơi tránh, trú bão an toàn, triệt để thực hiện sơ tán dân khỏi những vị trí nguy hiểm. Tỉnh Hà Tĩnh đã triển khai chống bão tốt, nhưng trong chỉ đạo chống lũ vẫn để nhiều người chết (07 người chết, 01 người mất tích). Chính quyền các cấp cần rút kinh nghiệm để chỉ đạo chống lũ tốt hơn, bảo đảm từ nay đến khi lũ rút không để một người nào chết thêm do lũ.
+Trong tháng 4, việc chuyển, xếp lương mới cho CNVCLĐ trong khối DNNN và HCSN trên địa bàn cả nước đã cơ bản hoàn tất. Nhìn chung CNVCLĐ đã bắt đầu nhận tiền lương theo thang, bảng lương mới. Tuy nhiên, tại một số đơn vị do gặp khó khăn trong sản xuất, kinh doanh, người lao động vẫn chỉ được nhận tạm ứng một phần lương mới.
 
-*Nguồn: Thông báo 176/2006/TB-VPCP, Văn phòng Chính phủ, 2006. Môi trường: môi trường, thiên tai.*
+*Nguồn: Báo cáo 17/BC-TLĐ, Tổng liên đoàn Lao động Việt Nam, 2005. Môi trường: công đoàn, đoàn thể.*
 
-### Chăm sóc người cao tuổi còn thiếu nơi khám · CN-01 (văn thật)
+### Phóng viên hăng hái nhưng chưa hiểu công tác hội · DT-03 (văn thật)
 
-Hệ thống cơ sở chăm sóc sức khỏe NCT bước đầu được hình thành và phát triển từ Trung ương đến địa phương. Nhiều mô hình chăm sóc được nhân rộng. Tuy nhiên, hệ thống chăm sóc sức khỏe NCT hiện vẫn chưa bắt kịp với sự chuyển đổi nhân khẩu học mạnh mẽ này. Hiện nay, cả nước chỉ có 49/63 bệnh viện tỉnh, thành phố có Khoa Lão và 3 cơ sở đào tạo bộ môn Lão khoa.
+Đội ngũ phóng viên tuy nhiệt tình, hăng hái nhưng còn có một số người chưa có kinh nghiệm và hiểu biết, nắm bắt về công tác hội và hoạt động của Hội Nông dân còn hạn chế. Cán bộ, chuyên viên Ban Tuyên huấn khả năng viết bài, khai thác thông tin chưa được bài bản và có tính chuyên môn cao theo yêu cầu.
 
-*Nguồn: Kế hoạch 2289/KH-UBND, tỉnh Bình Thuận, 2021. Môi trường: bệnh viện, y tế.*
+*Nguồn: Trang hoinongdan.org.vn, 2012. Môi trường: báo chí, xuất bản.*
 
 
 ---
@@ -569,37 +569,37 @@ Nhóm đo điện trở suất của dây constantan bằng cầu một chiều.
 - Bịa số cho tròn bảng.
 
 
-## Văn thật thêm (5 trong 110 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 132 đoạn, đủ thì xem gói zip)
 
-### Thịt lợn đủ dùng, thịt bò phải lấy tỉnh khác · CN-03 (văn thật)
+### Người ở đông nên thú mất chỗ sống · CN-05 (văn thật)
 
-Nhu cầu tiêu thụ thịt lợn khoảng 8.500 tấn thịt lợn/tháng, cả năm khoảng 102.000 tấn. Hiện tại, nguồn thịt lợn sản xuất trên địa bàn Thành phố đảm bảo cung ứng đầy đủ nhu cầu Hà Nội (Lượng cung lợn hơi xuất chuồng khoảng 311.000 tấn tương đương 200.000 tấn móc hàm). Tuy nhiên, do dịch bệnh và lưu thông hàng hóa ra ngoài địa bàn, nên có những thời điểm thị trường vẫn bị thiếu hàng cục bộ. Vì vậy, phải khai thác thêm ở các tỉnh lân cận và cả phía nam.
+Do mật độ dân cư cao nên các sinh cảnh của thú luôn bị con người xâm nhập để canh tác nông nghiệp và thực hiện các hoạt động khác. Hoạt động này đặc biệt cao ở những khu vực không phải là rừng đặc dụng. Bên cạnh sự quấy nhiễu làm mất an ninh của môi trường sống các hoạt động này cũng gây nên sự suy giảm sinh cảnh do mở rộng diện tích nuôi trồng thủy sản và diện tích đất canh tác nông nghiệp.
 
-*Nguồn: Quyết định 2539/QĐ-UBND, thành phố Hà Nội, 2013. Môi trường: nông nghiệp, nông thôn.*
+*Nguồn: Quyết định 2545/QĐ-UBND, tỉnh Kiên Giang, 2016. Môi trường: môi trường, thiên tai.*
 
-### Mười kênh rạch bị cỏ che dòng chảy · KT-10 (văn thật)
+### Hiếm cây bút viết được bài chuyên sâu · HC-03 (văn thật)
 
-Hiện vẫn còn 10 kênh, rạch có bờ bao còn thấp và bị cỏ che lấp cản trở dòng chảy. Do đó cần có kế hoạch nạo vét khai thông dòng chảy và gia cố bờ bao để phục vụ tốt cho sản xuất nông nghiệp cũng như phục vụ đời sống dân sinh.
+Trình độ chuyên môn, nghiệp vụ của các phóng viên còn nhiều hạn chế, trên mặt báo còn hiếm những cây bút sắc sảo để có được những bài viết chuyên sâu, có sức lan tỏa, định hướng trong cộng đồng; số lượng cán bộ phóng viên ở các cơ quan báo chí thành thạo về kỹ năng tin học và biết ngoại ngữ còn ít; cán bộ, phóng viên là người dân tộc thiểu số không nhiều; rất khó khăn trước yêu cầu của làm báo hiện đại.
 
-*Nguồn: Quyết định 2508/QĐ-UBND, thành phố Hồ Chí Minh, 2013. Môi trường: môi trường, thiên tai.*
+*Nguồn: Báo cáo 29/BC-UBND, tỉnh Thanh Hóa, 2016. Môi trường: báo chí, xuất bản.*
 
-### Trạm y tế xã đạt chuẩn ở mức thấp nhất · CN-01 (văn thật)
+### Hội nhập làm lệch cung cầu lao động · CN-05 (văn thật)
 
-Phần lớn các xã đạt chuẩn chỉ ở ngưỡng tối thiểu, nhiều trạm vẫn chưa đáp ứng đủ yêu cầu về cơ sở vật chất, trang thiết bị cơ sở y tế tại một số xã, phường thị trấn quá xuống cấp mà không được đầu tư. Khu vực thành thị thì không đủ diện tích theo quy định. Trang thiết bị cho trạm y tế xã chủ yếu do các chương trình dự án hỗ trợ đến nay đã hư hỏng nhiều, để đạt chuẩn cần được đầu tư kinh phí để sửa chữa hoặc mua bổ sung mới.
+HNKTQT ở mức độ nhất định làm tăng mất cân đối giữa cung và cầu các loại lao động. Trong khi lao động phổ thông hoặc có trình độ CMKT thấp vẫn dư thừa thì lao động có trình độ cao và một số loại kỹ năng lao động mà thị trường cần vẫn rất thiếu. Đây cũng là một trong các yếu tố chính kìm hãm quá trình chuyển dịch cơ cấu ngành, cơ cấu vùng để tận dụng các cơ hội mới.
 
-*Nguồn: Quyết định 112/QĐ-UBND, tỉnh Sơn La, 2013. Môi trường: xã, phường, thôn.*
+*Nguồn: Công văn 5603/BKH-QLKT, Bộ Kế hoạch và Đầu tư, 2008. Môi trường: doanh nghiệp, thương mại.*
 
-### Công nghệ phần lớn mua theo máy nhập về · CN-10 (văn thật)
+### Tiền cho trạm truyền thanh không đủ thay loa hỏng · HC-03 (văn thật)
 
-Năng lực công nghệ, trình độ chuyên môn kỹ thuật còn yếu; hầu hết tiếp thu công nghệ thông qua nhập khẩu máy móc thiết bị mà chưa có được nhiều sáng kiến cải tiến công nghệ. Máy móc, thiết bị cũ kỹ, tại thành phố Hồ Chí Minh có 25% doanh nghiệp có công nghệ sản xuất tiên tiến, 32% ở mức trung bình, còn lại là dưới trung bình. Tình hình xuất khẩu 6 tháng qua tăng chậm trước sức ép cạnh tranh gay gắt đã phản ảnh một phần về vấn đề trên.
+Các Trạm Truyền thanh xã hoạt động hoàn toàn nhờ vào ngân sách địa phương. Tuy nhiên, đa số các xã chi cho hoạt động truyền thanh xã thấp so với mức kinh phí được cấp có thẩm quyền cấp. Với mức kinh phí này, hoạt động tại trạm truyền thanh xã không đủ kinh phí để sửa chữa, thay thế thiết bị hư hỏng, không có kinh phí để hoạt động và chi trả nhuận bút cho các cộng tác viên...
 
-*Nguồn: Chỉ thị 23/2006/CT-UBND, thành phố Hồ Chí Minh, 2006. Môi trường: nhà máy, an toàn lao động.*
+*Nguồn: Quyết định 982/QĐ-UBND, tỉnh Kiên Giang, 2017. Môi trường: xã, phường, thôn.*
 
-### Nhu cầu nhà thu nhập thấp chưa nhiều, vì sao · HC-03 (văn thật)
+### Người nghèo ít có việc ở khâu chế biến · CN-05 (văn thật)
 
-Nhu cầu nhà ở thuộc nhóm đối tượng có thu nhập thấp ở đô thị ở tỉnh ta là có, tuy nhiên không nhiều và chưa bức xúc như các tỉnh khác. Tâm lý người dân vẫn thích sở hữu nhà và đất riêng lẻ chứ không thích ở căn hộ chung cư. Công nhân tại các khu công nghiệp hiện nay chưa tập trung đông, hoạt động các nhà máy còn rải rác, phân tán, các doanh nghiệp trong khu công nghiệp còn cân nhắc đầu tư nhà ở do nhu cầu chưa có nhiều.
+Khâu này cần nhiều công lao động để thực hiện việc sơ chế, vận hành thiết bị, đóng gói sản phẩm. Tuy nhiên, do quy mô chế biến còn nhỏ nên các HTX chủ yếu sử dụng lao động từ thành viên (không thuộc hộ nghèo) nên người nghèo ít có cơ hội tham gia vào khâu chế biến.
 
-*Nguồn: Quyết định 07/2018/QĐ-UBND, tỉnh Quảng Bình, 2018. Môi trường: xây dựng, nhà đất.*
+*Nguồn: Quyết định 263/QĐ-UBND, tỉnh Bắc Kạn, 2021. Môi trường: nông nghiệp, nông thôn.*
 
 
 ---
@@ -662,13 +662,7 @@ Ca 3 ngày 11/3: tổ máy mang 520 MW, ổn định. Bơm dầu bôi trơn số
 - Làm tròn, làm đẹp số đo. Số đo giữ đúng như trong sổ.
 
 
-## Văn thật thêm (5 trong 74 đoạn, đủ thì xem gói zip)
-
-### Tỉnh lộ sạt trượt, tám xã biên giới bị chia cắt · HC-11 (văn thật)
-
-Trước đó, sáng ngày 11/6, tại Km 13+800, Tỉnh lộ 132, thuộc địa phận xã [địa danh], huyện [địa danh], tỉnh Lai Châu đã xảy ra sự cố sạt trượt đường dài khoảng 50m, sâu từ 1,6 đến 2 mét, gây chia cắt giao thông giữa trung tâm huyện [địa danh] với 8 xã biên giới Bắc Dào San. Ước thiệt hại về giao thông 500 triệu đồng. Cùng với đó, tại tuyến Quốc lộ 4D và Quốc lộ 12 qua địa bàn huyện [địa danh] cũng xảy ra những điểm sạt lở nhỏ, các phương tiện giao thông vẫn có thể di chuyển.
-
-*Nguồn: Trang mt.gov.vn, 2020. Môi trường: giao thông, vận tải.*
+## Văn thật thêm (5 trong 82 đoạn, đủ thì xem gói zip)
 
 ### Vỡ đầu nối ống dầu lò, dầu tràn ra sông · KT-01 (văn thật)
 
@@ -676,11 +670,17 @@ Vào khoảng 3h ngày 10/11, khi thực hiện bơm dầu sấy lò, tại phâ
 
 *Nguồn: Trang thanhphohaiphong.gov.vn, 2021. Môi trường: nhà máy, an toàn lao động.*
 
-### Mưa lớn làm 31 nhà tốc mái, gãy cột điện · HC-11 (văn thật)
+### Sự cố lưới điện trung áp giảm · KT-02 (văn thật)
 
-Mưa lớn cũng đã gây ra thiệt hại cho một số địa phương ở Hà Tĩnh. Trong đó, tại huyện [địa danh] có 31 hộ bị tốc mái (xã [địa danh] 15 hộ, xã [địa danh] 16 hộ); 223 cây bóng mát, cây ăn quả bị đổ; 4 cột điện và 4 cột viễn thông bị gãy đổ.
+Trong công tác vận hành lưới điện, tình hình sự cố được giảm thiểu tối đa. Cụ thể, sự cố lưới điện trung áp kéo dài giảm 111 vụ, sự cố thoáng qua giảm 57 vụ, sự cố trạm biến áp giảm 160 vụ so với năm 2016. Miễn trừ các vụ sự cố do nguyên nhân khách quan, năm 2017 cũng chỉ xảy ra 1 sự cố tại đường dây 110kv, không có sự cố tại TBA 110kv.
 
-*Nguồn: Trang congan.hatinh.gov.vn, 2021. Môi trường: môi trường, thiên tai.*
+*Nguồn: Trang thanhphohaiphong.gov.vn, 2022. Môi trường: điện lực, năng lượng.*
+
+### Đập hồ xuống cấp, sửa nhiều năm chưa xong · KT-05 (văn thật)
+
+Hạng mục đập đất hồ chứa nước Đắk Uy xuống cấp nghiêm trọng, được thi công sửa chữa từ năm 2009. Đến nay, khối lượng thực hiện đạt 43 tỷ đồng, đã giải ngân 28 tỷ đồng. Hạng mục tràn xả lũ bị hư hỏng nặng do trận lũ lớn sau bão số 9 (cuối tháng 9/2009) gây ra, mực nước cao nhất trong hồ xấp xỉ đỉnh đập đã làm cho 4 bậc nước tràn xả lũ bị gãy hoàn toàn, nhiều vị trí tràn bị nứt, nền tràn bị xói sâu; đuôi tràn đoạn tiếp giáp với suối cũ bị xói lở nặng. Hạng mục công trình đầu mối cần phải đầu tư hoàn thành để bảo đảm an toàn cho công trình và dân cư hạ du.
+
+*Nguồn: Công văn 762/BNN-TCTL, Bộ Nông nghiệp và Phát triển nông thôn, 2012. Môi trường: môi trường, thiên tai.*
 
 ### Tết khô hanh, rừng cháy và bị chặt nhiều hơn · KT-08 (văn thật)
 
@@ -688,11 +688,11 @@ Mặc dù công tác bảo vệ rừng và phòng chống cháy rừng được 
 
 *Nguồn: Báo cáo 52/BC-CP, Chính phủ, 2016. Môi trường: nông nghiệp, nông thôn.*
 
-### Hệ thống báo lỗi mà người nộp không hay · CN-10 (văn thật)
+### Nước thấm qua nền đập sau khi chặn dòng · KT-09 (văn thật)
 
-Hiện nay, khi đăng ký nộp thuế điện tử hoặc giao dịch nộp thuế có một số trường hợp chưa phù hợp bị lỗi trên hệ thống đã thông báo cho người nộp thuế biết để xử lý lại theo từng trường hợp. Tuy nhiên, có một số mã lỗi chưa chi tiết cụ thể làm cho người nộp thuế còn chưa biết lỗi để chỉnh sửa.
+Sau khi chặn dòng đã xuất hiện hiện tượng thấm qua nền đập đất với lưu lượng tương đối lớn. Nguyên nhân được xác định là do cấu tạo địa chất có lớp bazan xốp trong nền đập, thiết kế chưa có phương án xử lý triệt để vấn đề này ngay từ đầu. Hiện nay, Chủ đầu tư vẫn đang tổ chức xử lý. Tuy nhiên, sau khi xử lý thấm đợt 1, lưu lượng thấm qua nền đập chính vẫn còn lớn, gây mất nước trong lòng hồ và có thể có ảnh hưởng nhất định đến an toàn của đập.
 
-*Nguồn: Công văn 5342/TCHQ-TXNK, Tổng cục Hải quan, 2018. Môi trường: thuế, hải quan.*
+*Nguồn: Báo cáo 07/BC-HĐNTNN, Hội đồng nghiệm thu Nhà nước các công trình xây dựng, 2009. Môi trường: xây dựng, nhà đất.*
 
 
 ---
@@ -752,13 +752,26 @@ Sau tám tuần, em tự lắp và căn chỉnh được một băng tải ngắ
 - Kỹ năng mềm liệt kê: giao tiếp, làm việc nhóm, quản lý thời gian.
 
 
-## Văn thật thêm
+## Văn thật thêm (5 trong 24 đoạn, đủ thì xem gói zip)
 
-### Hai tháng thực tập giúp chúng em định hướng · GD-09 (văn thật)
+### Nhiều người ngại đi khám da nên em làm ứng dụng · GD-09 (văn thật)
 
-Chúng em, những sinh viên của Viện Công Nghệ Thông Tin và Truyền Thông, sau 2 tháng thực tập tại [tên] chúng em đã có thêm được nhiều kiến thức bổ ích và có định hướng rõ ràng về nghề nghiệp. Do đó báo cáo này là những kiến thức chúng em học tập cũng như rèn luyện tại [tên] trong thời gian qua.
+Các bệnh về da rất phổ biến và dễ mắc phải, ảnh hưởng đến cuộc sống sinh hoạt của mọi người, muốn biết được bệnh thì phải đến bệnh viện hoặc cơ sở y tế để chẩn đoán nhưng nhiều người thấy tự ti, và không có thời gian để đến bệnh viện. Trên cơ sở đó em xây dựng 1 web, app chẩn đoán các bệnh về da. Chỉ cần chụp ảnh vùng da có dấu hiệu bị bệnh thì sẽ đưa ra bệnh và các cách khắc phục, điều trị. Đề tài này mục đích nghiên cứu nên độ chính xác không cao.
 
-*Nguồn: Báo cáo sinh viên trong dự án File-Data trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án TTTN_DAC trên GitHub, 2020; Apache-2.0. Môi trường: công nghệ thông tin.*
+
+### Nhật ký hướng dẫn: trang chủ chưa đẹp, đặt hàng còn đơn giản · GD-09 (văn thật)
+
+Sinh viên trình bày giao diện trang chủ và demo các chức năng mua hàng của website. Thực hiện hoàn thiện trang chủ và các trang con bên trong trang chủ như tin tức, liên hệ
+Tuy trang chủ giao diện chưa đẹp mắt và thao tác mua hàng còn đơn giản. Song, vì lý do sử dụng công cụ Wordpress nên cũng khó khăn khi thực hiện các thao tác theo yêu cầu đòi hỏi kỹ năng cao.
+
+*Nguồn: Báo cáo sinh viên trong dự án DOAN_TTCS_TTCN trên GitHub, 2021; Apache-2.0. Môi trường: đại học, nghiên cứu.*
+
+### Vì sao tin mình làm được dự án này · GD-09 (văn thật)
+
+Tính khả thi: Với những kiến thức đã học được tại trường, kinh nghiệm thực hiện các dự án nhỏ thông qua các môn học và việc triển khai website cho một vài khách hàng trước đó đã giúp dự án này trở nên dễ dàng hơn. Hơn nữa, trong quá trình thực hiện đề tài này còn có sự trợ giúp không nhỏ của các anh chị và các bạn trong công ty [tên], nhờ đó mà cả 2 trang web (giới thiệu và nội bộ) đã được hoàn thành trước thời hạn.
+
+*Nguồn: Báo cáo sinh viên trong dự án DOAN_TTCS_TTCN trên GitHub, 2021; Apache-2.0. Môi trường: doanh nghiệp, thương mại.*
 
 ### Bị chuyển dự án giữa chừng cũng không sao · GD-09 (văn thật)
 
@@ -766,11 +779,12 @@ Giữ năm nay, khi chuyển giao giữa hai dự án, mình có làm một dự
 
 *Nguồn: Blog manhhomienbienthuy, 2015; MIT. Môi trường: gia đình, đời sống.*
 
-### Báo cáo còn thiếu sót, mong thầy thông cảm · GD-09 (văn thật)
+### Chụp vùng da lạ, máy đoán bệnh đúng khoảng tám phần · GD-09 (văn thật)
 
-Báo cáo có thể vẫn chưa đầy đủ nhưng kiến thức em và các bạn đã tích lũy được trong thời gian thực tập qua, cũng vì thời gian thực tập tương đối dài, các kiến thức tương đối nhiều nên không thể trình bày cho hết được. Vì vậy em mong thầy thông cảm và bỏ qua cho những lỗi lầm đã mắc phải.
+Bệnh ngoài da là loại bệnh rất phổ biến ở bất kỳ lứa tuổi nào. Tuy bệnh không nguy hiểm đến tính mạng nhưng ảnh hưởng trực tiếp đến bề mặt da gây mất thẩm mỹ, ảnh hưởng đến tâm lý của người bệnh gây mất tự tin trong giao tiếp và khó khăn trong việc sinh hoạt hằng ngày.
+Ứng dụng chỉ cần bạn chụp 1 bức ảnh về vùng da có dấu hiệu bất thường, ứng dụng sẽ chẩn đoán bệnh với độ chính xác khoảng 80% và đưa ra các lời khuyên, cách điều trị hợp lí nhất.
 
-*Nguồn: Báo cáo sinh viên trong dự án File-Data trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án TTTN_DAC trên GitHub, 2020; Apache-2.0. Môi trường: công nghệ thông tin.*
 
 
 ---
@@ -826,7 +840,13 @@ Hai bên chạy thử từ 8 giờ 30 đến 10 giờ, bơm làm việc liên t�
 - Đặt lời vào miệng người có tên thật mà ghi chép không có.
 
 
-## Văn thật thêm (5 trong 42 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 72 đoạn, đủ thì xem gói zip)
+
+### Hiểu sai câu chữ trong thông tư nên thu nhầm, rồi báo trả lại · HC-07 (văn thật)
+
+Theo giải trình của Trung tâm KDYTQT [tên], ngày 24/11/2015 Trung tâm tự kiểm tra biểu mức thu phí theo Thông tư số 08/2014/TT-BTC đã phát hiện việc thu mức phí cấp lại sổ tiêm chủng sốt vàng chưa đúng do Trung tâm hiểu sai câu từ tại Thông tư này. Ngay sau khi tự phát hiện việc thu mức phí cấp lại sổ tiêm chủng sốt vàng chưa đúng, Trung tâm KDYTQT [tên] đã ra quyết định điều chỉnh mức thu cấp lại sổ tiêm chủng sốt vàng là 4,2 USD đồng thời ban hành thông báo tới các tổ chức, cá nhân biết để tới nhận lại số tiền mà đơn vị thu chưa đúng.
+
+*Nguồn: Kết luận thanh tra 14/KL-TTrB, thành phố Hải Phòng, 2016. Môi trường: bệnh viện, y tế.*
 
 ### Mục tiêu của nhóm và việc cần bàn · DN-07 (văn thật)
 
@@ -834,29 +854,23 @@ Hiện nay mục tiêu của nhóm chúng ta là làm một trang web chơi game
 
 *Nguồn: Trao đổi ở dự án SimpleOnlineGameSE02 trên GitHub, 2018; BSD. Môi trường: công nghệ thông tin.*
 
-### Rà lại việc sáu tháng cuối, không đổ lỗi thiếu người · HC-06 (văn thật)
+### Sửa xong van ở phân xưởng cracking, chạy thử lại · KT-05 (văn thật)
 
-Công tác điều hành nhà nước 6 tháng cuối năm đều phải dựa vào chương trình, kế hoạch đã ban hành. Từng ngành, từng cấp phải rà soát lại tất cả các công việc đã, đang và chưa thực hiện theo chương trình công tác để xây dựng kế hoạch cụ thể về nội dung công việc, thời gian, đơn vị, cá nhân thực hiện một cách hợp lý nhằm hoàn thành tốt chương trình công tác đã ban hành. Thủ trưởng đơn vị có trách nhiệm kiểm tra, đôn đốc, nhắc nhở cán bộ thực hiện của mình và chịu trách nhiệm trước Chủ tịch UBND tỉnh, không đổ lỗi do nhiều công việc hoặc thiếu người.
+Nhà thầu đã hoàn thành sửa chữa van PV-1501 tại phân xưởng Cracking xúc tác (RFCC); van đã được lắp đặt và kiểm tra độ kín, độ chịu áp suất, kiểm tra khí nén bảo vệ, kiểm tra vận hành van; mọi thông số kỹ thuật đã đảm bảo cho việc chạy thử lại.
 
-*Nguồn: Thông báo 86/TB-UBND, tỉnh An Giang, 2005. Môi trường: cơ quan nhà nước.*
+*Nguồn: Công văn 2065/HĐNTNN-GĐ, Hội đồng nghiệm thu nhà nước, 2009. Môi trường: nhà máy, an toàn lao động.*
 
-### Nên hạn chế tối đa khai thác rừng tự nhiên · HC-06 (văn thật)
+### Biên bản lấy mẫu lưu một nơi, thông báo không đạt lưu một nơi · HC-07 (văn thật)
 
-Về khai thác rừng: Bộ Nông nghiệp và PTNT đang phân bổ chi tiêu khai thác năm 2013. Tuy nhiên, Bộ kiến nghị các địa phương nên hạn chế tối đa việc khai thác rừng tự nhiên, chỉ khai thác nếu thực sự cần thiết và có hiệu quả.
+Chưa gắn kết giữa Bộ phận chứng nhận chất lượng và Phòng Chất lượng thủy sản: Kết quả cảm quan, ngoại quan không đạt, Biên bản lấy mẫu lưu chỉ có ở Phòng Chất lượng thủy sản mà Bộ phận cấp chứng nhận chất lượng (là nơi cấp Thông báo không đạt không lưu) để theo dõi và quản lý; chưa quy định rõ Bộ phận đôn đốc, theo dõi doanh nghiệp báo cáo khắc phục, xử lý các lô hàng không đạt và chỉ có 1 số lô doanh nghiệp có báo cáo.
 
-*Nguồn: Thông báo 2052/TB-BNN-VP, Bộ Nông nghiệp và Phát triển nông thôn, 2013. Môi trường: nông nghiệp, nông thôn.*
+*Nguồn: Kết luận kiểm tra 1610/KL-QLCL, Cục quản lý chất lượng nông lâm sản và thủy sản, 2011. Môi trường: nông nghiệp, nông thôn.*
 
-### Chống thuốc lá lậu bớt điểm nóng, chưa hết · HC-06 (văn thật)
+### Thống nhất hôm nay dùng bộ công cụ nào để thử · DN-07 (văn thật)
 
-Đối với việc thực hiện Chỉ thị số 30/CT-TTg của Thủ tướng Chính phủ về tăng cường công tác đấu tranh chống buôn lậu thuốc lá, bước đầu đã ngăn chặn được một số điểm nóng chuyên kinh doanh mặt hàng thuốc lá nhập lậu, hạn chế tối đa tình trạng bày bán công khai thuốc lá nhập lậu tại các cửa hàng. Lực lượng Quản lý thị trường đã phối hợp với các lực lượng chức năng phát hiện một số vụ việc và thu giữ được số lượng lớn thuốc lá nhập lậu. Mặc dù các lực lượng chức năng đã tăng cường đấu tranh chống buôn lậu thuốc lá nhưng hiệu quả vẫn còn chưa cao.
+Theo thống nhất hôm nay thì tụi mình sẽ dùng django.test -- có thể dùng thêm rest_framework.test vì nó kế thừa từ django.test nên có thể sẽ có hỗ trợ nhiều công cụ hơn. Mình sẽ code theo class. Tên mỗi class sẽ tương ứng với 1 tính năng của API. Và tên method sẽ là loại test.
 
-*Nguồn: Thông báo 80/TB-BCT, Bộ Công thương, 2015. Môi trường: doanh nghiệp, thương mại.*
-
-### Có ý kiến chưa đồng tình với tham luận · HC-06 (văn thật)
-
-Một số ý kiến chưa đồng tình đối với một số quan điểm nêu trong các báo cáo tham luận về nghiệp vụ. Về vấn đề này, lãnh đạo Tòa án nhân dân tối cao khẳng định, các báo cáo tham luận tại Hội nghị chỉ là các tài liệu tham khảo, chưa phải là hướng dẫn áp dụng pháp luật của Hội đồng Thẩm phán. Do đó, các Tòa án chưa áp dụng trong công tác xét xử. Tuy nhiên, các tham luận và các ý kiến đóng góp về nghiệp vụ của các Đại biểu là những gợi mở để Tòa án nhân dân tối cao nghiên cứu và sẽ ban hành nghị quyết hướng dẫn.
-
-*Nguồn: Thông báo 17/2010/TB-TKTH, Tòa án nhân dân tối cao, 2010. Môi trường: tòa án, tư pháp.*
+*Nguồn: Trao đổi ở dự án aidudu trên GitHub, 2021; MIT. Môi trường: công nghệ thông tin.*
 
 
 ---
@@ -928,25 +942,7 @@ Thứ Bảy 16/01/2027, từ 7 giờ đến 11 giờ, khu tập thể A và B m�
 - Bịa số văn bản, tên người ký.
 
 
-## Văn thật thêm (5 trong 70 đoạn, đủ thì xem gói zip)
-
-### Chợ nào bắt buộc tự mua bình chữa cháy · CN-07 (văn thật)
-
-Tùy theo chợ, có thể chỉ bắt buộc các hộ kinh doanh loại hàng dễ gây cháy nổ mới phải tự trang bị bình chữa cháy và cần phải quy định rõ số lượng, chủng loại bình chữa cháy. Đối với các chợ loại 03 ở vùng nông thôn, chợ họp một buổi... có thể không bắt buộc các hộ kinh doanh phải tự trang bị bình chữa cháy, nhưng đơn vị quản lý - khai thác chợ phải có phương án và trang bị phương tiện PCCC chung để kịp thời xử lý khi có tình huống xảy ra.
-
-*Nguồn: Quyết định 2192/QĐ-UBND, tỉnh Bắc Kạn, 2013. Môi trường: công an, quân đội, chữa cháy.*
-
-### Đổi mới một phần ba cấp ủy nhưng không hạ tiêu chuẩn · DG-05 (văn thật)
-
-Chỉ thị 36-CT/TW yêu cầu: “Cấp ủy các cấp đổi mới không dưới 1/3 tổng số cấp ủy viên mỗi nhiệm kỳ…”. Trên cơ sở bảo đảm tiêu chuẩn, các cấp ủy cần có cơ cấu hợp lý để lãnh đạo toàn diện nhiệm vụ chính trị, nhưng không nhất thiết địa phương, ban, ngành nào cũng phải có người tham gia cấp ủy, không vì cơ cấu mà hạ thấp tiêu chuẩn cấp ủy viên, làm giảm chất lượng của cấp ủy.
-
-*Nguồn: Hướng dẫn 26-HD/BTCTW, Ban Tổ chức Trung ương, 2014. Môi trường: chi bộ, Đảng.*
-
-### Sổ tiết kiệm cho con đoàn viên mồ côi · DT-02 (văn thật)
-
-Trao “Sổ tiết kiệm Công đoàn Việt Nam” cho trẻ em mồ côi dưới 16 tuổi là con đoàn viên công đoàn do cha hoặc mẹ hoặc cả cha và mẹ tử vong vì dịch Covid - 19. Hàng năm rút lãi suất để trao cho các cháu vào đầu năm học mới hoặc dịp Tết Nguyên đán, giao số tiền gốc khi các cháu đủ 18 tuổi.
-
-*Nguồn: Quyết định 3345/QĐ-TLĐ, Tổng liên đoàn Lao động Việt Nam, 2021. Môi trường: công đoàn, đoàn thể.*
+## Văn thật thêm (5 trong 86 đoạn, đủ thì xem gói zip)
 
 ### Bản in mất chữ thì tra ở đâu · HC-01 (văn thật)
 
@@ -954,11 +950,29 @@ Do lỗi in ấn nên có một số dòng thuế trong Quyết định 78/2006/
 
 *Nguồn: Công văn 3011/TCHQ-KTTT, Tổng cục Hải quan, 2007. Môi trường: thuế, hải quan.*
 
-### Góp ý phương án khai thác gỗ · HC-01 (văn thật)
+### Sai tên thì ngân hàng không chi tiền · HC-06 (văn thật)
 
-Về quy trình khai thác gỗ, trong phương án nêu áp dụng theo quy trình khai thác tác động thấp là phù hợp, tuy nhiên đề nghị trước mắt chỉ nên xác định làm mô hình thí điểm, sau đó mới rút kinh nghiệm để triển khai trên diện rộng. Mô hình thí điểm phải được thể hiện trong phương án là bao nhiêu ha và thực hiện trong thời gian là bao lâu.
+Hệ thống ngân hàng thông báo cho BHXH TP.HCM biết ngân hàng chỉ chi tháng 1, tháng 2 năm 2017 vào tài khoản của những người sai tên trong danh sách trên. Từ tháng 3/2017 nếu không điều chỉnh lại thông tin nhân thân thì ngân hàng sẽ không chi tiền vào tài khoản nữa.
 
-*Nguồn: Công văn 570/BNN-TCLN, Bộ Nông nghiệp và Phát triển nông thôn, 2011. Môi trường: nông nghiệp, nông thôn.*
+*Nguồn: Thông báo 3039/TB-BHXH, Bảo hiểm xã hội Thành phố Hồ Chí Minh, 2016. Môi trường: lao động, bảo hiểm.*
+
+### Nhu cầu đi lại rất lớn nhưng dịch chưa yên · HC-08 (văn thật)
+
+Yêu cầu đi lại của người dân trong "Khu vực" và với các tỉnh, thành phố khác là rất lớn và chính đáng. Tuy nhiên, tình hình dịch bệnh trong "Khu vực" dù đã từng bước được kiểm soát nhưng vẫn còn phức tạp do dịch bệnh đã nhiễm sâu trong cộng đồng. Mặt khác, người dân trong "Khu vực" đã được ưu tiên tiêm vắc xin mũi 1 nhưng vẫn có thể bị nhiễm vi rút và lây truyền cho người khác trong khi độ bao phủ vắc xin tại các địa phương khác còn thấp; nếu dịch bệnh lan rộng sẽ gây quá tải cho hệ thống y tế, ảnh hưởng nghiêm trọng tới tính mạng, sức khỏe của nhân dân.
+
+*Nguồn: Công điện 1265/CĐ-TTg, Thủ tướng Chính phủ, 2021. Môi trường: bệnh viện, y tế.*
+
+### Biển chỉ đường nhỏ, khuất, đề nghị làm lại · HC-09 (văn thật)
+
+Biển báo chỉ đường tại đây khá nhỏ, nhiều chữ, lại đặt ở nơi bị khuất, trong khi đó đường lại khá rộng nên rất khó thấy. Tỉnh nên bố trí các biển báo này vươn ra ngoài thì sẽ giúp khách du lịch dễ quan sát hơn.
+
+*Nguồn: Trang khanhhoa.gov.vn, 2019. Môi trường: văn hóa, du lịch, thể thao.*
+
+### Dưới năm người thì không mở lớp, trên mười lăm thì phải chọn · DN-06 (văn thật)
+
+Khoá học sẽ không được tổ chức nếu số lượng học viên đăng ký dưới 5. Hơn nữa, để đảm bảo chất lượng của khoá học, chúng tôi sẽ giới hạn số lượng học viên không quá 15. Nếu có nhiều hơn 15 bạn đăng ký, ban tổ chức (BTC) sẽ lựa chọn thành viên tham gia khoá học theo tiêu chí được nêu trong phần "Điều kiện tham gia".
+
+*Nguồn: Blog minicourse, 2019; MIT. Môi trường: công nghệ thông tin.*
 
 
 ---
@@ -1040,7 +1054,13 @@ Quán dự tính hòa vốn ở tháng thứ chín, với điều kiện bán đ
 - Rủi ro chung chung kèm "giải pháp giảm thiểu". Hỏi: lần trước hỏng vì gì?
 
 
-## Văn thật thêm (5 trong 57 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 66 đoạn, đủ thì xem gói zip)
+
+### Nhà hộ nghèo không chịu nổi bão lụt · HC-04 (văn thật)
+
+Nhà ở của hầu hết của các hộ nghèo đều ít có khả năng phòng, tránh bão, lụt, khi xảy ra thiên tai bão, lụt thì hầu hết các hộ nghèo bị thiệt hại rất nặng nề về người và tài sản do vậy họ lại càng gặp nhiều khó khăn để vươn lên thoát nghèo. Cuộc sống không ổn định, sức khỏe bị ảnh hưởng nghiêm trọng, người dân không yên tâm sản xuất, sinh hoạt.
+
+*Nguồn: Quyết định 7376/QĐ-UBND, tỉnh Nghệ An, 2014. Môi trường: môi trường, thiên tai.*
 
 ### Thành phố lễ hội thì cầu mới cũng phải đẹp · KT-10 (văn thật)
 
@@ -1048,29 +1068,23 @@ Về phương án kết cấu: Cần kết hợp các yếu tố kỹ thuật, m
 
 *Nguồn: Thông báo 413/TB-BGTVT, Bộ Giao thông vận tải, 2011. Môi trường: giao thông, vận tải.*
 
+### Trạm y tế thiếu và hỏng thiết bị · KT-06 (văn thật)
+
+Trang thiết bị của hầu hết các Trạm Y tế đều thiếu, số Trạm Y tế xã có đủ trang thiết bị cho chăm sóc sức khoẻ sinh sản chiếm tỷ lệ rất thấp (khoảng 25%). Theo kết quả tổng hợp thực trạng trang thiết bị các Trạm Y tế xã tình trạng thiếu trang thiết bị là rất phổ biến, các trang thiết bị đã được cấp do không có kinh phí để mua mới hoặc thay thế, sửa chữa nên nhiều trang thiết bị đã bị hỏng và không còn sử dụng được.
+
+*Nguồn: Quyết định 1330/QĐ-UBND, tỉnh Sơn La, 2013. Môi trường: bệnh viện, y tế.*
+
+### Hồ sơ còn bó gói, chất đống · HC-04 (văn thật)
+
+Tài liệu tại các cơ quan, tổ chức thuộc nguồn nộp lưu vẫn còn tình trạng tích đống, bó gói hoặc nếu được lập hồ sơ thì cũng không đảm bảo chất lượng. Hồ sơ, tài liệu chưa được xác định giá trị; việc xác định thành phần tài liệu nộp lưu còn nhiều vướng mắc, các văn bản chỉ đạo về công tác thu thập còn nhiều bất cập, kho tàng chưa đảm bảo. Vì thế, hiện nay tài liệu vẫn còn nằm lại ở các kho lưu trữ cơ quan mặc dù đã đến hạn nộp lưu theo quy định.
+
+*Nguồn: Quyết định 2569/QĐ-UBND, tỉnh Sơn La, 2019. Môi trường: xã, phường, thôn.*
+
 ### Nước sạch chưa đủ cho dân và cho nhà máy · KT-10 (văn thật)
 
 Hệ thống cấp nước sạch hiện chưa đáp ứng nhu cầu sinh hoạt cho nhân dân và cho sản xuất công nghiệp. Đến nay tỷ lệ sử dụng nước sạch chỉ mới đạt khoảng 30% số hộ dân, còn lại là sử dụng nước hợp vệ sinh thông qua các giếng khoan, giếng lọc. Dự kiến đến hết 2010, trên địa bàn huyện có hệ thống cấp nước sạch và tỷ lệ sử dụng nước sạch sẽ được tăng lên trên 50%.
 
 *Nguồn: Quyết định 4003/QĐ-UBND, tỉnh Vĩnh Phúc, 2010. Môi trường: xây dựng, nhà đất.*
-
-### Điện thủy triều phải xây hồ chứa · KT-10 (văn thật)
-
-Với công nghệ khai thác dựa vào thế năng của thủy triều, người ta phải xây dựng hồ chứa và lợi dụng quy luật triều lên xuống để tạo ra sự chênh lệch cột nước tĩnh của khối lượng nước trong hồ và ngoài biển hoặc ngược lại. Khi đó sử dụng các tuabin nước để phát điện. Công nghệ này có ưu điểm là làm giảm được tính không ổn định của năng lượng thủy triều, tuy nhiên lại gặp khó khăn khi phải xây đập để tạo nên các hồ chứa tại các vùng biển thường có điều kiện địa hình phức tạp.
-
-*Nguồn: Thông tư 40/2016/TT-BCT, Bộ Công thương, 2016. Môi trường: điện lực, năng lượng.*
-
-### Trại lạnh tốn điện hơn nhiều so với chuồng thường · KT-10 (văn thật)
-
-Số lượng thiết bị sử dụng năng lượng nhiều cùng với thời gian sử dụng lớn, do đó điện năng mà các trại lạnh này tiêu thụ cao hơn rất nhiều so với hình thức nuôi theo trại hở. Do tính chất quan trọng trong việc đảm bảo nhiệt độ trong trại luôn được ổn định, các hệ thống làm mát cần phải được cung cấp điện liên tục để hoạt động, vì vậy các trại lạnh luôn có máy phát điện dự phòng cho trường hợp mất điện. Chính vì vậy mà kinh phí đầu tư cho hệ thống điện chiếm tỷ lệ rất cao trong tổng vốn đầu tư.
-
-*Nguồn: Quyết định 26/QĐ-UBND, tỉnh Bình Phước, 2014. Môi trường: nông nghiệp, nông thôn.*
-
-### Sau mười năm chỉ còn một lộ trình tiếng Anh · GD-08 (văn thật)
-
-Khi học sinh học tiếng Anh theo lộ trình 2 vào học lớp 10 (năm học 2017 - 2018) sẽ kết thúc dần lộ trình 3. Tương tự, khi học sinh học tiếng Anh theo lộ trình 1 vào học lớp 6 (năm học 2015 - 2016), sẽ kết thúc dần lộ trình 2. Như vậy, sau 10 năm học, cả tỉnh chỉ còn lộ trình 1.
-
-*Nguồn: Kế hoạch 165/KH-UBND, tỉnh Tiền Giang, 2013. Môi trường: trường học.*
 
 
 ---
@@ -1145,7 +1159,7 @@ Phần giao diện do em tự thiết kế nên chưa được đẹp, một s�
 - Tự nghĩ ra số người dùng thử, tốc độ, phần trăm chính xác.
 
 
-## Văn thật thêm (5 trong 30 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 29 đoạn, đủ thì xem gói zip)
 
 ### Tính lương cho hơn nghìn công nhân · GD-09 (văn thật)
 
@@ -1165,17 +1179,17 @@ Theo trong hình là mô hình dự đoán tính an toàn của đơn mượn n�
 
 *Nguồn: Báo cáo sinh viên trong dự án report-project-latex trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
 
+### Việc không khó nhưng tốn thời gian · CN-10 (văn thật)
+
+Trong thời buổi hiện nay, các ứng dụng ngày càng phức tạp và đòi hỏi một môi trường nhiều server để có thể hoạt động, điều này cũng đặt ra bài toán là làm thế nào để quản lý một số lượng lớn các server với vô vàn thứ phải lo như update các gói phần mềm, deploy, config ứng dụng,... Những công việc này tuy không khó nhưng lại rất tốn thời gian.
+
+*Nguồn: Tài liệu dự án Viettel-Digital-Talent-Program-2022, 2022; MIT. Môi trường: công nghệ thông tin.*
+
 ### Đã xong cơ bản các chức năng · GD-09 (văn thật)
 
 Lập trình hệ thống: với việc phân tích từ trước, và giải quyết các vấn đề gặp phải chúng em đã thực hiện việc tách lớp, xây dựng các phương thức, tạo liên kết giữa các tác nhân. Nhóm đã hoàn thành về cơ bản các chức năng của yêu cầu đặt ra.
 
 *Nguồn: Báo cáo sinh viên trong dự án File-Data trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Điều tâm đắc trong lúc thử nghiệm · GD-09 (văn thật)
-
-Điều tâm đắc trong quá trình thử nghiệm đó là thiết kế thuật toán lắng nghe sự kiện yêu cầu ngẫu nhiên cho các Oracle. Việc thiết kế này sẽ phải xem xét theo chữ ký sự kiện và được phát ra từ hợp đồng điều phối. Sẽ có một con trỏ lưu lại chỉ dấu đã quét cho Oracle. Mỗi một chu kỳ (đảm bảo nhỏ hơn thời gian trung bình thợ đào công bố block mới) sẽ lấy dữ liệu một lần. Khi nghe được yêu cầu sẽ triển khai thuật toán VRF. Cũng mỗi chu kỳ này các Oracle sẽ xem xét các định danh yêu cầu trên hợp đồng thông minh, nếu quá 10 block mà yêu cầu chưa được thực hiện thì Oracle sẽ thực hiện điều này.
-
-*Nguồn: Báo cáo sinh viên trong dự án -graduation-thesis trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -1248,11 +1262,11 @@ Kết quả khoan ở ba vị trí không giống nhau. Hố khoan 1 và 3 gặp
 - Thông số thiết bị nhớ mang máng. Phải lấy từ catalogue hoặc nhãn máy.
 
 
-## Văn thật thêm (5 trong 16 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 31 đoạn, đủ thì xem gói zip)
 
-### Giữ nguyên khung xe gom rác · KT-10 (văn thật)
+### Thử lái xe theo la bàn · GD-09 (văn thật)
 
-Với phương án trên, kết cấu của khung xe ít bị thay đổi và các bánh động cơ có thể dễ dàng thay thế và lắp đặt lên khung xe. Công suất và lực kéo của các bánh động cơ được đảm bảo. Có thể chọn nguồn điện có dung lượng đủ lớn để có thể lắp đặt cung cấp nguồn điện cho các bánh động cơ điện hoạt động. Chính vì vậy, đây là phương án cải tiến tối ưu. Như vậy đây chính là phương án phù hợp nhất để có thể thiết kế chuyển đổi xe gom rác đẩy tay sang xe gom rác chạy điện.
+Công nghệ hỗ trợ lái định vị bằng la bàn là loại hình công nghệ đã và đang được sử dụng hiện nay. Nhóm nghiên cứu đã tìm hiểu để có thể ứng dụng lên sản phẩm của nhóm. Công nghệ tự động hóa này cho phép người lập trình định ra những cung đường cụ thể để xe có thể di chuyển theo cung đường đã được lập trình sẵn đó.
 
 *Nguồn: Báo cáo sinh viên trong dự án IXR-HUST trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
@@ -1262,23 +1276,23 @@ Với phương án trên, kết cấu của khung xe ít bị thay đổi và c�
 
 *Nguồn: Học liệu mở VOER, 2022; CC BY 3.0. Môi trường: điện lực, năng lượng.*
 
-### Khảo sát xong thì gửi bản thiết kế tạm · KT-10 (văn thật)
+### Một thời máy hơi nước chạy không ổn định · GD-09 (văn thật)
 
-Sau khi có được khảo sát yêu cầu về hệ thống, bên thiết kế sẽ đưa ra một bản thiết kế tạm thời, gửi đề xuất qua bên A về loại thiết bị, số lượng thiết bị, và bản thiết kế. Hai bên sẽ cùng tham gia góp ý đóng góp cho bản thiết kế từ đó hoàn thiện bản thiết kế.
+Mọi biện pháp đấu tranh với hiện tượng mất ổn định của hệ thống điều chỉnh bằng cách giảm ma sát của các khớp nối hoặc cải tiến cơ khí khác đều không đem lại kết quả. Vì vậy đã xảy ra thời kỳ đình trệ sự phát triển của máy hơi nước. Sự kiện khủng khiếp trên đã gây ảnh hưởng lớn tới mức lôi cuốn sự chú ý của các nhà bác học lớn thế kỷ 19. Công trình giải quyết vấn đề ổn định được J-C Maxwell với tiêu đề “về các bộ điều chỉnh” công bố năm 1868 đã là tiên đề cho các tiêu chuẩn ổn định sau này ra đời. Nhưng do một số giả thiết đơn giản hóa vấn đề và kết luận xa thực tế lúc bấy giờ nên ý nghĩa của công trình không được các chuyên gia đương thời nhìn thấy.
 
-*Nguồn: Báo cáo sinh viên trong dự án File-Data trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: nhà máy, an toàn lao động.*
 
-### Khí không ngưng gom lại ở đâu · KT-09 (văn thật)
+### Giữ nguyên khung xe gom rác · KT-10 (văn thật)
 
-Khí không ngưng thường tập trung nhiều nhất ở thiết bị ngưng tụ. Khi dòng môi chất đến thiết bị ngưng tụ, hơi môi chất được ngưng tụ và chảy về bình chứa cao áp. Phần lớn khí không ngưng tích tụ tại thiết bị ngưng tụ, tuy nhiên vẫn còn lẫn rất nhiều môi chất lạnh chưa được ngưng hết. Vì vậy người ta chuyển hỗn hợp khí đó đến bình tách khí không ngưng, tiếp tục được làm lạnh ở nhiệt độ thấp hơn để ngưng tụ hết môi chất lạnh. Khí không ngưng sau đó được xả ra bên ngoài.
+Với phương án trên, kết cấu của khung xe ít bị thay đổi và các bánh động cơ có thể dễ dàng thay thế và lắp đặt lên khung xe. Công suất và lực kéo của các bánh động cơ được đảm bảo. Có thể chọn nguồn điện có dung lượng đủ lớn để có thể lắp đặt cung cấp nguồn điện cho các bánh động cơ điện hoạt động. Chính vì vậy, đây là phương án cải tiến tối ưu. Như vậy đây chính là phương án phù hợp nhất để có thể thiết kế chuyển đổi xe gom rác đẩy tay sang xe gom rác chạy điện.
 
-*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án IXR-HUST trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Giọt nước nhỏ mà hiệu quả vẫn hạn chế · KT-10 (văn thật)
+### Tốc độ xe chọn theo bước chân công nhân · GD-09 (văn thật)
 
-Trong thiết bị buồng phun, nước được phun thành những giọt nhỏ li ti nhờ các vòi phun. Do các giọt nước rất nhỏ nên diện tích tiếp xúc cực kỳ lớn, tuy nhiên ở trong buồng phun thời gian tiếp xúc giữa không khí với nước rất nhỏ, nên hiệu quả trao đổi nhiệt ẩm ít nhiều cũng bị hạn chế.
+Đối tượng sử dụng: Sản phẩm của nhóm nghiên cứu tìm hiểu nhằm hướng tới người sử dụng là các công nhân môi trường. Tốc độ của xe được thiết kế và lập trình phù hợp với tốc độ di chuyển của xe thu gom rác đẩy tay nguyên bản. Tải trọng của sản phẩm mà nhóm nghiên cứu áp dụng được trên xe cũng hoàn toàn phù hợp với tải trọng thực tế của mỗi lần thu gom của công nhân lao động. Các thao tác điều khiển xe di chuyển cũng tương tự như khi sử dụng một chiếc xe đạp điện thông thường. Chính vì vậy, xe hoàn toàn phù hợp với công nhân môi trường khi sử dụng.
 
-*Nguồn: Học liệu mở VOER, 2015; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án IXR-HUST trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -1339,7 +1353,7 @@ Kỹ thuật viên bảo trì, xưởng bánh, 2023 – 2026. Phụ trách bảy
 - Đơn khiếu nại dài phần cảm xúc, thiếu ngày và thiếu yêu cầu.
 
 
-## Văn thật thêm (5 trong 17 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 18 đoạn, đủ thì xem gói zip)
 
 ### Hoa hồng bán xe bỏ vào quỹ công đoàn có phải nộp thuế · DS-02 (văn thật)
 
@@ -1347,29 +1361,29 @@ Tôi có làm môi giới bán xe ôtô và được hoa hồng 100 USD/xe nhưn
 
 *Nguồn: Công văn 3787/TCT-TNCN, Tổng cục Thuế, 2010. Môi trường: thuế, hải quan.*
 
+### Viết sẵn điều muốn nói trước khi phỏng vấn · DS-06 (văn thật)
+
+Tôi tra google về bí quyết phỏng vấn, rồi viết ra những thứ mình muốn trình bày và những thắc mắc của bản thân về vị trí. Buổi phỏng vấn diễn ra rất ổn với tôi. Người phỏng vấn tôi rất thân thiện và câu chuyện trở nên cởi mở hơn nhiều. Và cũng vì là phỏng vấn với HR để sàng lọc ứng viên nên nó cũng dễ thở hơn phỏng vấn kỹ thuật. Hiển nhiên là vì level tuyển khá cao nên tôi biết chắc mình sẽ rớt. Sau chuyện này, tôi nhận ra mình nói cũng không tệ lắm. Kết quả là tôi phỏng vấn chục công ty tiếp theo mà không một chút lo ngại về tiếng anh của bản thân.
+
+*Nguồn: Blog japananh, 2022; MIT. Môi trường: gia đình, đời sống.*
+
 ### Cử tri nói về chuyện giải ngân chậm · DS-02 (văn thật)
 
 Cử tri cho rằng, những năm qua, việc giải ngân vốn đầu tư công còn chậm và gặp nhiều khó khăn, vướng mắc, trong đó nguyên nhân chủ quan là chính, như chất lượng chuẩn bị dự án chưa tốt; công tác lập, thẩm định, phê duyệt dự toán, tổ chức đấu thầu còn nhiều sai sót; công tác giải phóng mặt bằng các dự án còn kéo dài, chậm tiến độ... Đề nghị Chính phủ chỉ đạo các Bộ, ngành, địa phương tìm ra những giải pháp hữu hiệu nhất để giải quyết dứt điểm tình trạng chậm giải ngân vốn đầu tư công.
 
 *Nguồn: Báo cáo 365/BC-CP, Chính phủ, 2022. Môi trường: ngân hàng, tài chính.*
 
-### Hợp tác xã chỉ có tiền sau mùa thu hoạch · DN-04 (văn thật)
+### Nhắn hỏi người từng làm đúng vị trí mình đang phỏng vấn · DS-06 (văn thật)
 
-Do chu kỳ hoạt động sử dụng kinh doanh của HTX NN và HTX Muối gắn liền với mùa vụ sản xuất của nông dân, diêm dân. Khi nông dân, diêm dân thu hoạch mới thanh toán và khi đó HTX mới có thu nhập.
+Chào chị, em đang trong interview loop của Meta cho vị trí Enterprise Engineer Intern ạ. Qua tìm hiểu thì em biết chị đã từng làm vị trí này rồi, chị cho em hỏi vị trí này có khác gì so với SWE Intern không?
 
-*Nguồn: Công văn 1793TCT/DNK, Tổng cục Thuế, 2005. Môi trường: nông nghiệp, nông thôn.*
+*Nguồn: Blog japananh, 2022; MIT. Môi trường: công nghệ thông tin.*
 
 ### Cả huyện chỉ có một phòng công chứng · DS-02 (văn thật)
 
 Phản ánh toàn huyện chỉ có 1 phòng công chứng, nhân viên ít, hồ sơ nhiều nên quá tải, khi người dân đến công chứng gặp nhiều khó khăn, phải đi lại nhiều lần. Đề nghị nghiên cứu chấn chỉnh cho phù hợp và đề nghị giao cho chính quyền địa phương chứng thực như cũ.
 
 *Nguồn: Công văn 6765/BTP-VP, Bộ Tư pháp, 2013. Môi trường: tòa án, tư pháp.*
-
-### Viết sẵn điều muốn nói trước khi phỏng vấn · DS-06 (văn thật)
-
-Tôi tra google về bí quyết phỏng vấn, rồi viết ra những thứ mình muốn trình bày và những thắc mắc của bản thân về vị trí. Buổi phỏng vấn diễn ra rất ổn với tôi. Người phỏng vấn tôi rất thân thiện và câu chuyện trở nên cởi mở hơn nhiều. Và cũng vì là phỏng vấn với HR để sàng lọc ứng viên nên nó cũng dễ thở hơn phỏng vấn kỹ thuật. Hiển nhiên là vì level tuyển khá cao nên tôi biết chắc mình sẽ rớt. Sau chuyện này, tôi nhận ra mình nói cũng không tệ lắm. Kết quả là tôi phỏng vấn chục công ty tiếp theo mà không một chút lo ngại về tiếng anh của bản thân.
-
-*Nguồn: Blog japananh, 2022; MIT. Môi trường: gia đình, đời sống.*
 
 
 ---
@@ -1430,35 +1444,35 @@ Hà ơi, bảng lương tháng 12 cột phụ cấp bên mình ra khác bên em 
 
 ## Văn thật thêm (5 trong 108 đoạn, đủ thì xem gói zip)
 
-### Cách này cũng ổn, nhưng mình thấy dịch khác hay hơn · DN-09 (văn thật)
+### Tách từ sai thì sửa tay được không · DN-01 (văn thật)
 
-Có thể từ này sẽ có bạn ở các phần khác (của attention và transformer) là "mã hoá vị trí". Cách này cũng ổn, nhưng mình thấy dịch là "biểu diễn vị trí" sẽ thống nhất với cách dịch "one-hot encoding". Mn góp ý xem sao :D
+Mình muốn hỏi là trong trường hợp mình thấy word_tokenize chưa chính xác và muốn chỉnh sửa dữ liệu tokenize thì có cách nào làm thủ công không ạ? Ví dụ: chữ Việt Nam bị tách thành 2 word khác nhau ['Việt', 'Nam'], giờ mình muốn định nghĩ để lần sau tiến hành word_tokenize có thể xác định chữ Việt Nam là 1 từ ['Việt Nam'].
 
-*Nguồn: Trao đổi ở dự án d2l-vi trên GitHub, 2020; CC BY-SA 4.0. Môi trường: công nghệ thông tin.*
+*Nguồn: Trao đổi ở dự án underthesea trên GitHub, 2019; Apache-2.0. Môi trường: công nghệ thông tin.*
 
-### Hứa lần sau viết kỹ hơn · DN-09 (văn thật)
+### Em sẽ làm xong phần này trong tuần · DN-02 (văn thật)
 
-Chỉ mong những bài tôi viết không đến nỗi khó đọc và sửa quá, và tôi hứa là nếu có viết nữa thì sẽ tạo liên kết nhiều hơn, kĩ hơn. Mà sao sửa bài im quá, không nghe "la làng" bắt bẻ tôi?
+Dạ vâng ạ, em sẽ xử lý tách request trong hết tuần này ạ. Phần bài tập em cũng đã xử lý lại được theo hướng dẫn của anh nhưng vẫn chưa đẩy lên ạ. Em sẽ đẩy lên tiếp ạ
 
-*Nguồn: Trang thảo luận Wikipedia tiếng Việt, qua bộ TyDiP, 2022; CC BY-SA 3.0. Môi trường: cộng đồng mạng.*
-
-### Lưu giờ thế nào cho khỏi lệch · DN-14 (văn thật)
-
-thống nhất là các kiểu dữ liệu datetime hay timestamp đều phải lưu ở UTC nhưng như vậy sẽ phiền phức khi chuyển sang giao diện người dùng. Ví dụ tui ở VN và muốn đăng bài viết theo giờ VN thì giao diện phải hiển thị theo giờ VN... tuy nhiên khó xác định người dùng muốn quản lý ở múi giờ nào và hệ thống phải tự động chuyển giờ theo nhu cầu đó.
-
-*Nguồn: Trao đổi ở dự án NEWS trên GitHub, 2016; MIT. Môi trường: công nghệ thông tin.*
-
-### Đặt tên còn thiếu thống nhất · DN-14 (văn thật)
-
-→ các tên thuộc tính thiếu thống nhất về quy ước đặt tên, cần xem lại cách viết hoa, viết thường. → "adress": sai chính tả → Product thì tiếng Việt, còn User thì tiếng Việt bỏ dấu? thiếu đồng bộ.
-
-*Nguồn: Trao đổi ở dự án FrontendProject trên GitHub, 2021; Apache-2.0. Môi trường: công nghệ thông tin.*
+*Nguồn: Trao đổi ở dự án Viettel-Digital-Talent-Program-2021 trên GitHub, 2021; MIT. Môi trường: công nghệ thông tin.*
 
 ### Hướng dẫn cài đặt còn khó hiểu · DN-03 (văn thật)
 
 Hướng dẫn build website local ở phiên bản hiện tại (a948360) còn khó hiểu. Đặc biệt, hướng dẫn cần phân biệt rõ đâu là những bước cài đặt chỉ cần thực hiện một lần và đâu là bước thực thi cần thực hiện mỗi lần build website. Bạn [tên] ước lượng thời gian thực hiện công việc này và phân công nhé.
 
 *Nguồn: Trao đổi ở dự án mimpython.github.io trên GitHub, 2022; Apache-2.0. Môi trường: công nghệ thông tin.*
+
+### Chuyển sang tab khác thì nên ngừng tính giờ · DN-08 (văn thật)
+
+Bình thường thì mọi người thường hay bật tab fb 1 bên mặc dù không dùng sau đó bật các tab duyệt web khác để làm việc. Vậy nên mình nghĩ nên cho thời gian online tạm dừng khi chuyển qua tab khác như vậy thì việc tính thời gian sử dụng fb 1 ngày là bao nhiêu chính xác hơn
+
+*Nguồn: Trao đổi ở dự án J2TEAM-Security trên GitHub, 2016; MIT. Môi trường: công nghệ thông tin.*
+
+### Hứa lần sau viết kỹ hơn · DN-09 (văn thật)
+
+Chỉ mong những bài tôi viết không đến nỗi khó đọc và sửa quá, và tôi hứa là nếu có viết nữa thì sẽ tạo liên kết nhiều hơn, kĩ hơn. Mà sao sửa bài im quá, không nghe "la làng" bắt bẻ tôi?
+
+*Nguồn: Trang thảo luận Wikipedia tiếng Việt, qua bộ TyDiP, 2022; CC BY-SA 3.0. Môi trường: cộng đồng mạng.*
 
 
 ---
@@ -1527,12 +1541,6 @@ Hôm qua cô đi chợ, thấy hai đứa nhỏ tranh nhau một con diều, gi�
 
 *Nguồn: Công văn 9890/BGDĐT-GDTH, Bộ Giáo dục và Đào tạo, 2007. Môi trường: trường học.*
 
-### Mỗi tuần học viên học thế nào · GD-09 (văn thật)
-
-Hàng tuần, học viên tự sắp xếp thời gian đọc tài liệu và xem video về những nội dung của tuần học, sau đó làm bài tập vận dụng những kiến thức này. Mỗi tuần, giảng viên và trợ giảng sẽ tổ chức một buổi trao đổi và chữa bài tập qua nền tảng Google Meet.
-
-*Nguồn: Blog mimpython, 2022; Apache-2.0. Môi trường: đại học, nghiên cứu.*
-
 ### Mấy bài trước mình coi thuật toán như hộp đen · GD-01 (văn thật)
 
 Trong các bài trước chúng ta đã xử lý một số bài toán machine learning bằng 1 số thuật toán, tuy nhiên chúng ta mới chỉ coi chúng như các hộp đen. Thậm chí chúng ta không biết gì về cách thực hiện của các thuật toán đó nhưng vẫn có thể áp dụng, thậm chí tối ưu và cải thiện.
@@ -1544,6 +1552,12 @@ Trong các bài trước chúng ta đã xử lý một số bài toán machine l
 Học sinh đọc được đoạn văn ngắn chứa các từ ngữ đã học (tốc độ khoảng 40, 50 tiếng/phút), không thừa hoặc sót tiếng, không dừng lại để đánh vần; hiểu nghĩa của từ; nội dung của đoạn văn. Viết đúng chính tả đoạn văn ngắn (tốc độ khoảng 25 chữ/15 phút). Không mắc quá 6 lỗi/40 chữ trong các bài tập chép hoặc chính tả. Hiểu những mẩu chuyện mà giáo viên kể. Kể lại được những mẩu chuyện đơn giản đã nghe, đã đọc.
 
 *Nguồn: Quyết định 75/2008/QĐ-BGDĐT, Bộ Giáo dục và Đào tạo, 2008. Môi trường: trường học.*
+
+### Chữ Hán khó nhớ vì mỗi chữ một âm · GD-01 (văn thật)
+
+Vì mỗi chữ đều có âm đọc riêng nên khi học để có thể viết được, ta phải nhớ “âm đọc” của chữ. Bản thân các chữ Hán lại có nhiều nét, khó nhớ, dễ viết sai, viết nhầm. Lại thêm chuyện mỗi chữ có thể có nhiều âm đọc (đồng tự dị âm), bên cạnh việc một âm lại có thể có nhiều chữ (đồng âm dị nghĩa). Nói chữ Hán khó học là vì thế. Nhưng cha ông ta đã để lại di sản âm Hán–Việt – viết chữ Hán nhưng đọc chữ theo âm Hán–Việt – vẫn còn bảo tồn cho tới tận ngày nay. Chữ Hán đọc theo âm Hán–Việt ở nước ta còn được gọi là chữ nho vì chữ đó cũng chuyên chở nghĩa lý của đạo Nho(hệ thống triết học của Khổng Tử).
+
+*Nguồn: Học liệu mở VOER, 2019; CC BY 3.0. Môi trường: trường học.*
 
 ### Làm đồ dùng dạy tiếng Ba-na từ vật liệu tại chỗ · GD-02 (văn thật)
 
@@ -1616,37 +1630,37 @@ Phụ huynh chuẩn bị ba thứ trước khi mở trang đăng ký: ảnh ch�
 - Tên nút, đường dẫn nhớ mang máng. Không chắc thì ghi `[cần kiểm tra: tên nút]`.
 
 
-## Văn thật thêm (5 trong 136 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 167 đoạn, đủ thì xem gói zip)
 
-### Cân máy hai ba lần tới khi đạt · KT-04 (văn thật)
+### Máy biến áp chảy dầu, nóng lạ, kêu lạ · KT-04 (văn thật)
 
-Quay bộ phận ngắm sao cho ống nước bắc ngang nằm trên một hướng với hai ốc cân máy. Cố định bộ phận ngắm lại, điều chỉnh 2 ốc cân bằng máy để cho bọt nước vào giữa. Sau đó nhấc ống bọt nước bắc ngang ra, đảo ngược ống kính rồi lại đặt ống bọt nước vào, nếu bọt nước vẫn giữ nguyên ở giữa chứng tỏ trục của ống thủy song song với trục ống kính. Nếu ngược lại, phải dùng 2 ốc cân máy hiệu chỉnh 1/2 độ chênh, 1/2 còn lại sử dụng ốc điều chỉnh bọt nước hiệu chỉnh làm 2, 3 lần như vậy, đến khi đạt thì thôi.
+Trong vận hành, nếu máy biến áp (hoặc kháng điện) có những hiện tượng khác thường như chảy dầu, thiếu dầu, bị nóng quá mức, có tiếng kêu khác thường, phát nóng cục bộ ở đầu cốt sứ, bộ điều áp dưới tải hoạt động không bình thường… phải tìm mọi biện pháp để giải quyết, đồng thời báo cáo với điều độ cấp trên, lãnh đạo trực tiếp và ghi vào sổ nhật ký vận hành.
 
-*Nguồn: Quyết định 45/2002/QĐ-BNN, Bộ Nông nghiệp và Phát triển nông thôn, 2002. Môi trường: xây dựng, nhà đất.*
+*Nguồn: Quyết định 13/2007/QĐ-BCN, Bộ Công nghiệp, 2007. Môi trường: điện lực, năng lượng.*
 
-### Khiếu nại điểm thì xem lại băng ghi hình · CN-08 (văn thật)
+### Giữ điện ổn định cho máy chủ · CN-10 (văn thật)
 
-Tuỳ nội dung khiếu nại, Hội đồng phúc tra có thể đối chiếu các phiếu điểm của giám định với phiếu điểm của giám sát viên, xem xét lại băng ghi hình (nếu có), hỏi ý kiến trọng tài điều khiển, chất vấn các giám định trận đấu để làm cơ sở kết luận, còn có những ý kiến chưa đồng nhất thì do giám sát trưởng quyết định.
+Hệ thống điện của các đơn vị, phải luôn luôn giữ cho điện áp ổn định, tránh rò rỉ điện, các ổ cắm điện cho máy chủ, máy tính cũng như thiết bị ngoại vi phải chắc chắn, an toàn tránh hở mạch để hạn chế việc hư hại cho máy tính và các thiết bị ngoại vi. Đối với các máy chủ thì cần phải có thiết bị lưu điện để đảm bảo không bị ngắt đột ngột do mất điện. Có hệ thống phòng cháy, chữa cháy, đề phòng cháy nổ do điện gây ra.
 
-*Nguồn: Quyết định 771/QĐ-UBTDTT, Uỷ ban Thể dục Thể thao, 2002. Môi trường: văn hóa, du lịch, thể thao.*
+*Nguồn: Quyết định 1439/2006/QĐ-UBND, tỉnh Thừa Thiên Huế, 2006. Môi trường: công nghệ thông tin.*
 
-### Đơn vị chậm hồ sơ giấy thì gọi, rồi xuống tận nơi · HC-09 (văn thật)
+### Ngừng cho cá ăn trước khi bắt · CN-09 (văn thật)
 
-Lưu ý: Hằng ngày cán bộ chuyên quản thu phải kiểm tra mục nộp Hồ sơ giấy trên phần mềm iQLBH để gọi điện đôn đốc các đơn vị chưa nộp hồ sơ giấy quá 05 ngày so với ngày hẹn trả kết quả. Nếu chậm quá 30 ngày mà đơn vị vẫn không nộp thì xuống kiểm tra, đối chiếu tại đơn vị.
+Trước khi thu hoạch 2 - 3 ngày phải giảm lượng thức ăn cho cá, ngày cuối nên ngưng hẳn. Khi thu cá, dùng lưới bắt từ từ cho đến hết. Nên thu hoạch trong thời gian ngắn để tránh hao hụt và thất thoát làm giảm năng suất và sản lượng.
 
-*Nguồn: Công văn 640/BHXH-TCCB, Bảo hiểm xã hội Thành phố Hồ Chí Minh, 2013. Môi trường: lao động, bảo hiểm.*
+*Nguồn: Quyết định 22/2004/QĐ-BTS, Bộ Thuỷ sản, 2004. Môi trường: nông nghiệp, nông thôn.*
 
-### Bầu lại trưởng thôn trong mười lăm ngày · HC-05 (văn thật)
+### Mở nắp máy nghiền khi cửa ở vị trí cao nhất · KT-04 (văn thật)
 
-Ngày bầu cử lại Trưởng thôn do Chủ tịch Ủy ban nhân dân xã quyết định, nhưng chậm nhất không quá 15 ngày kể từ ngày tổ chức bầu cử lần đầu. Nếu bầu lần thứ hai mà vẫn không bầu được Trưởng thôn, thì Chủ tịch Ủy ban nhân dân xã quyết định chỉ định Trưởng thôn lâm thời trong số ứng cử viên để hoạt động cho đến khi bầu được Trưởng thôn mới.
+Cấm xiết chặt hoặc nới lỏng đai ốc nắp cửa tang trống máy nghiền khi cửa nằm ở phía dưới. Chỉ được mở nắp cửa, xiết chặt hoặc nới lỏng đai ốc khi cửa nằm tại vị trí cao nhất, tang trống đã được cố định chắc chắn.
 
-*Nguồn: Quyết định 31/2009/QĐ-UBND, tỉnh Hà Tĩnh, 2009. Môi trường: xã, phường, thôn.*
+*Nguồn: Quyết định 156/2003/QĐ-BCN, Bộ Công nghiệp, 2003. Môi trường: nhà máy, an toàn lao động.*
 
-### Cân bình CO2 để biết còn đủ khí · CN-07 (văn thật)
+### Phần mềm chưa cho cấp mã số trùng, cách xử lý · CN-10 (văn thật)
 
-Dùng cân chính xác (có độ sai số đến 10g) để cân bình. Trọng lượng cho phép của khí CO2 nén trong bình sau khi kiểm tra không được nhỏ hơn 20% trọng lượng khí CO2 nén ban đầu của loại bình đó; nếu nhỏ hơn phải nạp thêm.
+Theo thiết kế và nguyên tắc xử lý cấp mã số thuế TNCN thì phần mềm ứng dụng Đăng ký thuế (TIN) hiện tại không cho phép thực hiện cấp mã số thuế mới cho trường hợp trùng số CMND, để đảm bảo kiểm soát tính duy nhất của mã số thuế, đặc biệt đối với thuế TNCN. Tuy nhiên, do thực tế xảy ra nhiều và lại do nguyên nhân khách quan.
 
-*Nguồn: Thông tư liên tịch 15/2001/TTLT-BTM-BCA, Bộ Công An, Bộ Thương mại, 2001. Môi trường: công an, quân đội, chữa cháy.*
+*Nguồn: Công văn 4313/TCT-CNTT, Tổng cục Thuế, 2009. Môi trường: thuế, hải quan.*
 
 
 ---
@@ -1655,7 +1669,7 @@ Dùng cân chính xác (có độ sai số đến 10g) để cân bình. Trọng
 
 # Bản kiểm điểm, nghị quyết chi bộ, tự nhận xét đánh giá
 
-- Mã: `kiem-diem-chi-bo` · Giọng: DG-01, DG-04, DG-08, GD-08
+- Mã: `kiem-diem-chi-bo` · Giọng: DG-01, DG-04, DG-08, DG-02, GD-08
 - Tìm theo: bản kiểm điểm cá nhân, kiểm điểm đảng viên, tự phê bình, tự đánh giá xếp loại, nghị quyết chi bộ tháng, nghị quyết chi bộ, đơn xin vào Đảng, bản tự nhận xét, phiếu đánh giá viên chức, đánh giá công chức
 
 ## Người viết đi thế nào
@@ -1704,37 +1718,37 @@ Tháng 1, chi bộ tập trung vào việc ôn thi cho học sinh lớp 9; các 
 - Đổi chữ trong thuật ngữ chính trị cho đỡ lặp.
 
 
-## Văn thật thêm (5 trong 66 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 75 đoạn, đủ thì xem gói zip)
 
-### Thẻ bảo hiểm hộ nghèo sai tên, vừa thừa vừa thiếu · HC-03 (văn thật)
+### Họp chi bộ phân loại đảng viên từ bản tự kiểm điểm · DG-01 (văn thật)
 
-Việc lập danh sách người nghèo cấp thẻ BHYT còn nhiều sai sót về thông tin cá nhân; báo cáo tăng giảm không kịp thời dẫn đến tình trạng vừa thừa vừa thiếu đối tượng gây thất thoát ngân sách nhà nước. Nguyên nhân chủ yếu là chưa xây dựng được hệ thống cơ sở dữ liệu chung về các nhóm đối tượng để cấp thẻ bảo hiểm y tế, mặt khác do tình trạng quá tải công việc ở cấp xã, trong khi cán bộ làm công tác giảm nghèo vừa thiếu và trình độ còn hạn chế, mà chủ yếu lại là cán bộ kiêm nhiệm, không có phụ cấp hoặc phụ cấp thấp.
+Trên cơ sở tự kiểm điểm của cấp ủy và từng đảng viên, chi bộ sẽ tiến hành họp để phân loại đảng viên, tổ chức cơ sở đảng năm 2012 một cách chính xác và nghiêm túc dựa trên những ưu khuyết điểm của từng đồng chí cũng như việc thực hiện chức trách, nhiệm vụ được giao trong năm học.
 
-*Nguồn: Báo cáo 64/BC-LĐTBXH, Bộ Lao động - Thương binh và Xã hội, 2012. Môi trường: lao động, bảo hiểm.*
+*Nguồn: Trang thainguyen.edu.vn, 2012. Môi trường: chi bộ, Đảng.*
 
-### Giám định chậm nên nhiều vụ án kéo dài · HC-03 (văn thật)
+### Khách quan thì ít thời gian, chủ quan thì chưa đầu tư đúng mức · DG-04 (văn thật)
 
-Công tác giám định tư pháp còn gặp nhiều khó khăn; vẫn còn “điểm nghẽn” ở một số lĩnh vực giám định. Cơ sở vật chất, máy móc, thiết bị của các tổ chức giám định, nhất là ở cấp tỉnh đa phần còn thiếu thốn, lạc hậu. Đội ngũ giám định viên tư pháp còn thiếu về số lượng và yếu về chất lượng, chưa đáp ứng được yêu cầu, dẫn đến việc giải quyết một số vụ án trọng điểm, đặc biệt là một số vụ án tham nhũng lớn bị kéo dài.
+Nguyên nhân của những tồn tại trên, về khách quan vẫn là không có đủ thời gian do công tác chuyên môn và các hoạt động do ngành tổ chức quá nhiều, nhưng về chủ quan là do Chi ủy chưa có sự đầu tư đúng mức đối với những mặt công tác trên. Bản thân các đồng chí trong chi ủy năng lực công tác Đảng cũng còn hạn chế.
 
-*Nguồn: Báo cáo 16/BC-BTP, Bộ Tư pháp, 2013. Môi trường: tòa án, tư pháp.*
+*Nguồn: Trang thainguyen.edu.vn, 2012. Môi trường: chi bộ, Đảng.*
 
-### Nhiều người làm báo ở đài tự học qua việc · HC-03 (văn thật)
+### Nhận thức chưa đủ nên kết quả chưa cao · DG-02 (văn thật)
 
-Bộ máy tổ chức tuy đã được sắp xếp, kiện toàn, tuy nhiên còn một vài đơn vị bố trí công tác chưa phù hợp với đề án vị trí việc làm. Về thực hiện nhiệm vụ chuyên môn có mặt còn hạn chế, do mới sáp nhập nên việc hỗ trợ, phối hợp giữa các bộ phận còn gặp khó khăn. Đối với công tác truyền thanh cơ sở, đa số bố trí vị trí Giám đốc Trung tâm Văn hóa, Thể thao và Truyền thanh không có chuyên môn nghiệp vụ về báo chí; đội ngũ phóng viên chưa được đào tạo chuyên môn về báo chí, tuyên truyền, chủ yếu tự học qua thực tiễn.
+Về nhận thức, vẫn còn một số cán bộ, đảng viên ở các cấp, kể cả cán bộ chủ chốt, nhận thức chưa đầy đủ về ý nghĩa, tầm quan trọng, nội dung, yêu cầu của Chỉ thị 03 đối với công tác xây dựng Đảng, về yêu cầu đưa việc học tập và làm theo tấm gương đạo đức của Bác thành công việc thường xuyên, quan trọng... Do đó, việc lãnh đạo, chỉ đạo thực hiện Chỉ thị chưa sát hợp với điều kiện, gắn với nhiệm vụ chính trị của địa phương, cơ quan, đơn vị; còn thụ động, ỷ lại chờ đợi sự chỉ đạo, hướng dẫn của cấp trên. Có nơi, tổ chức thực hiện Chỉ thị còn mang tính hình thức, làm chiếu lệ, thiếu kiểm tra, đôn đốc, giám sát, cho nên kết quả thực hiện Chỉ thị chưa cao.
 
-*Nguồn: Quyết định 634/QĐ-UBND, tỉnh Kiên Giang, 2022. Môi trường: báo chí, xuất bản.*
+*Nguồn: Báo cáo 20-BC/TW, Ban Chấp hành Trung ương, 2014. Môi trường: chi bộ, Đảng.*
 
-### Có nơi chưa hiểu rõ việc nên phối hợp còn lúng túng · DT-03 (văn thật)
+### Hội thi, hội diễn làm trò mất thời gian học · GD-08 (văn thật)
 
-Trong triển khai công tác bình đẳng giới và vì sự tiến bộ của phụ nữ, có nơi chưa hiểu rõ yêu cầu nhiệm vụ, do đó, sự phối hợp đôi khi còn lúng túng, chưa hiệu quả. Một số Bộ, ngành, địa phương còn chưa thực sự quan tâm đến công tác bình đẳng giới, nên chưa bố trí nguồn lực cho hoạt động này, chưa chủ động triển khai nhiệm vụ theo quy định của Luật và các Nghị định, Nghị quyết của Chính phủ mà vẫn còn tư tưởng ỉ lại, đùn đẩy, trông chờ vào hướng dẫn của cơ quan quản lý nhà nước về bình đẳng giới.
+Mục đích của các hoạt động phong trào là nhằm rèn luyện thể chất, thẩm mỹ, đạo đức cho học sinh. Các hoạt động hội thi, hội diễn, hoạt động phong trào trong thời gian qua đã có tác dụng giáo dục toàn diện cho học sinh. Tuy nhiên, do cách tổ chức ở các cấp chưa thật phù hợp, nên một số hoạt động còn mang tính hình thức, đối phó, gây lãng phí công sức, cần phải được điều chỉnh để đảm bảo thật sự có tác dụng giáo dục. Các hoạt động phong trào chủ yếu tập trung tổ chức ở cấp trường, hạn chế tổ chức ở cấp huyện, tỉnh.
 
-*Nguồn: Báo cáo 36/BC-CP, Chính phủ, 2010. Môi trường: công đoàn, đoàn thể.*
+*Nguồn: Chỉ thị 19/2005/CT-UBND, tỉnh An Giang, 2005. Môi trường: trường học.*
 
-### Báo cáo trong ngành thanh tra còn chậm, thiếu · HC-03 (văn thật)
+### Đảng viên trẻ nể nang, ngại góp ý cho người lớn tuổi · DG-02 (văn thật)
 
-Trong thời gian qua, việc chấp hành chế độ thông tin, báo cáo trong hệ thống ngành thanh tra còn nhiều bất cập. Toàn ngành chưa xác lập được hệ thống tiêu chí về thông tin làm hạn chế đến việc phân tích, đánh giá, đưa ra quyết định, chỉ đạo điều hành của lãnh đạo thanh tra cũng như việc tham mưu cho cấp ủy, chính quyền các cấp đối với công tác quản lý kinh tế, xã hội, an ninh, quốc phòng.
+Việc tự phê bình và phê bình trong sinh hoạt chi bộ cơ quan còn hạn chế, đảng viên trẻ thường nể nang, né tránh, ngại phê bình đảng viên là cán bộ lãnh đạo chủ chốt cấp xã và đảng viên lớn tuổi; việc đánh giá chất lượng đảng viên hằng năm chưa phản ánh đúng thực chất, còn hiện tượng "dĩ hòa, vi quý". Công tác quản lý đảng viên ở một số nơi còn lỏng lẻo, chưa nắm chắc tình hình của đảng viên ở nơi cư trú.
 
-*Nguồn: Chỉ thị 823/2007/CT-TTCP, Thanh tra Chính phủ, 2007. Môi trường: cơ quan nhà nước.*
+*Nguồn: Báo cáo 216-BC/BTCTW, Ban Tổ chức Trung ương, 2014. Môi trường: chi bộ, Đảng.*
 
 
 ---
@@ -1795,7 +1809,25 @@ Khóa luận phân tích kênh tiêu thụ bưởi tại xã An Phú trong hai v
 - Lời cảm ơn khen "tận tâm, tận tình, luôn đồng hành" mà không có việc nào.
 
 
-## Văn thật thêm (5 trong 13 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 17 đoạn, đủ thì xem gói zip)
+
+### Tìm ra tài khoản quan trọng rồi, xử lý thì còn vướng · CN-05 (văn thật)
+
+Tuy các giải pháp của nhóm tác giả đã đề xuất ra được danh sách những người dùng đóng vai trò quan trọng trong quá trình lan truyền thông tin sai lệch, tương ứng với hai kịch bản có ứng dụng cao trong thực tế. Tuy nhiên trong quá trình nghiên cứu, nhóm tác giả nhận thấy việc áp dụng biện pháp ngăn chặn với các tài khoản này còn gặp phải một số vấn đề khó khăn.
+
+*Nguồn: Báo cáo sinh viên trong dự án VIFOTEC-2018 trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
+
+### Sẽ thử thư viện khác để đọc hết mã nguồn · GD-09 (văn thật)
+
+Hướng phát triển tiếp theo, chúng tôi sẽ thử các thư viện khác nhau nhằm khắc phục nhược điểm đối với những website chưa thể lấy được mã nguồn hoàn toàn mà vẫn đảm bảo tốc độ xử lý nhanh chóng. Xây dựng công cụ giúp người dùng có thể đánh giá mật độ từ khóa trong nội dung bài viết. Ngoài ra, chúng tôi sẽ mở rộng thêm phạm vi đánh giá SEO về các mặt như nội dung website, backlink, từ khóa, tốc độ tải trang. Hiện tại, ứng dụng của chúng tôi đã được xây dựng thành công trên nền tảng Heroku, người dùng có thể truy cập và thử dùng các tính năng mà chúng tôi đã phát triển.
+
+*Nguồn: Báo cáo sinh viên trong dự án docs-lvtn trên GitHub, 2019; MIT. Môi trường: công nghệ thông tin.*
+
+### Tóm tắt khóa luận về học liên kết · CN-05 (văn thật)
+
+Đứng trước sự bùng nổ dữ liệu tại thiết bị biên, các phương pháp máy học truyền thống (đòi hỏi việc truyền dữ liệu từ các thiết bị cuối về một máy chủ mạnh mẽ để huấn luyện) bộc lộ nhiều nhược điểm về chi phí phần cứng và vấn đề quyền riêng tư dữ liệu của người dùng. Mặt khác, khả năng lưu trữ và tính toán tại các thiết bị biên đang ngày càng được cải thiện và nâng cao cũng như sự phát triển vượt bậc của máy học trong nhiều lĩnh vực. Thực tế này thúc đẩy việc nghiên cứu một phương pháp học tối ưu hơn về chi phí và đảm bảo quyền riêng tư dữ liệu người dùng.
+
+*Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Dự đoán đúng gần chín mươi phần trăm · GD-09 (văn thật)
 
@@ -1808,24 +1840,6 @@ Báo cáo này đã chỉ ra một phương pháp mới, tiên tiến hơn để
 Nhược điểm là những đặc tính được chọn để hình thành vector chưa khai thác hết những gì tập dữ liệu CSIC mang lại. Do chưa có kiến thức đủ vững về giao thức HTTP cũng như các loại tấn công nên những trường dữ liệu như: user-agent, pragma, cache, accept, cookie,... chưa được khai thác triệt để. Còn nhiều loại thuật toán phân loại khác như: Naive Bayes, Logistic Regression, Support Vector Machine, Random Forest,... là những thuật toán cơ bản, nổi tiếng không kém cây quyết định. Nhưng vì thời gian có hạn nên chưa thể triển khai trên các thuật toán này.
 
 *Nguồn: Báo cáo sinh viên trong dự án report-project-latex trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Chưa triển khai được, mới xong bộ khung · GD-09 (văn thật)
-
-Nhóm vẫn chưa thể triển khai thành công hệ thống phát triển xâm nhập dựa trên kĩ thuật máy học, tuy nhiên nhóm đã hoàn thành được bộ khung hoạt động. Nhóm đã đút kết được nhiều kiến thức từ quá trình phát triển.
-
-*Nguồn: Báo cáo sinh viên trong dự án ids-machine-learning trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Tìm ra tài khoản quan trọng rồi, xử lý thì còn vướng · CN-05 (văn thật)
-
-Tuy các giải pháp của nhóm tác giả đã đề xuất ra được danh sách những người dùng đóng vai trò quan trọng trong quá trình lan truyền thông tin sai lệch, tương ứng với hai kịch bản có ứng dụng cao trong thực tế. Tuy nhiên trong quá trình nghiên cứu, nhóm tác giả nhận thấy việc áp dụng biện pháp ngăn chặn với các tài khoản này còn gặp phải một số vấn đề khó khăn.
-
-*Nguồn: Báo cáo sinh viên trong dự án VIFOTEC-2018 trên GitHub, 2018; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Luận văn xong đúng hạn nhờ thầy hướng dẫn · GD-09 (văn thật)
-
-Lời đầu tiên, em xin chân thành cảm ơn thầy [tên] đã hướng dẫn và giúp đỡ em rất nhiều để em có thể hoàn thành luận văn. Trong quá trình thực hiện luận văn đã gặp không ít những khó khăn, chậm trễ hơn so với tiến độ đặt ra nhưng nhờ có sự giúp đỡ, hướng dẫn và những lời khuyên, an ủi tận tình từ thầy, em đã có thể quản lý được tiến độ dự án và đảm bảo hoàn thành luận văn đúng thời gian quy định.
-
-*Nguồn: Báo cáo sinh viên trong dự án LuanVan trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -1914,7 +1928,13 @@ Khi được hỏi về khó khăn lớn nhất, 9/12 giáo viên trả lời l�
 - Đoạn không có con số nào: 83% đoạn AI viết là như vậy, người viết thì chưa tới một nửa.
 
 
-## Văn thật thêm (5 trong 25 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 27 đoạn, đủ thì xem gói zip)
+
+### Người dùng cũ thì dùng lớp riêng của họ · CN-05 (văn thật)
+
+Đối với người dùng cục bộ, nghiên cứu cho rằng loại người dùng này đã tồn tại đủ lâu trong hệ thống để có thể xây dựng được một lớp cá nhân hóa cho chính nó. Khi làm việc với loại dữ liệu trên máy khách của họ, hệ thống biết chính xác nên sử dụng bộ trọng số nào là phù hợp nhất.
+
+*Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Chia hai loại máy thì sát thực tế hơn · GD-09 (văn thật)
 
@@ -1922,11 +1942,11 @@ Trong quá trình kiểm thử, việc phân chia client thành 2 đối tượn
 
 *Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Hàm nào xử lý chậm nhất, vì sao · GD-09 (văn thật)
+### Dùng hai bộ dữ liệu để đánh giá · CN-05 (văn thật)
 
-Hàm có tốc độ xử lí chậm nhất là hàm createCampaign (với chiến dịch gây quỹ có nhiều giai đoạn giải ngân). Do hàm này có tham số đầu vào tương đối nhiều và phần mã xử lí phức tạp hơn nên thời gian hoàn tất lâu hơn những hàm khác.
+Khoá luận sử dụng hai tập dữ liệu MNIST và CIFAR-10 để đánh giá thuật toán đề xuất và các thuật toán được khảo sát. Bằng các đặc tính của hệ thống Horizontal FL và dữ liệu Non-IID, mỗi máy khách được cấu hình để chỉ chứa 2/10 phân lớp dữ liệu, số lượng nhãn giữa các lớp và số lượng dữ liệu giữa các máy khách là không đồng đều. Thống kê dữ liệu Non-IID được trình bày trong Bảng.
 
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Chia giọng nói thành từng đoạn ngắn · GD-09 (văn thật)
 
@@ -1934,17 +1954,11 @@ Lưu ý: Theo bài báo, nhóm chia tín hiệu giọng nói thành các phần 
 
 *Nguồn: Báo cáo sinh viên trong dự án hcmus-recognition-presentation trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Viện phí tăng dần theo tuổi · GD-09 (văn thật)
+### Vì sao mô hình giảm hiệu suất · CN-05 (văn thật)
 
-Chi phí y tế sẽ tăng dần đều theo số tuổi của người bệnh dù có hút thuốc hay không. => số tiền viện phí tăng thêm cần bỏ ra khi khám phụ thuộc vào tuổi, hút thuốc sẽ tăng thêm số tiền cố định thay vì tỉ lệ tăng dần.
+Về mặt lý thuyết, hiện tượng giảm hiệu suất trên dữ liệu Non-IID là do mô hình toàn cục không được huấn luyện trên một phân phối đều nên ước lượng đạo hàm trên từng batch dữ liệu không đại diện được cho đạo hàm trên toàn bộ dữ liệu. Trong quá trình kiểm thử, khi đứng trước một phân phối dữ liệu lạ, mô hình toàn cục không thể nào nắm bắt được đặc trưng dữ liệu một cách hiệu quả dẫn đến việc phân lớp không chính xác. Một cách dễ hiểu, dữ liệu kiểm thử trên các máy khách có tính cá nhân hóa cao và rất khác với những gì mô hình đã được huấn luyện trước đó nên mô hình hoạt động không tốt.
 
-*Nguồn: Báo cáo sinh viên trong dự án lab-01-regression trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Đường vân dính vào nhau vì cảm biến kém · GD-09 (văn thật)
-
-Ta thấy được do chất lượng cảm biến hoặc quá trình đo khiến cho việc các đường vân quá gần nhau như nhập lại thành mảng lớn không rõ ràng. Ảnh có quá nhiều nhiễu khiến cho việc trích xuất thông tin gặp khó khăn.
-
-*Nguồn: Báo cáo sinh viên trong dự án Authentication-System-Using-Fingerprint trên GitHub, 2022; Apache-2.0. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -2024,17 +2038,23 @@ Khóa luận có ba mục tiêu, trong đó mục tiêu thứ hai là trọng t�
 
 ## Văn thật thêm (5 trong 24 đoạn, đủ thì xem gói zip)
 
-### Muốn biết cuốn sách còn trong thư viện không · GD-09 (văn thật)
+### Gửi hết dữ liệu về một máy chủ thì lo lộ · CN-05 (văn thật)
 
-Độc giả muốn biết được sách mình dự định mượn có còn ở thư viện hay không, và số lượng cũng như hình thức, quy định mượn – trả như thế nào. Nhóm đưa ra giải pháp là xây dựng ứng dụng web, để độc giả có thể tham khảo thông tin sách, review từng loại sách, giáo trình môn học, có thể mượn tối đa được bao nhiêu quyển, trong thời gian bao lâu. Đồng thời, trang web cũng làm cho việc quản lý và chăm sóc độc giả được tiện lợi và nhanh chóng hơn, số hóa được lượng tiếp cận của độc giả đối với tri thức sách này.
+Sự vi phạm về quyền riêng tư dữ liệu. Phương pháp truyền thống đòi hỏi phải gửi dữ liệu người dùng về một máy chủ để tiến hành huấn luyện mô hình. Các thông tin nhạy cảm của người dùng hoàn toàn có thể bị nghe lén bởi kẻ tấn công hoặc bị khai thác khi máy chủ bị nhiễm mã độc. Điều này ảnh hưởng nghiêm trọng đến quyền riêng tư dữ liệu của người dùng - một vấn đề mà hiện nay đang nhận được rất nhiều sự quan tâm từ cả người dùng lẫn chính phủ.
 
-*Nguồn: Báo cáo sinh viên trong dự án PTTK-HTTT trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Phần mềm có sẵn thì mất phí, khó cài · GD-09 (văn thật)
 
 Thực trạng hiện nay có nhiều phần mềm ứng dụng hỗ trợ các chức năng về kiểm tra trắc nghiệm như Moodle, iSpring, Quizz, … Tuy nhiên, không phải lúc nào các ứng dụng này cũng miễn phí và gặp nhiều vấn đề khác nhau trong việc cài đặt.
 
 *Nguồn: Báo cáo sinh viên trong dự án final-project trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
+
+### Đê biển vỡ, ruộng ngập mặn nên cần biết mực nước biển · CN-05 (văn thật)
+
+Ở nước ta trong những năm gần đây đã bắt đầu có điều kiện quan tâm tới việc thu thập những thông tin về những thiệt hại không nhỏ do những vụ vỡ đê biển, ngập lụt, ngập mặn, có cả chết người do những hiện tượng dâng mạnh, đột ngột của mực nước trong các cơn bão đổ bộ vào các vùng ven bờ Việt Nam [4, 14, 11]. Cũng đã xuất hiện những dự án kinh tế kỹ thuật cải tạo hệ thống tưới tiêu nước nông nghiệp và cấp thoát nước thành phố ven biển đòi hỏi những thông tin về chế độ mực nước biển và hệ thống sông có ảnh hưởng của biển. Nhiều tính toán, thiết kế thủy lợi và giao thông, xây dựng đòi hỏi những dữ liệu tin cậy về chế độ mực nước ở biển và cửa sông, cũng như trong sông.
+
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
 
 ### Quản lý ký túc xá không dễ · GD-09 (văn thật)
 
@@ -2047,12 +2067,6 @@ Kí túc xá không còn xa lạ với mọi người, là nơi có số lượn
 Hiện nay các bệnh viện tại Việt Nam đa phần lưu trữ bệnh án dưới dạng giấy tờ, sổ ghi bạ dạng vật lý, với các nhược điểm như dễ hỏng, dễ mất; đối với bệnh nhân thì khó theo dõi; đối với bác sĩ khám lần sau thì khó có thể xem lại bệnh án của bệnh nhân lúc trước do khám ở nhiều nơi khác nhau. Đặc biệt đối với những bệnh nhân lớn tuổi, việc sử dụng bệnh án bằng giấy thường mang lại nhiều khó khăn do trí nhớ kém hay quên chỗ để hay quên mang theo bệnh án đi kèm. Còn đối với những bệnh nhân trẻ hơn, đã quen với công nghệ, họ ưa thích việc sử dụng công nghệ mới hơn là những quy cách cũ, vừa nhanh chóng vừa tiết kiệm chi phí mua mới sổ y bạ mỗi khi đi khám.
 
 *Nguồn: Báo cáo sinh viên trong dự án HUST-Final-project-2019B-TRMS trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Tìm sân bóng rổ mất công · GD-09 (văn thật)
-
-Bóng rổ lúc này đang là một thể thao rất được giới trẻ ưa chuộng. Do đó việc mỗi buổi chiều các bạn trẻ cùng nhau đi tập luyện thể thao nói chung và bóng rổ nói riêng là vô cùng thường xuyên. Tuy nhiên việc các sân bóng rổ thường được xây dựng khá “kín” nên không phải ai cũng có thể biết được các địa điểm có sân bóng rổ quanh mình. Do đó việc tìm kiếm sân bóng mất rất nhiều thời gian và công sức.
-
-*Nguồn: Báo cáo sinh viên trong dự án chuyen-de-1 trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -2122,7 +2136,19 @@ Chương 1 đã nêu hiện trạng và lý do chọn phương án khởi độn
 - Mở câu bằng "Nghiên cứu…": 13% số câu ở đoạn AI viết, chưa tới 2% ở đoạn người viết.
 
 
-## Văn thật thêm (5 trong 24 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 25 đoạn, đủ thì xem gói zip)
+
+### Từ những năm tám mươi bắt đầu tính nước dâng bằng mô hình số · CN-05 (văn thật)
+
+Bắt đầu từ những năm tám mươi, xuất hiện nhiều công trình mới, áp dụng những mô hình số tính nước dâng trong bão [18, 1, 33, 10, 2]. Nội dung cơ bản của những công trình này là giải bằng số hệ các phương trình sóng dài nước nông cho thủy vực biển Đông với địa hình đáy và hình dạng bờ thực của nó. Ở đây các tác giả ngày càng đi sâu hoàn thiện phương pháp giải bài toán biên bằng cách chi tiết hóa lưới tính, khảo sát điều kiện các đường biên, tham số hóa cơn bão và tham số hóa các lực ma sát đáy và ma sát gió, dùng các sơ đồ tính mới.
+
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
+
+### Khả năng hai người trùng vân tay · GD-09 (văn thật)
+
+Nhà khoa học tài ba Sir Francis Galton đã tính toán được rằng xác suất để có hai dấu vân tay giống hệt nhau là 1/64 tỷ người. Nó có nghĩa là có 7.2 tỷ dấu vân tay khác nhau tồn tại trên hành tinh của chúng ta. Đặc điểm cá nhân hoá đó của dấu vân tay là điều được nghiên cứu và ứng dụng rất nhiều hiện nay. Do tính đặc thù như vậy nên dấu vân tay được ứng dụng rất nhiều trong các lĩnh vực khoa học khác nhau.
+
+*Nguồn: Báo cáo sinh viên trong dự án Authentication-System-Using-Fingerprint trên GitHub, 2022; Apache-2.0. Môi trường: đại học, nghiên cứu.*
 
 ### Thế nào thì tính là thất nghiệp · CN-05 (văn thật)
 
@@ -2130,29 +2156,17 @@ LLLĐ thất nghiệp là những người trong thời gian quan sát tuy khôn
 
 *Nguồn: Quyết định 291/QĐ-TTg, Thủ tướng Chính phủ, 2013. Môi trường: lao động, bảo hiểm.*
 
+### Thời chưa ai gọi là gia sư · GD-09 (văn thật)
+
+Trở lại thời điểm năm 1995 thời điểm này chưa có khái niệm học gia sư là chỉ đơn thuần là học sinh đi học ở trường, và nếu những em nào học lực yếu, kém trường có thể mở lớp phụ đạo thêm. Hoặc giáo viên mở lớp dạy thêm hoặc kèm cặp thêm cho học sinh, có hoặc không thu phí.
+
+*Nguồn: Báo cáo sinh viên trong dự án CT250_NL_KTPM trên GitHub, 2022; Apache-2.0. Môi trường: đại học, nghiên cứu.*
+
 ### Người Nhật bỏ quê ra phố, làng phải tìm nghề mới · CN-05 (văn thật)
 
 Cuối những năm 70 của thế kỷ 20, Nhật Bản về cơ bản đã thực hiện xong công cuộc Công nghiệp hóa, hiện đại hóa đất nước với sự phát triển mạnh mẽ ở khu vực thành phố. Tuy nhiên, tình trạng trái ngược lại diễn ra phổ biến ở khu vực nông thôn khi chỉ còn lại người già và trẻ nhỏ, người nông dân bị mất phương hướng sản xuất phần vì nguồn lao động bị thiếu hụt, phần vì không nắm được xu hướng thị trường, nhu cầu tiêu dùng của “người thành phố”.
 
 *Nguồn: Quyết định 851/QĐ-UBND, tỉnh Bắc Kạn, 2018. Môi trường: nông nghiệp, nông thôn.*
-
-### Mùa kiệt là lúc nước sông xấu nhất · CN-05 (văn thật)
-
-Độ khoáng hóa của nước vào thời kỳ kiệt chính là giới hạn mà nước sông có thể đạt được trong điều kiện không thuận lợi nhất để hình thành chất lượng. Cho nên các số liệu về thành phần hóa học của nước vào mùa kiệt cho phép tiến hành các đánh giá trước chất lượng nước trong các mùa khác, khi sông được nuôi dưỡng không chỉ nước ngầm mà còn cả nước mặt, với sự hạ độ khoáng hóa của nước bởi sự tăng bổ sung nước mặt.
-
-*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: môi trường, thiên tai.*
-
-### Bán hàng tại chỗ cho khách du lịch · CN-05 (văn thật)
-
-Trong điều kiện nền kinh tế như hiện nay xu hướng di cư tạm thời ngày càng trở nên phổ biến mà tiêu biểu là số dân đi du lịch nước ngoài tăng nên nhanh chóng. Các doanh nghiệp có nhận thức đây là một cơ hội tốt để bắt tay với các tổ chức du lịch để tiến hành các hoạt động cung cấp dịch vụ hàng hoá để thu ngoại tệ. Ngoài ra doanh nghiệp còn có thể tận dụng cơ hội này để khuếch trương sản phẩm của mình thông qua những du khách.
-
-*Nguồn: Học liệu mở VOER, 2021; CC BY 3.0. Môi trường: doanh nghiệp, thương mại.*
-
-### Chi phí và giá thành: giống về chất, khác về lượng · CN-05 (văn thật)
-
-Xét về mặt kế toán: Kế toán tập hợp CPSX và tính giá thành SP phân xưởng là hai bước công việc liên tiếp và gắn bó hữu cơ với nhau. Tuy nhiên, giữa CPSX và giá thành SP cũng có sự khác nhau rõ rệt. CPSX và giá thành SP đều là hao phí lao động sống và lao động vật hoá nhưng tính trong chỉ tiêu giá thành SP thì chỉ tính những hao phí cho SP hoàn thành trong kỳ. Nếu CPSX và giá thành SP giống nhau về chất thì chúng lại khác nhau về lượng.
-
-*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: ngân hàng, tài chính.*
 
 
 ---
@@ -2161,7 +2175,7 @@ Xét về mặt kế toán: Kế toán tập hợp CPSX và tính giá thành SP
 
 # Nhận xét học sinh, nhắn phụ huynh, họp phụ huynh
 
-- Mã: `nhan-xet-phu-huynh` · Giọng: GD-07
+- Mã: `nhan-xet-phu-huynh` · Giọng: GD-07, GD-09
 - Tìm theo: nhận xét học bạ, nhận xét cuối kỳ, lời phê, phiếu liên lạc, sổ liên lạc, nhắn phụ huynh, tin nhắn Zalo phụ huynh, họp phụ huynh, giáo viên chủ nhiệm
 
 ## Người viết đi thế nào
@@ -2210,37 +2224,37 @@ Kính gửi các anh chị phụ huynh lớp 7A, sáng thứ Bảy này 16/01 l�
 - Đoán nguyên nhân thay cho gia đình: áp lực, thiếu quan tâm, nghiện điện thoại.
 
 
-## Văn thật thêm (5 trong 9 đoạn, đủ thì xem gói zip)
-
-### Đăng ký cho con: kiểm lại thông tin trước · GD-08 (văn thật)
-
-Sau khi đăng nhập thành công, cha mẹ học sinh kiểm tra lại thông tin cá nhân, nếu có sai sót cha mẹ học sinh ghi nhận lại để khi nhập học báo lại nhà trường cập nhật thông tin. Ở cuối trang thông tin hồ sơ có mục Chọn nguyện vọng, Chọn loại hình lớp, Khai báo hồ sơ đính kèm, Xác nhận Đồng ý hoặc Không đồng ý học tại trường được phân tuyến.
-
-*Nguồn: Kế hoạch 2921/KH-UBND, quận 10, 2021. Môi trường: trường học.*
-
-### Không đồng ý trường được phân thì báo lại · GD-08 (văn thật)
-
-Nếu cha mẹ học sinh không đồng ý học tại trường được phân tuyến, do dữ liệu thông tin chưa chính xác, cha mẹ học sinh liên hệ trường tiểu học để phản hồi thông tin và cập nhật lại. Sau đó truy cập lại trang [đường dẫn] để xác nhận đăng ký ở trường mới.
-
-*Nguồn: Kế hoạch 2921/KH-UBND, quận 10, 2021. Môi trường: trường học.*
-
-### Trò có dấu hiệu bệnh thì nghỉ, báo nhà trường · GD-08 (văn thật)
-
-Nếu học sinh, giáo viên, cán bộ, nhân viên nhà trường có biểu hiện sốt, ho, khó thở, mất vị giác, mất khứu giác thì phải nghỉ ở nhà và thông tin ngay cho nhà trường; đồng thời đến cơ sở y tế để được khám, tư vấn, điều trị. Khi ghi nhận các trường hợp có thân nhiệt cao hoặc có những triệu chứng đặc thù của Covid-19 trong trường thì phải xử lý theo đúng quy trình, hướng dẫn của ngành y tế.
-
-*Nguồn: Kế hoạch 380/KH-UBND, tỉnh Bình Phước, 2021. Môi trường: trường học.*
-
-### Khoản thu thỏa thuận phải họp cha mẹ học sinh · GD-08 (văn thật)
-
-Nhà trường phải tổ chức họp toàn thể cha mẹ học sinh để thảo luận và biểu quyết công khai hoặc bỏ phiếu kín (hình thức biểu quyết hoặc bỏ phiếu kín do Hội nghị quyết định) về việc thống nhất các nội dung huy động. Những nội dung bàn bạc về việc huy động đóng góp tự nguyện chỉ được thực hiện khi có trên 70% tổng số cha mẹ học sinh tham gia dự họp tán thành.
-
-*Nguồn: Công văn 1702/LNTC-GDĐT, tỉnh Hà Tĩnh, 2012. Môi trường: trường học.*
+## Văn thật thêm (5 trong 22 đoạn, đủ thì xem gói zip)
 
 ### Ba ngày học trực tuyến, cảm ơn phụ huynh · GD-07 (văn thật)
 
 Sau 3 ngày triển khai dạy học trực tuyến cho học sinh theo chỉ đạo của các cấp, nhà trường rất ghi nhận sự vào cuộc và ủng hộ nhiệt tình của các bậc PHHS cũng như các em học sinh. Nội dung dạy trực tuyến từ ngày 17-20/02/2021 là ôn tập chương trình đã học, chuẩn bị cho dạy chương trình bài mới (Nếu như học sinh vẫn dừng đến trường để phòng chống dịch bệnh COVID-19). Tỉ lệ học sinh tham gia học trực tuyến tại các khối lớp tương đối cao. Tại các buổi học, ngoài nội dung các môn học thì các thầy cô giáo còn lồng ghép các kiến thức về phòng, chống dịch bệnh Covid-19 để học sinh nâng cao ý thức phòng dịch khi ở nhà.
 
 *Nguồn: Trang thdanggiang.ngoquyen.gov.vn, 2021. Môi trường: trường học.*
+
+### Thầy nhận xét: yếu điện tử mà vẫn xong việc · GD-09 (văn thật)
+
+Sinh viên thực hiện tốt các yêu cầu của GVHD, trong quá trình thực hiện đề tài có sự liên hệ chặt chẽ với GV. Ngoài ra, cũng cần ghi nhận sự nỗ lực hết mình của các bạn, với lượng kiến thức còn hạn chế về điện tử và điện tử số nhưng cơ bản đề tài đã hoàn thành khối lượng công việc đã đặt ra trước đó.
+
+*Nguồn: Báo cáo sinh viên trong dự án DOAN_TTCS_TTCN trên GitHub, 2021; Apache-2.0. Môi trường: đại học, nghiên cứu.*
+
+### Phong bì thư con viết cho cha mẹ · GD-07 (văn thật)
+
+Không chỉ vậy, các cha mẹ học sinh còn nhận được những phong bì thư "Trao gửi điều muốn nói" của chính con em mình tới thầy cô, tới cha mẹ. Mong ước mà các em muốn gửi đến cha mẹ, đến thầy cô vừa hồn nhiên, ngây thơ nhưng sâu sắc và không chỉ bản thân con, còn về các bạn cùng lớp, cùng trường, giúp cho các cha mẹ để hiểu về con mình hơn, cùng lắng nghe chia sẻ nguyện vọng của các con.
+
+*Nguồn: Trang congthongtin.ngoquyen.gov.vn, 2019. Môi trường: trường học.*
+
+### Thầy nhận xét: báo cáo sửa nhiều lần, lần sau gọn hơn lần trước · GD-09 (văn thật)
+
+Về báo cáo thực tập, SV [tên] đã có rất nhiều nỗ lực trong viết lách, em đã chỉnh sửa báo cáo rất nhiều lần và lần sau từ ngữ, cú pháp được trau chuốt cẩn thận hơn lần trước. Dù không thể nói rằng báo cáo là hoàn chỉnh nhưng xin ghi nhận mọi nỗ lực của em.
+
+*Nguồn: Báo cáo sinh viên trong dự án DOAN_TTCS_TTCN trên GitHub, 2021; Apache-2.0. Môi trường: đại học, nghiên cứu.*
+
+### Họp trực tuyến với phụ huynh trước ngày đón trò · GD-07 (văn thật)
+
+Trước khi học sinh đến trường, nhà trường và giáo viên chủ nhiệm đã tổ chức họp phụ huynh học sinh trực tuyến để triển khai phương án đón học sinh trở lại trường học trực tiếp, phổ biến kỹ các quy định đối với học sinh, phụ huynh học sinh trước, trong và sau khi đến trường. Việc bố trí phòng dạy trực tuyến cho khối 6 cũng được nhà trường chuẩn bị chu đáo để các giáo viên thuận tiện, không bị chậm trễ khi chuyển tiết dạy.
+
+*Nguồn: Trang phucdong.longbien.hanoi.gov.vn, 2022. Môi trường: trường học.*
 
 
 ---
@@ -2299,7 +2313,13 @@ Bên A xác nhận giao chậm 12 ngày so với hợp đồng. Trong đó có 5
 - Tường trình có lời đoán về ý định của người khác.
 
 
-## Văn thật thêm (5 trong 46 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 54 đoạn, đủ thì xem gói zip)
+
+### Cho vay không giấy tờ, người vay mất, vợ không biết · CN-02 (văn thật)
+
+Anh A vay của anh B 70 triệu đồng, không làm giấy vay tiền. Việc vay tiền có chị C, người cùng công ty của hai anh biết. Vừa qua, anh A bị bệnh nặng và qua đời. Trước khi chết, anh A đã kịp dặn dò, chia tài sản của mình cho bố mẹ, vợ, song lại quên khoản nợ trên. Sau khi biết tang lễ cho anh A hoàn tất, anh B đến đề nghị vợ anh A - chị D, trả số tiền 70 triệu đồng. Chị D không đồng ý trả vì chị không thấy chồng kể về việc này. Hai bên xảy ra tranh chấp và đề nghị tổ hòa giải giúp đỡ. Trong trường hợp này, việc trả anh B 70 triệu đồng sẽ liên quan trực tiếp đến quyền, lợi ích của bố mẹ anh A. Do đó, hòa giải viên bên cạnh việc mời chị C, người biết về việc vay tiền giữa anh A và anh B, cần mời thêm bố mẹ anh A tham gia buổi hòa giải.
+
+*Nguồn: Quyết định 1852/QĐ-BTP, Bộ Tư pháp, 2020. Môi trường: xã, phường, thôn.*
 
 ### Chia nhà thừa kế khi người còn lại vẫn đang ở · CN-02 (văn thật)
 
@@ -2313,23 +2333,17 @@ Mỗi lao động nông thôn chỉ được hỗ trợ học nghề 01 lần (k
 
 *Nguồn: Quyết định 584/QĐ-UBND, tỉnh Hà Nam, 2011. Môi trường: lao động, bảo hiểm.*
 
-### Hộ đã có trên 100 mét vuông thì không cấp thêm · CN-02 (văn thật)
-
-Tùy theo khả năng của địa phương nhưng tối đa không quá 400m2/hộ. Các hộ dân đã có trên 100m2 đất ở thì không xét cấp đất ở thêm. Trường hợp các hộ dân hiện có đất ở dưới 100m2 mà có nhu cầu chuyển đến nơi ở mới do xã quy hoạch và cấp đất theo Chương trình 134 thì phải giao lại diện tích hiện đang sử dụng cho UBND xã để sắp xếp sử dụng cho các hộ dân khác hoặc các nhu cầu công cộng của địa phương.
-
-*Nguồn: Quyết định 133/2005/QĐ-UBND, tỉnh Bình Phước, 2005. Môi trường: xã, phường, thôn.*
-
-### Đấu thủ gian lận thì không được xếp hạng · CN-08 (văn thật)
-
-Nếu một đấu thủ phạm phải một hành động phản lại tinh thần thể thao và vi phạm điều lệ môn Vật đã được FILA tuyên bố, có gian lận công khai, phạm sai lầm nghiêm trọng hoặc lỗi hung bạo thì đấu thủ đó bị loại ngay khỏi cuộc đấu và bị khai trừ do quyết định thống nhất của trọng tài điều hành. Trong trường hợp này, đấu thủ đó sẽ không được xếp hạng.
-
-*Nguồn: Quyết định 1509/QĐ-UBTDTT, Uỷ ban Thể dục Thể thao, 2000. Môi trường: văn hóa, du lịch, thể thao.*
-
 ### Đăng bài phải ghi tên thật hoặc bút danh · CN-02 (văn thật)
 
 Khi sử dụng tin, bài để đăng phát trên báo chí, cơ quan báo chí phải ghi rõ họ, tên thật hoặc bút danh của tác giả, nhóm tác giả. Trường hợp tác giả ghi bút danh thì cơ quan báo chí phải biết rõ tên thật, địa chỉ của tác giả.
 
 *Nguồn: Quyết định 52/2008/QĐ-BTTTT, Bộ Thông tin và Truyền thông, 2008. Môi trường: báo chí, xuất bản.*
+
+### Điều khoản không ghi mà hai bên vẫn phải làm · CN-02 (văn thật)
+
+Có những qui định thường không được đưa vào nội dung của hợp đồng nhưng nó đã trở thành điều khoản thông lệ, buộc các bên phải thực hiện như: Việc thông báo giao hàng, trước khi giao hàng, người bán thông báo là hàng đã sẵn sàng để giao hoặc đã đem ra cảng để giao. Người mua thông báo cho người bán những điều cần thiết để gửi hàng hoặc chi tiết của tàu đến nhận hàng. Sau khi giao hàng, người bán vẫn phải tiếp tục thông báo về tình hình hàng đã giao.
+
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: doanh nghiệp, thương mại.*
 
 
 ---
@@ -2388,7 +2402,7 @@ Kính thưa hai họ, tôi là anh cả, thay mặt bố mẹ nói đôi lời, 
 - Cảm xúc nói tên ra ("vô cùng xúc động và tự hào") thay cho một việc nhìn thấy được.
 
 
-## Văn thật thêm (5 trong 10 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 29 đoạn, đủ thì xem gói zip)
 
 ### Khó khăn cũng là dịp để đài lớn lên · HC-10 (văn thật)
 
@@ -2396,29 +2410,29 @@ Phải xác định: khó khăn, thách thức cũng là động lực, cơ hộ
 
 *Nguồn: Thông báo 202/TB-VPCP, Văn phòng Chính phủ, 2021. Môi trường: báo chí, xuất bản.*
 
+### Nhận nhiệm vụ trước đại hội · DG-06 (văn thật)
+
+Với tinh thần trách nhiệm cao trước Đảng bộ và nhân dân các dân tộc trong huyện, Đại hội đã lựa chọn và bầu 35 đồng chí vào Ban Chấp hành Đảng bộ huyện khoá XVIII để lĩnh trọng trách được Đại hội giao. Đây là trách nhiệm hết sức nặng nề nhưng rất vinh dự và tự hào mà Đại hội giao cho chúng tôi.
+
+*Nguồn: Trang tanuyen.laichau.gov.vn, 2021. Môi trường: chi bộ, Đảng.*
+
+### Kết thúc mà vẫn để ngỏ cho người muốn hỏi thêm · DS-04 (văn thật)
+
+Lênin nói rằng “Học, học nữa, học mãi”. Những nội dung kiến thức hôm nay chúng ta trao đổi ở đây còn rất hạn chế, để có kiến thức của chính mình cũng như tích lũy kinh nghiệm cho bản thân thì mỗi chúng ta phải không ngừng tự nghiên cứu, tự rèn luyện, tự học. Tôi xin kết thúc buổi tập huấn ở đây, trong quá trình công tác, nghiên cứu, tôi rất sẵn sàng trao đổi với các đồng chí về các nội dung liên quan đến phạm vi của buổi tập huấn hôm nay. Kính chúc các đồng chí mạnh khỏe, hạnh phúc và thành công hơn nữa.
+
+*Nguồn: Quyết định 1887/QĐ-BTP, Bộ Tư pháp, 2020. Môi trường: xã, phường, thôn.*
+
+### Câu chào mở đầu buổi bảo vệ đồ án · KT-11 (văn thật)
+
+Kính thưa thày Chủ tịch hội đồng và các thày (cô) trong hội đồng, thưa toàn thể các bạn. Em là [tên] lớp ABC. Hôm nay em xin trình bày đồ án 2 của mình với tên đề tài là XYZ. Sau đây em xin bắt đầu.
+
+*Nguồn: Blog Authentication-System-Using-Fingerprint, 2022; Apache-2.0. Môi trường: đại học, nghiên cứu.*
+
 ### Hội thao kiểm lâm, dịp gặp gỡ và học nhau · HC-10 (văn thật)
 
 Hội thao, Hội diễn văn nghệ kỷ niệm 35 năm thành lập lực lượng Kiểm lâm đã thành công, để lại nhiều ấn tượng tốt đẹp. Đây cũng là dịp để các đơn vị Kiểm lâm trong toàn quốc gặp gỡ, giao lưu, học hỏi kinh nghiệm trong công việc; tạo khí thế mới trong lực lượng để thi đua hoàn thành tốt nhiệm vụ.
 
 *Nguồn: Công văn 476/KL-VP, Cục Kiểm lâm, 2008. Môi trường: nông nghiệp, nông thôn.*
-
-### Tiết kiệm điện chưa thành phong trào · HC-10 (văn thật)
-
-Một số việc vẫn còn lãng phí, nhất là tiết kiệm điện chưa thành phong trào được nhân dân hưởng ứng mạnh mẽ. Tập đoàn cần thực hiện các biện pháp mạnh mẽ hơn có sức lôi cuốn mọi tầng lớp nhân dân có hành động thiết thực tiết kiệm điện trong sử dụng điện.
-
-*Nguồn: Thông báo 25/TB-VPCP, Văn phòng Chính phủ, 2020. Môi trường: điện lực, năng lượng.*
-
-### Muốn tăng xuất khẩu phải có thị trường mới · HC-10 (văn thật)
-
-Để tăng xuất khẩu, cần phải phát triển thị trường mới, tăng cường xúc tiến thương mại và tạo mối liên kết giữa các Bộ, ngành, Hiệp hội và doanh nghiệp và phải coi đó là những nhiệm vụ trọng tâm của ngành thương mại trong năm 2007. Việc gia nhập WTO mở ra thời cơ thuận lợi cho xuất khẩu nhưng thách thức cũng không nhỏ, do đó phải tranh thủ khai thác thời cơ, vượt qua thách thức để tăng xuất khẩu. Bộ Thương mại, các Sở Thương mại, các Hiệp hội ngành hàng đề xuất với Chính phủ cơ chế điều hành phù hợp, cũng như tháo gỡ những khó khăn, vướng mắc, tạo điều kiện thuận lợi cho các doanh nghiệp đẩy mạnh xuất khẩu. Bên cạnh đó, yêu cầu Bộ Thương mại triển khai chương trình hành động của Chính phủ về các chủ trương, giải pháp hội nhập thắng lợi, phát triển bền vững.
-
-*Nguồn: Thông báo 29/TB-VPCP, Văn phòng Chính phủ, 2007. Môi trường: doanh nghiệp, thương mại.*
-
-### Ba năm tăng trưởng, mục tiêu vẫn còn xa · HC-10 (văn thật)
-
-Qua hai năm rưỡi thực hiện Nghị quyết Đại hội lần thứ IX của Đảng, nền kinh tế nước ta đã đạt được những thành tựu quan trọng, nhưng trước mắt còn nhiều khó khăn, thách thức như Báo cáo của Chính phủ tại Quốc hội vừa qua đã trình bày rõ. Tốc độ tăng trưởng GDP trong ba năm 2001 - 2003 mới đạt bình quân khoảng 7,1% năm, thấp hơn mức đề ra (là 7,5%). Nhiệm vụ phải thực hiện trong hai năm còn lại của Kế hoạch 5 năm là rất nặng nề; trong hai năm tới, phải có bước phát triển cao hơn trước cả về tốc độ và chất lượng; mỗi năm phải có tốc độ tăng trưởng trên 8% năm thì mới đạt mục tiêu Đại hội IX của Đảng.
-
-*Nguồn: Công văn 5815/VPCP-ĐMDN, Văn phòng Chính phủ, 2003. Môi trường: cơ quan nhà nước.*
 
 
 ---
@@ -2476,13 +2490,7 @@ So hai bài kiểm tra đầu năm và cuối học kỳ I, lớp 7A có 9 em t�
 - Nhân vật học sinh không có thật.
 
 
-## Văn thật thêm (5 trong 9 đoạn, đủ thì xem gói zip)
-
-### Thu gom rác cách ngày bớt được người và xe · HC-03 (văn thật)
-
-Thu gom chất thải hữu cơ hàng ngày; thu gom chất thải còn lại cách ngày (thứ 3, thứ 5, thứ 7 trong tuần). Theo kinh nghiệm của các quận đã thí điểm thì khối lượng phát sinh chất thải còn lại ít hơn khối lượng chất thải hữu cơ, do đó thực hiện thu gom chất thải còn lại cách ngày để giảm bớt số lượng nhân công và phương tiện thu gom.
-
-*Nguồn: Quyết định 815/QĐ-UBND, quận Phú Nhuận, 2017. Môi trường: môi trường, thiên tai.*
+## Văn thật thêm (5 trong 18 đoạn, đủ thì xem gói zip)
 
 ### Chọn đề tài hẹp thì viết sâu hơn · GD-02 (văn thật)
 
@@ -2490,23 +2498,29 @@ Thu gom chất thải hữu cơ hàng ngày; thu gom chất thải còn lại c�
 
 *Nguồn: Công văn 1200/SGD&ĐT, tỉnh Gia Lai, 2008. Môi trường: trường học.*
 
-### Phó chủ tịch hội phụ nữ kiêm cán bộ dân số · HC-03 (văn thật)
+### Vận động trò bỏ học: phải kiên trì · GD-02 (văn thật)
 
-Hiện, tỉnh đang thực hiện mô hình cán bộ Dân số cấp xã do Phó Chủ tịch Hội phụ nữ kiêm nhiệm (là một trong 10 tỉnh, thành phố trực thuộc Trung ương chưa tuyển viên chức dân số cấp xã theo Thông tư số 05/2008/TT-BYT của Bộ Y tế, tỉnh). Sau hơn 4 năm triển khai, mô hình trên đã phát huy hiệu quả trong việc phối hợp liên ngành, tuy nhiên bộc lộ nhiều hạn chế như: đội ngũ cán bộ không ổn định, thường thay đổi nên hằng năm phải thường xuyên đào tạo, tập huấn lại cho cán bộ mới, khó khăn trong chỉ đạo chuyên môn; công việc dàn trải, thiếu tập trung.
+Việc vận động học sinh đã bỏ học trở lại trường là rất khó, nên phải kiên trì, thường xuyên theo dõi, không thỏa mãn khi thấy học sinh đã trở lại học ngay sau vận động, trong năm cần tập trung vào đợt cao điểm “Tháng hành động vì sự nghiệp giáo dục”. Thực hiện phương châm phối hợp chặt chẽ giữa gia đình – nhà trường – xã hội và thực hiện các biện pháp ngăn ngừa học sinh bỏ học là chính. Cần theo dõi chặt chẽ đối tượng học sinh có nguy cơ bỏ học, tạo các điều kiện thuận lợi nhất để học sinh được tiếp tục đi học, đồng thời vận động ngay khi học sinh mới nghỉ học bằng các hình thức thích hợp.
 
-*Nguồn: Kế hoạch 133/KH-UBND, tỉnh Hưng Yên, 2021. Môi trường: xã, phường, thôn.*
+*Nguồn: Kế hoạch 15/KH-UBND, tỉnh An Giang, 2008. Môi trường: trường học.*
 
-### Chăm sóc F0 tại nhà, người bệnh vẫn lo · CN-01 (văn thật)
+### Học sinh bán rác tái chế gây quỹ, thôn nào cũng có đường hoa · GD-02 (văn thật)
 
-Ngày 28 tháng 7 năm 2021, Thành phố Hồ Chí Minh bắt đầu triển khai thí điểm mô hình chăm sóc F0 tại nhà theo Công văn 5069/SYT-NVY của Sở Y tế về việc ban hành Hướng dẫn triển khai chăm sóc và theo dõi sức khỏe tại nhà đối với người mắc COVID-19. Giai đoạn này số lượng F0 vẫn tăng cao tại các cơ sở cách ly và bệnh viện dã chiến thu dung điều trị COVID-19, một phần vì số F0 phát hiện mỗi ngày vẫn tăng, bên cạnh đó là người bệnh vẫn còn tâm lý lo lắng khi điều trị tại nhà.
+Học sinh trong trường rất tự giác chăm sóc vườn hoa và vệ sinh môi trường xung quanh trường học, các chi đội thi đua làm vệ sinh, thu gom phế liệu, phân loại và bán những loại rác tái chế được để lấy tiền làm quỹ đội. Ngoài ra học sinh còn tích cực tham gia cùng với nhân dân trồng và chăm sóc đường hoa tại các thôn xóm do đó trong xã, thôn nào cũng có đường hoa đẹp mắt. Các đơn vị trường khác đến tham quan học tập mô hình này.
 
-*Nguồn: Quyết định 4161/QĐ-UBND, thành phố Hồ Chí Minh, 2021. Môi trường: bệnh viện, y tế.*
+*Nguồn: Trang hanam.edu.vn, 2019. Môi trường: trường học.*
 
-### Mô hình hay mà chỉ nơi nghĩ ra mới giữ · HC-03 (văn thật)
+### Ba chi đội có vườn hoa tốt nhất · GD-02 (văn thật)
 
-Mặc dù công tác nhân rộng các mô hình hiệu quả được các bộ ngành, địa phương quan tâm nhưng thực sự chưa đáp ứng được yêu cầu, do hạn chế về nhận thức, thiếu quyết tâm, khó khăn về cơ chế chính sách trong đầu tư nguồn lực. Vì vậy nhiều mô hình đã xuất hiện tương đối lâu năm nhưng vẫn chỉ được duy trì ở địa phương có sáng kiến ban đầu.
+Kết quả đạt được: Tất cả 8 chi đội đều hoàn thành tốt nhiệm vụ, trường lớp sạch sẽ, gọn gàng vườn hoa lên tốt tươi, đẹp mắt, theo khuôn hình. Đặc biệt chi đội 5A, 5B, 4A rất tích cực tham gia làm đất trồng và chăm sóc vườn hoa và vườn hoa của 3 chi đội này tươi tốt nhất. Không những thực hiện tốt kế hoạch của liên đội về việc trồng, chăm sóc vườn hoa trong nhà trường mà còn biết tuyên truyền cho gia đình và mọi người dân trong xã hiểu rõ lợi ích của việc trồng và chăm sóc các đường hoa để họ tạo cảnh quan đẹp tại khu dân cư.
 
-*Nguồn: Công văn 4572/LĐTBXH-PCTNXH, Bộ Lao động – Thương binh và Xã hội, 2010. Môi trường: cơ quan nhà nước.*
+*Nguồn: Trang hanam.edu.vn, 2019. Môi trường: trường học.*
+
+### Từ vườn hoa xấu nghĩ ra mô hình Trường hoa · GD-02 (văn thật)
+
+Xuất phát từ những thực tế đó, tôi suy nghĩ làm thế nào để trường mình thực sự là một ngôi trường xanh - sạch - đẹp. Muốn vậy phải thay đổi suy nghĩ của giáo viên và học sinh, giúp họ hiểu được việc trồng và chăm sóc vườn hoa cây cảnh là một nhiệm vụ quan trọng. Vì vậy tôi đã xây dựng mô hình “Trường hoa” và triển khai cho các chi đội thực hiện trong năm học 2018-2019.
+
+*Nguồn: Trang hanam.edu.vn, 2019. Môi trường: trường học.*
 
 
 ---
@@ -2571,7 +2585,7 @@ Kính gửi chị Thảo, theo đối chiếu ngày 30/11/2026, công ty chị c
 - Dự báo, khuyến nghị mua bán không có trong tài liệu của người dùng.
 
 
-## Văn thật thêm (5 trong 52 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 50 đoạn, đủ thì xem gói zip)
 
 ### Vay vốn đánh bắt xa bờ phần lớn hiệu quả thấp · CN-03 (văn thật)
 
@@ -2660,37 +2674,37 @@ Chị Phương, em xem kỹ rồi, lịch chị cần (xong trước 20/01) bên
 - Lời khách hàng tự viết. Không có lời thật thì bỏ phần đó.
 
 
-## Văn thật thêm (5 trong 57 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 60 đoạn, đủ thì xem gói zip)
 
-### Nâng hẻm: phần nào nhà nước làm, phần nào dân làm · HC-09 (văn thật)
+### Cảm ơn khách rồi nhờ giới thiệu người quen · DN-04 (văn thật)
 
-Do kinh phí Nhà nước có hạn nên khi thực hiện dự án nâng cấp hẻm theo phương thức “Nhà nước và Nhân dân cùng làm” nhà nước chỉ làm hệ thống thoát nước chính và hoàn thiện mặt hẻm. Riêng hệ thống thoát nước của từng nhà sẽ do người dân chịu trách nhiệm với sự hỗ trợ của chủ thầu thi công trong việc lắp đặt vào hệ thống thoát nước chung.
+Em rất vui vì được phục vụ anh/chị. Chúc anh/chị và gia đình luôn mạnh khỏe, hạnh phúc, bình an. Trước khi chia tay, em muốn nhờ anh/chị hỗ trợ. Em nghĩ là anh/chị có nhiều bạn bè hay người thân có nhu cầu tham gia BHXH tự nguyện, BHYT. Em không muốn chỉ có mỗi tên và số điện thoại của họ, em cần trao đổi với họ như với anh/chị vậy. Đó là lý do vì sao chị A, bạn học của anh đã giới thiệu em với anh/chị. Ý anh/chị thế nào ạ?
 
-*Nguồn: Báo cáo 189/BC-UBND, quận Phú Nhuận, 2016. Môi trường: xây dựng, nhà đất.*
+*Nguồn: Công văn 2649/BHXH-BT, Bảo hiểm xã hội Việt Nam, 2020. Môi trường: lao động, bảo hiểm.*
 
-### Tỷ lệ đóng bảo hiểm cao mà nền đóng thấp · HC-09 (văn thật)
+### Thử bản trước xem sao, bản mới chưa ổn · DN-05 (văn thật)
 
-Nếu chỉ căn cứ vào tỷ lệ bảo hiểm xã hội mà cho rằng chi phí bảo hiểm xã hội cao, dẫn đến tăng chi phí doanh nghiệp là chưa chính xác, bởi chi phí cao hay thấp được quyết định bởi mức đóng được xác định bằng tỷ lệ đóng BHXH và nền tiền lương làm căn cứ đóng BHXH. Thực tế ở Việt Nam nền tiền lương đóng chủ yếu dựa trên mức lương cơ bản và có khoảng cách khá xa với mức tiền lương và thu nhập thực tế của người lao động. Tỷ lệ đóng cao nhưng nền đóng thấp thì mức đóng cũng không cao.
+Hi [tên], Bạn thử import thử bản flutter_zalopay_sdk: ^0.1.3 xem chạy được không. Mình đã kiểm tra và build file apk thành công, Còn đối version 0.1.4 có vẻ do flutter 2 sdk từ google vẫn chưa ổn định nên không build apk được. Mình sẽ chờ bản release flutter 2 sdk tiếp theo của google để kiểm tra lại lỗi này.
 
-*Nguồn: Công văn 582/LĐTBXH-PC, Bộ Lao động - Thương binh và Xã hội, 2018. Môi trường: lao động, bảo hiểm.*
+*Nguồn: Trao đổi ở dự án flutter_zalo trên GitHub, 2021; MIT. Môi trường: công nghệ thông tin.*
 
-### Quân phục của thanh niên nhập ngũ · CN-07 (văn thật)
+### Bỏ vài trăm nghìn mua thẻ, khỏe thì giúp người ốm · CN-06 (văn thật)
 
-Quân phục cấp phát cho thanh niên lên đường nhập ngũ là do các đơn vị nhận quân cung cấp theo từng binh chủng chuyên ngành. Mỗi thanh niên tạm cấp 01 bộ để mặc khi làm lễ giao quân sau đó về đơn vị sẽ cấp bổ sung đủ theo quy định. Việc lấy số đo của thanh niên khi khám sức khoẻ để thông tin cho các đơn vị nhận quân trang bị quân phục; tuy nhiên vẫn còn trường hợp quân trang được cấp chưa đúng kích cỡ, Quận ghi nhận ý kiến cử tri và đã yêu cầu Ban chỉ huy Quân sự quận phản hồi về Bộ Tư lệnh thành phố sớm khắc phục tình hình trên.
+Tham gia BHYT là "đóng góp, chia sẻ khi lành, để dành khi ốm"; bỏ ra vài trăm nghìn đồng mua thẻ BHYT, anh/chị sẽ yên tâm bởi nếu chẳng may bị tai nạn, ốm đau, bệnh tật đã có quỹ BHYT giúp chi trả viện phí; việc tham gia BHYT còn mang ý nghĩa nhân văn, sẻ chia sâu sắc, bởi nhiều người khỏe đóng góp để giúp cho người không may gặp rủi ro, tai nạn, ốm đau bệnh tật, đặc biệt là những người bệnh nghèo, bệnh trọng, số tiền chi phí khám chữa bệnh lớn.
 
-*Nguồn: Báo cáo 209/BC-UBND, quận Phú Nhuận, 2016. Môi trường: công an, quân đội, chữa cháy.*
+*Nguồn: Công văn 2649/BHXH-BT, Bảo hiểm xã hội Việt Nam, 2020. Môi trường: lao động, bảo hiểm.*
 
-### Dạy thêm: cấm nhiều mà chưa hết · GD-08 (văn thật)
+### Hàng tồn kho chịu thuế thế nào · DN-04 (văn thật)
 
-Dạy thêm, học thêm là nhu cầu có thực không chỉ ở nước ta mà còn ở các nước trên thế giới. Việc dạy thêm, học thêm đã được các địa phương, nhà trường chỉ đạo, quản lý đã dần đi vào nề nếp. Tuy nhiên ở một số nơi, nhất là các thành phố lớn, các khu đô thị, do nhiều nguyên nhân, tình trạng dạy thêm học thêm trái quy định vẫn chưa được khắc phục.
+Công ty em cuối năm 2013 nhập các mặt hàng: Gạo, Cá ba sa tươi cắt khúc chịu thuế suất 5%. Các mặt hàng này đến hết năm 2013 vẫn còn tồn kho. Đến năm 2014 công ty em bán cho người tiêu dùng thì các mặt hàng trên vẫn chịu thuế suất 5% hay thuộc đối tượng không chịu thuế GTGT. Nếu các mặt hàng trên thuộc đối tượng không chịu thuế, nhưng năm 2013 công ty em mua (đầu vào) đã chịu thuế GTGT 5% vậy bây giờ công ty phải làm thế nào? (Công ty em thực hiện theo phương pháp khấu trừ thuế).
 
-*Nguồn: Công văn 5105/BGDĐT-GDTrH, Bộ Giáo dục và Đào tạo, 2020. Môi trường: trường học.*
+*Nguồn: Công văn 28209/CT-HTr, Cục thuế thành phố Hà Nội, 2014. Môi trường: thuế, hải quan.*
 
-### Cuối tuần này sẽ xong bản mới · DN-14 (văn thật)
+### Chưa có hướng dẫn, bạn nên tự dựng máy · DN-05 (văn thật)
 
-Chào bạn, cám ơn bạn đã quan tâm đến project. Hiện tại lasotuvi chạy trên phiên bản django đã cũ nên không còn compatible, mình đang trong quá trình hoàn thiện phiên bản 2, hy vọng cuối tuần này sẽ xong.
+hiện tại chưa có hướng dẫn để setup web trên các hosting provider bởi vì sẽ khá khó để thiết lập web interface với phần mềm themis mình nghĩ bạn nên self hosting rồi port forward để dùng để có thể chạy cả webserver và themis cùng một máy. nếu bạn không thể port forward thì bạn có thể dùng ssh tunneling như serveo, ngrok, pagekite hoặc sish
 
-*Nguồn: Trao đổi ở dự án lasotuvi trên GitHub, 2018; MIT. Môi trường: công nghệ thông tin.*
+*Nguồn: Trao đổi ở dự án themis-web-interface trên GitHub, 2019; MIT. Môi trường: công nghệ thông tin.*
 
 
 ---
@@ -2776,17 +2790,11 @@ Australian parental leave payments are designed with women as the primary caregi
 
 *Nguồn: 360info, 2021; CC BY 4.0. Môi trường: báo chí, xuất bản.*
 
-### Trying to remember what we did a year ago · EN-03 (văn thật)
+### I think my change is ready, if it is wanted · EN-02 (văn thật)
 
-It was about a year ago when I tried it, idk if there's been an update fixing it yet. I don't have most of the notes from then, but from what I remember we needed the raw response data to hash, but I couldn't then pass it to the json guard. I believe I linked to the issue mentioning chaining data guards.
+I know everyone is working hard for your 3/20 release, but I believe I have finalized my code and would do a pull request if the code is wanted. The wiki says to get approval through an issue before making the request, so I am officially asking for approval. If there is no time to review the code to decide whether you want it as is, then I will wait to bring it up again until after the 2.0 release. Happy coding!
 
-*Nguồn: GitHub discussion, hackagotchi, 2020; BSD-3-Clause. Môi trường: công nghệ thông tin.*
-
-### Fewer runs in a warehouse simulation · EN-06 (văn thật)
-
-This paper investigates the reduction of variance associated with a simulation output performance measure, using the Sequential Sampling method while applying minimum simulation replications, for a class of JIT (Just in Time) warehousing system called crossdocking. We initially used the Sequential Sampling method to attain a desired 95% confidence interval half width of plus/minus 0.5 for our chosen performance measure (Total usage cost, given the mean maximum level of 157,000 pounds and a mean minimum level of 149,000 pounds). From our results, we achieved a 95% confidence interval half width of plus/minus 2.8 for our chosen performance measure (Total usage cost, with an average mean value of 115,000 pounds). However, the Sequential Sampling method requires a huge number of simulation replications to reduce variance for our simulation output value to the target level. Arena (version 11) simulation software was used to conduct this study.
-
-*Nguồn: arXiv abstract, 2008; CC0 1.0. Môi trường: đại học, nghiên cứu.*
+*Nguồn: GitHub discussion, m2, 2015; Apache-2.0. Môi trường: công nghệ thông tin.*
 
 ### Notes from a call about recycling costs · EN-04 (văn thật)
 
@@ -2794,11 +2802,17 @@ I also asked about the charges for recycling. He thought our assumption of $200 
 
 *Nguồn: regulations.gov, 2002; public domain. Môi trường: cơ quan nhà nước.*
 
-### My old advisor is not answering · EN-01 (văn thật)
+### A project done at 5:30 in the morning · EN-05 (văn thật)
 
-I have worked with my old advisor for 1+ year to produce my senior thesis. I'd say that our relationship was good when I left to do my masters (and he did write me a reference the first time around). I'd say he was satisfied with my studies if not terribly impressed.
+For what it's worth, however, this project is 100% my own. I never took a graphics class while in college. I work 40 or more hours a week a software developer, and I do most of my work by waking up at 5:30AM and working until I start work at 9. I do most of my research (into papers and topics) when I get home, and during the work day when I have a few minutes.
 
-*Nguồn: Stack Exchange, 2019; CC BY-SA 4.0. Môi trường: cộng đồng mạng.*
+*Nguồn: Stack Exchange, 2014; CC BY-SA 3.0. Môi trường: cộng đồng mạng.*
+
+### Fewer runs in a warehouse simulation · EN-06 (văn thật)
+
+This paper investigates the reduction of variance associated with a simulation output performance measure, using the Sequential Sampling method while applying minimum simulation replications, for a class of JIT (Just in Time) warehousing system called crossdocking. We initially used the Sequential Sampling method to attain a desired 95% confidence interval half width of plus/minus 0.5 for our chosen performance measure (Total usage cost, given the mean maximum level of 157,000 pounds and a mean minimum level of 149,000 pounds). From our results, we achieved a 95% confidence interval half width of plus/minus 2.8 for our chosen performance measure (Total usage cost, with an average mean value of 115,000 pounds). However, the Sequential Sampling method requires a huge number of simulation replications to reduce variance for our simulation output value to the target level. Arena (version 11) simulation software was used to conduct this study.
+
+*Nguồn: arXiv abstract, 2008; CC0 1.0. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -2855,13 +2869,13 @@ Trước khi đi thực tế, tôi nghĩ điểm hơn của trường bạn là 
 - Bịa số hiệu, ngày ban hành, câu trích trong văn kiện.
 
 
-## Văn thật thêm (5 trong 7 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 21 đoạn, đủ thì xem gói zip)
 
-### Còn yếu mà thầy vẫn cho đi thi · GD-09 (văn thật)
+### Xuất khẩu một tỷ đô thì thêm bao nhiêu việc làm · GD-09 (văn thật)
 
-Vào khoảng tháng 4, tháng 5 gì đó, tay code và khả năng nghiên cứu còn hạn chế. Nhưng thầy vẫn nhận đơn cho nhóm đăng ký hackathon của trường đại học khác, lúc đấy cũng cùng với hai bạn khác, hai bạn cũng non giống mình, cũng chỉ học trên trường lớp chứ chưa đi thi thố với ai. Ấy thế mà sau cuộc thi, nhóm mình may mắn được giải nhì, cũng không to lắm, nhưng đúng là rất khích lệ bản thân. CV lại có thêm mấy chữ, có thêm mấy gạch đầu dòng về những kiến thức đã học sau khi tham gia cuộc thi. Lại thêm một cơ hội tuyệt vời để học.
+Xuất khẩu là công cụ giải quyết thất nghiệp trong nước; theo International Trade 1980-1993 ở Mỹ và các nước công nghiệp phát triển cứ xuất khẩu 1 tỷ USD thì tạo được 40 nghìn việc làm trong nước, còn ở các nước tư bản đang phát triển khác có thể tạo ra 45-50 nghìn chỗ việc làm. Ở nước ta nền công nghiệp còn lạc hậu, năng suất lao động thấp nên xuất khẩu 1 tỷ USD thì sẽ tạo được trên 50 nghìn chỗ làm việc trong nước.
 
-*Nguồn: Blog tuanio, 2021; CC BY 4.0. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
 
 ### Làm bài tập lớn rồi mới muốn hiểu kỹ · GD-09 (văn thật)
 
@@ -2869,23 +2883,24 @@ Trong quá trình làm bài tập lớn môn lưu trữ và xử lý dữ liệu
 
 *Nguồn: Blog demanejar, 2021; CC BY 4.0. Môi trường: công nghệ thông tin.*
 
-### Hạt gạo thành công nhưng còn nhiều vấn đề · GD-09 (văn thật)
+### Viện trợ thì có hạn, vay thì thêm nợ, còn lại là xuất khẩu · GD-09 (văn thật)
 
-Tồn tại cùng lúc với những thành công đó, bên trong các hoạt động sản xuất lúa gạo Việt Nam vẫn còn tồn tại nhiều vấn đề. Đặc biệt có thể kể đến như việc giá trị chất lượng hạt gạo Việt Nam trên thị trường quốc tế vẫn chưa được đánh giá cao, các thị trường xuất khẩu chủ yếu của Việt Nam chủ yếu vẫn là Phillipines, Trung Quốc và Châu Phi, khó thỏa mãn được các thị trường khó tính như EU, Hàn Quốc, Hoa Kỳ,...
+Thu ngoại tệ về cho đất nước, đây là nguồn vốn quan trọng để thoả mãn nhu cầu nhập khẩu và tích luỹ phát triển sản xuất. Thật vậy, nhập khẩu cũng như vốn đầu tư của một nước thường dựa vào ba nguồn chủ yếu là viện trợ, đi vay, xuất khẩu.
+Trong khi mức viện trợ là bị động và có hạn, còn đi vay sẽ tạo thêm gánh nặng cho nền kinh tế thì xu hướng phát triển xuất khẩu để tự đảm bảo và phát triển được coi như một chiến lược quan trọng mà hầu hết các nước đều ứng dụng.
 
-*Nguồn: Báo cáo sinh viên trong dự án hcmut-202 trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
 
-### Năm nhiều thiên tai mà gạo vẫn xuất hơn sáu triệu tấn · GD-09 (văn thật)
+### Nông thôn khá lên thì mua ti vi, tủ lạnh, phân bón nhiều hơn · GD-09 (văn thật)
 
-Trong năm 2020, những diễn biến phức tạp của thời tiết và thiên tai, cũng như tình hình sản xuất kinh doanh bị đình trệ do dịch bệnh Covid-19, đã đặt ra cho ngành nông nghiệp nói chung và các hoạt động sản xuất lúa gạo nói riêng nhiều khó khăn và thách thức. Tuy nhiên, theo thống kê của Cục Chế biến và Phát triển thị trường Nông sản (Bộ Nông nghiệp và Phát triển Nông thôn), năm 2020, khối lượng gạo xuất khẩu vẫn đạt đến 6.15 triệu tấn, với giá trị lên đến 3.07 tỷ USD.
+Với những nước lạc hậu, nông nghiệp, nông thôn tập trung phần lao động và dân cư, do đó, đây là thị trường quan trọng của công nghiệp và dịch vụ. Nông nghiệp, nông thôn càng phát triển thì nhu cầu về hàng hoá và tư liệu sản xuất như: thiết bị nông nghiệp, điện năng, phân bón, thuốc trừ sâu ... càng tăng, đồng thời các nhu cầu về dịch vụ cho sản xuất nông nghiệp như: vốn, thông tin, giao thông vận tải, thương mại ...cũng càng ngày càng tăng. Mặt khác, sự phát triển của nông nghiệp, nông thôn làm cho mức sống, mức thu nhập của dân cư nông thôn tăng lên và nhu cầu của họ về các loại sản phẩm công nghiệp như ti vi, tủ lạnh, xe máy, vải vóc ... và các nhu cầu về dịch vụ như văn hoá, y tế, giáo dục, dịch vụ, thể thao...cũng càng ngày càng tăng.
 
-*Nguồn: Báo cáo sinh viên trong dự án hcmut-202 trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Học liệu mở VOER, 2013; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
 
-### Lần đầu tự tay làm ra tấm bản đồ · GD-09 (văn thật)
+### Nước có nền văn hóa rất cổ mà nay kinh tế chưa phát triển · GD-09 (văn thật)
 
-Bài tập lớn được thực hiện trong khoảng thời gian không quá ngắn. Bước đầu đi vào thực tế, tìm hiểu về cách thiết kế đồ hoạ và tạo ra được các bản đồ và các neo điểm cơ bản, kiến thức của em còn hạn chế và còn nhiều bỡ ngỡ. Do vậy, không tránh khỏi những thiếu sót là điều chắc chắn, em rất mong nhận được những ý kiến đóng góp quý báu của quý thầy và các bạn học cùng lớp để kiến thức của em trong lĩnh vực này được hoàn thiện hơn.
+Văn hoá và kinh tế là hai lĩnh vực có tác động qua lại với nhau. Không thể có văn hoá suy đồi mà kinh tế phát triển. Văn hoá bao giờ cũng là động lực quan trọng cho sự phát triển kinh tế, mặt khác, kinh tế phát triển là mảnh đất thuận lợi cho sự phát triển văn hoá của cộng đồng. Lịch sử thế giới cũng như nước Việt Nam đã chứng minh nguyên lý đó. Tuy nhiên, một câu hỏi đặt ra, trong quá trình phát triển của nhân loại, một số nước lãnh thổ đã từng có nền văn hoá cao, được xem là cái nôi của nền văn minh nhân loại, thì ngày nay các nước đó không phải là những nước có nền kinh tế phát triển, thậm chí chỉ là những nước đang phát triển. Ví dụ, thời thượng cổ, lưu vực sông Vệ và sông Hoàng Hà của Trung Quốc đã hình thành đời sống đô thị khoảng 3000 năm trước công nguyên, khu vực Lưỡng Hà có một nền văn hoá liên tục hơn 3000 năm trước công nguyên, lưu vực sông Nil, với đất đai phì nhiêu, là nơi định cư của người Ai Cập là 3000 năm trước công nguyên khi hạ Ai Cập thống nhất với thượng Ai Cập, thuộc triều đại các vua Pharaon với việc xây dựng các Kim Tự Tháp.
 
-*Nguồn: Báo cáo sinh viên trong dự án chuyen-de-1 trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
+*Nguồn: Học liệu mở VOER, 2020; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
 
 
 ---
@@ -2946,11 +2961,23 @@ Từ ngày 04/01/2027, người dân xã An Phú có thể nộp hồ sơ chứn
 
 ## Văn thật thêm (5 trong 27 đoạn, đủ thì xem gói zip)
 
+### Tốn kém như thế có đáng làm không · CN-04 (văn thật)
+
+Câu hỏi đặt ra là biện pháp tốn kém như thế có đáng làm hay không? Nhân viên truy vết thường được tuyển dụng gấp và không kịp đào tạo kĩ lưỡng. Những người mắc Covid không phải lúc nào cũng hợp tác, thậm chí chống đối. Nhiều người không muốn chia sẻ thông tin đời tư, không tin vào chính quyền, hoặc lo ngại lừa đảo và các vấn nạn an ninh mạng khác. Một báo cáo chính thức đăng trên website chính phủ tháng 9/2020 cho rằng hiệu quả truy vết ở Anh rất thấp vì ít người sử dụng các phương tiện truy vết và nhiều người không tuân thủ tự cách ly khi được yêu cầu.
+
+*Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: bệnh viện, y tế.*
+
 ### Học trò tiểu học rủ nhau ăn hạt ngô đồng · HC-11 (văn thật)
 
 Chiều ngày 20/4, trong giờ ra chơi, một nhóm học sinh khối 2 của Trường tiểu học [tên] rủ nhau đập quả cây ngô đồng rồi lấy hạt bên trong để ăn. Rất nhiều học sinh khác cũng theo nhóm bạn này cùng ăn hạt của quả cây ngô đồng.
 
 *Nguồn: Trang antv.gov.vn, 2017. Môi trường: trường học.*
+
+### Vì sao người ưa nhìn dễ gặp thuận lợi hơn · CN-04 (văn thật)
+
+Có nhiều con đường khác nhau để kết nối sắc đẹp và thành công ngay cả trong những môi trường đòi hỏi lao động trí tuệ. Những người ưa nhìn dễ gây thiện cảm với sếp, đồng nghiệp và khách hàng. Họ cũng thường xuyên đón nhận phản hồi tích cực và dễ dàng kết nối với mọi người, vì vậy họ tự tin và có sức lôi cuốn hơn. Lợi thế về hình thể giúp ứng viên thuận lợi hơn khi xin việc và đàm phán được lương cao hơn.
+
+*Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Hồng không hạt bán chậm nhưng vẫn có mối · HC-11 (văn thật)
 
@@ -2958,23 +2985,11 @@ Do ảnh hưởng của dịch Covid-19, hồng không hạt không được ti�
 
 *Nguồn: Trang backan.gov.vn, 2021. Môi trường: nông nghiệp, nông thôn.*
 
-### Phường khai trương một cửa điện tử · HC-11 (văn thật)
+### Ngoại hình đáng giá bao nhiêu khi gọi vốn · CN-04 (văn thật)
 
-Sáng 16/4, UBND phường [địa danh] tổ chức lễ khai trương mô hình một cửa điện tử. Tổng kinh phí đầu tư cho mô hình này là gần 600 triệu đồng. Trong đó, UBND quận hỗ trợ 50%, 50% còn lại địa phương tự cân đối.
+Ở một khía cạnh khác, câu chuyện này cho thấy giá trị của “ngoại hình” đối với mức độ thành công của cá nhân. Dư luận được phen choáng váng vì tiêu chí tưởng chừng chỉ nằm trong các cuộc thi nhan sắc chen chân cả vào những chỗ ít ngờ hơn mà theo nhiều người lẽ ra chỉ được đòi hỏi ý tưởng, kĩ năng, bản lĩnh kinh doanh, và trí tuệ.
 
-*Nguồn: Trang lienchieu.danang.gov.vn, 2021. Môi trường: xã, phường, thôn.*
-
-### Cắt đầu xe đưa người bị kẹt ra ngoài · CN-07 (văn thật)
-
-Lực lượng Cảnh sát PCCC tiếp tục thường trực tại hiện trường, phòng ngừa nguy cơ cháy, nổ. Tại hiện trường do va chạm mạnh, đầu xe bán tải BKS [biển số] bị biến dạng mạnh, khiến nạn nhân bị mắc kẹt. Lực lượng CNCH đã sử dụng máy cắt và các thiết bị chuyên dụng đưa nạn nhân ra ngoài để cấp cứu.
-
-*Nguồn: Trang conganthanhhoa.gov.vn, 2021. Môi trường: công an, quân đội, chữa cháy.*
-
-### Sửa phòng xử án theo mô hình mới · CN-02 (văn thật)
-
-Ngày 1/4, TAND Tối cao có công văn gửi TAND và Tòa án quân sự các cấp về việc triển khai thực hiện mô hình phòng xử án. Thực hiện nghiêm chỉ đạo của Tòa án nhân dân tối cao về áp dụng mô hình phòng xét xử mới từ ngày 01/01/2018, Chánh án Tòa án nhân dân huyện [địa danh] đã tiến hành sửa chữa phòng xét xử để đáp ứng yêu cầu mới.
-
-*Nguồn: Trang toaan.hanoi.gov.vn, 2018. Môi trường: tòa án, tư pháp.*
+*Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: doanh nghiệp, thương mại.*
 
 
 ---
@@ -3056,7 +3071,7 @@ Dãy phòng học phía Đông xây năm 1998, mái đã dột từ hai mùa mư
 - "Tăng cường, đẩy mạnh, nâng cao" mở đầu mọi gạch đầu dòng.
 
 
-## Văn thật thêm (5 trong 58 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 63 đoạn, đủ thì xem gói zip)
 
 ### Người mất việc cần tiền sớm, nên rút ngắn thời hạn · HC-02 (văn thật)
 
@@ -3064,29 +3079,29 @@ Lý do: Người lao động đang bị thất nghiệp có nhu cầu sớm đư
 
 *Nguồn: Quyết định 2221/QĐ-UBND, tỉnh Bến Tre, 2020. Môi trường: lao động, bảo hiểm.*
 
-### Sở không kịp hạn vì thẻ phải làm ở Hà Nội · HC-02 (văn thật)
+### Chênh lệch bé trai, bé gái còn cao · HC-04 (văn thật)
 
-Lý do: Sở không đảm bảo được việc giải quyết TTHC đúng thời hạn quy định. Bởi vì theo chỉ đạo của Bộ Văn hóa, Thể thao và Du lịch về việc áp dụng cấp thẻ từ và ở tỉnh Bình Phước chưa đủ điều kiện để làm thẻ từ nên phải hợp đồng với Trung tâm Thông tin du lịch thuộc Tổng cục Du lịch (tại Hà Nội) để làm thẻ.
+Tỷ số mất cân bằng giới tính khi sinh vẫn đang ở mức khá cao và không ổn định, tỷ số giới tính khi sinh năm 2011 là 111,1 trẻ em trai/100 trẻ em gái, đến năm 2019 là 112,2 trẻ em trai/100 trẻ em gái. Việc thông báo giới tính thai nhi tại các cơ sở siêu âm thai cho các bà mẹ còn nhiều nhưng rất khó xác định để xử lý, tâm lý muốn có con trai còn khá phổ biến.
 
-*Nguồn: Quyết định 2452/QĐ-UBND, tỉnh Bình Phước, 2013. Môi trường: văn hóa, du lịch, thể thao.*
+*Nguồn: Kế hoạch 41/KH-UBND, tỉnh Yên Bái, 2020. Môi trường: bệnh viện, y tế.*
+
+### Có chỉ thị rồi vẫn xây lấn vùng quy hoạch · HC-05 (văn thật)
+
+UBND tỉnh đã có Chỉ thị số 08/CT- UB ngày 07/2/2002 về việc thực hiện đúng quy hoạch trong đầu tư xây dựng ở khu vực Chân Mây. Tuy vậy, trong thời gian qua vẫn còn xảy ra nhiều vi phạm quy hoạch như: Xây dựng mới, cơi nới, nâng cấp, kiên cố hóa nhà ở, xây cất và làm mồ mả trái phép, vi phạm quy hoạch… gây ảnh hưởng đến công tác chuẩn bị triển khai các dự án đầu tư tại khu vực này.
+
+*Nguồn: Chỉ thị 03/2005/CT-UB, tỉnh Thừa Thiên Huế, 2005. Môi trường: xây dựng, nhà đất.*
+
+### Doanh nghiệp tư nhân mới hình thành nên còn yếu · DG-05 (văn thật)
+
+Nguyên nhân chủ yếu là do doanh nghiệp của tư nhân hầu hết mới được hình thành và phát triển nên tài sản, vốn liếng còn ít, trình độ, năng lực quản lý, khả năng cạnh tranh còn hạn chế. Số lượng người lao động tại mỗi doanh nghiệp chưa nhiều nên việc xây dựng và phát triển tổ chức cơ sở Đảng, công đoàn còn hạn chế, đặc biệt tình hình kinh tế thế giới còn nhiều biến động khó lường đã tác động mạnh đến sự phát triển của kinh tế tư nhân.
+
+*Nguồn: Kế hoạch 2958/KH-UBND, tỉnh Bến Tre, 2010. Môi trường: doanh nghiệp, thương mại.*
 
 ### Máy phát thanh hỏng phải đi thuê · KT-06 (văn thật)
 
 Việc đầu tư hạ tầng, thiết bị sản xuất, phát sóng chương trình trong xu thế chuyển đổi số hiện nay đòi hỏi kinh phí đầu tư lớn trong khi điều kiện tại địa phương, đơn vị còn gặp nhiều khó khăn (chưa có trường quay để sản xuất Gameshow, xe truyền hình lưu động cũ, công nghệ lạc hậu, máy phát thanh hỏng phải đi thuê).
 
 *Nguồn: Quyết định 949/QĐ-UBND, tỉnh Vĩnh Phúc, 2021. Môi trường: báo chí, xuất bản.*
-
-### Dân cần bản sao trích lục, nên làm nhanh · HC-02 (văn thật)
-
-Lý do: Hiện nay, không còn quy định về việc cấp lại bản chính nên người dân chỉ có thể sử dụng bản sao, đồng thời nhu cầu cấp bản sao trích lục hộ tịch đang tăng lên. Bên cạnh đó, dữ liệu hộ tịch điện tử đang được dần hoàn thiện nên việc cấp bản sao trích lục hộ tịch đã được tiến hành nhanh chóng và chính xác.
-
-*Nguồn: Quyết định 2264/QĐ-UBND, tỉnh Thừa Thiên Huế, 2019. Môi trường: tòa án, tư pháp.*
-
-### Thiết bị trên năm năm, thiếu đồ phụ trợ · KT-06 (văn thật)
-
-Tất cả các thiết bị đều có thời gian sử dụng trên 05 năm, một số thiết bị không đồng bộ và thiếu thiết bị phụ trợ nên chỉ thực hiện được các kỹ thuật đơn giản, kỹ thuật cao thực hiện được chỉ chiếm 30%. Thời gian sử dụng lâu, tần suất sử dụng nhiều, ít được bảo trì nên máy móc thiết bị xuống cấp, hạn chế đáp ứng yêu cầu nhiệm vụ trong thời gian tới. (Chi tiết các trang thiết bị hiện có tại Phụ lục 3B).
-
-*Nguồn: Quyết định 5635/QĐ-UBND, tỉnh Nghệ An, 2017. Môi trường: bệnh viện, y tế.*
 
 
 ---
@@ -3147,7 +3162,13 @@ Từ ngày 01/02/2027, công ty bỏ phụ cấp xăng xe tính theo ngày, chuy
 - Giấu phần bất lợi của chính sách mới ở câu cuối.
 
 
-## Văn thật thêm (5 trong 26 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 23 đoạn, đủ thì xem gói zip)
+
+### Tuyển thừa người thì sắp xếp thế nào · DN-12 (văn thật)
+
+Đối với trường hợp tuyển dụng thừa viên chức so với chỉ tiêu được giao, địa phương phải đánh giá, rà soát lại, thực hiện điều chuyển, sắp xếp trong địa bàn huyện, tỉnh. Nếu không thể bố trí được thì thực hiện giải quyết tinh giản biên chế theo Nghị định 108/2014/NĐ-CP. Đối với trường hợp ký hợp đồng lao động làm chuyên môn, nghiệp vụ, nếu còn chỉ tiêu biên chế thì thực hiện tuyển dụng vào viên chức, trong đó ưu tiên các trường hợp đã ký hợp đồng lâu năm, có năng lực, phù hợp với vị trí cần tuyển dụng. Sau khi đã tuyển dụng đủ số chỉ tiêu được giao vẫn dôi dư thì phải thực hiện chấm dứt hợp đồng.
+
+*Nguồn: Nghị quyết 54/NQ-CP, Chính phủ, 2018. Môi trường: lao động, bảo hiểm.*
 
 ### Giáo viên mới có người hướng dẫn · GD-08 (văn thật)
 
@@ -3172,12 +3193,6 @@ Về nhân lực của các Văn phòng ĐKQSD đất cấp huyện hiện còn 
 Hiện nay, ngành Kiểm sát nhân dân đang phải đối diện với hiện tượng mất cân đối nhân lực theo vùng miền. Tại các thành phố lớn, vùng đô thị, vùng đồng bằng có điều kiện kinh tế - xã hội phát triển có nguồn tuyển dụng dồi dào, phong phú và chất lượng cao, nhưng khu vực Tây Bắc, Tây Nguyên và Tây Nam Bộ lại bị thiếu nguồn tuyển dụng trong một thời gian dài. Lý do là ngành Kiểm sát nhân dân chưa có cơ sở đào tạo bậc đại học nên không thực hiện được chính sách đào tạo cử tuyển; việc thu hút nhân lực gặp nhiều khó khăn do thiếu nguồn lực về tài chính; chế độ, chính sách đãi ngộ đối với cán bộ, công chức, viên chức chưa đủ hấp dẫn.
 
 *Nguồn: Quyết định 90/QĐ-VKSTCC-V9, Viện kiểm sát nhân dân tối cao, 2013. Môi trường: tòa án, tư pháp.*
-
-### Tuyển thừa người thì sắp xếp thế nào · DN-12 (văn thật)
-
-Đối với trường hợp tuyển dụng thừa viên chức so với chỉ tiêu được giao, địa phương phải đánh giá, rà soát lại, thực hiện điều chuyển, sắp xếp trong địa bàn huyện, tỉnh. Nếu không thể bố trí được thì thực hiện giải quyết tinh giản biên chế theo Nghị định 108/2014/NĐ-CP. Đối với trường hợp ký hợp đồng lao động làm chuyên môn, nghiệp vụ, nếu còn chỉ tiêu biên chế thì thực hiện tuyển dụng vào viên chức, trong đó ưu tiên các trường hợp đã ký hợp đồng lâu năm, có năng lực, phù hợp với vị trí cần tuyển dụng. Sau khi đã tuyển dụng đủ số chỉ tiêu được giao vẫn dôi dư thì phải thực hiện chấm dứt hợp đồng.
-
-*Nguồn: Nghị quyết 54/NQ-CP, Chính phủ, 2018. Môi trường: lao động, bảo hiểm.*
 
 
 ---
@@ -3238,7 +3253,7 @@ Lễ hội đình làng năm nay làm hai ngày, mùng 9 và mùng 10 tháng Gi�
 - Kể khổ quá mức, nêu tên người được giúp khi chưa hỏi họ.
 
 
-## Văn thật thêm (5 trong 16 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 27 đoạn, đủ thì xem gói zip)
 
 ### Phòng ít người thì tắt bớt đèn · HC-12 (văn thật)
 
@@ -3246,26 +3261,26 @@ Tận dụng tối đa ánh sáng và thông gió tự nhiên, tắt bớt đèn
 
 *Nguồn: Quyết định 229/QĐ-UBND, tỉnh Điện Biên, 2020. Môi trường: điện lực, năng lượng.*
 
-### Quyên góp sách giáo khoa cho học sinh nghèo · DT-04 (văn thật)
-
-Ngày 02 tháng 5 năm 2013, Bộ Giáo dục và Đào tạo đã có công văn số 2772/BGDĐT-VP gửi các sở giáo dục và đào tạo về việc tiếp tục triển khai Cuộc vận động quyên góp, chuyển tặng và mua - bán sách giáo khoa cũ. Đây là cuộc vận động hàng năm mà các sở giáo dục và đào tạo cần thực hiện nhằm tạo điều kiện cho những học sinh ở vùng sâu, vùng xa, vùng kinh tế còn gặp nhiều khó khăn có đủ sách giáo khoa khi đến trường, không phải bỏ học vì thiếu sách giáo khoa trong năm học mới.
-
-*Nguồn: Công văn 4265/BGDĐT-VP, Bộ Giáo dục và Đào tạo, 2013. Môi trường: trường học.*
-
-### Đưa tin dịch, đừng làm nóng vấn đề · CN-04 (văn thật)
-
-Để có thể vừa chống dịch hiệu quả, vừa khôi phục kinh tế, vai trò và trách nhiệm của truyền thông rất lớn trong việc thông tin cân bằng, khoa học, không làm nóng vấn đề. Về dịch bệnh hiện nay nhận thức xã hội đã thay đổi rất nhiều, tâm thế cũng khác, nguồn lực vắc-xin, thuốc men, oxy y tế cũng đã dồi dào hơn. Vì vậy báo chí cần chuyển hướng linh hoạt để phản ánh sự thay đổi này, đồng thời thay đổi một số cách tiếp cận vấn đề, cách đưa tin không còn phù hợp (khai thác quá sâu vào các khía cạnh bi lụy, giật tít làm sai bản chất vấn đề...).
-
-*Nguồn: Kế hoạch 3/KH-TBTT, Tiểu Ban Truyền thông, 2022. Môi trường: báo chí, xuất bản.*
-
 ### Chườm đá thì bọc khăn, đừng để sát da · CN-01 (văn thật)
 
 Chườm đá có tác dụng co mạch và giảm viêm tại chỗ do đó giúp giảm đau. Khi sử dụng chú ý không để đá tiếp xúc trực tiếp với da mà cần bọc trong một lớp vải mỏng để tránh bỏng da do lạnh. Nên áp dụng sớm khi có dấu hiệu đầu tiên của chảy máu, thời gian chườm 20 phút, tiến hành mỗi 4-6 giờ đến khi giảm đau và giảm sưng.
 
 *Nguồn: Quyết định 3407/QĐ-BYT, Bộ Y tế, 2018. Môi trường: bệnh viện, y tế.*
 
+### Mỗi nhà nên tính trước lối thoát · CN-07 (văn thật)
+
+Mỗi gia đình nên có dự kiến các tình huống thoát nạn khi có cháy xảy ra để thoát nạn an toàn khi cháy. Trang bị dụng cụ trữ nước, xô thùng xách nước để vừa phục vụ sinh hoạt, vừa phục vụ chữa cháy, trang bị bình chữa cháy và mọi người trong gia đình phải biết sử dụng thành thạo các dụng cụ chữa cháy đã được trang bị.
+
+*Nguồn: Trang phucloi.longbien.hanoi.gov.vn, 2021. Môi trường: công an, quân đội, chữa cháy.*
+
 ### Chưa có dịch tả lợn nhưng mùa lụt dễ lây · CN-09 (văn thật)
 
 Tại Thừa Thiên Huế tuy chưa phát hiện bệnh Dịch tả lợn Châu phi, nhưng do khí hậu thời tiết khắc nghiệt, mùa mưa lụt sắp đến nên sẽ làm giảm sức kháng của vật nuôi, tình hình chăn nuôi nhỏ lẻ vẫn phổ biến, việc vận chuyển, mua bán, giết mổ tăng cao nhất là trong dịp Tết sắp tới. Mặt khác, do biến động của giá lợn tăng cao nên đã có hiện tượng tư thương nhập lậu lợn và sản phẩm của lợn vào địa bàn tỉnh và đi ngang qua tỉnh để tiêu thụ nên tăng nguy cơ xâm nhiễm bệnh Dịch tả lợn Châu Phi vào tỉnh.
 
 *Nguồn: Quyết định 2842/QĐ-UBND, tỉnh Thừa Thiên Huế, 2018. Môi trường: nông nghiệp, nông thôn.*
+
+### Quyên góp sách giáo khoa cho học sinh nghèo · DT-04 (văn thật)
+
+Ngày 02 tháng 5 năm 2013, Bộ Giáo dục và Đào tạo đã có công văn số 2772/BGDĐT-VP gửi các sở giáo dục và đào tạo về việc tiếp tục triển khai Cuộc vận động quyên góp, chuyển tặng và mua - bán sách giáo khoa cũ. Đây là cuộc vận động hàng năm mà các sở giáo dục và đào tạo cần thực hiện nhằm tạo điều kiện cho những học sinh ở vùng sâu, vùng xa, vùng kinh tế còn gặp nhiều khó khăn có đủ sách giáo khoa khi đến trường, không phải bỏ học vì thiếu sách giáo khoa trong năm học mới.
+
+*Nguồn: Công văn 4265/BGDĐT-VP, Bộ Giáo dục và Đào tạo, 2013. Môi trường: trường học.*

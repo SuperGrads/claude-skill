@@ -44,7 +44,7 @@ SUA_O = {"dau-hieu-nhanh.md": "scripts/luat.json", "tieng-anh.md": "scripts/luat
          "SKILL.md": f"{SKILL}-gon/mau.md"}
 TOI_DA_GOI = 450, 45, 24  # số file, MB cả gói, MB mỗi file; ChatGPT nhận tối đa 500 file, 50 MB, 25 MB
 TOI_DA_PERPLEXITY = 90, 18, 18  # Perplexity nhận tối đa 100 file, 20 MB
-THEM_MOT_FILE = 5  # bản một file phải vừa sức công cụ chỉ đọc được một file: mỗi loại lấy chừng ấy đoạn thêm, mỗi đoạn một môi trường
+THEM_MOT_FILE = 5  # bản một file phải vừa sức công cụ chỉ đọc được một file: mỗi loại lấy chừng ấy đoạn thêm, đúng giọng trước
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.join(SRC, "scripts"))
 import kho  # noqa: E402 – đọc kho đúng như skill sẽ đọc
@@ -231,8 +231,8 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có {viet_so(sum(map(len, them.values())))} đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
 
-- Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy"`. Sau `--ve` là tên môi trường, vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi nơi một đoạn.
-- Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất. Đừng đọc cả file.
+- Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy nhiệt điện"`. Sau `--ve` là tên nơi, gọi như ngoài đời cũng được, hoặc vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi giọng của loại ấy một đoạn.
+- Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất, đoạn mang mã giọng của loại ấy (dòng **Giọng** đầu file loại) đọc trước. Đừng đọc cả file.
 - Đúng loại mà không có đúng nơi thì lấy đoạn cùng loại ở nơi gần nhất, rồi đổi từ ngữ theo nơi của người dùng.
 
 {bang_moi_truong(them)}""" if any(them.values()) else "") + """
@@ -245,7 +245,7 @@ Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có {vie
 
 ## Nguồn
 
-- **{viet_so(that)} đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
+- **{viet_so(that)} đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, tổ chức Đảng, đoàn thể, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ, Điều 8 Nghị định 17/2023/NĐ-CP). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
 - **{viet_so(dem - that)} đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
 - Văn có bản quyền mà tác giả chưa cho phép thì kho không chép: đa số luận văn, bài báo, bài đăng cá nhân, văn bản nội bộ công ty. Muốn AI học từ những bài ấy thì thêm bài của chính mình vào kho riêng.
 """
@@ -260,7 +260,7 @@ def file_kho():
         ds = them[x["ma"]]
         ra.append(f"\n---\n\n# LOẠI: {x['ma']}\n\n{x['chu']}\n")
         if ds:
-            chon = kho.gan_nhat(ds, "", THEM_MOT_FILE)
+            chon = kho.gan_nhat(ds, "", THEM_MOT_FILE, x["giong"])
             ra.append("\n## Văn thật thêm" + (f" ({len(chon)} trong {len(ds)} đoạn, đủ thì xem gói zip)" if len(ds) > len(chon) else "") + "\n\n" + "\n\n".join(map(kho.viet_doan, chon)) + "\n")
     return "\n".join(ra)
 

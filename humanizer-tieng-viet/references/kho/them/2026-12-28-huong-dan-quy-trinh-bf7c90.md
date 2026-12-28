@@ -438,12 +438,6 @@ Thì ra dây ribbon đầu có một cái khấc. Chắc để khi cắm vào th
 
 *Nguồn: Blog manhhomienbienthuy, 2015; MIT. Môi trường: công nghệ thông tin.*
 
-### Đừng cho xe chạy sát giới hạn · KT-04 (văn thật)
-
-Động cơ có thể không còn hoạt động chính xác khi phải chạy ở giới hạn biên (vận tốc lớn nhất, nhỏ nhất,...) Bạn nên để xe chạy trong 90% giới hạn của xe (tham số vận tốc nên để từ 25-50, quay sang trái tối đa 20 độ, quay sang phải tối đa 20 độ).
-
-*Nguồn: Tài liệu dự án DriverLessCarChallenge, 2020; MIT. Môi trường: công nghệ thông tin.*
-
 ### Đừng đưa tay quá nhiều khi báo cáo · KT-11 (văn thật)
 
 Dùng tay chỉ để nhấn mạnh những ý chính, tuy nhiên không cho phép di chuyển tay nhiều quá, vì khi di chuyển nhiều quá làm cho khán giả cảm thấy chóng mặt, khó chịu khi theo dõi. Nhờ bạn bè góp ý về những cử chỉ của mình để tự điều chỉnh.
@@ -455,12 +449,6 @@ Dùng tay chỉ để nhấn mạnh những ý chính, tuy nhiên không cho ph�
 Rất hữu ích khi kiểm tra trước nơi báo cáo, nếu có thể được nên đứng ở nơi sẽ báo cáo để thấy được cảm giác khi báo cáo. Chuẩn bị trước phương tiện cần thiết cho bài báo cáo, nếu sử dụng microphone thì cũng nên kiểm tra cẩn thận.
 
 *Nguồn: Học liệu mở VOER, 2019; CC BY 3.0. Môi trường: đại học, nghiên cứu.*
-
-### Hết chỗ thì gắn thêm ổ cứng vào nhóm · CN-10 (văn thật)
-
-Dùng Logical Volume (LVM) để chứa file system rất tiện ở chỗ là có thể tăng kích thước khi file system bị hết chỗ. Nếu các đĩa cứng đang dùng còn dư chỗ chưa dùng đến thì cho nó vào volume group rồi cho logical volume đang đầy nở đến chỗ đó. Nếu các đĩa cứng đang dùng đã hết chỗ thì mua thêm ổ cứng mới gắn vào volume group.
-
-*Nguồn: Blog lehboi, 2021; CC BY-SA 3.0. Môi trường: công nghệ thông tin.*
 
 ### Dắt lưới bao lâu thì kéo · CN-09 (văn thật)
 
@@ -491,12 +479,6 @@ Nên nhớ, bạn viết các trang làm sao để có thể photocopy tốt - n
 Xước gương: Bạn cần chú ý và đánh giá vết xước mới xuất hiện hay là vết xước cũ do bột mài thô trước đó để lại. Bạn không nhận ra khi nó lẫn vào bề mặt còn thô, nhám, khi bề mặt mịn hơn, nó mới lộ ra. Bạn cứ tiếp tục mài cho đến khi nó biến mất. Nếu các vết xước liên tục xuất hiện (bạn nên dùng bút đánh dấu để biết chắc là vết xước mới) có lẽ bột mài đã bị nhiễm bẩn (bạn nên lọc lại bột trước khi mài tiếp) hoặc cạnh gạch bị mẻ, vỡ cần phải bo lại.
 
 *Nguồn: Wikibooks tiếng Việt, trang “Hướng dẫn mài gương cho kính thiên văn phản”, 2020; CC BY-SA 3.0. Môi trường: gia đình, đời sống.*
-
-### Bộ lọc thư rác cũng có lúc nhầm · CN-10 (văn thật)
-
-Spamassassin cần mở thư ra và phân tích nội dung thư nên nó cần dùng nhiều tài nguyên máy hơn các hàng rào trên. Như vậy ta thấy rằng mail server tốn rất ít công để chặn hơn 90% thư spam nhưng lại tốn nhiều công hơn để chặn vài phần trăm còn lại. Mặc dù tốn nhiều công, Spamassassin cũng không thể phát hiện hết mọi thư spam, vẫn còn vài thư spam đi được đến hộp thư người dùng. Để giúp Spamassassin phát hiện những thư spam tương tự sắp gửi đến, người dùng phải tích cực phản hồi những trường hợp lọt lưới đó. Nếu người dùng không phản hồi thì Spamassassin vẫn tưởng lầm rằng những thư spam đã lọt lưới là thư sạch.
-
-*Nguồn: Blog lehboi, 2021; CC BY-SA 3.0. Môi trường: công nghệ thông tin.*
 
 ### Tắt máy lạnh rồi chờ ba phút · KT-04 (văn thật)
 

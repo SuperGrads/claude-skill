@@ -1,5 +1,5 @@
 {
- "phien_ban": "4.3.0",
+ "phien_ban": "4.4.0",
  "ghi_chu": "Nguồn luật duy nhất. Sửa ở đây rồi chạy scripts/build.py ở gốc repo để sinh lại dau-hieu-nhanh.md và bản gọn. tl: AI dùng gấp mấy lần người ở báo, khóa luận, báo 2026 (tiếng Anh: tóm tắt bài báo khoa học). tru: nhóm giọng không tính dấu hiệu này. khong: chữ quanh chỗ khớp cho thấy đang dùng nghĩa đen hoặc có nguồn rõ thì bỏ qua.",
  "diem": {
   "kt": 10,

@@ -2,21 +2,28 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v4.3.0
+## humanizer-tieng-viet · v4.4.0
 
 Skill này sửa những bài tiếng Việt (và tiếng Anh) nghe như máy viết, để đọc lên giống chính người ký tên viết ra: đúng vai, đúng nơi dùng, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
 ### Kho để AI học cách viết như người
 
-Kho có 33 loại văn bản, 1.618 đoạn mẫu, trong đó 1.494 đoạn văn thật lấy từ 25 môi trường: trường học, đại học, bệnh viện, điện lực, nhà máy, công trường, ruộng vườn, hải quan, ngân hàng, tòa án, công an, xã phường, chi bộ, tòa soạn, nhóm lập trình, diễn đàn, gia đình… Trước khi viết loại nào, AI mở phần của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, chỗ nào AI hay lộ, rồi đọc vài đoạn người ta viết thật ở nơi giống nơi của bạn.
+Kho có 33 loại văn bản, 1.915 đoạn mẫu, trong đó 1.791 đoạn văn thật lấy từ 25 môi trường: trường học, đại học, bệnh viện, điện lực, nhà máy, công trường, ruộng vườn, hải quan, ngân hàng, tòa án, công an, xã phường, chi bộ, tòa soạn, nhóm lập trình, diễn đàn, gia đình… Trước khi viết loại nào, AI mở phần của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, chỗ nào AI hay lộ, rồi đọc vài đoạn người ta viết thật ở nơi giống nơi của bạn.
 
-- **Văn thật là văn người viết trước khi có ChatGPT** (30/11/2022). Đoạn nào cũng ghi nguồn, giấy phép; tên người và tên đơn vị nhỏ đã che. Kho chỉ chép thứ được phép chép: văn bản và tin của cơ quan nhà nước, thảo luận và báo cáo để mở trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, tác phẩm hết hạn bảo hộ. Địa chỉ từng đoạn: [nguon-kho.tsv](docs/nguon-kho.tsv). Số đoạn từng nơi: [mục lục kho](humanizer-tieng-viet/references/kho/muc-luc.md).
-- **Chỗ còn mỏng.** Báo cáo thực tập, bài thu hoạch, sáng kiến, nhận xét học sinh, phát biểu mới có từ ba đến mười đoạn thật mỗi loại. Email mới có của dân lập trình và người viết Wikipedia, chưa có email công ty. Bài văn của học sinh và văn bản nội bộ công ty chưa có nguồn nào được phép chép. Bạn viết những loại này thì thêm bài của mình vào kho riêng, AI học từ đó tốt hơn.
+- **Văn thật là văn người viết trước khi có ChatGPT** (30/11/2022). Đoạn nào cũng ghi nguồn, giấy phép; tên người và tên đơn vị nhỏ đã che. Kho chỉ chép thứ được phép chép: văn bản và tin của cơ quan nhà nước, đoàn thể, thảo luận và báo cáo mà chính người viết để mở trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, tác phẩm hết hạn bảo hộ. Địa chỉ từng đoạn: [nguon-kho.tsv](docs/nguon-kho.tsv). Số đoạn từng nơi: [mục lục kho](humanizer-tieng-viet/references/kho/muc-luc.md).
+- **Chỗ còn mỏng.** Có mấy loại chưa tìm được nguồn nào được phép chép, nên kho chỉ có đoạn tự soạn hoặc văn gần loại ấy: bài văn do học sinh viết (đang mượn văn Thạch Lam), lời nhận xét của giáo viên phổ thông, email và văn bản nội bộ công ty, tin tuyển dụng, bài bán hàng, biên bản sinh hoạt chi bộ, đơn xin vào Đảng, lời cảm tạ tang lễ. Bạn viết những loại này thì thêm bài của mình vào kho riêng, AI học từ đó tốt hơn.
 - **Kho riêng của bạn.** Đưa vài bài tự viết, nói "thêm bài này vào kho của tôi": tên người, đơn vị, số điện thoại được che, lần sau AI đọc phần này trước. File do bạn giữ, không lên GitHub.
 
-### Mới ở bản 4.3
+### Mới ở bản 4.4
 
-- **Văn thật từ 25 lên 1.494 đoạn,** loại văn bản nào cũng có. Nói với AI nơi bài ra đời ("báo cáo sự cố ở nhà máy", "hướng dẫn cho người bệnh ở bệnh viện"), nó mở đúng đoạn viết ở nơi ấy; loại nào chưa có đoạn ở nơi bạn nói thì nó báo là chưa có.
+- **Dày thêm ở chỗ mỏng.** Văn thật của báo cáo thực tập từ 3 lên 24 đoạn, phát biểu 10 lên 29, bài thu hoạch 7 lên 21, nhận xét học sinh và sinh viên 9 lên 22, sáng kiến 9 lên 18. Ngành điện từ 22 lên 89 đoạn, nhà máy 27 lên 56, xã phường 27 lên 55.
+- **Mở loại nào thấy đúng giọng loại ấy.** Hỏi "nhận xét học bạ" thì ra lời thầy cô nhận xét trò, nói với phụ huynh, không lẫn kế hoạch tuyển sinh. Loại gom nhiều kiểu như công văn, thông báo, giấy mời thì mỗi kiểu một đoạn.
+- **Gọi tên nơi như ngoài đời.** Nói "báo cáo sự cố ở nhà máy nhiệt điện", "hướng dẫn ở trạm y tế xã", nó mở đúng đoạn viết ở nơi ấy; loại nào chưa có đoạn ở nơi bạn nói thì nó báo là chưa có.
+- **Che tên kín hơn.** Tên đứng sau hai chữ ngành ("Công ty Cổ phần Thương mại và Dịch vụ …") trước đây bị lọt, chữ "Công nghiệp", "Dầu khí" thì bị cắt đôi. Nay che đúng phần tên.
+- **Soát lại giấy phép.** Gỡ 23 đoạn của bản 4.3: giấy phép treo ở đó là của mẫu giao diện, hoặc cấm sửa, chứ người viết chưa cho phép.
+
+### Kho được giữ thế nào
+
 - **Kiểm trên mọi đoạn, không kiểm trên một đoạn mẫu.** Từng đoạn, từng file, từng dấu hiệu, từng đề mục đều được thử: tìm lại có ra không, cất vào kho riêng có rơi chữ nào không, bỏ đi hay viết đè lên thì sổ cái có gọi đúng tên không. Thêm đoạn mới thì đoạn ấy cũng tự bị kiểm.
 - **Bớt báo nhầm người viết.** Chạy bộ soát trên cả kho và hơn 23.000 đoạn người viết chưa qua chọn lọc, chỗ nào bắt oan thì sửa luật: "ngọn lửa" trong báo cáo cháy, "dữ liệu huấn luyện" trong đồ án, chữ Nhật trong ngoặc, câu "hy vọng bài viết giúp ích" của người viết blog.
 

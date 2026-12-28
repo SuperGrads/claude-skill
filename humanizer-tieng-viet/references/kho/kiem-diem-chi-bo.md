@@ -1,6 +1,6 @@
 # Bản kiểm điểm, nghị quyết chi bộ, tự nhận xét đánh giá
 
-- Mã: `kiem-diem-chi-bo` · Giọng: DG-01, DG-04, DG-08, GD-08
+- Mã: `kiem-diem-chi-bo` · Giọng: DG-01, DG-04, DG-08, DG-02, GD-08
 - Tìm theo: bản kiểm điểm cá nhân, kiểm điểm đảng viên, tự phê bình, tự đánh giá xếp loại, nghị quyết chi bộ tháng, nghị quyết chi bộ, đơn xin vào Đảng, bản tự nhận xét, phiếu đánh giá viên chức, đánh giá công chức
 
 ## Người viết đi thế nào

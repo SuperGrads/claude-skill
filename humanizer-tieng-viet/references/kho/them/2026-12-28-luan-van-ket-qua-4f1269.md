@@ -1,11 +1,5 @@
 ## luan-van-ket-qua
 
-### Chỉ đo các hàm có ghi dữ liệu, lý do · GD-09 (văn thật)
-
-Do chỉ có các hàm thực hiện ghi dữ liệu mới tốn chi phí thực hiện nên nhóm tác giả chọn ra các hàm có thao tác ghi dữ liệu, sau đó các hàm được chọn sẽ được hiện thực thông qua các transaction. Các transaction sẽ được xử lí và gửi đi bằng NodeJS. Sau đó thực hiện ghi lại kết quả chi phí.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
 ### Không gian quá lớn nên không thử hết được · CN-05 (văn thật)
 
 Số lượng siêu tham số trong một hệ thống FL là quá lớn. Do đó, sau khi giới hạn không gian tìm kiếm thì số phép thử còn lại cũng khó có thể thực hiện vét cạn. Hệ thống FL trình bày trong khoá luận cũng không nằm ngoại lệ.
@@ -41,12 +35,6 @@ Về mặt thời gian thực hiện, STMB cũng thể hiện tốc độ vượ
 Sau khi khảo sát cả hai phương pháp tổng hợp tham số của máy chủ, nghiên cứu chỉ ra rằng, việc lấy trung bình trọng số giúp hệ thống có khả năng chịu được việc mất cập nhật, nhưng không đảm bảo việc hội tụ. Trái lại, việc lấy trung bình đạo hàm giúp hệ thống đảm bảo sự hội tụ nhưng tiêu tốn nhiều chi phí truyền tin hơn. Để phù hợp hơn với giới hạn về chi phí giao tiếp và lưu trữ, khoá luận này tổng hợp trọng số toàn cục bằng phương pháp lấy trung bình trọng số.
 
 *Nguồn: Báo cáo sinh viên trong dự án fl-ml trên GitHub, 2022; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Quét sáu hợp đồng, ba cảnh báo, không cái nào nguy hiểm · GD-09 (văn thật)
-
-Hình là kết quả khi thực hiện phân tích với công cụ Slither. Kết quả phân tích cho thấy số contract thực hiện quét là 6 với 40 bộ nhận diện và có 3 vấn đề được tìm thấy. Các vấn đề quét được là cảnh báo lỗ hổng Reentrancy, tuy nhiên cảnh báo này không ảnh hướng đến bảo mật của contract.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Dữ liệu lệch nên chỉ số từng máy giảm mạnh · CN-05 (văn thật)
 
@@ -96,12 +84,6 @@ Sau khi phân tích tổng chi phí theo từng vùng ở mục trên, chúng ta
 
 *Nguồn: Báo cáo sinh viên trong dự án lab-01-regression trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Dữ liệu càng lớn thì xử lý càng lâu · GD-09 (văn thật)
-
-Sau khi thực hiện đánh giá thời gian, nhóm tác giả đã tổng hợp kết quả như ở bảng. Theo như kết quả tổng hợp được, nhóm tác giả nhận xét rằng với dữ liệu đầu vào càng nhiều (kích thước lớn) thì thời gian xử lí càng lâu.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
-
 ### Chính xác 74% và chạy thật còn chậm · GD-09 (văn thật)
 
 Sử dụng thuật toán KMeans vẫn chưa mang lại độ chính xác cao, chỉ ở mức 74%. Kèm theo đó, tập dữ liệu NSL-KDD đã cũ và khó có thể nhận biết được các hình thức tấn công mới. Khả năng hoạt động thực tế khi máy chủ dự đoán dùng Python vẫn còn khá chậm.
@@ -137,12 +119,6 @@ Chi phí y tế sẽ tăng dần đều theo số tuổi của người bệnh d
 Lưu ý: Theo bài báo, nhóm chia tín hiệu giọng nói thành các phần 200ms với 10ms chồng lên nhau. Đối với mỗi đoạn, SincNet thực hiện dự đoán trên bộ dữ liệu người nói. Để tính toán tỷ lệ lỗi phân loại này, nhóm lấy trung bình các dự đoán và đối với mỗi câu, nhóm chọn người nói có xác suất trung bình cao nhất.
 
 *Nguồn: Báo cáo sinh viên trong dự án hcmus-recognition-presentation trên GitHub, 2021; MIT. Môi trường: đại học, nghiên cứu.*
-
-### Hàm nào xử lý chậm nhất, vì sao · GD-09 (văn thật)
-
-Hàm có tốc độ xử lí chậm nhất là hàm createCampaign (với chiến dịch gây quỹ có nhiều giai đoạn giải ngân). Do hàm này có tham số đầu vào tương đối nhiều và phần mã xử lí phức tạp hơn nên thời gian hoàn tất lâu hơn những hàm khác.
-
-*Nguồn: Báo cáo sinh viên trong dự án crowdfunding-dapp trên GitHub, 2020; MIT. Môi trường: đại học, nghiên cứu.*
 
 ### Chia hai loại máy thì sát thực tế hơn · GD-09 (văn thật)
 
