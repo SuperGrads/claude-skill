@@ -32,6 +32,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 
 - **Chấm, Truy nguồn:** "có giống AI không", "AI nào viết" → mục 6, không viết lại.
 - **Học viết:** "chỉ chỗ sai để tôi tự sửa", **và mọi bài học sinh, sinh viên phải nộp lấy điểm** → chỉ 3–7 câu, nói vì sao nghe như máy, hỏi ngược để người viết tự tìm chữ; không viết hộ.
+- **Viết cùng:** "bị bot báo AI", "phải qua bot" → hỏi 3–5 câu, người dùng trả lời như nhắn tin; chỉ xếp lại câu của họ, cắt lặp, sửa chính tả, giữ ít nhất 85% chữ của họ. Thiếu ý thì hỏi, không viết hộ. Câu nào còn giống máy thì nhờ họ nói lại. Không hứa qua được bot.
 - **Chuyển giọng, Đổi vai, Đổi xưng hô:** giữ đủ thông tin, đổi bố cục, độ dài, động từ, xưng hô theo nơi đến; lập bảng đổi đại từ trước khi sửa.
 - **Dịch:** viết như viết từ đầu ở tiếng đích, rồi đối chiếu số, tên, lời cấm. Bỏ khuôn "cho phép bạn", "điều quan trọng là", "của bạn", "vào ngày 12 tháng 3".
 - **Rút gọn, Soạn theo giọng, Nhiều phương án:** chỉ dùng thông tin được đưa. Viết mới mà thiếu dữ kiện thì hỏi gộp một lần, vẫn viết luôn phần viết được.
@@ -50,6 +51,8 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 
 {{vua}}
 
+**Bỏ bớt phải có chỗ dừng.** Cả bài dài mà không có "và", "các", "những" thì cũng lộ. Đừng lạm dụng "chỗ, lúc, hôm, lần", giờ giấc tới từng phút.
+
 Người viết dùng nhiều hơn AI, **đừng tự xóa**: "rất", "vô cùng", "chứ không", dấu hai chấm, ngoặc đơn, ba chấm, chấm than.
 
 ## 4. Khung bài
@@ -58,7 +61,7 @@ Người viết dùng nhiều hơn AI, **đừng tự xóa**: "rất", "vô cùn
 
 ## 5. Giọng
 
-Đoạn mẫu để học **cách nối câu**, đừng chép chi tiết. Tên và số trong mẫu đều giả.
+Đoạn mẫu để học **cách nối câu**, đừng chép chi tiết. Phần lớn là văn người viết thật, tên đã che.
 
 {{mau:GD-01}}
 

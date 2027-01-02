@@ -1,0 +1,58 @@
+{
+ "ghi_chu": "Bài do AI viết theo luật của từng bản skill, để bot trong scripts/day_bot.py học và chấm. Chỉ nối thêm bản mới vào cuối, không sửa bản cũ. Nhân vật, con số đều giả.",
+ "ban": [
+  {
+   "phien_ban": "4.5.0",
+   "bai": [
+    {
+     "loai": "de-an-thuyet-minh",
+     "chu": "Theo dự tính thì quán sẽ hòa vốn ở tháng thứ 9 với điều kiện mỗi ngày bán được khoảng 70 ly. Con số này được lấy từ việc khảo sát hai quán trên cùng tuyến đường (đếm trong 3 ngày thường và 1 ngày Chủ nhật) nên cũng chỉ mang tính chất tham khảo. Trong các khoản chi thì tiền thuê nhà là khoản có khả năng vượt nhiều nhất do chủ nhà chỉ ký hợp đồng theo từng năm. Trường hợp đến tháng thứ 6 mà số lượng bán ra vẫn dưới 50 ly/ngày thì quán sẽ bỏ ca tối và chỉ giữ lại 1 nhân viên, khi đó mỗi tháng lỗ khoảng 6 triệu đồng (thay vì 15 triệu) và khoản dự phòng vẫn đủ để duy trì thêm khoảng nửa năm nữa."
+    },
+    {
+     "loai": "sang-kien",
+     "chu": "Qua việc chấm bài của học sinh, tôi nhận thấy có nhiều bài viết chỉ dừng lại ở việc kể sự việc mà chưa nêu được suy nghĩ của bản thân. Ban đầu tôi nghĩ là do các em ngồi gần nhau nên chép bài của nhau, nhưng khi xem lại sơ đồ lớp thì những em này ngồi ở các vị trí khác nhau. Khi được hỏi, các em đều cho biết là không hiểu thế nào là \"nêu suy nghĩ\" và sợ viết sai ý của cô. Tôi đã thống kê bài làm của hai lớp 7 và thấy có 31/74 bài mắc phải lỗi này. Chính vì vậy tôi chọn sáng kiến này, tuy nhiên chỉ đi sâu vào việc giúp học sinh viết phần nêu suy nghĩ chứ không bàn đến các phần khác của bài văn."
+    },
+    {
+     "loai": "giao-an",
+     "chu": "GV viết lên bảng 2 câu: \"Nó khóc.\" và \"Nó khóc thút thít từ ngoài cổng vào.\", sau đó yêu cầu HS cho biết câu nào giúp ta hình dung về đứa bé rõ hơn. Thông thường các em sẽ chọn câu thứ hai nhưng khi GV hỏi vì sao thì nhiều em không trả lời được. Lúc này GV nên dành thời gian cho các em suy nghĩ (khoảng 10 giây), nếu vẫn chưa có em nào trả lời thì gợi ý: \"Các em thử bỏ từ thút thít đi xem còn hình dung được gì không?\". Hoạt động này thực hiện trong khoảng 5 phút nhằm giúp HS nhận ra vai trò của các chi tiết, chưa yêu cầu các em gọi tên biện pháp."
+    },
+    {
+     "loai": "do-an-cntt",
+     "chu": "Ban đầu chức năng trả sách được thiết kế khá đơn giản, chỉ thay đổi trạng thái của phiếu mượn. Tuy nhiên trong quá trình chạy thử phát sinh trường hợp học sinh làm mất sách và mua cuốn khác để đền, nếu sửa trực tiếp mã sách trong phiếu mượn thì toàn bộ lịch sử của cuốn sách cũ sẽ bị mất và khi kiểm kê không thể biết được cuốn đó mất từ khi nào. Do đó em đã tách riêng ra một bảng đền sách, phiếu mượn cũ sẽ được đóng lại với lý do \"mất\" và cuốn sách mới được nhập kho với một mã khác. Cách làm này khiến cho cô thủ thư phải thực hiện thêm một bước nhưng bù lại số liệu kiểm kê cuối năm sẽ khớp với thực tế."
+    },
+    {
+     "loai": "tin-bai-bao",
+     "chu": "Trong suốt mười ngày qua, hơn 200 hộ dân ở thôn 3 và thôn 5 (xã An Phú) phải mua nước bình về để nấu ăn do máy bơm của trạm cấp nước xã bị cháy từ ngày 2/12. Nhiều gia đình cho biết họ không hề nhận được thông báo nào trước khi trạm ngừng cấp nước. Chị Hoa (34 tuổi, ở thôn 5) có con nhỏ nên ngày nào cũng phải sang thôn 2 để xin nước giếng về sử dụng. Trao đổi về vấn đề này, ông Lê Văn Bình, Phó chủ tịch UBND xã cho biết máy bơm thay thế đã được đưa về trạm vào chiều 12/12 và sẽ được lắp đặt xong ngay trong đêm. Xã cũng đang xem xét hỗ trợ tiền mua nước bình cho những hộ nghèo, tuy nhiên mức hỗ trợ cụ thể thì chưa thống nhất."
+    },
+    {
+     "loai": "bai-dang",
+     "chu": "Các bác nào đang chạy biến tần trung thế mà phòng không có điều hòa thì nhớ kiểm tra giúp cái lưới lọc nhé. Bên em nửa tháng nay bị nhảy quá nhiệt tới 5 lần rồi, lần nào mọi người cũng nghĩ là do tải nên cứ giảm tải, chạy được một buổi thì nó lại nhảy tiếp. Sau có một bác thợ lâu năm bảo mở lưới lọc ra xem thử thì mới biết là bụi bám đầy, vệ sinh xong lắp lại thì nhiệt độ giảm được 7 độ luôn. Thật ra trong lịch bảo dưỡng cũng có mục vệ sinh lưới lọc nhưng lại là 3 tháng 1 lần, mà mùa này thì chỉ 2 tuần là bít hết rồi... Các bác thường bao lâu thì vệ sinh một lần ạ?"
+    },
+    {
+     "loai": "bao-cao-su-co",
+     "chu": "Ngày 12/3 đã tiến hành đo cách điện cuộn dây bằng mê gôm 1.000 V (nhiệt độ môi trường 31 °C), kết quả: pha A và pha B đều trên 500 MΩ, pha C đạt 38 MΩ. Giá trị của pha C vẫn nằm trong giới hạn cho phép vận hành nhưng đã giảm rất nhiều so với lần đo tháng 9 (420 MΩ), các pha còn lại không có thay đổi. Sau khi thực hiện sấy 8 giờ và đo lại thì cách điện pha C tăng lên 260 MΩ, do đó nguyên nhân chủ yếu là do cuộn dây bị ẩm, nhiều khả năng ẩm xâm nhập qua hộp đấu dây do gioăng nắp hộp đã bị chai cứng. Đã thay thế gioăng mới. Kiến nghị: kiểm tra lại cách điện sau 1 tháng, trường hợp pha C giảm xuống dưới 100 MΩ thì đưa động cơ ra kiểm tra các đầu cốt trước mùa mưa."
+    },
+    {
+     "loai": "bao-cao-cong-tac",
+     "chu": "Tính đến cuối học kỳ I, tổng số học sinh toàn trường là 412 em, giảm 6 em so với đầu năm học (trong đó chuyển trường 4 em, bỏ học 2 em thuộc các lớp 9B và 9C). Đối với những học sinh bỏ học, nhà trường đã 3 lần cử giáo viên đến gia đình vận động, kết quả có 1 em đồng ý đi học lại từ học kỳ II, em còn lại đã đi làm xa. Tỷ lệ học sinh có điểm môn Toán dưới trung bình là 23%, tăng 5% so với cùng kỳ và chủ yếu tập trung ở khối 6. Nguyên nhân là do giáo viên dạy Toán khối 6 nghỉ thai sản từ tháng 10 nên các giáo viên trong tổ phải thay nhau dạy. Từ tháng 02/2027 nhà trường sẽ bố trí 01 giáo viên hợp đồng để dạy ổn định cho hai lớp 6."
+    },
+    {
+     "loai": "phap-ly",
+     "chu": "Bên A thừa nhận việc giao hàng chậm 12 ngày so với thời hạn quy định trong hợp đồng. Tuy nhiên trong số này có 5 ngày chậm là do bên B thay đổi quy cách tem nhãn (theo thư ngày 03/9 được gửi kèm văn bản này), 7 ngày còn lại là do bên A không bố trí đủ nhân công và bên A xin chịu trách nhiệm đối với phần này. Vì vậy, bên A đề nghị chỉ tính tiền phạt đối với 7 ngày chậm, tương ứng với số tiền là 21.000.000 đồng và được khấu trừ vào đợt thanh toán cuối cùng. Riêng đối với yêu cầu bồi thường thiệt hại do mất khách hàng mà bên B nêu trong thư, bên A không đồng ý do đến nay bên B chưa cung cấp được các tài liệu để chứng minh thiệt hại này."
+    },
+    {
+     "loai": "nhan-xet-phu-huynh",
+     "chu": "Em chào chị Hoa ạ, em là Lan, giáo viên chủ nhiệm lớp của cháu Nam. Tuần vừa rồi cháu Nam đi học muộn 3 buổi và có 2 buổi cháu không làm bài tập Toán, trong khi trước đây cháu rất chăm chỉ nên em thấy hơi lo. Em đã hỏi riêng thì cháu nói là dạo này hay thức khuya, nhưng em hỏi thức làm gì thì cháu không chịu nói ạ. Chuyện này em chỉ nhắn riêng với chị chứ chưa thông báo lên nhóm lớp. Không biết ở nhà cháu có chuyện gì không ạ? Tối nay hoặc trưa mai nếu chị rảnh thì gọi lại cho em để chị em mình cùng trao đổi thêm nhé. Em cảm ơn chị!"
+    },
+    {
+     "loai": "email-noi-bo",
+     "chu": "Em gửi anh Tuấn báo cáo các công việc trong tuần: Đơn hàng Hải Long đã giao đủ vào thứ Tư, khách hàng đã ký nhận và không có ý kiến gì thêm. Đơn hàng Minh Phát bị chậm tiến độ do xưởng thiếu vật tư từ ngày 5 nhưng đến hôm qua em mới nhận được thông tin, việc này là do em chưa chủ động hỏi lại xưởng, em xin rút kinh nghiệm ạ. Em đã liên hệ với khách hàng để xin lùi thời gian giao sang thứ Ba tuần sau và được khách đồng ý (chị Lan có nhắc nếu còn chậm nữa sẽ trừ tiền). Kế hoạch tuần tới em sẽ tập trung theo dõi đơn Minh Phát, còn bảng giá mới em xin phép được gửi anh vào ngày 25 ạ."
+    },
+    {
+     "loai": "don-tu-cv",
+     "chu": "Qua tin tuyển dụng, tôi được biết quý công ty đang cần tuyển kỹ thuật viên bảo trì với công việc chủ yếu là các máy đóng gói. Tôi đã có 3 năm kinh nghiệm phụ trách bảo trì 7 máy đóng gói tại một xưởng sản xuất bánh, đây là những dòng máy chạy cam cơ đời cũ nên tôi thường xuyên phải tự gia công các chi tiết khi không mua được phụ tùng thay thế. Đối với các dòng máy sử dụng servo thì tôi chưa có nhiều kinh nghiệm, tuy nhiên tháng 8 vừa qua tôi đã tham gia một khóa học ngắn hạn và hiện tại đã có thể đọc được các mã lỗi, riêng phần hiệu chỉnh thì thời gian đầu tôi mong được sự hướng dẫn của các anh chị đi trước. Tôi có thể bắt đầu làm việc từ ngày 01/02 và sẵn sàng làm ca đêm."
+    }
+   ]
+  }
+ ]
+}

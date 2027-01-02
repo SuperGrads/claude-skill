@@ -1,8 +1,8 @@
-# Kho đoạn mẫu của humanizer-tieng-viet 4.4.0
+# Kho đoạn mẫu của humanizer-tieng-viet 4.7.0
 
 > Đặt file này cạnh `humanizer-tieng-viet-gon.md` hoặc `humanizer-tieng-viet-mot-file.md`. Trước khi viết hay sửa sâu một văn bản, tìm đúng phần **LOẠI: mã** rồi đọc phần đó. Bản này không kèm script.
 
-# Mục lục: 33 loại văn bản, 1.915 đoạn
+# Mục lục: 33 loại văn bản, 1.929 đoạn
 
 Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ.
 
@@ -12,7 +12,8 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 2. Xem **Cần có trong tay** trước. Người dùng chưa cho thì hỏi gộp một lần, và vẫn viết luôn phần viết được; chỗ thiếu để `[cần bổ sung: …]`.
 3. Đọc đoạn mẫu để học cách nối câu, chỗ nói kỹ, chỗ dừng. Không chép tên, số, tình tiết, câu mở bài. Khung câu là cách đi, mỗi trang dùng một hai khung là vừa.
    Mẫu có nhiều con số vì người viết có sẵn. Bài của người dùng không có số thì kể bằng việc nhìn thấy được, **đừng thêm số cho giống mẫu**. Câu "chưa kết luận được", "có thể cao hơn thực tế" cũng chỉ viết khi đúng là vậy.
-4. Đoạn ghi *(văn thật)* có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
+4. **Câu chữ chỉ học từ đoạn ghi *(văn thật)*.** Đoạn không ghi là do AI soạn, chỉ để xem bố cục; bắt chước nó thì bài ra mang tật của AI. `kho.py` đã cất sẵn các đoạn này, cần xem thì thêm `--mau-ai`.
+   Văn thật có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
 5. **Kho riêng của người dùng đứng trên kho này** (`kho-rieng.md`, cách thêm: `ho-so-giong.md`).
 
 ## Theo loại văn bản
@@ -55,7 +56,7 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 ## Văn thật theo môi trường
 
-Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.766 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
+Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.780 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
 
 - Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy nhiệt điện"`. Sau `--ve` là tên nơi, gọi như ngoài đời cũng được, hoặc vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi giọng của loại ấy một đoạn.
 - Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất, đoạn mang mã giọng của loại ấy (dòng **Giọng** đầu file loại) đọc trước. Đừng đọc cả file.
@@ -65,19 +66,19 @@ Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.76
 |---|---|---|
 | đại học, nghiên cứu | 213 | `do-an-cntt` 27, `luan-van-ket-qua` 27, `luan-van-mo-dau` 24, `bai-bao-khoa-hoc` 21, `do-an-ky-thuat` 20, `luan-van-ket-luan` 14 |
 | công nghệ thông tin | 210 | `email-noi-bo` 82, `bai-dang` 32, `bao-cao-su-co` 25, `tieng-anh-mau` 14, `huong-dan-quy-trinh` 13, `thu-khach` 8 |
-| trường học | 127 | `giao-an` 19, `nhan-xet-phu-huynh` 18, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `sang-kien` 11 |
-| nông nghiệp, nông thôn | 91 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `bien-ban` 5, `cong-van-thong-bao` 4 |
+| trường học | 128 | `giao-an` 19, `nhan-xet-phu-huynh` 18, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `sang-kien` 11 |
+| nông nghiệp, nông thôn | 97 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `tin-bai-bao` 6, `bien-ban` 5 |
 | điện lực, năng lượng | 89 | `huong-dan-quy-trinh` 21, `bien-ban` 17, `bao-cao-cong-tac` 9, `do-an-ky-thuat` 9, `de-an-thuyet-minh` 8, `bao-cao-khao-sat` 6 |
 | cộng đồng mạng | 82 | `bai-dang` 26, `email-noi-bo` 26, `tieng-anh-mau` 21, `tieu-luan-thu-hoach` 8, `bao-cao-thuc-tap` 1 |
-| bệnh viện, y tế | 78 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `bien-ban` 4 |
+| bệnh viện, y tế | 80 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `bien-ban` 4 |
 | gia đình, đời sống | 71 | `bai-dang` 44, `huong-dan-quy-trinh` 10, `don-tu-cv` 9, `phat-bieu` 5, `bao-cao-khao-sat` 1, `bao-cao-thuc-tap` 1 |
 | doanh nghiệp, thương mại | 70 | `tai-chinh-ke-toan` 17, `bao-cao-cong-tac` 8, `luan-van-tong-quan` 8, `bien-ban` 7, `bao-cao-thuc-tap` 6, `to-trinh-ke-hoach` 6 |
-| thuế, hải quan | 62 | `thu-khach` 34, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 5, `don-tu-cv` 5, `phap-ly` 5, `tai-chinh-ke-toan` 4 |
+| thuế, hải quan | 63 | `thu-khach` 34, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 5, `don-tu-cv` 5, `phap-ly` 5, `tai-chinh-ke-toan` 4 |
 | xây dựng, nhà đất | 58 | `huong-dan-quy-trinh` 12, `bien-ban` 8, `cong-van-thong-bao` 8, `bao-cao-cong-tac` 7, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 5 |
+| xã, phường, thôn | 57 | `bao-cao-khao-sat` 12, `phap-ly` 11, `huong-dan-quy-trinh` 8, `phat-bieu` 8, `kiem-diem-chi-bo` 4, `tuyen-dung-nhan-su` 4 |
 | nhà máy, an toàn lao động | 56 | `bao-cao-su-co` 16, `bao-cao-khao-sat` 14, `cong-van-thong-bao` 5, `huong-dan-quy-trinh` 5, `bien-ban` 4, `de-an-thuyet-minh` 4 |
+| cơ quan nhà nước | 55 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `tuyen-dung-nhan-su` 7, `bien-ban` 6, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
 | giao thông, vận tải | 55 | `tieng-anh-mau` 18, `bao-cao-su-co` 7, `bien-ban` 7, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 4, `de-an-thuyet-minh` 4 |
-| xã, phường, thôn | 55 | `bao-cao-khao-sat` 12, `phap-ly` 11, `huong-dan-quy-trinh` 8, `phat-bieu` 8, `kiem-diem-chi-bo` 4, `bao-cao-cong-tac` 3 |
-| cơ quan nhà nước | 53 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `bien-ban` 6, `tuyen-dung-nhan-su` 5, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
 | lao động, bảo hiểm | 52 | `thu-khach` 10, `bao-cao-khao-sat` 7, `cong-van-thong-bao` 7, `huong-dan-quy-trinh` 7, `tuyen-dung-nhan-su` 5, `kiem-diem-chi-bo` 3 |
 | văn hóa, du lịch, thể thao | 48 | `bai-dang` 13, `de-an-thuyet-minh` 7, `bao-cao-cong-tac` 5, `to-trinh-ke-hoach` 5, `bao-cao-khao-sat` 4, `tin-bai-bao` 4 |
 | môi trường, thiên tai | 47 | `bao-cao-khao-sat` 12, `bao-cao-su-co` 12, `de-an-thuyet-minh` 6, `cong-van-thong-bao` 3, `huong-dan-quy-trinh` 3, `bao-cao-cong-tac` 2 |
@@ -108,7 +109,7 @@ Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.76
 
 ## Nguồn
 
-- **1.791 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, tổ chức Đảng, đoàn thể, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ, Điều 8 Nghị định 17/2023/NĐ-CP). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
+- **1.805 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, tổ chức Đảng, đoàn thể, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ, Điều 8 Nghị định 17/2023/NĐ-CP). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
 - **124 đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
 - Văn có bản quyền mà tác giả chưa cho phép thì kho không chép: đa số luận văn, bài báo, bài đăng cá nhân, văn bản nội bộ công ty. Muốn AI học từ những bài ấy thì thêm bài của chính mình vào kho riêng.
 
@@ -144,33 +145,7 @@ Bảng kết quả thật, điều kiện thí nghiệm, số lần lặp, kết
 
 ## Đoạn mẫu
 
-### Tóm tắt, ngành kỹ thuật
-
-Bài báo trình bày phương pháp dự báo nhiệt độ ổ đỡ quạt gió trước 30 phút. Số liệu dùng trong bài được ghi cách nhau 10 phút trong 14 tháng vận hành tại một nhà máy, gồm bốn tín hiệu có sẵn trên hệ thống điều khiển là dòng động cơ, độ mở cánh hướng, nhiệt độ gió vào và nhiệt độ ổ hiện tại. Sai số trung bình trên hai tháng số liệu để riêng là 0,8 °C, lớn nhất 4,1 °C và rơi vào các lần khởi động. Ở những giai đoạn máy chạy ổn định, phép ngoại suy tuyến tính cho kết quả gần tương đương, vì vậy phương pháp đề xuất chủ yếu có ích khi tải thay đổi nhanh.
-
-*Để ý: tác giả nói luôn lúc nào phương pháp của mình không hơn cách cũ.*
-
-### Tóm tắt có cấu trúc, ngành y tế, xã hội
-
-Đối tượng và phương pháp: Nghiên cứu cắt ngang trên 412 học sinh lớp 6 đến lớp 9 của hai trường, đo chiều cao, cân nặng và hỏi giờ đi ngủ, giờ dậy trong tháng 10/2025. Kết quả: 27,4% học sinh ngủ dưới 7 giờ mỗi đêm, tăng theo khối lớp và cao nhất ở lớp 9 (38,1%). Lý do được nêu nhiều nhất là làm bài tập (52%), tiếp theo là dùng điện thoại (31%). Không thấy khác biệt về cân nặng giữa hai nhóm ngủ dưới và trên 7 giờ (p = 0,32). Kết luận: Tình trạng ngủ ít tập trung ở lớp 9; nghiên cứu chưa đo lượng bài tập nên chưa xác định được phần nào là do nhà trường.
-
-### Vật liệu và phương pháp
-
-Mẫu đất được lấy ở độ sâu 0–20 cm tại 12 điểm, mỗi điểm lấy năm vị trí theo đường chéo rồi trộn đều thành một mẫu. Đất được phơi khô trong bóng râm, nhặt bỏ rễ cây và đá, nghiền và rây qua rây 2 mm. Độ ẩm xác định bằng phương pháp sấy ở 105 °C đến khối lượng không đổi. Mỗi mẫu phân tích ba lần, kết quả trong bảng 1 là giá trị trung bình; điểm số 7 bị ngập trong đợt lấy mẫu thứ hai nên chỉ có số liệu của đợt đầu.
-
-### Bàn luận về chỗ không khớp
-
-Điện áp đo được thấp hơn kết quả mô phỏng từ 3% đến 5%, tải càng lớn thì chênh lệch càng nhiều. Nguyên nhân chủ yếu là mô phỏng coi cuộn cảm là lý tưởng, trong khi cuộn dây quấn tại phòng thí nghiệm có điện trở 0,4 Ω; khi đưa giá trị này vào mô hình, chênh lệch giảm còn dưới 1,5%. Phần còn lại có thể do điện trở tiếp xúc ở các đầu nối, vì số đo thay đổi sau mỗi lần siết lại ốc. Tuy nhiên mức thay đổi không lặp lại giữa các lần thử nên chúng tôi chưa khẳng định được.
-
-### Tóm tắt, ngành khoa học xã hội
-
-Bài viết khảo sát 186 nhan đề do học sinh lớp 8 và lớp 9 tự đặt cho bài văn của mình. Có 104 nhan đề lặp lại đề bài, 47 nhan đề lấy từ một câu trong tác phẩm, còn lại 35 nhan đề do các em tự nghĩ. Điểm bài viết của ba nhóm không khác nhau nhiều. Tuy nhiên phần mở bài của nhóm thứ ba ngắn hơn và vào vấn đề nhanh hơn, do đó chúng tôi đề xuất đưa việc đặt nhan đề vào tiết dạy viết mở bài, và lưu ý không nên chấm điểm riêng cho nhan đề.
-
-### Kết quả và giới hạn của mẫu · CN-05, GD-09
-
-Nghiên cứu này hỏi 312 hộ ở hai xã về cách xử lý rác sinh hoạt; 61% trả lời chưa từng phân loại tại nguồn. Tỷ lệ ấy có thể liên quan tới việc hai xã chưa có điểm thu gom rác tái chế, hộ có phân loại thì đến lúc đổ cũng dồn chung một xe, nhưng chúng tôi chưa kiểm chứng được vì bảng hỏi không có câu nào về cách thu gom. Mẫu cũng lệch về nhóm lớn tuổi. Chủ hộ trên 50 tuổi chiếm 68%, do phần lớn người trẻ đi làm xa vào thời điểm khảo sát. Kết quả vì vậy chỉ nên đọc như ảnh chụp hai xã trong tháng 3, chưa đủ để nói cho cả tỉnh.
-
-*Để ý: ba câu cuối nói vì sao chưa được đem con số này đi nói rộng hơn.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -244,29 +219,7 @@ Chuyện thật, của ai, hôm nào. Người viết nghĩ gì, nghiêng về �
 
 ## Đoạn mẫu
 
-### Tự sự · DS-01, DS-07
-
-Cái đài của bố mình hỏng hai năm nay, lần nào dọn nhà mẹ cũng định bỏ, bố bảo cứ để đó. Tuần trước rảnh, mình mở ra xem thì chỉ đứt một sợi dây ở chân công tắc, hàn năm phút là kêu. Bố ngồi nghe hết bản tin sáu giờ, tắt đi, bảo dạo này họ đọc nhanh quá. Cái đài lại lên nóc tủ, nhưng thỉnh thoảng đi làm về mình thấy nó đổi chỗ, chắc ban ngày bố vẫn mở mà không nói, còn mẹ không nhắc chuyện vứt nữa. Mình kể cho mấy đứa cùng phòng. Đứa nào cũng bảo để về nhà tìm xem bố mẹ còn giữ cái gì hỏng mà không chịu vứt.
-
-### Nêu ý kiến
-
-Tôi không ủng hộ cấm hẳn điện thoại trong trường, nhưng tôi hiểu vì sao các thầy cô mệt. Hôm họp phụ huynh, cô chủ nhiệm lớp con tôi mở tủ cho xem số máy thu trong tháng, 23 cái, thu thì phụ huynh gọi đòi, không thu thì các cháu nhắn tin trong giờ. Tôi hỏi con. Nó bảo lớp con đứa nào cũng mang, con không mang thì chẳng nói chuyện được với ai. Trước giờ tôi vẫn nghĩ ở nhà mình cấm là đủ. Tháng này tôi cho con đi học không điện thoại, có hai nhà nữa cùng làm, để xem mấy đứa có chơi với nhau được không. Nhà ai có con lớp 8 muốn làm cùng thì nhắn tôi.
-
-*Để ý: có chỗ nhận mình từng nghĩ sai, và chưa vội nói kết quả.*
-
-### Chia sẻ trong nhóm nghề · KT-07
-
-Anh em nào đang chạy biến tần trung thế ở phòng không có điều hòa thì để ý giùm mình cái lưới lọc. Bên mình nửa tháng nhảy quá nhiệt năm lần. Lần nào cũng đoán tại tải, giảm tải xuống thì chạy được một buổi rồi lại nhảy, đến khi có ông thợ già bảo thử mở lưới ra xem mới thấy bụi bám thành lớp như nỉ, giũ sạch lắp lại thì nhiệt độ tụt hẳn bảy độ. Nói ra cũng ngượng, vì lịch bảo dưỡng có ghi vệ sinh lưới, mà ghi ba tháng một lần, trong khi mùa này hai tuần đã bít. Chỗ anh em bao lâu làm một lần?
-
-### Đánh giá đồ đã dùng · DS-09
-
-Mình dùng nồi này được bốn tháng, nấu ngày hai bữa. Cơm ngon, cái này khỏi bàn. Chỗ dở là lòng nồi xước rất nhanh dù mình toàn dùng muôi gỗ, sang tháng thứ ba thì đáy bắt đầu dính. Gọi bảo hành thì họ nói lớp phủ không tính. Nhà ít người, nấu ngày một bữa thì mua được, còn nấu liên tục như nhà mình thì cộng thêm ba trăm nghìn lấy loại lòng dày.
-
-### Nhận định thị trường · DS-10
-
-Mình vẫn giữ lệnh short từ hôm qua, vào quanh 62, dừng lỗ để trên 64. Hôm trước mình nói 60 sẽ giữ được, sai, giá đi qua trong một cây nến rồi nằm luôn ở dưới. Giờ mình không đoán đáy nữa. Lên lại trên 60 mà đứng được qua đêm thì mình đóng, chưa lên thì cứ để đấy. Bài ghi lại lệnh của mình thôi, đừng ai vào theo.
-
-*Để ý: người có lệnh thì nói một hướng, và nhắc lại lần mình đoán trật.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -341,19 +294,7 @@ Bài mẫu để giáo viên dạy cách viết. Học sinh nhờ viết hộ b�
 
 ## Đoạn mẫu
 
-### Tả con vật, tiểu học · GD-03
-
-Nhà em có con mèo tên là Mun. Nó đen thui, chỉ có bốn cái chân trắng như đi tất. Mun lười lắm, cả ngày nằm trên nóc tủ, ai gọi cũng không xuống, nhưng nghe tiếng mẹ mở tủ lạnh thì có mặt liền. Buổi tối em học bài, nó hay nhảy lên bàn, nằm đè lên đúng quyển vở em đang viết. Em đẩy ra, nó nhìn em một cái rồi lại nằm xuống chỗ cũ. Mẹ bảo nó muốn chơi với em đấy. Em thương Mun, hôm nào đi học về em cũng tìm nó trước.
-
-### Cảm nhận nhân vật, THCS · GD-04, GD-05, GD-06
-
-Lần đầu đọc, em chỉ thấy Dế Mèn đáng ghét. Nó khỏe, nó biết là nó khỏe, nên nghĩ cả xóm phải nể mình. Nhưng đến đoạn Dế Choắt nằm đó mà vẫn khuyên bạn thì em không ghét nổi nữa, vì em nhận ra Dế Mèn lúc ấy cũng sợ, chỉ khác là trước giờ nó không chịu nói. Tác giả để Dế Mèn tự kể chuyện của mình, kể cả chỗ hèn nhất là chui tọt vào hang khi chị Cốc nổi giận. Nếu có người khác kể hộ, chắc em sẽ nghĩ người ấy nói xấu nó. Đằng này nó tự nói ra, nên lời ân hận ở cuối truyện em tin.
-
-### Nghị luận xã hội, THPT · GD-06
-
-Người lớn hay khuyên chúng em phải biết chấp nhận thất bại. Em đồng ý, nhưng em thấy lời khuyên ấy thường đến từ người đã vượt qua được. Với một bạn vừa thi trượt, câu "thất bại là mẹ thành công" chưa giúp được gì, vì lúc đó bạn chưa biết mình sai ở đâu. Em đã hai lần trượt đội tuyển của trường. Lần thứ nhất em buồn một tháng rồi thôi, đến lần thứ hai cô giáo gọi em lên, chữa từng câu, em mới biết mình đọc đề ẩu và luôn bỏ mất vế sau. Như vậy điều dạy em là buổi chữa bài, còn bản thân việc trượt thì chưa dạy được gì. Chấp nhận thất bại, theo em, nên bắt đầu bằng việc tìm một người chịu ngồi xem lại bài cùng mình.
-
-*Để ý: bài đồng ý với đề nhưng chỉ ra chỗ lời khuyên còn thiếu, và chuyện của mình được dùng làm chứng cớ.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -447,16 +388,6 @@ Qua theo dõi của ngành y tế từ năm 1976, đặc biệt là từ năm 19
 
 *Nguồn: Chỉ thị 02/2010/CT-UBND ngày 11/01/2010, UBND tỉnh An Giang.*
 
-### Báo cáo của cơ quan, cấp ủy · HC-02, HC-03, DG-02
-
-Đến ngày 30/11/2026, xã đã giải ngân 14,2 tỷ đồng vốn đầu tư công, bằng 71% kế hoạch, thấp hơn cùng kỳ 6 điểm phần trăm. Phần chậm tập trung ở hai công trình: đường liên thôn 3 – 5 vướng 12 hộ chưa nhận tiền đền bù, và nhà văn hóa thôn 7 phải chọn lại nhà thầu do đơn vị trúng thầu bỏ cuộc từ tháng 8. Ủy ban nhân dân xã đã đối thoại hai lần với 12 hộ nói trên; 9 hộ đồng ý bàn giao mặt bằng trong tháng 12, 3 hộ còn lại đề nghị đo lại diện tích, Phòng Kinh tế đang phối hợp đơn vị đo đạc thực hiện. Nếu bàn giao đúng hẹn, dự kiến đến hết ngày 31/01/2027 giải ngân đạt 92%.
-
-*Để ý: 12 hộ được đếm tới cùng, 9 đồng ý, 3 chưa, ai đang làm việc với 3 hộ ấy.*
-
-### Báo cáo học kỳ của nhà trường · GD-08
-
-Đến cuối học kỳ I, toàn trường có 412 học sinh, giảm 6 em so với đầu năm, trong đó 4 em chuyển trường và 2 em bỏ học (lớp 9B, 9C). Nhà trường đã đến gia đình hai em ba lần; một em đồng ý quay lại từ học kỳ II, em còn lại đã đi làm xa. Tỷ lệ học sinh có điểm Toán dưới trung bình là 23%, cao hơn cùng kỳ 5 điểm phần trăm và tập trung ở khối 6, nguyên nhân chủ yếu do từ tháng 10 giáo viên dạy khối này nghỉ thai sản, tổ Toán phải chia nhau dạy thay. Từ tháng 02/2027, trường bố trí một giáo viên hợp đồng dạy cố định hai lớp 6.
-
 ## AI hay lộ ở đây
 
 - Việc nào cũng "được quan tâm, chỉ đạo quyết liệt", không số nào lệch.
@@ -549,18 +480,6 @@ Tóm lại: Lực lượng giáo viên trong hệ thống trường dạy nghề
 
 *Nguồn: Đề án kèm Quyết định 32/2009/QĐ-UBND ngày 31/12/2009, UBND tỉnh Bạc Liêu.*
 
-### Khảo sát ý kiến phụ huynh
-
-Phiếu được gửi qua Zalo tối thứ Sáu, đến hết Chủ nhật có 214/369 phụ huynh trả lời (58%). Người trả lời phần lớn là mẹ, phụ huynh lớp 6 trả lời nhiều gấp đôi lớp 9, do đó kết quả dưới đây nghiêng về ý kiến của nhóm này. Nội dung được đồng ý nhiều nhất là lùi giờ vào học 15 phút (71%). Về điện thoại, ý kiến chia gần đều: 49% muốn cấm hẳn, 44% đồng ý cho mang nhưng phải gửi vào tủ của lớp. Phần góp ý tự do có 63 người viết, hơn một nửa nói về tình trạng ùn tắc ở cổng trường giờ tan học, nội dung này phiếu chưa hỏi.
-
-*Để ý: điều người ta tự nói ra, ngoài câu hỏi, cũng được ghi lại.*
-
-### Báo cáo thí nghiệm
-
-Nhóm đo điện trở suất của dây constantan bằng cầu một chiều. Lần đo đầu phải bỏ do quên chỉnh không. Năm lần sau cho giá trị từ 0,48 đến 0,51 μΩ.m, trung bình 0,49 μΩ.m, trùng với trị số trong bảng tra. Tuy vậy sai số của phép đo vẫn lớn, chủ yếu do khâu đo đường kính: thước kẹp chỉ đọc được tới 0,02 mm trong khi dây dày 0,4 mm, riêng khoản này đã là 5%, và khi đưa vào công thức còn nhân đôi vì đường kính lấy bình phương. Nếu làm lại, nhóm sẽ đo đường kính bằng pan me tại nhiều điểm trên dây.
-
-*Để ý: kết quả đẹp mà người viết vẫn chỉ ra vì sao chưa nên yên tâm.*
-
 ## AI hay lộ ở đây
 
 - Không nói bao nhiêu người trả lời, không nói ai không trả lời.
@@ -634,25 +553,7 @@ Giờ của từng sự việc, tín hiệu trên màn hình, số đo trước 
 
 ## Đoạn mẫu
 
-### Diễn biến sự cố · KT-01
-
-02 giờ 14 ngày 8/3, băng tải C3 dừng, phòng điều khiển có tín hiệu quá tải động cơ. Lúc đó băng đang chở khoảng 70% tải; khoảng 10 phút trước khi dừng, dòng động cơ dao động từ 82 đến 97 A, bình thường là 78 A. Trực ca ra hiện trường lúc 02 giờ 20, thấy than ùn ở phễu đổ, tang đuôi bám bùn dày khoảng 3 cm. Dọn xong, chạy không tải lúc 03 giờ 05, dòng 41 A, không có tiếng lạ. 03 giờ 30 cấp than trở lại. Thời gian dừng 76 phút, tổ máy không phải giảm tải vì bun-ke còn đủ than.
-
-*Để ý: chưa một chữ nào về nguyên nhân. Phần này chỉ ghi điều thấy và làm.*
-
-### Phân tích nguyên nhân · KT-01, KT-09
-
-Từ ngày 3 đến ngày 17/6, biến tần quạt A dừng năm lần vì quá nhiệt, cả năm lần đều trong khoảng 12 giờ đến 15 giờ, lúc nhiệt độ phòng trên 38 °C. Ban đêm, cùng mức tải 70–75%, máy chạy bình thường, nên tổ loại trừ nguyên nhân quá tải. Đo chênh áp qua lưới lọc được 180 Pa, trong khi lưới sạch chỉ khoảng 60 Pa; vệ sinh lưới xong, nhiệt độ cell giảm 7 °C ở cùng điều kiện. Như vậy lưới bít là nguyên nhân chính. Quạt làm mát có yếu đi hay không thì chưa kết luận được, vì tổ chưa có thiết bị đo lưu lượng. Đề nghị vệ sinh lưới hai tuần một lần trong mùa nóng và mượn thiết bị đo của phân xưởng Nhiệt trong tháng 7.
-
-*Để ý: loại trừ quá tải bằng một chứng cớ (ban đêm cùng tải vẫn chạy), không bằng nhận định.*
-
-### Biên bản kiểm tra thiết bị · KT-05
-
-Đo cách điện cuộn dây ngày 12/3 bằng mê gôm 1.000 V, nhiệt độ 31 °C: pha A và B trên 500 MΩ, pha C 38 MΩ. Trị số pha C vẫn trên mức cho phép vận hành nhưng giảm mạnh so với lần đo tháng 9 (420 MΩ), hai pha kia không đổi. Sấy 8 giờ rồi đo lại, pha C lên 260 MΩ, như vậy phần lớn là do ẩm; ẩm vào nhiều khả năng qua hộp đấu dây, gioăng nắp hộp đã chai. Đã thay gioăng. Đề nghị đo lại sau một tháng, nếu pha C xuống dưới 100 MΩ thì đưa động cơ ra kiểm tra đầu cốt trước mùa mưa.
-
-### Sổ giao ca · KT-02
-
-Ca 3 ngày 11/3: tổ máy mang 520 MW, ổn định. Bơm dầu bôi trơn số 2 vẫn rò nhẹ ở phớt, khoảng 30 giọt một phút, chưa tăng so với hôm qua, ca sau để ý giúp. Quạt làm mát tủ điều khiển số 4 đã thay lúc 23 giờ, chạy êm. Cảm biến mức bình ngưng có hai lần nhảy số rồi tự về, nghi lỏng đầu dây, chưa siết vì đang vận hành; đã báo tổ C&I sáng mai xem. Chìa khóa phòng ắc quy anh Dũng đang giữ.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -724,25 +625,7 @@ Nhật ký thực tập. Tên máy, tên phần mềm, số lượng việc đã
 
 ## Đoạn mẫu
 
-### Giới thiệu nơi thực tập
-
-Xưởng có 46 người, chia làm ba tổ là tiện, hàn và lắp ráp. Em được phân về tổ lắp ráp, do anh Toàn hướng dẫn. Công ty làm băng tải cho các nhà máy gạo và thức ăn chăn nuôi, mỗi đơn hàng một kích thước khác nhau nên gần như không có sản phẩm nào lắp giống hệt sản phẩm trước. Vì vậy bản vẽ thường chỉ ghi các kích thước chính, còn khe hở và độ căng băng được thợ chỉnh tại chỗ và ghi lại vào sổ của tổ.
-
-*Để ý: phần giới thiệu giải thích được vì sao tổ làm việc như vậy.*
-
-### Kể một việc đã làm
-
-Hai tuần đầu công việc của em chủ yếu là chuẩn bị vật tư và siết bu lông. Đến tuần thứ ba, em được giao căn chỉnh con lăn cho một băng tải dài 12 m. Em căn theo thước, nhưng khi chạy thử băng lệch sang trái, chỉnh lại hai lần vẫn không hết. Anh Toàn hỏi em đã kiểm tra khung chưa. Đo lại mới biết khung vênh 4 mm ở đoạn giữa, con lăn căn thẳng theo khung nên băng chạy lệch. Sau khi kê lại khung, băng chạy đúng tâm. Qua việc này em rút ra là phải kiểm tra phần đỡ trước khi căn chỉnh chi tiết lắp trên nó.
-
-*Để ý: người hướng dẫn chỉ hỏi một câu, em tự tìm ra. Bài học nói bằng đúng việc vừa làm.*
-
-### Đối chiếu với kiến thức ở trường
-
-Khi học ở trường, em chọn động cơ bằng cách tính công suất rồi nhân hệ số an toàn. Ở công ty, kỹ sư thiết kế cũng tính như vậy nhưng trước khi chốt còn xem trong kho có sẵn loại nào. Có đơn hàng tính ra 1,8 kW, theo sách sẽ chọn 2,2 kW, nhưng cuối cùng xưởng lắp động cơ 3 kW vì trong kho còn ba cái và khách cần trong tuần. Em hỏi thì được giải thích là dùng dư công suất tốn ít hơn tiền phạt chậm giao hàng.
-
-### Tự đánh giá
-
-Sau tám tuần, em tự lắp và căn chỉnh được một băng tải ngắn. Phần chưa làm được là đọc bản vẽ điều khiển, em vẫn phải hỏi các anh tổ điện. Em cũng còn chậm: một cụm gối đỡ thợ lắp khoảng 25 phút, em mất hơn một giờ. Trong phiếu nhận xét, anh Toàn góp ý là em hay hỏi nhưng ít ghi chép nên có việc phải hỏi lại, em thấy góp ý này đúng và từ tuần thứ năm đã mang theo sổ.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -818,19 +701,7 @@ Ghi chép thô của cuộc họp, ai có mặt, ai phản đối, số phiếu.
 
 ## Đoạn mẫu
 
-### Họp tổ chuyên môn · HC-07, DN-07
-
-Cô Vân nêu: lớp 8C có 9 em chưa nộp phiếu đọc sách, trong đó 4 em nói không mượn được sách vì thư viện hết. Thầy Lộc cho biết thư viện chỉ có 12 cuốn, đề nghị đổi sang truyện có trong sách giáo khoa. Cô Vân không đồng ý, vì các lớp khác đã làm gần xong, đổi thì thiệt cho các em đã đọc. Tổ trưởng kết luận: giữ nguyên yêu cầu, gia hạn cho lớp 8C tới thứ Sáu 15/01; thầy Lộc và cô Thúy cho lớp mượn 5 cuốn sách cá nhân, giao trước thứ Tư. Cả tổ nhất trí.
-
-*Để ý: có người đề nghị, có người không chịu, kết luận nghiêng về một bên nhưng gỡ được chỗ vướng.*
-
-### Sinh hoạt chi bộ · DG-03
-
-Đồng chí Hương đề nghị làm rõ vì sao chỉ tiêu kết nạp năm nay là 2, đến nay mới được 1. Đồng chí bí thư giải trình: quần chúng thứ hai đã học lớp cảm tình Đảng, nhưng hồ sơ thẩm tra ở quê chậm, đến 20/11 chưa có xác nhận. Đồng chí Tâm cho rằng chi bộ gửi hồ sơ muộn, tháng 8 mới gửi, nên không thể nói là do địa phương. Đồng chí bí thư tiếp thu ý kiến này. Chi bộ biểu quyết chuyển chỉ tiêu còn lại sang quý I năm 2027, kết quả 11/11 đồng chí nhất trí.
-
-### Nghiệm thu thiết bị · KT-05
-
-Hai bên chạy thử từ 8 giờ 30 đến 10 giờ, bơm làm việc liên tục, dòng 68 đến 71 A, độ rung đo tại gối đỡ phía khớp nối 2,1 mm/s. Còn hai điểm chưa đạt: sơn thân tủ bị xước một đoạn 20 cm do vận chuyển, tài liệu hướng dẫn mới có bản tiếng Anh. Bên B nhận sơn lại tại chỗ trong ngày 18/01 và gửi bản tiếng Việt trước ngày 25/01/2027. Bên A đồng ý nghiệm thu đưa vào sử dụng, giữ lại 5% giá trị hợp đồng cho tới khi xong hai việc trên.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -919,20 +790,6 @@ Hồ sơ đủ và đúng quy định thì phải tiếp nhận, giải quyết 
 *Để ý: ba chữ "nếu… thì phải" đi liền, câu sau ngặt hơn câu trước, kết bằng một con số.*
 
 *Nguồn: Chỉ thị 05/2008/CT-UBND ngày 02/5/2008, UBND tỉnh Hậu Giang.*
-
-### Công văn đề nghị phối hợp · HC-01
-
-Từ ngày 05/01 đến ngày 20/01/2027, nhà trường sửa mái dãy phòng học phía Đông, xe chở vật liệu phải đi qua đường liên thôn 2. Nhà trường đề nghị Ủy ban nhân dân xã thông báo tới các hộ dọc tuyến đường và cho phép tập kết cát, sỏi tạm trên khoảng đất cạnh nhà văn hóa thôn, diện tích khoảng 40 m². Xe chỉ chạy từ 8 giờ đến 16 giờ, tránh giờ học sinh đi học. Nếu khu đất trên đã có kế hoạch sử dụng, đề nghị xã cho biết trước ngày 30/12/2026 để nhà trường tìm chỗ khác.
-
-### Trả lời đơn của công dân · HC-09
-
-Ủy ban nhân dân xã nhận được đơn của bà ngày 04/11/2026 về tiếng ồn của xưởng mộc cạnh nhà. Ngày 10/11, tổ công tác của xã đã làm việc với chủ xưởng và đo tại sân nhà bà, có bà chứng kiến; kết quả đo ban ngày chưa vượt quy định, nhưng chủ xưởng thừa nhận có ba buổi trong tuần chạy máy cưa sau 21 giờ. Xưởng đã ký cam kết dừng máy từ 18 giờ, thực hiện từ ngày 12/11. Đề nghị bà theo dõi. Nếu xưởng còn chạy máy vào buổi tối, bà gọi ngay cho trực ban của xã để lập biên bản tại chỗ, vì hôm sau mới kiểm tra thì không còn căn cứ xử lý.
-
-*Để ý: nói cả phần chưa có lợi cho người gửi đơn (đo ban ngày chưa vượt), và chỉ cho bà cách làm tiếp.*
-
-### Thông báo cho khu tập thể · DN-06
-
-Thứ Bảy 16/01/2027, từ 7 giờ đến 11 giờ, khu tập thể A và B mất nước để thay van tổng. Đề nghị các gia đình trữ nước từ tối thứ Sáu. Trường hợp đến 11 giờ chưa xong, tổ sửa chữa sẽ mở nước cho nhà B trước. Nước chảy lại lúc đầu có thể đục, xả khoảng 5 phút là dùng được.
 
 ## AI hay lộ ở đây
 
@@ -1040,12 +897,6 @@ Trước khi bước vào Kế hoạch 5 năm 2011 - 2015, nhiều dự báo l�
 
 *Nguồn: Kế hoạch kèm Quyết định 01/2016/QĐ-UBND ngày 05/01/2016, UBND tỉnh Tây Ninh.*
 
-### Kế hoạch kinh doanh nhỏ
-
-Quán dự tính hòa vốn ở tháng thứ chín, với điều kiện bán được 70 ly một ngày. Con số 70 lấy từ hai quán cùng đường, chúng tôi đếm trong ba ngày thường và một ngày Chủ nhật, chưa có cơ sở nào chắc hơn. Khoản dễ vượt nhất là tiền thuê nhà, vì chủ nhà chỉ ký từng năm một. Nếu đến tháng thứ sáu mới bán được dưới 50 ly, chúng tôi sẽ bỏ ca tối và giữ lại một người, mỗi tháng lỗ khoảng 6 triệu đồng thay vì 15 triệu, số tiền dự phòng còn đủ chịu thêm nửa năm.
-
-*Để ý: nói con số 70 lấy từ đâu, và làm gì khi nó sai.*
-
 ## AI hay lộ ở đây
 
 - "Sự cần thiết" viết bằng tính từ: cấp thiết, tất yếu, phù hợp xu thế.
@@ -1118,37 +969,7 @@ Người dùng thật là ai, hiện họ làm bằng sổ hay Excel. Một tìn
 
 ## Đoạn mẫu
 
-### Khảo sát hiện trạng
-
-Hiện nay thư viện trường theo dõi mượn trả bằng sổ giấy và một file Excel. Cô thủ thư ghi sổ trong ngày, cuối buổi mới nhập lại vào máy, những hôm đông học sinh việc nhập lại thường bị dồn sang hôm sau, vì vậy khi có người hỏi sách còn hay hết, cô vẫn phải lật sổ chứ không dùng file. Em đối chiếu ba tháng gần nhất: 41 lượt mượn có trong sổ nhưng không có trong file. Nhắc học sinh trả sách cũng khó, do sổ xếp theo ngày mượn nên muốn biết một em đang giữ mấy cuốn phải dò từ đầu. Từ kết quả khảo sát, em xác định hai chức năng cần làm trước là tra cứu tình trạng sách và tra cứu theo người mượn.
-
-*Để ý: yêu cầu của phần mềm mọc ra từ hai việc cô thủ thư đang vướng.*
-
-### Lựa chọn công nghệ
-
-Để xây dựng ứng dụng di động, em lựa chọn Flutter. Lý do thứ nhất là cùng một mã nguồn chạy được trên cả Android và iOS. Lý do thứ hai là bản thân em chưa có kinh nghiệm làm ứng dụng di động, trong khi Flutter có sẵn nhiều thành phần giao diện nên em không phải tự thiết kế từ đầu. Nhược điểm em gặp phải là dung lượng file cài đặt lớn, bản đầu tiên 48 MB, trong khi nhiều học sinh dùng điện thoại còn rất ít bộ nhớ. Sau khi bỏ hai bộ font không dùng đến và tách file cài đặt theo loại chip, dung lượng còn 17 MB.
-
-*Để ý: hai lý do không cân nhau, một của bài toán, một của người làm.*
-
-### Mô tả cách hệ thống chạy
-
-Khi học sinh mượn sách, thủ thư quét mã trên thẻ học sinh, sau đó quét mã trên sách. Hệ thống kiểm tra học sinh có đang giữ sách quá hạn hay không: nếu có thì hiện tên cuốn sách và ngày phải trả để thủ thư nhắc, nếu không thì lưu phiếu mượn với hạn trả là 14 ngày. Phiếu mượn được lưu trên máy của thư viện trước, khi có mạng mới gửi lên máy chủ, vì mạng ở đây hay mất vào giờ ra chơi, đúng lúc đông người mượn nhất. Thủ thư có thể sửa hạn trả cho từng phiếu, chẳng hạn khi cho mượn qua kỳ nghỉ.
-
-*Để ý: tả bằng việc người dùng làm, lý do kỹ thuật (lưu trên máy trước) nói ngay tại chỗ.*
-
-### Một chức năng phải thiết kế lại
-
-Chức năng trả sách ban đầu em thiết kế khá đơn giản, chỉ đổi trạng thái của phiếu mượn. Tuy nhiên khi chạy thử có trường hợp học sinh làm mất sách, sau đó mua cuốn khác để đền, và nếu sửa trực tiếp mã sách trong phiếu mượn thì lịch sử của cuốn cũ sẽ bị mất, đến khi kiểm kê không biết cuốn đó mất từ khi nào. Vì vậy em tách riêng bảng đền sách. Phiếu mượn cũ được đóng lại với lý do "mất", còn cuốn mới nhập kho với mã khác. Cách này khiến cô thủ thư phải làm thêm một bước nhưng số liệu kiểm kê cuối năm khớp với thực tế.
-
-### Chạy thử
-
-Hệ thống được chạy thử tại thư viện từ ngày 3/3 đến 21/3 với 186 lượt mượn. Lỗi gặp nhiều nhất không phải ở phần mềm mà ở khâu quét mã, do mã vạch in bằng máy in thường, dán lâu bị mờ nên phải quét ba, bốn lần. Em đã thêm ô nhập tay sáu số cuối để thay thế. Một số lỗi hiển thị trên trình duyệt cũ em ghi nhận nhưng chưa sửa, vì máy của thư viện không dùng trình duyệt này.
-
-### Hạn chế
-
-Phần giao diện do em tự thiết kế nên chưa được đẹp, một số màn hình còn phải bấm nhiều bước. Chức năng gửi tin nhắc đã chạy được trên máy cá nhân nhưng chưa đưa vào bản nộp, vì mỗi tin nhắn mất phí và nhà trường chưa quyết định có chi khoản này hay không. Hệ thống cũng mới thử với nhiều nhất là bốn người dùng cùng lúc, do đó em chưa đánh giá được khi cả trường sử dụng thì có bị chậm không.
-
-*Để ý: hạn chế nào cũng có nguyên nhân, và không hứa sẽ hoàn thiện hết.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1222,37 +1043,7 @@ Thông số tải, sơ đồ hoặc ảnh chỗ lắp, catalogue thiết bị đ
 
 ## Đoạn mẫu
 
-### Đặt bài toán
-
-Trạm bơm khu tưới hiện có hai động cơ 37 kW khởi động kiểu sao – tam giác. Khi đóng điện, điện áp trong nhà trạm sụt rõ, đèn tối đi, và từ đầu năm 2025 đến nay đã hai lần rơ le thấp áp của tủ bên cạnh tác động nhầm. Công nhân vận hành đang xử lý bằng cách báo cho nhau qua điện thoại, máy này chạy ổn định mới đóng máy kia. Cách làm này chấp nhận được vào mùa mưa, nhưng những tháng nắng hai máy phải chạy gần như cùng lúc nên không còn phù hợp. Đồ án giải quyết bài toán khởi động cho một máy trước, do tủ điện hiện chỉ còn đủ chỗ lắp thêm một bộ.
-
-*Để ý: người đọc thấy trạm bơm đang khổ vì cái gì trước khi thấy tên thiết bị.*
-
-### Nguyên lý làm việc
-
-Khi nhấn nút chạy, công tắc tơ K1 đóng, bộ khởi động mềm tăng dần điện áp đặt vào động cơ trong khoảng 8 giây. Khi điện áp đạt định mức, bộ khởi động xuất tín hiệu đóng công tắc tơ nối tắt K2, dòng điện đi thẳng qua K2 nên các thyristor không phải mang dòng trong thời gian máy chạy dài hạn. Khi nhấn nút dừng, K2 mở trước, bộ khởi động giảm điện áp từ từ rồi mới cắt K1, nhờ vậy nước trong đường ống không bị dội ngược đột ngột. Nút dừng khẩn tác động trực tiếp vào K1, không đi qua bộ khởi động.
-
-*Để ý: phần lớn đồ án là những đoạn tả như thế này. Nói theo thứ tự thiết bị làm việc, không khen.*
-
-### Tính chọn cáp
-
-Dòng định mức của động cơ được tính theo công thức I = P/(√3·U·cosφ·η). Với P = 37 kW, U = 380 V, cosφ = 0,86 và η = 0,92, ta có I ≈ 71 A. Nếu chỉ xét dòng này, cáp Cu/XLPE 16 mm² đi riêng trong không khí chịu được khoảng 100 A là đủ. Tuy nhiên tuyến cáp đi chung thang với bốn sợi khác và nhiệt độ trong nhà trạm mùa hè lên tới 45 °C, nhân hai hệ số hiệu chỉnh 0,87 và 0,79 thì khả năng tải của cáp chỉ còn khoảng 69 A, thấp hơn dòng định mức. Vì vậy đồ án chọn cáp 25 mm². Sụt áp trên 40 m cáp vào khoảng 1%, không phải điều kiện quyết định.
-
-*Để ý: điều kiện đi cáp mới là chỗ làm đổi kết quả, nên được viết dài hơn công thức.*
-
-### So sánh, chọn phương án
-
-Để giảm dòng khởi động có thể dùng bộ khởi động mềm hoặc biến tần. Biến tần cho phép điều chỉnh lưu lượng và thuận tiện nếu sau này cần giữ ổn định áp suất đường ống, nhưng giá cao gần gấp ba lần và tủ hiện có không còn chỗ lắp bộ lọc. Trong khi đó bơm ở trạm này chỉ có hai chế độ chạy và dừng, cả năm không có lúc nào cần giảm tốc độ. Do đó đồ án chọn bộ khởi động mềm. Đổi lại, nếu xã mở thêm khu tưới trên cao và cần giữ áp thì thiết bị này không đáp ứng được, khi đó phải thay thiết bị khác.
-
-### Chạy thử không như tính toán
-
-Theo tính toán, với dòng giới hạn bằng 3 lần định mức, động cơ lên đủ tốc độ trong khoảng 8 giây. Lần chạy thử đầu tiên, sau 15 giây máy vẫn chưa đạt tốc độ và bộ khởi động báo quá thời gian. Nhóm nâng dòng giới hạn lên 3,5 lần nhưng kết quả không thay đổi. Kiểm tra đường ống thấy van một chiều bị kẹt hở, nước trong ống đẩy chảy ngược làm bánh công tác quay ngược từ trước khi đóng điện. Sau khi thay van, mức 3 lần là đủ và máy lên tốc độ trong 7 giây. Các thông số ở phụ lục 2 được ghi ở lần chạy sau khi thay van.
-
-*Để ý: lần thử hỏng, phỏng đoán sai rồi mới tới nguyên nhân. Có thật mới kể.*
-
-### Xây dựng: chọn phương án móng
-
-Kết quả khoan ở ba vị trí không giống nhau. Hố khoan 1 và 3 gặp lớp sét dẻo cứng từ độ sâu 1,8 m, riêng hố khoan 2 ở góc giáp ao phải qua 3,2 m bùn. Nếu tính theo hai hố khoan tốt thì móng băng đủ khả năng chịu lực và có chi phí thấp nhất, nhưng góc giáp ao lại là nơi đặt cột trục C, cột có tải trọng lớn nhất của công trình, nên không thể lấy giá trị trung bình cho cả khu đất. Em chọn móng băng cho phần phía trước, ép cọc cho sáu cột phía giáp ao; so với ép cọc toàn bộ, phương án này giảm khoảng 18% chi phí phần móng. Hai phần móng có độ lún khác nhau nên em bố trí khe lún tại trục B, phần kiểm tra lún được trình bày ở mục 4.3.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1325,25 +1116,7 @@ Ngày tháng, tên cơ quan nhận, giấy tờ kèm. Với xin việc: tin tuy�
 
 ## Đoạn mẫu
 
-### Đơn xin nghỉ không lương · DS-02
-
-Tôi xin nghỉ không lương 15 ngày làm việc, từ 11/01 đến hết 31/01/2027, để đưa mẹ đi mổ và ở lại bệnh viện chăm sóc. Lịch mổ là ngày 13/01. Gia đình chỉ có hai anh em, em tôi đang ở nước ngoài nên không có ai thay. Các tiết dạy của tôi ở lớp 8A, 8C do cô Vân nhận dạy thay, lịch kèm theo đơn; việc chấm bài cuối kỳ tôi vẫn thực hiện, đề nghị nhà trường cho nhận bài qua đường bưu điện. Nếu mẹ tôi ra viện sớm, tôi sẽ đi làm lại trước thời hạn trên.
-
-### Đơn khiếu nại · DS-02
-
-Ngày 02/12/2026, tôi mua máy lọc nước trị giá 6.450.000 đồng tại cửa hàng, theo hóa đơn số 0012845. Máy giao ngày 05/12, lắp xong thì rò nước ở van xả. Nhân viên kỹ thuật đã đến hai lần, ngày 07 và ngày 10/12, lần sau có ghi vào phiếu là lỗi linh kiện, nhưng từ đó đến nay tôi gọi bốn lần đều được trả lời là đang chờ hàng. Tôi đề nghị cửa hàng đổi máy khác cùng loại trước ngày 05/01/2027; nếu không có máy để đổi thì hoàn lại tiền. Tôi gửi kèm ảnh chụp phiếu bảo hành và nhật ký cuộc gọi.
-
-*Để ý: không có chữ nào tức giận, ngày tháng làm thay việc đó.*
-
-### Thư xin việc · DS-06
-
-Trong tin tuyển kỹ thuật viên bảo trì của quý công ty, phần lớn công việc là máy đóng gói. Ba năm qua tôi phụ trách bảy máy đóng gói ở một xưởng bánh, loại chạy cam cơ đời cũ, nên đã quen việc tự gia công chi tiết khi không mua được phụ tùng. Điều tôi chưa có là kinh nghiệm với máy dùng servo. Tháng 8 vừa rồi tôi có học một khóa ngắn, hiện đọc được mã lỗi, còn phần hiệu chỉnh thì cần người kèm trong thời gian đầu. Tôi có thể đi làm từ ngày 01/02 và làm được ca đêm.
-
-*Để ý: nói điều mình thiếu trước khi nhà tuyển dụng tự thấy.*
-
-### Một mục trong CV · DS-06
-
-Kỹ thuật viên bảo trì, xưởng bánh, 2023 – 2026. Phụ trách bảy máy đóng gói, hai máy nén khí. Giảm dừng máy ngoài kế hoạch từ khoảng 9 giờ xuống 3,5 giờ mỗi tháng, chủ yếu nhờ thay phớt theo lịch thay vì chờ rò. Lập sổ phụ tùng cho cả xưởng; trước đó mỗi lần hỏng phải gọi hỏi từng cửa hàng.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1416,23 +1189,7 @@ Gửi ai, quen hay lạ, xưng hô thế nào. Hạn. Con số để quyết. Vi
 
 ## Đoạn mẫu
 
-### Xin quyết định · DN-01, DN-02, DN-08
-
-Anh Hùng, em cần anh quyết một việc trong hôm nay: đặt quạt chính hãng hay dùng hàng tương đương. Hàng chính hãng 23 triệu một cái, bảo hành hai năm, nhưng sáu tuần mới về. Hàng tương đương 14 triệu, có sẵn trong nước, bên bán chịu đổi trong một năm, đợt trước nhà máy bên cạnh chạy loại này tám tháng chưa hỏng cái nào, nên em nghiêng về bên này: đang mùa nóng mà ngồi chờ sáu tuần thì nguy cơ dừng máy đáng ngại hơn khoản chênh về chất lượng. Anh đồng ý thì chiều nay em gửi đơn, thứ Năm có quạt.
-
-### Báo cáo tuần · DN-02
-
-Anh Tuấn, tuần này có hai việc em cần báo anh. Đơn Hải Long giao đủ hôm thứ Tư, khách ký nhận không có ý kiến gì. Đơn Minh Phát bị trễ: xưởng báo thiếu vật tư từ mùng 5 nhưng đến hôm qua em mới nắm được, phần này em sót vì không hỏi lại. Em đã gọi xin khách lùi sang thứ Ba, bên họ đồng ý, chị Lan có nói lần sau sẽ trừ tiền. Tuần tới em theo đơn này trước, bảng giá mới em xin dời đến ngày 25.
-
-*Để ý: việc êm một câu, việc trễ bốn câu.*
-
-### Giao việc cho phòng · DN-03
-
-Mọi người giúp anh chốt công nợ tháng 12 trước 17 giờ thứ Năm, khách nợ trên 50 triệu làm trước, số còn lại sang tuần cũng được. Khách nào gọi hai lần không nghe máy thì ghi vào cột cuối, để anh gọi. Hương giữ file tổng. Ai có số thì nhập thẳng vào đó, đừng gửi file riêng, tháng trước ba bản khác nhau nên anh phải dò lại cả buổi.
-
-### Nhắn đồng nghiệp · DN-09
-
-Hà ơi, bảng lương tháng 12 cột phụ cấp bên mình ra khác bên em 3 người, mình nghĩ do em lấy danh sách trước ngày 15. Em xem giúp mình trước 3 giờ nhé, 4 giờ mình phải nộp rồi. Đúng là do danh sách thì em gửi file mới, bên mình tự sửa.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1505,25 +1262,7 @@ Tên bài, bộ sách, lớp, số tiết. Lớp này đọc nhanh hay chậm, t
 
 ## Đoạn mẫu
 
-### Tổ chức hoạt động mở đầu · GD-02
-
-GV viết lên bảng hai câu: "Nó khóc." và "Nó khóc thút thít từ ngoài cổng vào.", hỏi câu nào cho ta thấy đứa bé rõ hơn. HS thường chọn được ngay câu thứ hai. Khi hỏi tiếp vì sao, lớp hay im; GV chờ khoảng 10 giây, nếu chưa có em nào nói thì gợi: "Thử bỏ chữ thút thít đi xem còn thấy gì không?". Phần này không quá 5 phút, mục đích là để HS nhận ra vai trò của chi tiết, chưa yêu cầu gọi tên biện pháp.
-
-*Để ý: có câu hỏi viết nguyên văn, có chỗ im lặng được tính trước.*
-
-### Dự kiến khó khăn và cách gỡ · GD-02
-
-Dự kiến khoảng một phần ba lớp sẽ kể lại truyện thay vì nêu nhận xét. GV không sửa ngay mà cho HS đổi vở, gạch một đường dưới câu kể, hai đường dưới câu nêu ý của mình; bài nào chỉ có gạch một đường thì các em tự nhận ra. Nhóm viết chậm (bàn 5, bàn 6) chỉ yêu cầu ba câu, trong đó có một câu được gạch hai đường. Em nào xong sớm thì đọc bài của mình cho nhóm bên cạnh nghe, ghi lại câu bạn hỏi.
-
-### Rút kinh nghiệm sau tiết dạy · GD-02
-
-Lớp 8A, tiết 2 thứ Tư: phần mở đầu mất 12 phút, quá 7 phút so với dự kiến, do cho cả ba nhóm lên bảng. Câu hỏi 3 khó, chỉ hai em trả lời được, cần tách thành hai câu nhỏ. Lớp thảo luận sôi nổi nhất ở câu nhân vật có nên giấu mẹ hay không, lần sau đưa câu này lên trước. Lớp 8C dạy thứ Sáu: bỏ hoạt động 2, dành thời gian cho phần viết.
-
-*Để ý: mỗi nhận xét kéo theo một thay đổi cho lớp dạy sau.*
-
-### Lời giảng trên lớp · GD-01
-
-Hôm qua cô đi chợ, thấy hai đứa nhỏ tranh nhau một con diều, giằng qua giằng lại một lúc thì diều rách. Đứa lớn đứng nhìn cái diều, chưa biết nói gì, còn đứa bé khóc ầm lên. Cô kể vậy vì bài hôm nay cũng có một nhân vật làm hỏng chuyện rồi mới biết mình dại. Các em mở sách, đọc thầm đoạn đầu trong ba phút, vừa đọc vừa gạch chân những câu cho thấy Dế Mèn nghĩ gì về mình. Chưa cần đúng sai. Lát nữa cô hỏi em gạch câu nào, vì sao chọn câu ấy mà không chọn câu bên cạnh.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1612,16 +1351,6 @@ Cách tính bình quân tiền lương tháng làm căn cứ tính lương hưu,
 
 *Nguồn: Công văn 4730/BHXH-CĐCS ngày 21/12/2007, Bảo hiểm Xã hội Việt Nam. Quy định có thể đã thay đổi.*
 
-### Hướng dẫn dùng phần mềm · CN-10
-
-Bấm Xuất file, chờ khoảng mười giây. Nếu cửa sổ trắng quá một phút thì đừng bấm lại, hệ thống vẫn đang chạy, bấm thêm lần nữa sẽ ra hai file trùng số. File nằm trong thư mục Tải về, tên bắt đầu bằng BC_ và ngày hôm đó. Mở ra mà thấy cột điểm toàn dấu # là do cột đang hẹp quá, kéo rộng ra là được, dữ liệu không mất.
-
-### Hướng dẫn nộp hồ sơ
-
-Phụ huynh chuẩn bị ba thứ trước khi mở trang đăng ký: ảnh chụp giấy khai sinh, số định danh của cháu và một số điện thoại còn dùng để nhận mã. Ảnh chụp bằng điện thoại là được, miễn đọc rõ số và dấu. Điền đến mục Nơi ở hiện tại, nhà nào đang thuê trọ thì ghi địa chỉ đang ở, không ghi quê, vì tuyến tuyển sinh tính theo nơi ở. Nộp xong sẽ có mã hồ sơ gồm 8 số. Phụ huynh chụp lại màn hình có mã này, khi cần sửa hồ sơ nhà trường sẽ hỏi.
-
-*Để ý: chỗ hay sai (ghi quê thay cho nơi đang ở) được chặn ngay tại bước đó.*
-
 ## AI hay lộ ở đây
 
 - Phần giới thiệu nói lợi ích của phần mềm.
@@ -1694,21 +1423,7 @@ Mẫu của cấp ủy đang dùng. Việc được giao trong năm và kết qu
 
 ## Đoạn mẫu
 
-### Phần ưu điểm · DG-04
-
-Trong năm, tôi được phân công dạy hai lớp 9 và phụ trách đội tuyển Ngữ văn. Đội tuyển có 5 em dự thi cấp tỉnh, 2 em đạt giải ba. Hai lớp 9 thi vào lớp 10 đạt trung bình 6,4 điểm môn Ngữ văn, cao hơn năm trước 0,3 điểm nhưng vẫn thấp hơn mức chung của các trường trong xã. Tôi dự 11/12 kỳ sinh hoạt chi bộ, vắng một kỳ tháng 5 do đi coi thi, có báo cáo.
-
-### Phần khuyết điểm · DG-04
-
-Khuyết điểm lớn nhất của tôi năm nay là ngại góp ý. Kỳ họp tháng 3, khi chi bộ bàn việc phân công chủ nhiệm, tôi thấy chưa hợp lý nhưng không nêu, ra ngoài mới trao đổi riêng với hai đồng chí cùng tổ. Việc ấy làm một số đồng chí hiểu sai ý của chi ủy, tháng sau đồng chí bí thư phải giải thích lại. Tôi nhận đây là vi phạm nền nếp sinh hoạt, không phải chuyện tính tình. Ngoài ra, hồ sơ chuyên môn học kỳ I tôi nộp chậm hai lần, lần chậm nhất bốn ngày.
-
-*Để ý: có kỳ họp, có người, có hậu quả. Lỗi thứ hai nhỏ hơn nên chỉ một câu.*
-
-### Nghị quyết chi bộ tháng · DG-01
-
-Tháng 1, chi bộ tập trung vào việc ôn thi cho học sinh lớp 9; các việc khác thực hiện theo nền nếp thường kỳ. Giao đồng chí Vân rà soát danh sách 17 em có điểm Toán hoặc Ngữ văn dưới 4, báo cáo chi ủy trước ngày 08/01/2027. Đồng chí Lộc, đồng chí Thúy mỗi đồng chí phụ đạo một nhóm vào chiều thứ Ba và thứ Năm. Chi bộ thống nhất không thu tiền các buổi phụ đạo này. Đồng chí bí thư làm việc với Ban giám hiệu để giảm hai tiết kiêm nhiệm cho hai đồng chí trong thời gian phụ đạo.
-
-*Để ý: giao thêm việc thì tính luôn chuyện giảm việc khác.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1781,25 +1496,7 @@ Các câu hỏi ở phần mở đầu. Phần nào chưa làm được và lý 
 
 ## Đoạn mẫu
 
-### Kết luận
-
-Đối với câu hỏi thứ nhất, kết quả khảo sát cho thấy 82% sản lượng bưởi của xã chỉ qua một thương lái trước khi ra chợ đầu mối, như vậy kênh tiêu thụ ngắn hơn dự đoán ban đầu của chúng tôi. Phần chênh lệch giá do đó không nằm ở số khâu trung gian mà ở khâu phân loại: thương lái mua chung một giá cho cả vườn rồi bán ra theo ba loại. Câu hỏi thứ ba, hộ nhỏ có thể tự tiêu thụ hay không, khóa luận mới trả lời được một phần. Bảy hộ góp hàng bán thử trong vụ 2024 bán được giá cao hơn 2.100 đồng/kg, nhưng các hộ này được hợp tác xã cho mượn kho và xe; nếu phải thuê thì phần chênh lệch hầu như không còn.
-
-*Để ý: nói cả điều khác với dự đoán của mình và điều kiện làm cho kết quả tốt ấy có được.*
-
-### Hạn chế và hướng tiếp
-
-Khóa luận còn một số hạn chế. Mẫu khảo sát chỉ có 64 hộ, đều do cán bộ thôn giới thiệu nên có thể đã bỏ sót những hộ làm ăn thua lỗ. Số liệu chi phí lấy theo trí nhớ của chủ hộ, sai lệch bao nhiêu chúng tôi chưa có cách kiểm tra. Ngoài ra, cả hai vụ khảo sát đều là những năm giá xuống, trong khi theo lời các thương lái thì năm giá lên họ mua theo cách khác. Nếu tiếp tục, việc nên làm trước là nhờ khoảng 20 hộ ghi sổ trọn một vụ để có số liệu chi phí tin cậy hơn, sau đó mới mở rộng sang xã khác.
-
-### Lời cảm ơn
-
-Trước hết, em xin gửi lời cảm ơn tới cô [tên], giảng viên hướng dẫn, đã đọc và sửa cho em ba bản thảo; những đoạn em viết chưa có số liệu đi kèm đều được cô đánh dấu lại để em bổ sung. Em xin cảm ơn các cô chú ở thôn 3 đã dành thời gian trả lời phiếu vào đúng lúc thu hoạch, có nhà còn cho em xem sổ ghi nợ để đối chiếu giá bán. Em cũng cảm ơn các anh chị ở phòng Đào tạo đã hướng dẫn em làm lại hồ sơ khi nộp thiếu giấy xác nhận. Do thời gian và kinh nghiệm còn ít, khóa luận chắc chắn còn thiếu sót, em mong nhận được góp ý của thầy cô.
-
-*Để ý: câu cuối là lối nói quen của lời cảm ơn, giữ được. Phần trước nó phải là việc thật.*
-
-### Tóm tắt
-
-Khóa luận phân tích kênh tiêu thụ bưởi tại xã An Phú trong hai vụ 2023 và 2024, dựa trên phỏng vấn 64 hộ trồng, 5 thương lái và 3 chủ vựa. Kết quả cho thấy hộ trồng giữ lại 41% giá bán lẻ, thương lái 23%, trong đó hơn một nửa phần của thương lái đến từ việc mua xô rồi phân loại để bán. Nhóm bảy hộ tự phân loại trước khi bán thu thêm được 2.100 đồng/kg, chưa trừ tiền kho và vận chuyển. Do mẫu không có các hộ đã chuyển sang cây trồng khác, tỷ lệ 41% có thể cao hơn thực tế.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -1873,28 +1570,6 @@ Số phát ra, thu về, loại bỏ. Lần nào phải làm lại, vì sao. Con
 
 ## Đoạn mẫu
 
-### Phương pháp khảo sát
-
-Chúng tôi phát 320 phiếu tại ba trường, thu về 287 phiếu, loại 19 phiếu do bỏ trống quá nửa số câu, còn 268 phiếu được đưa vào phân tích. Riêng trường thứ ba vào đúng tuần kiểm tra học kỳ nên phải phát làm hai đợt, cách nhau 16 ngày; câu trả lời của hai đợt không khác nhau rõ nên được gộp chung. Ngoài phiếu hỏi, chúng tôi phỏng vấn 12 giáo viên, mỗi người khoảng 30 phút. Có ba người không đồng ý ghi âm, nội dung được ghi lại bằng tay nên trong chương 3 chúng tôi không trích nguyên văn lời của ba người này.
-
-*Để ý: chỗ hụt được nói cùng cách xử lý và ảnh hưởng của nó về sau.*
-
-### Địa bàn khảo sát
-
-Xã An Phú nằm ở phía tây của tỉnh, cách trung tâm 28 km, gồm chín thôn với khoảng 7.600 nhân khẩu. Phần lớn đất sản xuất là đất đồi thấp. Trước đây người dân trồng sắn và mía, từ năm 2019 chuyển dần sang cây ăn quả. Đường vào xã đã trải nhựa, xe tải nhỏ vào được tới đầu thôn, riêng thôn 8 và thôn 9 vào mùa mưa vẫn phải chở hàng bằng xe máy ra đường lớn. Người trong độ tuổi lao động đi làm ở khu công nghiệp khá nhiều, việc chăm vườn chủ yếu do người trên 50 tuổi đảm nhận.
-
-*Để ý: đoạn tả bình thường, không khen tiềm năng. Chi tiết nào cũng dùng tới ở phần sau (đường, tuổi người làm).*
-
-### Mô tả mẫu
-
-Về trình độ học vấn, 38 trong 64 chủ hộ học hết THCS, 19 người học hết THPT, số còn lại học hết tiểu học. Diện tích trồng bưởi phổ biến từ 0,2 đến 0,5 ha. Chỉ có 9 hộ trên 1 ha, đều là các hộ chuyển từ mía sang trong hai năm đầu. Phần lớn các hộ trồng xen chuối hoặc rau trong ba năm đầu, khi bưởi chưa khép tán. Có 22 hộ đã tham gia lớp tập huấn kỹ thuật do xã tổ chức, số hộ còn lại học cách chăm sóc từ người quen hoặc trên mạng.
-
-### Đọc một kết quả không như mong đợi
-
-Kết quả ở bảng 3.2 cho thấy nhóm dùng phiếu ghi bài tăng trung bình 0,9 điểm, nhóm còn lại tăng 0,5 điểm. Mức chênh lệch này không lớn. Tuy nhiên nếu tách riêng những em vắng từ ba buổi trở lên mỗi tháng thì nhóm này tăng tới 1,6 điểm, trong khi các em đi học đều gần như không thay đổi. Điều này có thể hiểu theo hai cách: hoặc phiếu có tác dụng với học sinh phải tự học lại, hoặc do các em hay vắng có điểm đầu vào thấp nên dễ tăng hơn. Với số liệu hiện có, chúng tôi chưa tách được hai khả năng trên vì trước khi thử nghiệm chưa chia nhóm theo điểm đầu vào.
-
-*Để ý: có một câu rất ngắn chen giữa, và đoạn dừng ở chỗ chưa biết.*
-
 ### Giải thích một quan hệ (văn thật)
 
 Trên thực tế, sự phát triển thuê bao di động phụ thuộc khá nhiều vào mức sống, mức thu nhập của người dân. Khi mức sống người dân thấp, cho dù có nhu cầu sử dụng nhưng khả năng tài chính không cho phép điều đó; do vậy số lượng thuê bao tăng trưởng thấp. Khi mức sống cao hơn, nhu cầu về sử dụng các dịch vụ thông tin liên lạc của người dân cũng cao hơn do đó số lượng thuê bao tăng trưởng nhanh.
@@ -1908,16 +1583,6 @@ Trên thực tế, sự phát triển thuê bao di động phụ thuộc khá nh
 Quy mô diện tích đất lâm nghiệp của mỗi hộ gia đình nhỏ lẻ (mỗi hộ gia đình chỉ 1-2ha), số hộ có diện tích đất lâm nghiệp trên 5ha rất ít. Các hộ gia đình chủ yếu là ở vùng miền núi, đời sống khó khăn, thiếu vốn sản xuất nên trồng rừng quảng canh, chu kỳ ngắn để nhanh cho sản phẩm, thu nhập. Vì vậy, việc kéo dài thời gian khai thác rừng để kinh doanh gỗ lớn là hết sức khó khăn.
 
 *Nguồn: Đề án kèm Quyết định 774/QĐ-BNN-TCLN ngày 18/4/2014, Bộ Nông nghiệp và Phát triển nông thôn.*
-
-### Thí nghiệm
-
-Ở 60 °C, mẻ nào cũng khô đều sau khoảng 7 giờ. Khi tăng lên 70 °C, thời gian sấy giảm được gần 2 giờ nhưng lát sấy ở khay trên cùng bị sậm màu; đo lại, nhiệt độ tại khay này cao hơn khay giữa 6 °C. Chúng tôi thử đảo khay một lần ở giờ thứ ba, kết quả màu lát sấy đồng đều hơn còn thời gian sấy không thay đổi. Mức 80 °C chỉ làm một mẻ, do bề mặt lát cứng lại trong khi bên trong còn ẩm. Vì vậy các thí nghiệm tiếp theo được thực hiện ở 70 °C, có đảo khay.
-
-### Phỏng vấn
-
-Khi được hỏi về khó khăn lớn nhất, 9/12 giáo viên trả lời là thiếu thời gian. Tuy vậy, khi hỏi tiếp là thầy cô sẽ dùng vào việc gì nếu được thêm một tiết mỗi tuần, chỉ có hai người nhắc tới đọc hiểu, những người còn lại cho biết sẽ dùng để ôn thi. Một giáo viên có 19 năm công tác nói: "Có thêm giờ thì tôi cũng luyện đề thôi, vì cuối năm người ta đếm điểm thi." Như vậy thiếu thời gian là có thật, nhưng thời gian được dùng vào đâu lại phụ thuộc vào cách nhà trường đánh giá giáo viên.
-
-*Để ý: lời người được hỏi làm chứng cho nhận định, không phải để trang trí. Không có lời thật thì không viết câu trích.*
 
 ## AI hay lộ ở đây
 
@@ -1991,24 +1656,6 @@ Vì sao người viết chọn chuyện này. Vài con số của nơi khảo s�
 
 ## Đoạn mẫu
 
-### Lý do chọn đề tài, ngành giáo dục
-
-Trường tôi dạy nằm ở xã ven biển, vào mùa cá nhiều học sinh phải nghỉ vài buổi để phụ gia đình, tính trung bình mỗi lớp 8 có khoảng một phần ba số em vắng từ ba buổi trở lên trong tháng. Khi đi học lại, các em mượn vở của bạn để chép bù, tuy nhiên vở của bạn thường chỉ ghi kết luận của bài, không ghi thầy cô và cả lớp đã đi tới kết luận đó như thế nào, vì vậy phần đọc hiểu trong bài kiểm tra của nhóm này hầu như bỏ trống. Qua tìm hiểu, tôi thấy tài liệu về dạy đọc hiểu đã có khá nhiều nhưng chủ yếu bàn về tiết học trên lớp; học sinh vắng mặt tự học lại bằng cách nào thì mới có hai bài báo nhắc tới, cả hai đều khảo sát ở thành phố. Từ thực tế đó, tôi chọn đề tài "Thiết kế phiếu ghi bài hỗ trợ học sinh lớp 8 tự học lại phần đọc hiểu".
-
-*Để ý: ba câu đầu là một chuỗi nguyên nhân (nghỉ học, chép vở, bỏ trống), tài liệu trước chỉ được nhắc khi người đọc đã thấy vấn đề.*
-
-### Lý do chọn đề tài, ngành kinh tế nông nghiệp
-
-Xã An Phú hiện có 640 hộ trồng bưởi, trong khi năm 2019 mới chỉ có khoảng 90 hộ. Diện tích tăng nhanh chủ yếu do giá bán hai vụ đầu cao, người dân thấy có lãi nên chuyển từ mía sang, còn sản phẩm sẽ tiêu thụ ở đâu khi các vườn cùng cho thu hoạch thì hầu như chưa được tính tới. Đến vụ 2024, giá tại vườn chỉ còn 9.000 đồng/kg, một số hộ không thuê người hái vì tiền công không đủ bù. Trao đổi với cán bộ khuyến nông xã, tôi được biết địa phương mới hỗ trợ được về kỹ thuật chăm sóc, riêng khâu tiêu thụ bà con vẫn tự lo. Vì vậy khóa luận tập trung vào khâu này, cụ thể là quả bưởi đang đi qua những người mua nào, giá tăng thêm bao nhiêu ở mỗi khâu và hộ trồng có thể bỏ bớt khâu nào.
-
-*Để ý: "tập trung vào khâu này" được nói rõ ngay bằng ba câu hỏi có thể trả lời.*
-
-### Lý do chọn đề tài, ngành ngữ văn
-
-Khi dạy các truyện ngắn có người kể chuyện là trẻ em, tôi thường hướng học sinh vào nội dung, ít khi bàn vì sao tác giả chọn một đứa trẻ để kể. Có lần một em hỏi nếu người kể là người mẹ thì truyện có khác đi không. Tôi trả lời là có khác, nhưng khi em hỏi tiếp khác ở chỗ nào, tôi lúng túng. Các tài liệu tôi tìm đọc sau đó bàn khá kỹ về ngôi kể và điểm nhìn ở mức lý thuyết, trong khi phần áp dụng vào từng truyện trong chương trình còn ít và phần lớn dừng ở việc gọi tên. Luận văn này bắt đầu từ câu hỏi của em học sinh ấy.
-
-*Để ý: không có con số nào. Chuyện của người viết đủ làm lý do.*
-
 ### Đặt vấn đề (văn thật)
 
 Trong những năm gần đây, Côn Đảo đã trở thành một điểm đến du lịch cho nhiều khách trong và ngoài nước. Yêu cầu về giao tiếp với người nước ngoài bằng tiếng Anh đang là vấn đề đặt ra hàng đầu cho người dân hiện đang sinh sống và làm ăn tại huyện Côn Đảo. Việc dạy và học tiếng Anh trên địa bàn huyện chủ yếu tập trung vào đối tượng học sinh. Mặc dù các em được đào tạo theo chương trình chính quy nhưng theo tình trạng chung của cả nước, kỹ năng nghe - nói của các em còn yếu.
@@ -2016,18 +1663,6 @@ Trong những năm gần đây, Côn Đảo đã trở thành một điểm đ�
 *Để ý: nhu cầu của ai, đang dạy cho ai, và dạy rồi vẫn yếu ở đâu.*
 
 *Nguồn: Đề án kèm Quyết định 36/2015/QĐ-UBND ngày 09/9/2015, UBND tỉnh Bà Rịa – Vũng Tàu.*
-
-### Khoảng trống nghiên cứu
-
-Các nghiên cứu về rơm rạ ở đồng bằng sông Hồng đã khá đầy đủ, từ lượng phát sinh đến các cách xử lý. Ở miền núi thì khác, ruộng nhỏ, máy cuốn rơm không vào được, và trong số tài liệu chúng tôi tìm được chỉ có [5] và [11] nhắc tới điều này, mỗi bài một đoạn ngắn. Hai xã được chọn trong luận văn đều thuộc nhóm đó, ruộng bậc thang chiếm trên 60% diện tích lúa.
-
-*Để ý: nói "trong số tài liệu tìm được", không nói "chưa có ai nghiên cứu".*
-
-### Mục tiêu và phạm vi
-
-Khóa luận có ba mục tiêu, trong đó mục tiêu thứ hai là trọng tâm: (1) mô tả các kênh tiêu thụ bưởi của xã; (2) tính phần giá trị mà mỗi bên giữ lại trên một kg bưởi bán ra; (3) đề xuất cách tiêu thụ phù hợp với hộ có diện tích dưới 0,5 ha, vì nhóm này chiếm gần ba phần tư số hộ trồng. Số liệu được thu thập trong hai vụ 2023 và 2024. Khóa luận không tính chi phí trồng mới, do phần lớn hộ không ghi sổ, con số nhớ lại giữa các hộ chênh nhau quá nhiều; khóa luận cũng không đề cập tới xuất khẩu vì đến nay xã chưa có lô hàng nào đi theo kênh này.
-
-*Để ý: hai phần bỏ ra ngoài đều có lý do kiểm tra được.*
 
 ## AI hay lộ ở đây
 
@@ -2100,18 +1735,6 @@ Danh sách tài liệu người viết đã đọc thật, kèm vài dòng họ 
 
 ## Đoạn mẫu
 
-### Hai nhóm nghiên cứu trái kết quả
-
-Về quan hệ giữa thời gian đọc ở nhà và điểm đọc hiểu, các nghiên cứu chưa thống nhất. [4] và [9] cùng cho kết quả học sinh đọc nhiều hơn thì điểm cao hơn, hệ số tương quan khoảng 0,4; trong khi đó [7], khảo sát 512 học sinh miền núi, gần như không tìm thấy liên hệ. Xem kỹ phần phương pháp thì thấy sự khác nhau có thể đến từ cách hỏi: [4] và [9] để học sinh tự khai số phút đọc, còn [7] phát sổ cho phụ huynh ghi mỗi tối. Số phút tự khai thường cao hơn thực tế, nhất là ở các em học khá, nên con số 0,4 nhiều khả năng đã bị đẩy lên. Luận văn vì vậy theo cách làm của [7], dù phải mất công phát và thu sổ hằng tuần.
-
-*Để ý: đọc tài liệu xong thì ra một quyết định cho luận văn của mình.*
-
-### Giải nghĩa khái niệm bằng một phép tính
-
-Trong đồ án này, độ phủ được hiểu là số lỗi hệ thống phát hiện đúng chia cho tổng số lỗi thật có trong bài. Có nghĩa là với một bài văn có 20 lỗi chính tả, nếu hệ thống gạch chân 25 chỗ, trong đó 16 chỗ đúng là lỗi, thì độ phủ là 16/20 = 80%. Chín chỗ gạch nhầm không làm thay đổi con số này, chúng được tính vào độ chính xác, 16/25 = 64%. Đối với giáo viên chấm bài, gạch nhầm chỉ mất thời gian bỏ qua, còn bỏ sót lỗi thì học sinh không biết mình sai, do đó đồ án ưu tiên độ phủ khi chọn ngưỡng.
-
-*Để ý: một ví dụ duy nhất, dùng lại cho cả hai khái niệm.*
-
 ### Giải nghĩa một loại, từ nguyên nhân tới hậu quả (văn thật)
 
 Chống thất nghiệp cơ cấu: loại thất nghiệp này xảy ra do có sự chuyển dịch cơ cấu kinh tế. Trong quá trình phát triển của nền kinh tế - xã hội luôn luôn diễn ra chuyển dịch cơ cấu lao động một cách khách quan. Ngành nghề này phát triển trong khi ngành nghề khác bị thu hẹp, khu vực này tăng trưởng trong khi khu vực khác sụt giảm. […] Do đó, trong những ngành nghề, khu vực nào bị thu hẹp, sụt giảm thì công ăn việc làm bị thu hẹp, tạo ra thất nghiệp cơ cấu, trong khi các ngành, khu vực tăng trưởng thiếu lao động. Nếu khả năng điều chỉnh thị trường lao động yếu, thì loại thất nghiệp này trở nên trầm trọng và kéo dài.
@@ -2119,14 +1742,6 @@ Chống thất nghiệp cơ cấu: loại thất nghiệp này xảy ra do có s
 *Để ý: khái niệm được giải nghĩa bằng cách nó xảy ra.*
 
 *Nguồn: Đề án kèm Quyết định 02/2011/QĐ-UBND ngày 04/01/2011, UBND tỉnh Bình Phước.*
-
-### Chọn thuật ngữ
-
-Tài liệu tiếng Việt dùng cả "động lực học tập" và "động cơ học tập" cho cùng một khái niệm, có khi trong cùng một bài. Luận văn thống nhất dùng "động lực", trừ các chỗ trích nguyên văn. Theo [3], động lực gồm phần bên trong (học vì thích) và phần bên ngoài (học để được khen, để khỏi bị nhắc). Cách chia này thuận tiện cho việc lập bảng hỏi, tuy nhiên khi hỏi thử 20 học sinh thì có em chọn cả hai, với lý do lúc đầu đọc để lấy điểm cộng, về sau đọc vì thích. Chúng tôi giữ nguyên cách chia của [3] để so sánh được với các kết quả trước, và thêm một câu hỏi mở cho những trường hợp như trên.
-
-### Nối chương
-
-Chương 1 đã nêu hiện trạng và lý do chọn phương án khởi động mềm. Chương này trình bày phần lý thuyết cần cho việc tính toán ở chương 3, gồm đặc tính mô men của động cơ không đồng bộ và quan hệ giữa điện áp với dòng khởi động. Các kiến thức chung về động cơ đã có trong giáo trình [2] nên đồ án không nhắc lại.
 
 ## AI hay lộ ở đây
 
@@ -2198,23 +1813,7 @@ Một chi tiết có thật về em học sinh. Chuyện xảy ra mấy lần, t
 
 ## Đoạn mẫu
 
-### Nhận xét học bạ, em khá
-
-Em đọc nhanh, nhớ chi tiết tốt, giờ Ngữ văn thường là người đầu tiên tìm ra câu cần tìm. Bài viết còn vội, nhiều bài thiếu phần kết. Học kỳ II em tập một việc: viết xong đọc lại thành tiếng một lần rồi mới nộp.
-
-### Nhận xét học bạ, em còn yếu
-
-Điểm của em chưa cao, nhưng từ tháng 10 em không còn bỏ trống câu nào, câu sai cũng có trình bày cách làm. Em ít hỏi, thường đến lúc trả bài cô mới biết em chưa hiểu từ đầu. Cô mong em giơ tay sớm hơn, hỏi chưa đúng cũng không sao.
-
-*Để ý: khen đúng thứ đã đổi, không khen cho có.*
-
-### Nhắn riêng phụ huynh · GD-07
-
-Chị Hoa ơi, em là Lan, chủ nhiệm lớp cháu Nam. Tuần này cháu đến lớp muộn ba buổi, hai buổi không làm bài tập Toán, mà trước giờ cháu là đứa chăm nên em hơi lo. Em có hỏi riêng thì cháu bảo dạo này thức khuya, còn thức làm gì thì cháu không nói. Em chưa báo lên nhóm lớp, chỉ nhắn cho chị thôi. Tối nay hoặc trưa mai chị rảnh lúc nào gọi lại cho em nhé, em muốn nghe xem ở nhà cháu có chuyện gì không, rồi hai chị em mình tính cách giúp cháu.
-
-### Nhắn cả nhóm lớp
-
-Kính gửi các anh chị phụ huynh lớp 7A, sáng thứ Bảy này 16/01 lớp mình họp lúc 8 giờ, phòng 12. Có hai việc cần bàn là lịch ôn cuối kỳ và chuyện các cháu mang điện thoại đến lớp. Anh chị nào bận thì nhắn riêng cho em, em gửi lại nội dung sau. Phần điểm của từng cháu em trao đổi riêng sau buổi họp ạ.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2289,21 +1888,7 @@ Mốc thời gian, giấy tờ có chữ ký, ai chứng kiến. Bên kia nói g
 
 ## Đoạn mẫu
 
-### Bản tường trình
-
-Khoảng 16 giờ 40 ngày 14/11/2026, tôi đang khóa phòng thiết bị thì nghe tiếng động ở cầu thang phía sau. Tôi chạy ra thấy em học sinh lớp 8B ngồi ở bậc dưới cùng, tay trái không nhấc lên được, hai em cùng lớp đứng cạnh. Phần trước đó tôi không chứng kiến. Theo lời hai em, các em đùa đuổi nhau từ tầng hai xuống. Tôi gọi nhân viên y tế của trường lúc 16 giờ 45 và gọi cho mẹ em lúc 16 giờ 50. Hôm đó tôi được phân công trực cầu thang phía sau đến 17 giờ, nhưng đã rời vị trí khoảng mười phút để cất máy chiếu.
-
-*Để ý: câu cuối bất lợi cho người viết mà vẫn được ghi, bằng giọng như các câu khác.*
-
-### Thư tư vấn trả lời khách
-
-Trả lời ngắn cho câu hỏi của chị: bên thuê có phải trả tiền đặt cọc hay không còn tùy vào biên bản bàn giao nhà, mà trong hồ sơ chị gửi chưa có. Nếu biên bản ghi nhà bị hỏng cửa và có chữ ký của chị thì chủ nhà có cơ sở để trừ một phần. Nếu không có biên bản, chủ nhà phải chứng minh hư hỏng xảy ra trong thời gian chị thuê, việc này khó hơn nhiều. Chị tìm lại giúp tôi tin nhắn hôm trả chìa khóa, nhất là ảnh chụp phòng nếu có. Trong lúc đó chị chưa nên ký thêm giấy nào chủ nhà đưa.
-
-### Trình bày ý kiến trong tranh chấp
-
-Bên A xác nhận giao chậm 12 ngày so với hợp đồng. Trong đó có 5 ngày do bên B đổi quy cách tem nhãn, thể hiện ở thư ngày 03/9 kèm theo; 7 ngày còn lại do bên A thiếu nhân công, bên A nhận trách nhiệm phần này. Bên A đề nghị tính tiền phạt trên 7 ngày, tương ứng 21 triệu đồng, và trừ thẳng vào đợt thanh toán cuối. Bên A chưa đồng ý với khoản bồi thường mất khách hàng nêu trong thư của bên B, vì chưa nhận được tài liệu nào chứng minh khoản này.
-
-*Để ý: nhận phần của mình bằng con số, rồi mới bác phần không nhận.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2376,23 +1961,7 @@ Ai ngồi dưới, họ đang bực hay đang vui vì chuyện gì. Thời gian 
 
 ## Đoạn mẫu
 
-### Trước bà con, hội nghị · HC-10, DG-06, DT-03
-
-Thưa bà con, tôi xin nói ngay chuyện nước sạch, vì từ đầu buổi tới giờ đã có năm ý kiến hỏi về việc này. Trạm cấp nước ngừng mười ngày nay là do cháy máy bơm, mà máy thay thế đặt từ hôm mùng 2 đến chiều qua mới về tới xã, anh em kỹ thuật đang lắp, sớm thì tối nay, muộn thì trưa mai có nước trở lại. Máy hỏng là chuyện không ai muốn. Nhưng hỏng đã ba ngày chúng tôi mới báo, để nhiều nhà trữ nước không kịp, thì đấy là lỗi của chúng tôi. Từ nay trạm dừng quá một buổi là phải đọc trên loa ngay trong ngày. Tôi nhận việc này, bà con không thấy thông báo thì cứ gọi thẳng cho tôi.
-
-### Với phụ huynh đầu năm · GD-07
-
-Thưa các bác, các anh chị phụ huynh, sáng nay tôi đứng ở cổng, 41 em lớp 6 vào trường, em nào cũng có bố mẹ đi cùng. Tôi xin nói với các anh chị một chuyện thôi. Tháng đầu các cháu về nhà sẽ kêu nhiều bài, kêu thầy cô khó, có cháu còn đòi về trường cũ. Chuyện đó năm nào cũng có, thường đến giữa tháng 10 là hết. Anh chị cứ nghe các cháu nói, nhưng đừng làm bài hộ. Cháu nào sau tháng 10 vẫn còn kêu thì anh chị gọi cho cô chủ nhiệm, để gia đình và nhà trường cùng xem cháu vướng ở đâu.
-
-*Để ý: báo trước chuyện sẽ xảy ra, và nói rõ đến lúc nào thì mới đáng lo.*
-
-### Tham luận kể cách làm · DG-06, DT-02
-
-Tôi xin báo cáo hội nghị việc tổ tôi vận động 14 em có nguy cơ bỏ học. Nói cách làm thì hơi to, thật ra chỉ là phân nhau đến nhà. Mỗi thầy cô nhận hai em, hai tuần đến một lần, lần đầu không nói chuyện học, có nhà tôi đến ba lần mới gặp được bố cháu vì anh đi biển. Kết quả 12 em học hết năm. Hai em nghỉ, một em theo mẹ vào Nam, một em đi làm. Khó nhất là giữ cho thầy cô khỏi nản, nên từ giữa năm chúng tôi đổi cặp, người này đi thay người kia. Hội nghị có trường nào làm cách khác mà giữ được hết các em, tôi xin được nghe thêm.
-
-### Trong gia đình · DS-04
-
-Kính thưa hai họ, tôi là anh cả, thay mặt bố mẹ nói đôi lời, vì ông cụ nhà tôi dặn là cứ nói ngắn thôi. Hai cháu quen nhau bốn năm, trong đó gần hai năm một đứa ở Vinh, một đứa ở Hà Nội, cuối tuần thay nhau đi xe đêm, nên hôm nay về một nhà thì chúng tôi mừng nhất là đỡ được tiền xe. Nhà gái ở xa mà sáng nay qua phà từ bốn giờ, trời lại mưa, gia đình tôi cảm ơn các ông các bà nhiều lắm. Mời hai họ nâng chén chúc cho hai cháu. Lát nữa ai cũng phải ăn no rồi mới được về.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2466,21 +2035,7 @@ Lớp nào, bao nhiêu em, số liệu đầu năm và cuối năm. Mẫu phiế
 
 ## Đoạn mẫu
 
-### Lý do chọn biện pháp · GD-02
-
-Tôi để ý chuyện này từ một buổi chấm bài, thấy ba bài liền nhau dừng ở cùng một chỗ: kể xong sự việc, chưa nói mình nghĩ gì. Lúc đầu tôi tưởng các em ngồi cạnh nhau chép bài của nhau, xem lại sơ đồ lớp thì ba em ngồi ba góc. Hôm sau hỏi, cả ba đều nói không biết viết thế nào là "nêu suy nghĩ", sợ viết sai ý cô. Tôi thống kê lại hai lớp 7 thì có 31/74 bài dừng ở đúng chỗ này. Sáng kiến bắt đầu từ câu trả lời của ba em ấy, và chỉ bàn cách giúp học sinh viết được phần nêu suy nghĩ, không bàn các phần khác của bài văn.
-
-*Để ý: từ ba bài sang 31/74 bài. Có chuyện rồi mới có số.*
-
-### Quá trình áp dụng · GD-02, GD-08
-
-Đầu năm học, tôi cho lớp 7A viết một đoạn mười câu không báo trước. Thu về 38 bài thì 11 bài bỏ dở, phần lớn dừng ở câu thứ tư, thứ năm, hỏi ra thì các em không biết viết gì tiếp chứ không phải hết giờ. Từ kết quả ấy tôi đổi cách giao bài: phát một phiếu có bốn câu hỏi, em nào trả lời xong phiếu là đã đủ ý cho đoạn văn, việc còn lại chỉ là nối các câu trả lời với nhau. Cách này tốn thêm chừng mười phút mỗi tiết. Nó cũng không hợp với những em vốn viết tốt, các em ấy thấy phiếu gò bó, nên từ tháng thứ hai tôi để phiếu ở bàn đầu, ai cần thì lên lấy.
-
-### Kết quả · GD-02
-
-So hai bài kiểm tra đầu năm và cuối học kỳ I, lớp 7A có 9 em tăng từ một điểm trở lên, 25 em gần như giữ nguyên và 4 em giảm. Tôi chỉ dạy một lớp 7 nên không có lớp đối chứng, vì vậy chưa dám khẳng định phần tăng ấy là nhờ phiếu. Điều tôi chắc hơn là số bài bỏ dở: đầu năm có 11 bài, đến tháng 12 còn 3 bài. Cô Hà dạy lớp 7B dùng thử phiếu hai tuần rồi thôi, vì lớp cô đọc chậm, làm xong phiếu thì hết giờ viết. Tôi ghi lại ý kiến này để thầy cô nào định áp dụng thì giảm bớt câu hỏi trước.
-
-*Để ý: 9 + 25 + 4 đủ 38 em. Người thử không thành cũng được kể.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2490,7 +2045,7 @@ So hai bài kiểm tra đầu năm và cuối học kỳ I, lớp 7A có 9 em t�
 - Nhân vật học sinh không có thật.
 
 
-## Văn thật thêm (5 trong 18 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 22 đoạn, đủ thì xem gói zip)
 
 ### Chọn đề tài hẹp thì viết sâu hơn · GD-02 (văn thật)
 
@@ -2553,16 +2108,6 @@ Hai kỳ để so, bảng chi tiết khoản lệch, chứng từ của khoản 
 
 ## Đoạn mẫu
 
-### Giải trình chi phí vượt dự toán
-
-Chi phí sửa chữa năm 2026 là 1.840 triệu đồng, vượt dự toán 390 triệu. Trong đó 260 triệu là khoản thay động cơ trạm bơm số 2 bị cháy hồi tháng 7, không có trong kế hoạch. Bỏ khoản này ra thì phần vượt còn 130 triệu, chủ yếu do giá vòng bi và dầu bôi trơn tăng từ quý II, số lượng thay không nhiều hơn năm trước. Bảo hiểm đã giám định vụ cháy và báo sẽ chi trả một phần, dự kiến trong tháng 02/2027. Khoản này chưa có văn bản nên phòng chưa ghi giảm chi phí.
-
-*Để ý: 390 = 260 + 130, mỗi phần một nguyên nhân, và phần chưa chắc được để riêng.*
-
-### Nhận định kết quả quý
-
-Lãi quý III tăng 1,2 tỷ đồng so với quý trước. Phần tăng này gần như trọn vẹn đến từ việc bán chiếc xe tải cũ; riêng hoạt động bán hàng thì lãi giảm khoảng 150 triệu, do hai đại lý lớn chuyển đơn sang tháng 10, và nếu không có thay đổi khác thì quý IV sẽ bù lại khoản này. Cần theo dõi hơn là công nợ quá hạn. Con số này đã từ 2,1 lên 3,4 tỷ đồng, trong đó riêng một khách chiếm 900 triệu.
-
 ### Đọc nguồn vốn từng khoản (văn thật)
 
 Nhìn chung trong 5 năm qua vốn đầu tư của Nhà nước biến động không đều. Nguồn vốn cân đối từ ngân sách địa phương do tác động của các nguồn thu nên có năm tăng khá nhưng có năm giảm, tác động nhiều nhất là nguồn thu từ cấp quyền, chuyển quyền sử dụng đất. Vốn hỗ trợ theo các chương trình mục tiêu tương đối ổn định do thực hiện chủ trương ổn định ngân sách 3 năm theo luật. Nguồn vốn Trung ương trực tiếp đầu tư trên địa bàn tỉnh có tỷ trọng giảm. Riêng nguồn vốn tín dụng đầu tư có chiều hướng giảm dần do thực hiện thu hẹp phạm vi các đối tượng được hưởng.
@@ -2570,12 +2115,6 @@ Nhìn chung trong 5 năm qua vốn đầu tư của Nhà nước biến động 
 *Để ý: khoản nào lên xuống, khoản nào đều, mỗi khoản một lý do riêng.*
 
 *Nguồn: Đề án kèm Quyết định 1758/2006/QĐ-UBND ngày 08/9/2006, UBND tỉnh Vĩnh Long.*
-
-### Thư nhắc công nợ
-
-Kính gửi chị Thảo, theo đối chiếu ngày 30/11/2026, công ty chị còn 86.400.000 đồng của hóa đơn 0457, quá hạn 34 ngày. Tuần trước chị có báo đang chờ duyệt chi, nên tôi viết thư này để hỏi lại ngày thanh toán cụ thể. Nếu công ty chị cần chia làm hai đợt, tôi có thể đề nghị kế toán trưởng bên tôi chấp nhận, với điều kiện đợt đầu trước ngày 15/12. Chị trả lời giúp tôi trước thứ Tư. Đơn hàng tháng 12 của chị kho đã chuẩn bị xong, chúng tôi giao ngay khi có xác nhận.
-
-*Để ý: có lối ra cho khách và có thứ khách đang cần, không dọa.*
 
 ## AI hay lộ ở đây
 
@@ -2648,23 +2187,7 @@ Tên khách, đơn hàng, chuyện đã xảy ra. Giá, hạn, mức bù đượ
 
 ## Đoạn mẫu
 
-### Xin lỗi khách · DN-04, DN-05
-
-Thưa chị Thu, đơn hàng 2412-07 của chị giao chậm ba ngày, và lỗi ở bên em: kho xuất nhầm sang tuyến miền Nam, đến hôm qua đối chiếu mới phát hiện. Hàng đã quay đầu từ sáng nay, dự kiến tới chỗ chị trước 17 giờ thứ Sáu. Em biết chị cần số này cho buổi khai trương nên đã đặt thêm một xe riêng phòng khi xe tuyến trễ, chi phí bên em chịu. Phí vận chuyển của đơn em hoàn lại trong hôm nay. Nếu thứ Sáu vẫn không kịp, chị nhắn em, em tìm hàng cùng mẫu ở cửa hàng gần chị nhất để chị dùng tạm.
-
-### Chào hàng
-
-Chào anh Quang, tôi là Dung, bên bán lưới lọc cho nhà máy xi măng Bình An. Anh Thái bên đó nói chỗ anh đang thay lưới mỗi tháng một lần. Loại của chúng tôi dày hơn, giá cao hơn khoảng 30%, bù lại ở Bình An dùng được gần ba tháng, anh có thể gọi anh Thái hỏi trực tiếp. Tôi gửi hai tấm dùng thử, không tính tiền, anh lắp vào một máy rồi so với máy bên cạnh. Sau một tháng tôi gọi lại hỏi kết quả.
-
-*Để ý: có người thật để hỏi, có cách thử, có cái giá phải trả.*
-
-### Từ chối và đưa lối khác · DN-12
-
-Chị Phương, em xem kỹ rồi, lịch chị cần (xong trước 20/01) bên em không làm kịp. Muốn kịp thì phải bỏ bước chạy thử, mà đồ dùng cho trường học em không dám bỏ bước này. Chị có hai cách. Một là lùi sang mùng 5 tháng 2, giá giữ như đã báo. Hai là em giới thiệu anh Khôi, xưởng anh ấy đang trống, giá cao hơn em một chút. Chị chọn cách nào thì nhắn em trong hôm nay, để em giữ chỗ hoặc gọi anh Khôi.
-
-### Giới thiệu sản phẩm · CN-06
-
-Đèn này chúng tôi làm cho người đọc sách khuya khi bên cạnh có người đang ngủ. Chụp đèn che ba phía, sáng vừa một trang giấy, nằm bên cạnh nhìn sang chỉ thấy một vệt mờ. Pin dùng được khoảng sáu tối, sạc bằng dây điện thoại. Đèn không hợp để ngồi học, vì vùng sáng hẹp, viết sẽ bị bóng tay che. Đợt đầu có 200 chiếc màu xám.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2754,26 +2277,6 @@ After a rear guard has been installed on a new trailer, stakeholders told us tha
 
 *Nguồn: GAO-19-264, tháng 3/2019, U.S. Government Accountability Office; bỏ một câu ở chỗ […].*
 
-### Incident report · EN-04
-
-Conveyor C3 tripped on motor overload at 02:14 on 8 March while carrying about 70% load. For roughly ten minutes before the trip the motor current swung between 82 and 97 A; it normally sits at 78 A. The shift crew reached the conveyor at 02:20 and found coal backed up at the discharge chute and about 3 cm of mud on the tail pulley. After cleaning, the belt ran empty at 41 A with no unusual noise, and coal feed resumed at 03:30. Total downtime was 76 minutes. The unit kept its load because the bunker was still full enough. We have not yet checked why the chute blocked.
-
-### Email to a supplier · EN-02
-
-Hi Daniel, the spare fan you quoted on Tuesday is the right model, but I need one change before we can order. Our panel opening is 540 mm wide and your drawing shows 560, so the frame will not go in without cutting the door. Do you have the narrower frame, or can you supply the fan alone and we build the frame here? If it is the second option, please send me the bolt pattern. We have a planned stop on 18 January and I would like the part on site a week before that.
-
-### Abstract · EN-06
-
-We asked 312 households in two communes how they dispose of household waste. Sixty-one percent said they had never separated it. One likely reason is that neither commune has a collection point for recyclables, so separated waste ends up on the same truck, but our questionnaire did not ask about collection and we could not test this. The sample also leans old: 68% of respondents were over 50, because many younger adults were working away from home when we visited. The figures describe these two communes in March and should not be read as a provincial average.
-
-### Cover letter · EN-05
-
-Most of your advert is about packaging lines, and that is what I have done for the past three years: seven machines in a bakery, all older cam-driven models, so I am used to making parts that nobody sells any more. What I have not done is servo work. I took a short course in August and can read the fault codes, but I would need someone beside me for tuning at first. I can start on 1 February and I am happy to work nights.
-
-### Post in a trade group · EN-01
-
-Spent three weeks blaming the load for our drive trips. Five trips, all between noon and 3 pm, so we kept cutting load and it kept tripping anyway. Then one of the older fitters asked if anyone had looked at the air filter. Solid grey felt. Ten minutes with a brush and the cell temperature dropped 7 °C. Our maintenance plan does say to clean the filters, every three months. In this heat they clog in two weeks.
-
 ## AI hay lộ ở đây
 
 - *Delve, crucial, pivotal, seamless, robust, foster, underscore*; đuôi *, ensuring…, highlighting…*.
@@ -2845,21 +2348,7 @@ Tên lớp, tên bài học. Một việc cụ thể ở đơn vị trong năm n
 
 ## Đoạn mẫu
 
-### Thu hoạch sau đợt học tập nghị quyết
-
-Trong các nội dung được học, tôi suy nghĩ nhiều nhất về phần chuyển đổi số ở cơ sở, vì chi bộ nhà trường vừa gặp đúng việc này. Tháng 6, trường bỏ sổ đầu bài giấy để nhập trên phần mềm. Kế hoạch có, tập huấn có, nhưng đến hết tháng 9 vẫn còn năm thầy cô ghi ra giấy rồi nhờ người khác nhập hộ, trong đó có hai người nhờ tôi. Lúc ấy tôi cho rằng mình đang giúp đồng nghiệp. Sau đợt học tập, tôi nhận thấy làm như vậy là kéo dài cách làm cũ. Từ tháng 11, tôi nhận hướng dẫn trực tiếp hai thầy lớn tuổi, mỗi tuần một buổi, đến khi các thầy tự nhập được.
-
-*Để ý: người viết tự thấy mình là một phần của chỗ vướng.*
-
-### Tiểu luận: áp dụng một khái niệm
-
-Theo giáo trình, chi phí cơ hội là giá trị của phương án tốt nhất bị bỏ qua. Em thử áp dụng khái niệm này cho quán trà sữa của chị họ em. Mỗi tháng quán lãi khoảng 14 triệu đồng. Tuy nhiên trước khi mở quán, chị làm kế toán với mức lương 11 triệu, còn mặt bằng là nhà của gia đình, nếu cho thuê được khoảng 5 triệu. Như vậy phần chị bỏ qua là 16 triệu, lớn hơn số lãi, và nếu tính theo lý thuyết, quán đang lỗ 2 triệu mỗi tháng. Khi em nói điều này, chị cho rằng được ở nhà trông con cũng đáng giá. Đó là một lợi ích của việc mở quán, nhưng em chưa biết quy ra tiền như thế nào nên trong bài này em để riêng.
-
-*Để ý: ví dụ gần, tính đến cùng, và để lại một chỗ khái niệm không trả lời được.*
-
-### Thu hoạch đi thực tế
-
-Trước khi đi thực tế, tôi nghĩ điểm hơn của trường bạn là phòng máy. Đến nơi, phòng máy ở đó còn cũ hơn trường tôi; cái khác là tấm bảng con treo cạnh cửa mỗi lớp, nhóm nào làm xong tự gắn tên lên để giáo viên biết cần đến nhóm nào trước. Cô giáo dạy tiết hôm đó cho biết bảng này dùng đã ba năm, riêng học kỳ đầu học sinh gắn không đúng, phải gần hai tháng mới vào nếp. Nếu tổ tôi áp dụng thì cũng cần để ít nhất một học kỳ mới đánh giá, không nên dừng sau hai tuần như lần thử phiếu học tập năm ngoái.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2933,23 +2422,7 @@ Ai nói câu ấy, tên, chức vụ, tuổi. Con số lấy từ đâu. Đã h�
 
 ## Đoạn mẫu
 
-### Tin, bài phản ánh · CN-04, HC-11
-
-Hơn 200 hộ dân thôn 3 và thôn 5, xã An Phú phải mua nước bình để nấu ăn suốt mười ngày qua, sau khi máy bơm của trạm cấp nước xã bị cháy hôm 2/12. Theo ông Lê Văn Bình, Phó chủ tịch UBND xã, máy thay thế đã về tới trạm chiều 12/12, thợ sẽ lắp xong trong đêm. Trạm không báo trước khi ngừng cấp. Nhiều nhà đến lúc mở vòi mới biết, như chị Hoa, 34 tuổi, ở thôn 5, có con nhỏ nên ngày nào cũng phải sang thôn 2 xin nước giếng về dùng. Xã đang tính hỗ trợ tiền nước bình cho các hộ nghèo, mức cụ thể chưa chốt.
-
-### Mở bài phóng sự
-
-Bốn giờ sáng, chợ cá Bến Đông đã tan quá nửa. Bà Thoa còn hai rổ cá cơm, ai trả giá thấp bà cũng lắc. "Bán rẻ hôm nay thì mai họ lại chờ tới giờ này", bà nói, tay vẫn đảo đá. Bà ngồi ở đây 31 năm. Dãy hàng cá nhỏ trước có mười tám người, nay còn bốn, vì từ hai giờ sáng xe đông lạnh đã vào tận mép nước gom hết hàng to, phần họ không lấy mới tới lượt những người như bà.
-
-*Để ý: lời nhân vật ngắn và có tính toán của người bán hàng, nguyên nhân chỉ nói sau khi đã thấy cảnh.*
-
-### Bình luận
-
-Quy định mới cho phép từng trường tự chọn giờ vào học. Điều này hợp lý ở chỗ trường thành phố khác trường miền núi. Tuy vậy giờ vào học không chỉ là chuyện của nhà trường: xe buýt, giờ làm của bố mẹ và hàng ăn sáng quanh đó đều xếp theo, một trường lùi 30 phút là nhiều nhà phải tính lại buổi sáng. Hai tỉnh làm thí điểm năm ngoái đều vướng ở xe đưa đón chứ không vướng ở trường. Nơi nào định làm nên hỏi bến xe và khu công nghiệp trước, rồi mới bàn với hiệu trưởng.
-
-### Tin ngắn cổng thông tin xã · HC-11
-
-Từ ngày 04/01/2027, người dân xã An Phú có thể nộp hồ sơ chứng thực tại nhà văn hóa thôn 3 vào sáng thứ Ba và thứ Năm, thay vì phải lên trụ sở UBND xã. Điểm nhận hồ sơ này phục vụ bốn thôn phía đê, cách trụ sở từ 6 đến 9 km. Hồ sơ nhận trước 10 giờ được trả trong ngày. Các thủ tục đất đai vẫn làm tại trụ sở.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -2959,7 +2432,7 @@ Từ ngày 04/01/2027, người dân xã An Phú có thể nộp hồ sơ chứn
 - Ngày viết dài "vào ngày 12 tháng 3 năm 2026" trong thân tin; báo Việt viết "hôm 12/3".
 
 
-## Văn thật thêm (5 trong 27 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 29 đoạn, đủ thì xem gói zip)
 
 ### Tốn kém như thế có đáng làm không · CN-04 (văn thật)
 
@@ -2967,11 +2440,11 @@ Câu hỏi đặt ra là biện pháp tốn kém như thế có đáng làm hay 
 
 *Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: bệnh viện, y tế.*
 
-### Học trò tiểu học rủ nhau ăn hạt ngô đồng · HC-11 (văn thật)
+### Thuê máy gặt nên thu lúa nhanh · HC-11 (văn thật)
 
-Chiều ngày 20/4, trong giờ ra chơi, một nhóm học sinh khối 2 của Trường tiểu học [tên] rủ nhau đập quả cây ngô đồng rồi lấy hạt bên trong để ăn. Rất nhiều học sinh khác cũng theo nhóm bạn này cùng ăn hạt của quả cây ngô đồng.
+Xã [tên] thời điểm này bà con nông dân đang tập trung phương tiện, máy móc để thu hoạch lúa xuân. Ông [tên], Phó Chủ tịch UBND xã [tên] cho biết, với phương châm xanh nhà hơn già đồng, lúa chín đến đâu xã đôn đốc bà con tập trung thu hoạch ngay đến đó. Nếu như những năm trước việc thu hoạch lúa hoàn toàn phụ thuộc vào sức người, vụ này bà con thuê máy gặt đập liên hoàn nên việc thu hoạch lúa rất nhanh gọn. Đến hết ngày 2-5, toàn xã đã có 60 ha lúa được thu hoạch, chiếm trên 20% diện tích lúa xuân của xã. Dự kiến chỉ khoảng 1 tuần nữa là 220 ha lúa còn lại sẽ được thu hoạch hết.
 
-*Nguồn: Trang antv.gov.vn, 2017. Môi trường: trường học.*
+*Nguồn: Sở Nông nghiệp Tuyên Quang, chậm nhất năm 2020; tin thời sự và văn bản của cơ quan nhà nước. Môi trường: nông nghiệp, nông thôn.*
 
 ### Vì sao người ưa nhìn dễ gặp thuận lợi hơn · CN-04 (văn thật)
 
@@ -2979,11 +2452,11 @@ Có nhiều con đường khác nhau để kết nối sắc đẹp và thành c
 
 *Nguồn: Blog kinhtehocvohai, 2022; MIT. Môi trường: đại học, nghiên cứu.*
 
-### Hồng không hạt bán chậm nhưng vẫn có mối · HC-11 (văn thật)
+### Học trò tiểu học rủ nhau ăn hạt ngô đồng · HC-11 (văn thật)
 
-Do ảnh hưởng của dịch Covid-19, hồng không hạt không được tiêu thụ tại các thị trường lớn như Hà Nội, việc tiêu thụ chậm hơn các năm trước. Tuy nhiên, do sản lượng không quá nhiều, tư thương một số nơi không ảnh hưởng bởi Covid-19 vẫn đến địa phương thu mua nên hiện nay, các hộ trồng hồng không hạt tại Ba Bể vẫn tự tìm được mối tiêu thụ sản phẩm.
+Chiều ngày 20/4, trong giờ ra chơi, một nhóm học sinh khối 2 của Trường tiểu học [tên] rủ nhau đập quả cây ngô đồng rồi lấy hạt bên trong để ăn. Rất nhiều học sinh khác cũng theo nhóm bạn này cùng ăn hạt của quả cây ngô đồng.
 
-*Nguồn: Trang backan.gov.vn, 2021. Môi trường: nông nghiệp, nông thôn.*
+*Nguồn: Trang antv.gov.vn, 2017. Môi trường: trường học.*
 
 ### Ngoại hình đáng giá bao nhiêu khi gọi vốn · CN-04 (văn thật)
 
@@ -3050,18 +2523,6 @@ Việc xử lý theo các hướng nêu trên phải hoàn thành trước ngày
 Toàn tỉnh, huy động ít nhất 97% trẻ 5 tuổi, 82% trẻ mẫu giáo ra lớp. Chỉ tiêu huy động trẻ nhà trẻ ra lớp của Bộ GD&ĐT là 20% nhưng do điều kiện quy mô trường, lớp của tỉnh chưa phát triển kịp thời nên phải cố gắng tận dụng các nguồn lực để huy động đạt 18% trẻ nhà trẻ ra lớp.
 
 *Nguồn: Chỉ thị 23/2008/CT-UBND ngày 22/10/2008, UBND tỉnh Đồng Nai.*
-
-### Tờ trình xin kinh phí sửa chữa · HC-02
-
-Dãy phòng học phía Đông xây năm 1998, mái đã dột từ hai mùa mưa trước. Năm học này có 4 trong 6 phòng phải kê thùng hứng nước, riêng phòng 12 không sử dụng được từ tháng 9, lớp 8B đang học nhờ ở phòng thiết bị. Nhà trường đã hai lần vá mái, lần gần nhất hết 11 triệu đồng nhưng chỉ được một trận mưa. Theo dự toán kèm theo, thay toàn bộ mái cần 186 triệu đồng, trong đó trường cân đối được 40 triệu, còn thiếu 146 triệu. Kính đề nghị Ủy ban nhân dân xã xem xét hỗ trợ khoản này trong quý I năm 2027, để kịp làm xong trước mùa mưa.
-
-*Để ý: "chỉ được một trận mưa" trả lời trước câu người ký sẽ hỏi là sao không vá tiếp.*
-
-### Kế hoạch của tổ chuyên môn · HC-04, GD-02
-
-Đợt này tổ chỉ làm ba việc, vì cả tổ có năm người và tháng 1 còn chấm bài học kỳ. Việc thứ nhất là dạy thử phiếu ghi bài ở hai lớp 8A, 8C, do cô Vân và cô Thúy đảm nhận, từ ngày 04/01 đến ngày 29/01/2027. Việc thứ hai, mỗi người dự ít nhất hai tiết của hai cô và ghi nhận xét theo mẫu kèm theo. Cuối cùng, chiều thứ Sáu 05/02 cả tổ họp rút kinh nghiệm; nếu quá nửa số người dự thấy phiếu làm chậm bài thì dừng, không nhân ra khối khác.
-
-*Để ý: kế hoạch có sẵn điều kiện để dừng.*
 
 ## AI hay lộ ở đây
 
@@ -3134,25 +2595,7 @@ Lương hoặc khoảng lương, giờ làm, làm với ai. Vì sao vị trí n�
 
 ## Đoạn mẫu
 
-### Tin tuyển dụng · DN-10
-
-Xưởng cần một người trông máy đóng gói ca ngày, thay anh Tư nghỉ hưu cuối tháng 1. Buổi sáng chạy máy và kiểm tem, buổi chiều vệ sinh và ghi sổ, tuần hai lần phải bê cuộn màng khoảng 20 kg. Cần đọc được bản hướng dẫn, đứng được cả ca, biết dùng cờ lê; chưa làm máy đóng gói bao giờ cũng được, tổ trưởng kèm một tháng. Lương 9 đến 11 triệu đồng tùy tay nghề, có cơm trưa, nghỉ Chủ nhật. Không cần hồ sơ. Anh chị gọi thẳng chị Hạnh trước 17 giờ các ngày trong tuần.
-
-*Để ý: nói cả cuộn màng 20 kg, người không hợp sẽ tự thôi.*
-
-### Thư từ chối ứng viên · DN-12
-
-Chào Minh, bên anh chọn người khác cho vị trí kỹ thuật viên lần này. Phần thực hành em làm tốt, nhanh nhất trong bốn bạn. Bên anh chọn bạn kia vì bạn ấy làm được ca đêm ngay từ tháng 1, còn em nói phải đến tháng 6 mới nhận ca đêm được. Tháng 5 xưởng tuyển thêm một người, nếu khi đó em sắp xếp được thì nhắn anh, em không phải thi lại phần thực hành.
-
-### Nhận xét cuối năm
-
-Trong năm, việc theo dõi phụ tùng em làm tốt hơn hẳn: từ tháng 4 đến nay không lần nào phải dừng máy vì thiếu hàng, năm ngoái là sáu lần. Phần chưa được là báo việc. Có ba lần đơn trễ, chị biết qua khách chứ không phải qua em, lần tháng 9 còn trễ tới năm ngày. Chị em mình thống nhất từ tháng 1, đơn nào có khả năng trễ quá một ngày thì em nhắn chị trong buổi sáng, chưa rõ nguyên nhân cũng nhắn. Đến hết quý I mình xem lại chuyện này trước khi bàn mức lương mới.
-
-### Thông báo đổi chính sách · DN-06
-
-Từ ngày 01/02/2027, công ty bỏ phụ cấp xăng xe tính theo ngày, chuyển thành một mức cố định 600.000 đồng mỗi tháng. Mức cũ trung bình là 540.000 đồng, nhưng ai đi công trường nhiều có tháng được tới 900.000, nên mười một anh chị tổ lắp đặt sẽ bị giảm. Với các anh chị này, công ty trả thêm phần chênh đến hết tháng 6, trong thời gian đó phòng Hành chính tính lại công tác phí đi công trường. Bảng tính của từng người gửi riêng trước ngày 20/01.
-
-*Để ý: nói thẳng ai bị thiệt trước khi họ tự tính ra.*
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -3162,7 +2605,7 @@ Từ ngày 01/02/2027, công ty bỏ phụ cấp xăng xe tính theo ngày, chuy
 - Giấu phần bất lợi của chính sách mới ở câu cuối.
 
 
-## Văn thật thêm (5 trong 23 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 28 đoạn, đủ thì xem gói zip)
 
 ### Tuyển thừa người thì sắp xếp thế nào · DN-12 (văn thật)
 
@@ -3170,29 +2613,29 @@ Từ ngày 01/02/2027, công ty bỏ phụ cấp xăng xe tính theo ngày, chuy
 
 *Nguồn: Nghị quyết 54/NQ-CP, Chính phủ, 2018. Môi trường: lao động, bảo hiểm.*
 
-### Giáo viên mới có người hướng dẫn · GD-08 (văn thật)
+### Một năm ai nghỉ, ai vào · HC-03 (văn thật)
 
-Phòng Giáo dục và Đào tạo quận huyện chỉ đạo Hiệu trưởng các trường tiểu học lên kế hoạch, có danh sách cụ thể giáo viên hướng dẫn và giáo viên mới để phân công giáo viên giỏi, nòng cốt, có kinh nghiệm giúp đỡ giáo viên mới được tuyển dụng. Nếu trường không có giáo viên nòng cốt, Phòng GD&ĐT hướng dẫn giáo viên mới tham gia sinh hoạt chuyên môn chung với các trường đã dạy Tiếng Anh tiểu học lâu năm, có kinh nghiệm. Hoạt động giúp đỡ giáo viên mới cần có kế hoạch, biên bản làm việc giữa lãnh đạo chuyên môn nhà trường, GV hướng dẫn và các GV mới được tuyển dụng.
+Trong năm 2018, Chi cục thực hiện chấm dứt 02 hợp đồng lao động (ông [tên], bà [tên]) theo yêu cầu của Sở Nội vụ về cắt giảm biên chế năm 2018 và hợp đồng lao động không trúng tuyển công chức; giải quyết đơn xin nghỉ việc của ông [tên]; đồng thời ký kết 01 hợp đồng 68-vị trí bảo vệ (ông [tên]) và tiếp nhận 01 công chức vị trí quản lý tiêu chuẩn chất lượng. Việc tuyển dụng được thực hiện theo đúng quy định pháp luật.
 
-*Nguồn: Công văn 3390/GDĐT-TH, Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh, 2017. Môi trường: trường học.*
+*Nguồn: Chi cục Tiêu chuẩn Đo lường Chất lượng Bình Thuận, chậm nhất năm 2019; tin thời sự và văn bản của cơ quan nhà nước. Môi trường: cơ quan nhà nước.*
 
-### Cán bộ xã đã thiếu lại yếu · HC-03 (văn thật)
+### Hai người bằng điểm thì lấy ai · HC-01 (văn thật)
 
-Cơ cấu đội ngũ cán bộ, công chức cấp xã chưa hợp lý: số lượng cán bộ bầu cử chiếm tỷ lệ trung bình là 56,62% (có nơi trên 60%). Công chức chuyên môn (43,38%) đã yếu lại thiếu nên chưa đáp ứng được yêu cầu nhiệm vụ.
+Trường hợp có từ 02 người trở lên có kết quả thi tuyển bằng nhau ở vị trí cần tuyển dụng, người có điểm bài thi viết môn nghiệp vụ chuyên ngành cao hơn là người trúng tuyển; nếu điểm bài thi viết môn nghiệp vụ chuyên ngành bằng nhau thì người có điểm bài thi trắc nghiệm môn nghiệp vụ chuyên ngành cao hơn là người trúng tuyển; nếu vẫn không xác định được người trúng tuyển thì người đứng đầu cơ quan có thẩm quyền tuyển dụng công chức tổ chức phỏng vấn trực tiếp để quyết định người trúng tuyển. Người không trúng tuyển trong kỳ thi tuyển công chức không được bảo lưu kết quả thi tuyển cho các kỳ thi tuyển lần sau.
 
-*Nguồn: Công văn 3300/BNV-VP, Bộ Nội vụ, 2007. Môi trường: xã, phường, thôn.*
+*Nguồn: Cục Thuế Bình Dương, chậm nhất năm 2017; tin thời sự và văn bản của cơ quan nhà nước. Môi trường: thuế, hải quan.*
 
-### Mỗi huyện chỉ có ba người làm · HC-03 (văn thật)
+### Hạn xin phúc khảo điểm thi viên chức · HC-01 (văn thật)
 
-Về nhân lực của các Văn phòng ĐKQSD đất cấp huyện hiện còn rất thiếu, đặc biệt là cán bộ được biên chế (11 huyện có 32 người bình quân 3 cán bộ/huyện). Việc tuyển dụng thêm lao động hợp đồng của Văn phòng ĐKQSD đất cấp huyện hầu hết các huyện không thể thực hiện được do điều kiện kinh phí khó khăn, trụ sở làm việc còn xen ghép chật chội. Năng lực chuyên môn của phần lớn viên chức Văn phòng ĐKQSD đất cấp huyện còn hạn chế do mới được tuyển dụng và thường xuyên thay đổi nên chưa có nhiều kinh nghiệm công tác.
+Trong thời hạn 15 ngày, kể từ ngày Hội đồng tuyển dụng thông báo công khai kết quả thi tuyển Vòng 1 (ngày 25/9/2019), thí sinh có quyền gửi đơn đề nghị phúc khảo kết quả thi tuyển Vòng 1 về Sở Nội vụ - cơ quan Thường trực của Hội đồng tuyển dụng viên chức giáo viên mầm non, tiểu học năm 2019. Thời hạn nhận đơn phúc khảo từ ngày 25/9/2019 đến hết ngày 09/10/2019. Hội đồng tuyển dụng viên chức giáo viên mầm non, tiểu học năm 2019 không giải quyết đơn phúc khảo nhận được sau thời hạn nêu trên (tính từ ngày ghi trên dấu bưu điện nếu đơn được gửi theo đường bưu điện) và các đơn đề nghị phúc khảo gửi bằng Thư điện tử, Fax, Telex.
 
-*Nguồn: Quyết định 1870/QĐ-UBND, tỉnh Hà Giang, 2015. Môi trường: xây dựng, nhà đất.*
+*Nguồn: cổng thông tin thành phố Uông Bí, chậm nhất năm 2019; tin thời sự và văn bản của cơ quan nhà nước. Môi trường: trường học.*
 
-### Vùng khó thiếu người, thành phố lại dư · HC-03 (văn thật)
+### Ba người thi một chức, hai người đỗ · HC-01 (văn thật)
 
-Hiện nay, ngành Kiểm sát nhân dân đang phải đối diện với hiện tượng mất cân đối nhân lực theo vùng miền. Tại các thành phố lớn, vùng đô thị, vùng đồng bằng có điều kiện kinh tế - xã hội phát triển có nguồn tuyển dụng dồi dào, phong phú và chất lượng cao, nhưng khu vực Tây Bắc, Tây Nguyên và Tây Nam Bộ lại bị thiếu nguồn tuyển dụng trong một thời gian dài. Lý do là ngành Kiểm sát nhân dân chưa có cơ sở đào tạo bậc đại học nên không thực hiện được chính sách đào tạo cử tuyển; việc thu hút nhân lực gặp nhiều khó khăn do thiếu nguồn lực về tài chính; chế độ, chính sách đãi ngộ đối với cán bộ, công chức, viên chức chưa đủ hấp dẫn.
+Kỳ thi có 3 ứng viên thi tuyển vào chức danh Phó trưởng phòng Tài nguyên – Môi trường Thành phố Móng Cái. Kết quả trình bày Đề án công tác của các ứng viên và trả lời trực tiếp câu hỏi của Hội đồng thi tuyển, 3/3 ứng viên đều đạt trên 80 điểm. Trong đó, 2/3 ứng viên là đồng chí [tên] và đồng chí [tên] (đều là chuyên viên Phòng TNMT TP Móng Cái) đã trúng tuyển.
 
-*Nguồn: Quyết định 90/QĐ-VKSTCC-V9, Viện kiểm sát nhân dân tối cao, 2013. Môi trường: tòa án, tư pháp.*
+*Nguồn: cổng thông tin thành phố Móng Cái, chậm nhất năm 2020; tin thời sự và văn bản của cơ quan nhà nước. Môi trường: xã, phường, thôn.*
 
 
 ---
@@ -3225,25 +2668,7 @@ Vụ việc thật trong địa bàn, số đã được phép công bố. Lời
 
 ## Đoạn mẫu
 
-### Công an xã cảnh báo lừa đảo · CN-07
-
-Từ đầu tháng 12 tới nay, trong xã đã có ba người bị gọi điện tự xưng là cán bộ công an, bảo phải cập nhật căn cước trên một đường dẫn gửi kèm. Hai người làm theo và mất tổng cộng 47 triệu đồng, người thứ ba kịp gọi hỏi Công an xã nên không mất gì. Công an xã không làm thủ tục qua điện thoại. Bà con nhận cuộc gọi như vậy thì tắt máy, đừng bấm vào đường dẫn, đừng đọc mã sáu số gửi về điện thoại cho bất kỳ ai. Đã lỡ bấm hoặc lỡ chuyển tiền thì gọi ngay cho ngân hàng để khóa tài khoản, sau đó báo Công an xã.
-
-*Để ý: có hai người mất và một người thoát, người nghe thấy ngay việc nên làm.*
-
-### Đọc trên loa: phòng sốt xuất huyết · HC-12, CN-01
-
-Thưa bà con, trạm y tế xã xin báo một tin. Tuần vừa rồi thôn Hai có sáu người mắc sốt xuất huyết. Muỗi truyền bệnh đẻ trong nước sạch, ngay trong nhà mình, nên việc cần nhất là đổ hết nước đọng: cái lu không đậy, lốp xe cũ để ngoài sân, chậu hoa, khay nước dưới tủ lạnh. Ai bị sốt thì đến trạm khám ngay, đừng tự truyền nước ở nhà. Sáng thứ Bảy, đoàn thanh niên sẽ đi từng nhà ở thôn Hai cùng dọn. Bà con để cổng giúp.
-
-### Thư vận động ủng hộ · DT-04
-
-Tối 8/12, nhà bà Thơm ở thôn 4 cháy hết gian bếp và toàn bộ thóc của vụ vừa rồi. Bà 71 tuổi, sống với đứa cháu học lớp 5, may tối ấy hai bà cháu ở nhà hàng xóm. Thôn đã lo được chỗ ở tạm và gạo ăn trong một tháng, còn thiếu tiền lợp lại bếp, thợ trong thôn tính khoảng 18 triệu đồng, công thợ các anh không lấy. Ai góp được bao nhiêu xin gửi bác Lộc, trưởng thôn, đến hết ngày 25/12. Danh sách đóng góp dán ở nhà văn hóa. Làm xong bếp còn dư đồng nào, thôn sẽ hỏi ý kiến bà con trước khi dùng.
-
-*Để ý: nói cái gì đã lo xong để người đọc biết còn thiếu đúng khoản nào.*
-
-### Thông báo về lễ hội · CN-08
-
-Lễ hội đình làng năm nay làm hai ngày, mùng 9 và mùng 10 tháng Giêng, bớt một ngày so với mọi năm vì đường vào đình đang làm lại. Lễ rước vẫn giữ, đi từ đình ra bến rồi quay về, bắt đầu lúc 6 giờ sáng mùng 10. Ban tổ chức không nhận tiền công đức qua mã QR dán ở cổng; ai muốn góp xin ghi sổ tại bàn trong sân đình. Xe máy gửi ở sân trường tiểu học, không thu tiền.
+Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).
 
 ## AI hay lộ ở đây
 
@@ -3253,13 +2678,13 @@ Lễ hội đình làng năm nay làm hai ngày, mùng 9 và mùng 10 tháng Gi�
 - Kể khổ quá mức, nêu tên người được giúp khi chưa hỏi họ.
 
 
-## Văn thật thêm (5 trong 27 đoạn, đủ thì xem gói zip)
+## Văn thật thêm (5 trong 30 đoạn, đủ thì xem gói zip)
 
-### Phòng ít người thì tắt bớt đèn · HC-12 (văn thật)
+### Phát khuyến cáo phòng dịch trên loa tới cơ sở · HC-12 (văn thật)
 
-Tận dụng tối đa ánh sáng và thông gió tự nhiên, tắt bớt đèn chiếu sáng khi số người làm việc trong phòng giảm. Chỉ sử dụng điều hòa nhiệt độ khi thật cần thiết. Dùng quạt thay thế điều hòa nhiệt độ khi thời tiết không quá nóng. Khi cải tạo hoặc trang bị mới phải sử dụng phương tiện, thiết bị sử dụng năng lượng hiệu suất cao theo quy định hoặc thiết bị sử dụng điện có dán nhãn tiết kiệm năng lượng…
+Theo đó, UBND huyện yêu cầu Thủ trưởng các cơ quan, đơn vị, doanh nghiệp, Chủ tịch UBND các xã, thị trấn triển khai thực hiện nghiêm khuyến cáo của Bộ Y tế về phòng chống bệnh viêm đường hô hấp cấp do chủng mới của vi rút Corona (nCov) tại nơi làm việc (Nội dung khuyến cáo kèm theo Công văn). Thực hiện tốt tuyên truyền trên hệ thống đài phát thanh từ huyện đến cơ sở nội dung Khuyến cáo của Bộ Y tế về phòng chống bệnh viêm đường hô hấp cấp do chủng mới của vi rút Corona (nCov) tại nơi làm việc để người dân nắm được, chủ động trong phòng, chống dịch bệnh.
 
-*Nguồn: Quyết định 229/QĐ-UBND, tỉnh Điện Biên, 2020. Môi trường: điện lực, năng lượng.*
+*Nguồn: cổng thông tin huyện Kim Thành, chậm nhất năm 2020; tin thời sự và văn bản của cơ quan nhà nước. Môi trường: bệnh viện, y tế.*
 
 ### Chườm đá thì bọc khăn, đừng để sát da · CN-01 (văn thật)
 

@@ -133,7 +133,7 @@ Sửa: chỉ bỏ khi hai phó từ đứng sát nhau hoặc đi với tính t�
 ### C3. "Một cách" + tính từ
 "một cách sâu sắc", "một cách hiệu quả", "một cách sinh động".
 Cùng họ: "sự" + tính từ/động từ ("sự nỗ lực", "sự thay đổi") và "những" thừa. *[số liệu: AI dùng "sự" gần gấp 3, "những" gấp 1,6 lần người.]*
-Sửa: dùng thẳng tính từ/động từ, hoặc bỏ.
+Sửa: dùng thẳng tính từ/động từ, hoặc bỏ. **Dừng khi còn ngang người viết:** "các, những" chừng 1–2 lần trên 100 chữ, "sự, việc" gần 1 lần. Văn của skill từng chỉ còn một phần ba mức ấy và lộ vì thế (K9).
 
 ### C4. Ẩn dụ đặt sẵn
 "hành trình", "bức tranh", "dấu ấn", "nốt trầm", "gam màu", "sợi dây kết nối", "hành trang", "ngọn lửa", "chìa khóa", "viên gạch".
@@ -173,7 +173,7 @@ Sửa: dùng "là", "có".
 
 ### C12. Từ Hán Việt kêu thay từ thường (*yếu*, trừ "nhằm")
 "hỗ trợ" (giúp), "minh chứng cho" (cho thấy), "tiến hành" (làm), "thực hiện việc" (làm), "nhằm mục đích" (để), "trải nghiệm" (thử, gặp).
-Văn bản hành chính, kỹ thuật được giữ nhiều hơn.
+Văn bản hành chính, kỹ thuật được giữ nhiều hơn. "thực hiện", "sử dụng" đứng một mình thì người ta dùng hằng ngày, để yên.
 
 ### C13. Câu đệm (*yếu*, không xác nhận)
 "Không thể phủ nhận", "Có thể nói rằng", "Phải chăng", "Thật vậy", "Rõ ràng là".

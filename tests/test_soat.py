@@ -63,6 +63,14 @@ class DauHieu(unittest.TestCase):
         self.assertLessEqual({"EN1", "EN4", "EN6"}, {x["ma"] for x in r["dau_hieu"]})
         self.assertEqual([x["sai"] for x in r["loi_nguoi_viet"]], ["discuss about"])
 
+    def test_tieng_anh_doi_lap_qua_hai_cau(self):
+        """Vế "không phải" ở câu này, vế "mà là" ở câu sau: một lần là chuyện thường, lặp lại mới là khuôn."""
+        mot = "The plan is not a promise. It's a list of things we want to try before summer, and some of them will fail. "
+        hai = "You're not lazy because you rest. You're lazy because you avoid the hard part. We sold it not because it was weak. Because we were tired of it. "
+        ma = lambda t: [x["ma"] for x in soat.soat(t)["lech"]]
+        self.assertNotIn("EN17", ma(mot + "We met on Monday and talked about the budget for two hours."))
+        self.assertIn("EN17", ma(mot + hai))
+
     def test_file_rong(self):
         self.assertEqual(soat.soat("")["dau_hieu"], [])
         self.assertEqual(soat.soat("...\n!!!")["lech"], [])
@@ -348,6 +356,28 @@ class DongLenh(unittest.TestCase):
             r = self.chay(os.path.join(S, "soat.py"), os.path.join(d, "khong-co.txt"))
             self.assertEqual(r.returncode, 2)
             self.assertNotIn("Traceback", r.stderr + r.stdout)
+
+
+class MucSan(unittest.TestCase):
+    """Thiếu chữ thường cũng là dấu hiệu, như thừa từ sáo."""
+    TRON = "Giá mở cửa giảm nhẹ rồi hồi, mình ngồi xem thêm một phiên nữa. Bên bán còn mạnh nên mình chưa vào lệnh, chờ giá quay lại vùng cũ. "
+    DU = "Giá mở cửa giảm nhẹ và hồi lại, mình ngồi xem thêm các phiên sau. Bên bán còn mạnh nên mình chưa vào những lệnh mới, chờ giá của tuần trước. "
+
+    def ma(self, t, giong="DS-10"):
+        return [x["ma"] for x in soat.soat(t, giong)["lech"]]
+
+    def test_bao_khi_thieu(self):
+        self.assertIn("K9", self.ma(self.TRON * 10))
+        self.assertNotIn("K9", self.ma(self.DU * 10))
+
+    def test_bai_ngan_khong_bao(self):
+        self.assertNotIn("K9", self.ma(self.TRON * 3))
+
+    def test_tat_rieng_cua_skill(self):
+        t = self.DU * 10
+        self.assertNotIn("K10", self.ma(t))
+        self.assertIn("K10", self.ma(t + "Lúc 4 giờ 23 phút có tin. Đến 6 giờ 15 phút giá thủng. Từ 0 giờ 40 phút đã có lệnh chuyển. "))
+        self.assertIn("K10", self.ma(t.replace("mình", "lúc này mình")))
 
 
 if __name__ == "__main__":

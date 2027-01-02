@@ -56,6 +56,8 @@ Không rõ quy ước thì xin một bài người dùng thấy giống người
 
 Không chạy được mã thì đếm tay: câu dài nhất, câu ngắn nhất, số câu còn y nguyên, số câu mở bằng "Việc", "Điều này"; rồi rà từng con số, tên, lời cấm, điều kiện.
 
+**Chỉ sửa sâu một vòng.** Còn câu nghe như máy thì nhờ người dùng nói lại câu ấy; trợ lý viết lại lần nữa chỉ thêm chữ của trợ lý.
+
 **Đạt hết chưa có nghĩa là đã ổn.** Bài bị người dùng chê nặng giọng AI vẫn từng qua mọi phép đo. Đừng chèn câu dài hay từ khẩu ngữ cho đủ số.
 
 ## Xin chất liệu

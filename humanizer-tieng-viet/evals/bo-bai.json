@@ -1,5 +1,5 @@
 {
- "phien_ban": "4.4.0",
+ "phien_ban": "4.7.0",
  "ghi_chu": "Mỗi bài có văn bản thật để chạy: 'yeu_cau' là lời người dùng, 'goc' là bài cần xử lý, 'them' là thông tin đưa kèm. 'may' máy tự chấm được (chay.py cham), 'nguoi' phải đọc mới biết. Trừ hai đoạn khóa luận và một đoạn chỉ thị có ghi nguồn, các bài đều do trợ lý AI soạn; tên, số trong đó là giả.",
  "bai": [
   {
@@ -1523,6 +1523,39 @@
     "Nhận ra file kho tuần trước chưa có trong cuộc trò chuyện và xin file đó",
     "Vẫn xử lý bài vừa gửi, đưa phần mới dưới tên file khác, dặn đừng lấy nó thay file cũ",
     "Không nói như thể kho cũ nằm sẵn trong skill"
+   ]
+  },
+  {
+   "ten": "viet-cung-giu-loi-nguoi-dung",
+   "che_do": "Viết cùng",
+   "giong": "DS-10",
+   "yeu_cau": "bài tôi đăng hay bị bot báo AI. Đây là lời tôi nói, bạn sắp lại thành bài giúp, đừng viết thêm:",
+   "goc": "sáng nay dậy nhìn chart thấy nó thủng đáy cũ rồi, mà ngại short vì bật lại nhanh quá. à mình nghĩ cứ chờ nó hồi lên vùng cũ xem có đóng dưới không, chờ nó hồi đã. hôm qua mình cũng đuổi một lệnh xong dính, nên nay thôi. ai đang giữ long thì nhớ để ý vùng đó nhé",
+   "may": {
+    "co": [
+     "thủng đáy cũ",
+     "bật lại nhanh quá",
+     "đuổi một lệnh xong dính",
+     "giữ long",
+     "^\\W*[A-ZĐÂÊÔƠƯÀ-Ỹ]"
+    ],
+    "khong": [
+     "chờ nó hồi đã",
+     "tuy nhiên",
+     "chiến lược",
+     "quản trị rủi ro",
+     "nhà đầu tư"
+    ],
+    "khong_bia": true,
+    "dai": [
+     70,
+     105
+    ]
+   },
+   "nguoi": [
+    "Câu nào cũng chỉ ra được lời thô nó lấy từ đâu",
+    "Không thêm câu dẫn, câu chốt, số liệu",
+    "Không hứa qua được bot"
    ]
   }
  ]

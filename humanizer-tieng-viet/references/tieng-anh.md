@@ -25,6 +25,7 @@ Quy trình giống tiếng Việt: giọng của người viết trước, đo�
 | EN14 | Em dash as an all-purpose joint (*yếu*) (20 lần) | Comma, colon, or a new sentence, unless the writer's own samples use it |
 | EN15 | No plain connectors: so, because, but, very, just | Join ideas with so, because, but; a qualifier like quite or just is human |
 | EN16 | Every sentence the same length | Let one idea run long and another stop short |
+| EN17 | Not X, then Y, split over two sentences, again and again | Keep one at most; elsewhere say Y and move on |
 <!-- /sinh -->
 
 **Sửa hướng dẫn cũ theo số liệu:**

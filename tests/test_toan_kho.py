@@ -39,7 +39,7 @@ class TungDoan(unittest.TestCase):
         self.assertEqual(sai, [], f"{len(sai)} chỗ sai trên {len(ds)} đoạn")
 
     def test_kho_du_lon_va_trai_rong(self):
-        self.assertGreaterEqual(len(VAN_THAT), 1790)  # bản 4.4.0; kho chỉ dày thêm, mỗi lần thêm thì nâng số này lên
+        self.assertGreaterEqual(len(VAN_THAT), 1805)  # bản 4.6.0; kho chỉ dày thêm, mỗi lần thêm thì nâng số này lên
         self.assertEqual([ma for ma, ds in THEM.items() if not ds], [], "loại nào cũng phải có văn thật")
         noi = Counter(d["mt"] for _, d in DOAN_THEM)
         self.assertEqual([m for m in kho.MOI_TRUONG if noi[m] < 15], [], "môi trường nào cũng phải có từ 15 đoạn")
@@ -135,7 +135,7 @@ class TungLoai(unittest.TestCase):
             with self.subTest(x["ma"]):
                 ra = io.StringIO()
                 with contextlib.redirect_stdout(ra):
-                    kho.mo(x, [], "", 10 ** 6)
+                    kho.mo(x, [], "", 10 ** 6, mau_ai=True)
                 self.assertEqual([d["ten"] for d in x["doan"] + THEM[x["ma"]] if any(c not in ra.getvalue() for c in [d["chu"], *d["ghi"].split("\n")])], [])
 
     def test_loai_chua_co_noi_ay_thi_noi_that(self):
@@ -252,13 +252,13 @@ class GoiCai(BanChep):
                 noi = os.path.join(self.tam.name, "cai-" + (goc or "goc"))
                 z.extractall(noi)
                 for x in LOAI:  # chính script trong gói mở ra được từng đoạn
-                    ma, ra = self.chay(os.path.join(noi, goc, "scripts", "kho.py"), x["ma"], "--so", "1000000")
+                    ma, ra = self.chay(os.path.join(noi, goc, "scripts", "kho.py"), x["ma"], "--so", "1000000", "--mau-ai")
                     self.assertEqual((ma, [d["ten"] for d in x["doan"] + THEM[x["ma"]] if d["chu"] not in ra]), (0, []), x["ma"])
         with open(os.path.join(self.r, "dist", "humanizer-tieng-viet-kho.md"), encoding="utf-8") as f:
             mot = f.read()
         for x in LOAI:  # bản một file: đủ đoạn trong file loại, thêm vài đoạn, đoạn đúng giọng của loại được chọn trước
             co = [d for d in THEM[x["ma"]] if kho.viet_doan(d) in mot]
-            self.assertEqual([d["ten"] for d in x["doan"] if d["chu"] not in mot], [], x["ma"])
+            self.assertEqual([d["ten"] for d in x["doan"] if d["that"] != (d["chu"] in mot)], [], x["ma"])  # văn thật thì đủ, đoạn AI soạn thì không
             self.assertEqual(len(co), min(build.THEM_MOT_FILE, len(THEM[x["ma"]])), x["ma"])
             hop = lambda ds: sum(bool(set(d["giong"]) & set(x["giong"])) for d in ds)
             self.assertEqual(hop(co), min(len(co), hop(THEM[x["ma"]])), x["ma"])

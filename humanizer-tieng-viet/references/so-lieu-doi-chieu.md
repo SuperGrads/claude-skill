@@ -163,3 +163,43 @@ Quan sát bằng mắt khoảng 20 bài, không phải thống kê.
 | Giá viết tắt: 51k7, 28kxx, vùng 7x | Giá đủ số lẻ, đủ "USD" |
 | Than, tiếc, khen nến đẹp, bảo người khác đứng ngoài | Trung tính từ đầu tới cuối |
 | Thiếu phần này phần kia | Đủ bộ: bối cảnh, chỉ báo, vào lệnh, dừng lỗ, tỷ lệ, câu hỏi |
+
+## Văn của chính skill lộ ở đâu (đo cho bản 4.5)
+
+So 1.791 đoạn người viết trong kho với 124 đoạn AI soạn theo bản 4.4, tính trong từng loại văn bản rồi lấy trung bình, trên 100 chữ.
+
+| Thói quen | Người | AI theo bản 4.4 |
+|---|---|---|
+| các, những | 1,67 | 0,54 |
+| thực hiện, sử dụng, tiến hành, triển khai, bảo đảm | 0,62 | 0,08 |
+| sự, việc | 0,79 | 0,39 |
+| ngoặc đơn | 0,33 | 0,11 |
+| chỗ, lúc, hôm, lần | 0,21 | 0,99 |
+| chữ số | 2,2 | 4,8 |
+| chữ trong một câu | 32 | 23 |
+
+Con bot học các thói quen ấy bắt được hơn 8 phần 10 văn của bản 4.4, chỉ báo nhầm 5% văn người; bot học từ văn GPT, Gemini, DeepSeek, Llama thì gần như không bắt được. Trộn câu người với câu AI rồi chấm bằng bot đọc cả chữ: 0% chữ người thì bị báo 95%, một nửa 64%, khoảng 84% thì 20%, toàn chữ người 6%. Mức 85% của chế độ Viết cùng lấy từ đây.
+
+Mức sàn và trần của K9, K10 lấy từ bài người viết ở diễn đàn, báo, khóa luận, văn bản hành chính: 98% bài có nhiều "và, các, những, của" hơn mức sàn, 99% có ít "chỗ, lúc, hôm, lần" hơn mức trần. Chạy lại trên 3.500 bài người viết, mỗi dấu hiệu báo nhầm khoảng 1%, nhiều nhất 3,4% ở một bộ.
+
+**Bản 4.6** dạy thêm 1.418 đoạn người viết từ C4 tiếng Việt. Báo nhầm trên các trang bot chưa thấy: hành chính 5/600, chính luận 13/600, khoa học và giáo dục 15/600, báo chí 18/600, sinh hoạt 32/600, văn chương 7/108. Bài hỏi đáp ngắn trên diễn đàn công nghệ vẫn khó nhất, chừng 10% bị báo nhầm.
+
+**Bản 4.7** thêm bot thứ hai cho tiếng Việt, học 8.839 đoạn văn chatbot (ChatGPT từ GPT-4 tới GPT-4.1 và o3, Gemma 4, Gemini 2.5, Grok 3 và 4, Claude, DeepSeek, Qwen; luận văn do AI viết) cùng 12.476 đoạn người viết. Chấm bài để riêng bằng cả hai bot:
+
+| Văn AI tiếng Việt | Bản 4.6 | Bản 4.7 |
+|---|---|---|
+| ChatGPT | 11/865 | 660/865 |
+| Gemma (mô hình mở của Google) | 28/900 | 580/900 |
+| Gemini | 0/30 | 18/30 |
+| Grok | 0/12 | 6/12 |
+| Claude | 0/23 | 8/23 |
+| Luận văn do AI viết | 1/800 | 639/800 |
+| Tin báo do AI viết lại, bot chưa học loại này | 7/800 | 203/800 |
+
+Gemini, Grok, Claude ít bài nên số chỉ để tham khảo. Chưa có nguồn mở nào cho văn tiếng Việt của GPT-5, GPT-6, Gemini 3, Grok 4.7.
+
+Báo nhầm người viết: C4 55/3.108, diễn đàn công nghệ 42/800, báo 22/800 và 27/800, khóa luận 84/800 (đoạn sạch chữ 31/372, đoạn vỡ chữ hoặc bảng biểu 53/426). Đoạn định nghĩa, đặc tả phần mềm trong khóa luận hay bị báo nhầm.
+
+**Bot tiếng Anh** học 6.887 bài người viết và 6.754 bài AI (RAID, FAIDSet, arena-human-preference-140k, ai-detector-benchmark-2026-09). Mô hình năm 2026 chấm kiểu để riêng: bắt 319/746; GPTZero bắt 129 trong 242 bài có điểm của chính bộ ấy, ZeroGPT 172/743. Báo nhầm 10/389 bài người viết của bộ 2026 và 25/900 bài web. Tóm tắt khoa học vẫn bỏ lọt phần lớn. Bot chưa học văn tiếng Anh của skill, nên "chưa thấy giống" không có nghĩa là bài sạch.
+
+EN17 (vế "not X" ở câu này, vế "Y" ở câu sau, từ hai lần): gặp ở 2 trong 2.359 bài người viết.

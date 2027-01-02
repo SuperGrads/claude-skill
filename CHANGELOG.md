@@ -2,6 +2,42 @@
 
 ## humanizer-tieng-viet
 
+### 4.7.0 (2027-01-02)
+
+- **Bot thứ hai cho tiếng Việt** (`may_do_ai.json`): học văn chatbot trả lời thẳng, chưa qua skill. Bot cũ chỉ quen văn của skill nên gần như bỏ lọt loại này. `may_do.py` chấm bằng cả hai và nói rõ bài giống văn qua skill hay giống văn chatbot.
+- Trên bài để riêng, trước → sau: ChatGPT 11 → 660 trong 865, Gemini 0 → 18 trong 30, Grok 0 → 6 trong 12, Claude 0 → 8 trong 23, luận văn do AI viết 1 → 639 trong 800.
+- Bot tiếng Anh học thêm GPT-4.1, o3, Gemini 2.5, Grok 3 và 4, Claude 4 và các mô hình năm 2026. Mô hình 2026 mà bot chưa thấy: bắt 319/746 (43%), bản trước khoảng 13%.
+- Báo nhầm người viết: C4 tiếng Việt 90 → 55 trong 3.108; bốn bộ khác 173 → 175 trong 3.200; tiếng Anh 86 → 25 trong 900. Riêng đoạn khóa luận tăng 28 → 84 trong 800, hơn nửa là đoạn vỡ chữ hoặc bảng biểu.
+- Đổi lại, ngưỡng của bot bắt văn skill chặt hơn nên văn bản 4.4 bị bắt 101 → 88 trong 119.
+- `scripts/lay_ai.py` lấy lại đúng dữ liệu ấy, `day_bot.py --ai` dạy bot thứ hai. Văn bản lấy về không nằm trong repo.
+
+### 4.6.0 (2027-01-02)
+
+- Bot tiếng Việt học thêm 1.418 đoạn người viết ngoài kho: hành chính, chính luận, báo chí, khoa học và giáo dục, văn chương, và nhiều nhất là văn nói chuyện ở diễn đàn, blog. Nguồn là C4 tiếng Việt (ODC-BY), gom tới năm 2020. Bỏ quảng cáo, bài chép lại, trang truyện dịch máy; trang nào đã dạy thì không dùng để thử.
+- Trên 3.108 đoạn để riêng: báo nhầm 159 → 90. Trên 2.400 bài người viết của bốn bộ khác: 174 → 111. Văn AI của bản 4.4: bắt 97 → 101 trong 119 đoạn.
+- `scripts/lay_c4.py` lấy lại đúng dữ liệu ấy; `day_bot.py --nguoi` dạy và in kết quả trên phần để riêng. Quên phần dữ liệu này thì `day_bot.py` dừng, không ghi đè.
+- Kho thêm 14 đoạn văn bản, tin của cơ quan nhà nước: tuyển dụng 5, sáng kiến 4, tuyên truyền 3, tin bài 2.
+- Đã xét mà không dùng: OSCAR (phải xin quyền truy cập), bài văn mẫu đạt giải (có bản quyền, nhiều câu sáo), VTB/VLSP (để phân tích ngữ pháp).
+
+### 4.5.0 (2027-01-02)
+
+**Vì sao bài qua skill vẫn bị bot báo AI**
+
+- Đo bằng bốn kiểu bot: bot đếm từ sáo, bot đo câu dễ đoán, bot nơ-ron học từ AI khác đều gần như không bắt được văn của bản 4.4; bot đã học văn của skill thì bắt hơn 8 phần 10. Skill xóa được giọng AI cũ nhưng để lại một giọng riêng: thiếu "và, các, những, thực hiện", thừa "chỗ, lúc, hôm, lần" và con số.
+
+**Thêm**
+
+- Chế độ 16, **Viết cùng**: người dùng nói thô, AI chỉ sắp lại. `so_sanh.py loi-tho.txt bai.txt --viet-cung` đo phần chữ của người dùng còn trong bài, cần từ 85%.
+- `may_do.py`: con bot chấm thử, chỉ ra câu lộ nhất để người dùng nói lại. Dạy bằng `scripts/day_bot.py`, chấm chéo trên mọi đoạn tiếng Việt của kho. `evals/van-skill.json` giữ văn của từng bản; bản mới lộ hơn bản cũ thì bài thử trượt.
+- Dấu hiệu K9 (thiếu chữ thường) và K10 (tật của chính skill).
+- Tiếng Anh: `may_do.py` có bot riêng (`may_do_en.json`, dạy bằng `day_bot.py --anh` từ hai bộ dữ liệu RAID và FAIDSet, giấy phép MIT); dấu hiệu EN17 bắt khuôn "not X. It's Y" lặp lại mà hai vế nằm ở hai câu.
+
+**Đổi**
+
+- `kho.py`, `giong.py` và các bản một file chỉ đưa văn người thật cho AI bắt chước. Đoạn AI soạn vẫn còn đủ trong kho, xem bằng `--mau-ai`.
+- Chỉ sửa sâu một vòng; câu còn nghe như máy thì nhờ người dùng nói lại.
+- Tên nơi làm ví dụ trong bài thử và trong file này đổi sang tên đặt ra.
+
 ### 4.4.0 (2026-12-28)
 
 **Thêm văn thật ở những chỗ mỏng**
@@ -19,7 +55,7 @@
 **Mở kho ra thấy đúng thứ cần**
 
 - `kho.py` đưa đoạn đúng giọng của loại ra trước, mỗi giọng một đoạn, rồi mới tới đoạn khác. Bản cũ chỉ rải theo nơi: mở "bản kiểm điểm" ra chuyện thẻ bảo hiểm, mở "nhận xét học bạ" ra kế hoạch tuyển sinh. Bản một file cho AI không chạy được mã cũng chọn theo cách này.
-- `--ve` và `--moi-truong` hiểu tên nơi gọi như ngoài đời: "nhà máy nhiệt điện Nghi Sơn", "trạm y tế xã", "trường cấp 2", "tòa soạn". Bản cũ chỉ nhận đúng tên môi trường trong bảng. Gõ cả nơi lẫn việc thì xếp theo việc, đoạn ở nơi ấy được ưu tiên.
+- `--ve` và `--moi-truong` hiểu tên nơi gọi như ngoài đời: "nhà máy nhiệt điện Sông Đá", "trạm y tế xã", "trường cấp 2", "tòa soạn". Bản cũ chỉ nhận đúng tên môi trường trong bảng. Gõ cả nơi lẫn việc thì xếp theo việc, đoạn ở nơi ấy được ưu tiên.
 
 **Che tên**
 

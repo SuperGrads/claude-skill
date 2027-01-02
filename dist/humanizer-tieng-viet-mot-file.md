@@ -1,9 +1,9 @@
 ---
 name: "humanizer-tieng-viet"
-description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
+description: "Dùng khi người dùng muốn văn bản tiếng Việt hoặc tiếng Anh bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi nhờ viết mới báo cáo, luận văn, đồ án, tờ trình, email mà muốn đọc như người viết; khi hỏi bài này có giống AI không, AI nào viết, hoặc bài bị bot check AI báo; khi đổi loại văn bản, đổi vai theo chức vụ, đổi xưng hô, rút gọn, dịch Việt – Anh cho tự nhiên, soát thể thức công văn, sửa file Word. Hợp với giáo án, bài văn mẫu, văn bản hành chính, Đảng, công ty, báo cáo kỹ thuật, bài đăng, email. Từ hay gặp: humanize, giọng máy, văn ChatGPT."
 license: MIT
 metadata:
-  version: "4.4.0"
+  version: "4.7.0"
 ---
 > **Bản một file.** Toàn bộ phần chữ của skill gộp lại, cho công cụ chỉ nhận một file. Khi hướng dẫn nhắc tới `references/noi-y.md`, tìm phần có tiêu đề **FILE: references/noi-y.md** bên dưới. Bản này không kèm script: chỗ nào ghi chạy `python3 scripts/…` thì làm theo cách "không chạy được mã". Kho đoạn mẫu nằm ở file riêng `humanizer-tieng-viet-kho.md`.
 
@@ -19,10 +19,23 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 Lấy giọng từ ba nguồn, nguồn trước thắng nguồn sau:
 
 1. **Chữ của chính người dùng:** hồ sơ giọng, kho riêng, bài mẫu, nháp thô, câu họ vừa gõ.
-2. **Kho đoạn mẫu của đúng loại văn bản** (`references/kho/`: 33 loại văn bản, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng; 1.791 đoạn văn thật ở 25 môi trường, từ trường học, bệnh viện tới nhà máy, tòa án, diễn đàn).
+2. **Văn người viết thật của đúng loại văn bản** (`references/kho/`: 33 loại văn bản, từ luận văn, đồ án, báo cáo tới công văn, email, bài đăng; 1.805 đoạn văn thật ở 25 môi trường, từ trường học, bệnh viện tới nhà máy, tòa án, diễn đàn).
 3. Các quy tắc còn lại trong skill.
 
 Văn AI nghe như máy vì nó chọn cách nói hợp với mọi người đọc. Người thật viết cho một người, về một chuyện, từ một chỗ đứng, nên câu dài ngắn lệch nhau, ý này nói nhiều ý kia bỏ qua. Bỏ từ sáo mới được nửa việc, nửa còn lại là **nối ý lại** theo cách người Việt nói.
+
+**Bỏ bớt cũng phải có chỗ dừng.** Người thật vẫn dùng "và, các, những, của, sự, thực hiện", vẫn mở ngoặc, vẫn có câu dài ba bốn chục chữ. Chỉ bỏ khi chữ ấy rỗng. Xóa sạch thì bài mang một giọng máy khác, và bot nào đã học giọng đó là nhận ra.
+
+## Bài phải qua bot check AI, hoặc bài ký tên mình mà người dùng chưa viết chữ nào
+
+Dùng chế độ **Viết cùng** (`references/che-do.md`, mục 16): người dùng nói thô, trợ lý chỉ sắp lại. Chữ nào trợ lý viết ra cũng là chữ AI, viết lại mười lần vẫn vậy; thứ duy nhất làm bot đỡ báo là phần chữ của chính người dùng.
+
+1. Hỏi gộp một lần 3–5 câu, trả lời như nhắn tin hoặc đọc vào mic. Người dùng đã gõ sẵn lời thô thì khỏi hỏi.
+2. Xếp lại câu của họ, cắt lặp, sửa chính tả. Chỉ thêm chữ nối và số liệu họ đưa. Thiếu ý thì hỏi tiếp, không viết hộ.
+3. `python3 scripts/so_sanh.py loi-tho.txt bai.txt --viet-cung`: chữ của họ dưới 85% thì làm lại.
+4. `python3 scripts/may_do.py bai.txt`: câu nào bị chỉ ra thì **đưa cho họ nói lại**, trợ lý không tự sửa thêm vòng nữa.
+
+Người dùng không muốn viết chữ nào thì vẫn làm theo quy trình dưới đây, và nói thẳng một câu: bài AI viết trọn thì dễ bị bot báo. Bài phải nộp lấy điểm thì theo mục "Bài học sinh, sinh viên phải tự làm".
 
 ## Ba điều không đổi
 
@@ -80,7 +93,7 @@ Quyết định độ sâu:
 
 ### 4. Đối chiếu
 
-`python3 scripts/so_sanh.py goc.txt sua.txt` (thêm `--sua-sau` nếu bản gốc do AI viết). Mỗi dòng ở phần **KHÓA NGHĨA** phải sửa lại hoặc giải thích được. Rồi chạy `soat.py` trên bản sửa: trợ lý sửa bài hay để lại đúng những vết của mình (đuôi ", giúp…", "đồng thời", "này", mất chữ "thì"; hoặc ngược lại, nêm mà, rồi, hẳn quá dày).
+`python3 scripts/so_sanh.py goc.txt sua.txt` (thêm `--sua-sau` nếu bản gốc do AI viết). Mỗi dòng ở phần **KHÓA NGHĨA** phải sửa lại hoặc giải thích được. Rồi chạy `soat.py` trên bản sửa: trợ lý sửa bài hay để lại đúng những vết của mình (đuôi ", giúp…", "đồng thời", "này", mất chữ "thì"; hoặc ngược lại, nêm mà, rồi, hẳn quá dày). Còn dòng K9 (thiếu chữ thường), K10 (tật "chỗ, lúc, hôm, lần") thì sửa, rồi chạy `python3 scripts/may_do.py sua.txt`: câu bị chỉ ra thì đưa cho người dùng nói lại.
 
 **Còn dòng "PHẢI SỬA TRƯỚC KHI TRẢ BÀI" thì chưa trả**, loại bài nào cũng vậy: từ xúc phạm trong lời người viết, nền tảng làm người ("Facebook chửi"), dấu vết kỹ thuật còn sót.
 
@@ -98,13 +111,14 @@ Bản cuối trọn vẹn trước. Ngay dưới là một dòng bắt buộc ch
 
 ## Chế độ
 
-Mặc định là **Sửa**. Chi tiết 15 chế độ: `references/che-do.md`.
+Mặc định là **Sửa**. Chi tiết 16 chế độ: `references/che-do.md`.
 
 | Nghe thấy | Chế độ | Mở thêm |
 |---|---|---|
 | "bớt giọng AI", "viết lại cho tự nhiên" | Sửa | |
 | "có giống AI không", "AI nào viết" | Chấm, Truy nguồn | `cham-diem.md`, `dau-hieu-nen-tang.md` |
 | "chỉ chỗ sai để tôi tự sửa" | Học viết | `che-do.md` |
+| "bị bot báo AI", "phải qua bot", "tôi nói, bạn sắp lại" | Viết cùng | `che-do.md` mục 16 |
 | "chuyển thành công văn / bài Facebook" | Chuyển giọng | |
 | "viết như Chủ tịch xã", "đổi tôi thành em" | Đổi vai, Đổi xưng hô | `chuc-vu-xung-ho.md` |
 | "dịch cho tự nhiên" | Dịch | `dich.md` |
@@ -131,7 +145,7 @@ Khi người dùng nói đây là bài để nộp lấy điểm (bài kiểm tr
 
 ## Nói thật về máy dò
 
-Skill làm văn tự nhiên và đúng giọng hơn, không bảo đảm qua được công cụ dò AI nào. Chấm và Truy nguồn là ước lượng theo thói quen viết, không chứng minh ai đã viết và không dùng để buộc tội. Người dùng nói bài vẫn còn giọng máy thì tin họ và sửa tiếp, đừng đem điểm ra cãi.
+Skill làm văn tự nhiên và đúng giọng hơn, không bảo đảm qua được công cụ dò AI nào. `may_do.py` là bot tự dựng để sửa bài (tiếng Việt hai bot: văn qua skill, văn chatbot; tiếng Anh một bot), không phải GPTZero hay Turnitin; nó cho qua cũng không có nghĩa là các bot ấy cho qua. Không dùng mẹo như ký tự ẩn, chữ trông giống nhau, cố tình sai chính tả. Chấm và Truy nguồn là ước lượng theo thói quen viết, không chứng minh ai đã viết và không dùng để buộc tội. Người dùng nói bài vẫn còn giọng máy thì tin họ và sửa tiếp, đừng đem điểm ra cãi.
 
 ## Nguồn
 
@@ -258,7 +272,7 @@ Dùng khi người dùng hỏi "bài này có giống AI không", "chấm xem", 
 Hai lần chấm một bài có thể lệch vài điểm, nên báo theo khoảng ("khoảng 55–60") và luôn kèm chỗ tìm thấy.
 <!-- /gon -->
 
-`python3 scripts/soat.py bai.txt` tính sẵn phần điểm từ ngữ máy thấy được; dấu hiệu phải đọc mới thấy thì cộng thêm bằng tay.
+`python3 scripts/soat.py bai.txt` tính sẵn phần điểm từ ngữ máy thấy được; dấu hiệu phải đọc mới thấy thì cộng thêm bằng tay. Chạy thêm `python3 scripts/may_do.py bai.txt`: bot nói bài giống văn qua skill hay giống văn chatbot. Ghi kết quả ấy thành một dòng riêng, đừng cộng vào điểm; đoạn khóa luận, đặc tả kỹ thuật hay bị bot báo nhầm.
 
 Chi tiết và số liệu cụ thể **không phải** bằng chứng người viết: AI được cấp dữ liệu cũng viết ra số cụ thể.
 
@@ -304,7 +318,7 @@ Soát → sửa → soát lại. Dừng khi điểm từ ngữ dưới 20 **và*
 
 # FILE: references/che-do.md
 
-# 15 chế độ làm việc
+# 16 chế độ làm việc
 
 Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được nhiều chế độ, làm theo thứ tự: Dịch → Chuyển giọng → Đổi vai → Đổi xưng hô → Sửa → Rút gọn/Mở rộng. Chế độ nào có viết lại cũng qua bước soát và khóa nghĩa trong `SKILL.md`.
 
@@ -380,6 +394,13 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 ### 15. Nhúng
 - **Khi nào:** trợ lý tự soạn giáo án, văn bản, bài đăng cho người dùng.
 - **Làm:** chọn giọng, đọc đoạn mẫu trong kho, chọn trục **trước khi viết**; viết xong soát như bài của người khác. Chỉ đưa bản cuối, không nhắc tới skill.
+
+### 16. Viết cùng
+- **Nghe thấy:** "bài bị bot báo AI", "phải qua bot check", "tôi nói, bạn sắp lại", "viết từ lời của tôi".
+- **Làm:** hỏi gộp 3–5 câu hợp với loại bài (chuyện gì xảy ra, anh/chị thấy thế nào, định làm gì, ngại nhất điều gì), nhờ trả lời như đang nói chuyện, sai chính tả cũng được. Có câu trả lời rồi thì chép nguyên lời họ thành bài: đổi thứ tự câu, cắt chỗ lặp, sửa chính tả, thêm dấu câu, thêm chữ nối ngắn. Không thay từ của họ bằng từ "hay hơn", không thêm câu dẫn, câu chốt. Số liệu họ đưa kèm thì ghép vào câu của họ, chỉ lấy số dẫn tới điều họ muốn nói.
+- **Đo:** `so_sanh.py loi-tho.txt bai.txt --viet-cung` phải từ 85% chữ của họ; rồi `may_do.py bai.txt`, câu bị chỉ ra thì gửi lại cho họ nói bằng lời khác. Không chạy được mã: đọc từng câu, câu nào không chỉ ra được lời thô nó lấy từ đâu thì bỏ hoặc hỏi.
+- **Trả về:** bài đã sắp; phần trăm chữ của họ; 0–5 câu nhờ nói lại; điều còn thiếu. Không hứa qua được bot nào.
+- **Tiếng Anh:** làm y như vậy. Người dùng nói thô bằng tiếng Việt rồi nhờ dịch thì chữ tiếng Anh là của AI: nói rõ điều đó, và nhờ họ gõ vài câu tiếng Anh của mình, sai ngữ pháp cũng được, rồi chỉ sửa lỗi.
 
 
 ---
@@ -617,7 +638,7 @@ Sửa: chỉ bỏ khi hai phó từ đứng sát nhau hoặc đi với tính t�
 ### C3. "Một cách" + tính từ
 "một cách sâu sắc", "một cách hiệu quả", "một cách sinh động".
 Cùng họ: "sự" + tính từ/động từ ("sự nỗ lực", "sự thay đổi") và "những" thừa. *[số liệu: AI dùng "sự" gần gấp 3, "những" gấp 1,6 lần người.]*
-Sửa: dùng thẳng tính từ/động từ, hoặc bỏ.
+Sửa: dùng thẳng tính từ/động từ, hoặc bỏ. **Dừng khi còn ngang người viết:** "các, những" chừng 1–2 lần trên 100 chữ, "sự, việc" gần 1 lần. Văn của skill từng chỉ còn một phần ba mức ấy và lộ vì thế (K9).
 
 ### C4. Ẩn dụ đặt sẵn
 "hành trình", "bức tranh", "dấu ấn", "nốt trầm", "gam màu", "sợi dây kết nối", "hành trang", "ngọn lửa", "chìa khóa", "viên gạch".
@@ -657,7 +678,7 @@ Sửa: dùng "là", "có".
 
 ### C12. Từ Hán Việt kêu thay từ thường (*yếu*, trừ "nhằm")
 "hỗ trợ" (giúp), "minh chứng cho" (cho thấy), "tiến hành" (làm), "thực hiện việc" (làm), "nhằm mục đích" (để), "trải nghiệm" (thử, gặp).
-Văn bản hành chính, kỹ thuật được giữ nhiều hơn.
+Văn bản hành chính, kỹ thuật được giữ nhiều hơn. "thực hiện", "sử dụng" đứng một mình thì người ta dùng hằng ngày, để yên.
 
 ### C13. Câu đệm (*yếu*, không xác nhận)
 "Không thể phủ nhận", "Có thể nói rằng", "Phải chăng", "Thật vậy", "Rõ ràng là".
@@ -964,6 +985,8 @@ Mục *yếu*: chỉ sửa khi cùng đoạn có từ hai dấu hiệu khác. Gi
 | K6 | 'này' lặp lại liên tục (*yếu*) · 1,7 / 2,0 / 1,4 | Gọi lại tên sự vật, dùng đó, ấy, hoặc lược |
 | K7 | Ngày tháng kiểu dịch: vào ngày 12 tháng 3 · trên 100 / 2,0 / trên 100 | 'ngày 12/3', 'hôm 12/3'; văn bản hành chính giữ 'ngày 12 tháng 3 năm…' ở phần căn cứ |
 | K8 | Khuôn dịch: cho phép người dùng…, bằng cách…, cung cấp khả năng (*yếu*) · 2,2 / 0,9 / 2,3 | 'Phần mềm cho phép giáo viên chấm bài' → 'Phần mềm chấm bài được' |
+| K9 | Sạch quá mức: thiếu và, các, những, của | Nối lại hai ý vốn đi đôi, trả số nhiều về nơi nói nhiều thứ; đừng rắc cho đủ số |
+| K10 | Tật của chính skill: chỗ, lúc, hôm, lần; giờ tới từng phút | Gọi thẳng tên sự việc; giờ giấc không quyết định gì thì nói 'rạng sáng', 'sáng nay' |
 
 ## Khung bài: từ 3 dấu hiệu thì Sửa sâu
 
@@ -1973,7 +1996,7 @@ python3 scripts/kho.py gop kho-rieng.md kho-may-khac.md -o kho-chung.md
 # FILE: references/kho/muc-luc.md
 
 <!-- Sinh tự động từ các file trong thư mục này, đừng sửa tay. -->
-# Kho đoạn mẫu: 33 loại văn bản, 1.915 đoạn
+# Kho đoạn mẫu: 33 loại văn bản, 1.929 đoạn
 
 Mỗi loại một file: người viết đi bài thế nào, cần hỏi những gì, khung câu, đoạn mẫu, chỗ AI hay lộ. Mở nhanh: `python3 scripts/kho.py "báo cáo thực tập"`.
 
@@ -1983,7 +2006,8 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 2. Xem **Cần có trong tay** trước. Người dùng chưa cho thì hỏi gộp một lần, và vẫn viết luôn phần viết được; chỗ thiếu để `[cần bổ sung: …]`.
 3. Đọc đoạn mẫu để học cách nối câu, chỗ nói kỹ, chỗ dừng. Không chép tên, số, tình tiết, câu mở bài. Khung câu là cách đi, mỗi trang dùng một hai khung là vừa.
    Mẫu có nhiều con số vì người viết có sẵn. Bài của người dùng không có số thì kể bằng việc nhìn thấy được, **đừng thêm số cho giống mẫu**. Câu "chưa kết luận được", "có thể cao hơn thực tế" cũng chỉ viết khi đúng là vậy.
-4. Đoạn ghi *(văn thật)* có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
+4. **Câu chữ chỉ học từ đoạn ghi *(văn thật)*.** Đoạn không ghi là do AI soạn, chỉ để xem bố cục; bắt chước nó thì bài ra mang tật của AI. `kho.py` đã cất sẵn các đoạn này, cần xem thì thêm `--mau-ai`.
+   Văn thật có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
 5. **Kho riêng của người dùng đứng trên kho này** (`kho-rieng.md`, cách thêm: `ho-so-giong.md`).
 
 ## Theo loại văn bản
@@ -2026,7 +2050,7 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 
 ## Văn thật theo môi trường
 
-Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.766 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
+Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.780 đoạn người ta viết thật, đoạn nào cũng ghi nơi nó ra đời.
 
 - Chạy được mã: `python3 scripts/kho.py "báo cáo sự cố" --ve "nhà máy nhiệt điện"`. Sau `--ve` là tên nơi, gọi như ngoài đời cũng được, hoặc vài chữ về việc đang viết, hoặc file bài đang viết. Không ghi `--ve` thì mỗi giọng của loại ấy một đoạn.
 - Không chạy được mã: trong `them/`, mở file mang mã loại ở tên, tìm dòng `Môi trường: nhà máy`, đọc chừng năm đoạn gần việc nhất, đoạn mang mã giọng của loại ấy (dòng **Giọng** đầu file loại) đọc trước. Đừng đọc cả file.
@@ -2036,19 +2060,19 @@ Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.76
 |---|---|---|
 | đại học, nghiên cứu | 213 | `do-an-cntt` 27, `luan-van-ket-qua` 27, `luan-van-mo-dau` 24, `bai-bao-khoa-hoc` 21, `do-an-ky-thuat` 20, `luan-van-ket-luan` 14 |
 | công nghệ thông tin | 210 | `email-noi-bo` 82, `bai-dang` 32, `bao-cao-su-co` 25, `tieng-anh-mau` 14, `huong-dan-quy-trinh` 13, `thu-khach` 8 |
-| trường học | 127 | `giao-an` 19, `nhan-xet-phu-huynh` 18, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `sang-kien` 11 |
-| nông nghiệp, nông thôn | 91 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `bien-ban` 5, `cong-van-thong-bao` 4 |
+| trường học | 128 | `giao-an` 19, `nhan-xet-phu-huynh` 18, `huong-dan-quy-trinh` 14, `bao-cao-khao-sat` 13, `kiem-diem-chi-bo` 11, `sang-kien` 11 |
+| nông nghiệp, nông thôn | 97 | `bao-cao-cong-tac` 23, `huong-dan-quy-trinh` 17, `bao-cao-khao-sat` 14, `de-an-thuyet-minh` 8, `tin-bai-bao` 6, `bien-ban` 5 |
 | điện lực, năng lượng | 89 | `huong-dan-quy-trinh` 21, `bien-ban` 17, `bao-cao-cong-tac` 9, `do-an-ky-thuat` 9, `de-an-thuyet-minh` 8, `bao-cao-khao-sat` 6 |
 | cộng đồng mạng | 82 | `bai-dang` 26, `email-noi-bo` 26, `tieng-anh-mau` 21, `tieu-luan-thu-hoach` 8, `bao-cao-thuc-tap` 1 |
-| bệnh viện, y tế | 78 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `bien-ban` 4 |
+| bệnh viện, y tế | 80 | `huong-dan-quy-trinh` 17, `to-trinh-ke-hoach` 15, `bao-cao-khao-sat` 12, `bao-cao-cong-tac` 6, `cong-van-thong-bao` 5, `bien-ban` 4 |
 | gia đình, đời sống | 71 | `bai-dang` 44, `huong-dan-quy-trinh` 10, `don-tu-cv` 9, `phat-bieu` 5, `bao-cao-khao-sat` 1, `bao-cao-thuc-tap` 1 |
 | doanh nghiệp, thương mại | 70 | `tai-chinh-ke-toan` 17, `bao-cao-cong-tac` 8, `luan-van-tong-quan` 8, `bien-ban` 7, `bao-cao-thuc-tap` 6, `to-trinh-ke-hoach` 6 |
-| thuế, hải quan | 62 | `thu-khach` 34, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 5, `don-tu-cv` 5, `phap-ly` 5, `tai-chinh-ke-toan` 4 |
+| thuế, hải quan | 63 | `thu-khach` 34, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 5, `don-tu-cv` 5, `phap-ly` 5, `tai-chinh-ke-toan` 4 |
 | xây dựng, nhà đất | 58 | `huong-dan-quy-trinh` 12, `bien-ban` 8, `cong-van-thong-bao` 8, `bao-cao-cong-tac` 7, `to-trinh-ke-hoach` 6, `bao-cao-khao-sat` 5 |
+| xã, phường, thôn | 57 | `bao-cao-khao-sat` 12, `phap-ly` 11, `huong-dan-quy-trinh` 8, `phat-bieu` 8, `kiem-diem-chi-bo` 4, `tuyen-dung-nhan-su` 4 |
 | nhà máy, an toàn lao động | 56 | `bao-cao-su-co` 16, `bao-cao-khao-sat` 14, `cong-van-thong-bao` 5, `huong-dan-quy-trinh` 5, `bien-ban` 4, `de-an-thuyet-minh` 4 |
+| cơ quan nhà nước | 55 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `tuyen-dung-nhan-su` 7, `bien-ban` 6, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
 | giao thông, vận tải | 55 | `tieng-anh-mau` 18, `bao-cao-su-co` 7, `bien-ban` 7, `huong-dan-quy-trinh` 6, `cong-van-thong-bao` 4, `de-an-thuyet-minh` 4 |
-| xã, phường, thôn | 55 | `bao-cao-khao-sat` 12, `phap-ly` 11, `huong-dan-quy-trinh` 8, `phat-bieu` 8, `kiem-diem-chi-bo` 4, `bao-cao-cong-tac` 3 |
-| cơ quan nhà nước | 53 | `kiem-diem-chi-bo` 14, `tieng-anh-mau` 9, `bien-ban` 6, `tuyen-dung-nhan-su` 5, `bao-cao-cong-tac` 4, `to-trinh-ke-hoach` 4 |
 | lao động, bảo hiểm | 52 | `thu-khach` 10, `bao-cao-khao-sat` 7, `cong-van-thong-bao` 7, `huong-dan-quy-trinh` 7, `tuyen-dung-nhan-su` 5, `kiem-diem-chi-bo` 3 |
 | văn hóa, du lịch, thể thao | 48 | `bai-dang` 13, `de-an-thuyet-minh` 7, `bao-cao-cong-tac` 5, `to-trinh-ke-hoach` 5, `bao-cao-khao-sat` 4, `tin-bai-bao` 4 |
 | môi trường, thiên tai | 47 | `bao-cao-khao-sat` 12, `bao-cao-su-co` 12, `de-an-thuyet-minh` 6, `cong-van-thong-bao` 3, `huong-dan-quy-trinh` 3, `bao-cao-cong-tac` 2 |
@@ -2079,7 +2103,7 @@ Ngoài đoạn mẫu trong file của từng loại, thư mục `them/` có 1.76
 
 ## Nguồn
 
-- **1.791 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, tổ chức Đảng, đoàn thể, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ, Điều 8 Nghị định 17/2023/NĐ-CP). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
+- **1.805 đoạn văn thật**, viết trước khi có ChatGPT (30/11/2022), đoạn nào cũng ghi nguồn. Chép nguyên văn, chỉ che tên riêng và sửa lỗi gõ thấy rõ. Hơn nửa là văn bản và tin thời sự của cơ quan nhà nước, tổ chức Đảng, đoàn thể, loại không thuộc đối tượng bảo hộ quyền tác giả (Điều 15 Luật Sở hữu trí tuệ, Điều 8 Nghị định 17/2023/NĐ-CP). Phần còn lại lấy từ nguồn mở: thảo luận, báo cáo, blog trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, Stack Exchange, arXiv, báo cáo của cơ quan liên bang Hoa Kỳ, tác phẩm hết hạn bảo hộ. Giấy phép của từng đoạn ghi ở dòng nguồn; dùng lại đoạn CC BY-SA thì giữ nguyên giấy phép ấy.
 - **124 đoạn còn lại do AI soạn** theo cách đi bài thấy được khi đọc văn người viết, rồi đối chiếu số đo (`so-lieu-doi-chieu.md`). Phần luận văn, đồ án, báo cáo có văn người viết để đối chiếu; email, giáo án, biên bản, nhận xét học sinh thì chưa có bộ nào để đo, soạn theo hiểu biết chung. Tên người, địa danh, con số trong đó đều giả.
 - Văn có bản quyền mà tác giả chưa cho phép thì kho không chép: đa số luận văn, bài báo, bài đăng cá nhân, văn bản nội bộ công ty. Muốn AI học từ những bài ấy thì thêm bài của chính mình vào kho riêng.
 
@@ -2160,6 +2184,8 @@ Cột số là AI dùng gấp mấy lần người, ở báo / khóa luận / b�
 | K6 | **"này" liên tục:** điều này, giải pháp này, hệ thống này (*yếu*) | 1,7 / 2,0 / 1,4 | Gọi lại tên, dùng đó, ấy, hoặc lược. |
 | K7 | **Ngày tháng kiểu dịch:** "vào ngày 12 tháng 3" | trên 100 / 2 / trên 100 | *ngày 12/3*, *hôm 12/3*. Phần căn cứ của văn bản hành chính vẫn ghi đủ "ngày 12 tháng 3 năm…". |
 | K8 | **Khuôn dịch:** "cho phép người dùng…", "Bằng cách…" đầu câu, "cung cấp khả năng" (*yếu*) | 2,2 / 0,9 / 2,3 | *Phần mềm cho phép chấm bài trên điện thoại* → *Phần mềm chấm bài được trên điện thoại.* Dấu hiệu này tăng 2,4 lần khi AI **sửa** bài của người. |
+| K9 | **Sạch quá mức:** cả bài gần như không có "và, các, những, của" | 98% bài người viết trên mức sàn | Nối lại hai ý vốn đi đôi, trả số nhiều về nơi nói nhiều thứ. Đừng rắc cho đủ số. |
+| K10 | **Tật của chính skill:** "chỗ, lúc, hôm, lần" dày, giờ giấc tới từng phút | gấp 4–5 lần người | Gọi thẳng tên sự việc; *rạng sáng*, *sáng nay* thay cho *4 giờ 23 phút*, trừ báo cáo cần giờ chính xác. |
 
 Văn bản hành chính, văn bản Đảng dùng K1, K2, K4 theo quy ước: không tính.
 
@@ -2361,6 +2387,46 @@ Quan sát bằng mắt khoảng 20 bài, không phải thống kê.
 | Than, tiếc, khen nến đẹp, bảo người khác đứng ngoài | Trung tính từ đầu tới cuối |
 | Thiếu phần này phần kia | Đủ bộ: bối cảnh, chỉ báo, vào lệnh, dừng lỗ, tỷ lệ, câu hỏi |
 
+## Văn của chính skill lộ ở đâu (đo cho bản 4.5)
+
+So 1.791 đoạn người viết trong kho với 124 đoạn AI soạn theo bản 4.4, tính trong từng loại văn bản rồi lấy trung bình, trên 100 chữ.
+
+| Thói quen | Người | AI theo bản 4.4 |
+|---|---|---|
+| các, những | 1,67 | 0,54 |
+| thực hiện, sử dụng, tiến hành, triển khai, bảo đảm | 0,62 | 0,08 |
+| sự, việc | 0,79 | 0,39 |
+| ngoặc đơn | 0,33 | 0,11 |
+| chỗ, lúc, hôm, lần | 0,21 | 0,99 |
+| chữ số | 2,2 | 4,8 |
+| chữ trong một câu | 32 | 23 |
+
+Con bot học các thói quen ấy bắt được hơn 8 phần 10 văn của bản 4.4, chỉ báo nhầm 5% văn người; bot học từ văn GPT, Gemini, DeepSeek, Llama thì gần như không bắt được. Trộn câu người với câu AI rồi chấm bằng bot đọc cả chữ: 0% chữ người thì bị báo 95%, một nửa 64%, khoảng 84% thì 20%, toàn chữ người 6%. Mức 85% của chế độ Viết cùng lấy từ đây.
+
+Mức sàn và trần của K9, K10 lấy từ bài người viết ở diễn đàn, báo, khóa luận, văn bản hành chính: 98% bài có nhiều "và, các, những, của" hơn mức sàn, 99% có ít "chỗ, lúc, hôm, lần" hơn mức trần. Chạy lại trên 3.500 bài người viết, mỗi dấu hiệu báo nhầm khoảng 1%, nhiều nhất 3,4% ở một bộ.
+
+**Bản 4.6** dạy thêm 1.418 đoạn người viết từ C4 tiếng Việt. Báo nhầm trên các trang bot chưa thấy: hành chính 5/600, chính luận 13/600, khoa học và giáo dục 15/600, báo chí 18/600, sinh hoạt 32/600, văn chương 7/108. Bài hỏi đáp ngắn trên diễn đàn công nghệ vẫn khó nhất, chừng 10% bị báo nhầm.
+
+**Bản 4.7** thêm bot thứ hai cho tiếng Việt, học 8.839 đoạn văn chatbot (ChatGPT từ GPT-4 tới GPT-4.1 và o3, Gemma 4, Gemini 2.5, Grok 3 và 4, Claude, DeepSeek, Qwen; luận văn do AI viết) cùng 12.476 đoạn người viết. Chấm bài để riêng bằng cả hai bot:
+
+| Văn AI tiếng Việt | Bản 4.6 | Bản 4.7 |
+|---|---|---|
+| ChatGPT | 11/865 | 660/865 |
+| Gemma (mô hình mở của Google) | 28/900 | 580/900 |
+| Gemini | 0/30 | 18/30 |
+| Grok | 0/12 | 6/12 |
+| Claude | 0/23 | 8/23 |
+| Luận văn do AI viết | 1/800 | 639/800 |
+| Tin báo do AI viết lại, bot chưa học loại này | 7/800 | 203/800 |
+
+Gemini, Grok, Claude ít bài nên số chỉ để tham khảo. Chưa có nguồn mở nào cho văn tiếng Việt của GPT-5, GPT-6, Gemini 3, Grok 4.7.
+
+Báo nhầm người viết: C4 55/3.108, diễn đàn công nghệ 42/800, báo 22/800 và 27/800, khóa luận 84/800 (đoạn sạch chữ 31/372, đoạn vỡ chữ hoặc bảng biểu 53/426). Đoạn định nghĩa, đặc tả phần mềm trong khóa luận hay bị báo nhầm.
+
+**Bot tiếng Anh** học 6.887 bài người viết và 6.754 bài AI (RAID, FAIDSet, arena-human-preference-140k, ai-detector-benchmark-2026-09). Mô hình năm 2026 chấm kiểu để riêng: bắt 319/746; GPTZero bắt 129 trong 242 bài có điểm của chính bộ ấy, ZeroGPT 172/743. Báo nhầm 10/389 bài người viết của bộ 2026 và 25/900 bài web. Tóm tắt khoa học vẫn bỏ lọt phần lớn. Bot chưa học văn tiếng Anh của skill, nên "chưa thấy giống" không có nghĩa là bài sạch.
+
+EN17 (vế "not X" ở câu này, vế "Y" ở câu sau, từ hai lần): gặp ở 2 trong 2.359 bài người viết.
+
 
 ---
 
@@ -2461,6 +2527,8 @@ Không rõ quy ước thì xin một bài người dùng thấy giống người
 
 Không chạy được mã thì đếm tay: câu dài nhất, câu ngắn nhất, số câu còn y nguyên, số câu mở bằng "Việc", "Điều này"; rồi rà từng con số, tên, lời cấm, điều kiện.
 
+**Chỉ sửa sâu một vòng.** Còn câu nghe như máy thì nhờ người dùng nói lại câu ấy; trợ lý viết lại lần nữa chỉ thêm chữ của trợ lý.
+
 **Đạt hết chưa có nghĩa là đã ổn.** Bài bị người dùng chê nặng giọng AI vẫn từng qua mọi phép đo. Đừng chèn câu dài hay từ khẩu ngữ cho đủ số.
 
 ## Xin chất liệu
@@ -2509,6 +2577,7 @@ Quy trình giống tiếng Việt: giọng của người viết trước, đo�
 | EN14 | Em dash as an all-purpose joint (*yếu*) (20 lần) | Comma, colon, or a new sentence, unless the writer's own samples use it |
 | EN15 | No plain connectors: so, because, but, very, just | Join ideas with so, because, but; a qualifier like quite or just is human |
 | EN16 | Every sentence the same length | Let one idea run long and another stop short |
+| EN17 | Not X, then Y, split over two sentences, again and again | Keep one at most; elsewhere say Y and move on |
 <!-- /sinh -->
 
 **Sửa hướng dẫn cũ theo số liệu:**

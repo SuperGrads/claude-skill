@@ -100,6 +100,16 @@ def cac_loai():
     return ra
 
 
+def chu_loai(x, mau_ai=False):
+    """Chữ của một loại văn bản. Đoạn mẫu do AI soạn được cất đi: AI bắt chước chúng thì bài ra mang tật của AI, bot bắt được hơn 8 phần 10."""
+    if mau_ai:
+        return x["chu"]
+    def bo(m):
+        that = [b for b in re.split(r"(?m)^(?=### )", m.group(2)) if "(văn thật)" in b.split("\n", 1)[0]]
+        return m.group(1) + "\n" + "".join(that) + ("" if that else "Văn người viết thật nằm ở phần ĐOẠN THÊM bên dưới (bản không có script: thư mục `them/`, hoặc mục Văn thật thêm).\n\n")
+    return re.sub(r"(?ms)^(## Đoạn mẫu\n)(.*?)(?=^## |\Z)", bo, x["chu"]).strip()
+
+
 def theo_giong(ma):
     """(các loại dùng giọng này, các đoạn gắn đúng mã này: đoạn trong file loại trước, đoạn thêm sau)"""
     loai, them = cac_loai(), [d for m in doc_kho(THEM) for d in _doan(m["chu"])]
@@ -525,7 +535,7 @@ def _in_ghi_chu(muc):
               + ". Đổi dòng ## thành mã loại (python3 kho.py để xem mã).\n")
 
 
-def mo(x, rieng, ve, so):
+def mo(x, rieng, ve, so, mau_ai=False):
     muc = [m for p in rieng for m in doc_kho(p)]
     cua_toi, chung = cac_doan(muc, x["ma"]), cac_doan(doc_kho(THEM), x["ma"])
     if len(rieng) > 1:  # hai bản kho nằm cạnh nhau: đoạn trùng chỉ in một lần
@@ -536,7 +546,7 @@ def mo(x, rieng, ve, so):
     _in_ghi_chu(muc)
     if muc:
         print("=" * 40 + "\n")
-    print(x["chu"])
+    print(chu_loai(x, mau_ai))
     if chung:
         print()
         mt, cho = tim_noi(ve) if ve and len(ve) < 60 else (None, "")
@@ -555,7 +565,7 @@ def main():
             i = a.index(k)
             o[k] = a[i + 1] if i + 1 < len(a) else None
             del a[i:i + 2]
-    co = {k for k in ("--che-so", "--giu-ca") if k in a}
+    co = {k for k in ("--che-so", "--giu-ca", "--mau-ai") if k in a}
     a = [x for x in a if x not in co]
     try:
         if a[:1] == ["them"]:
@@ -586,7 +596,7 @@ def main():
             raise v.LoiDoc(f"Không thấy kho riêng ở {o['--rieng']}")
         x, ve, so = ds[0], o["--ve"] or "", o["--so"] or ""
         mo(x, [o["--rieng"]] if o["--rieng"] else kho_dang_co(),
-           v.doc(ve) if re.search(r"\.(?:txt|md|docx)$", ve, re.I) else ve, int(so) if so.isdigit() else 0)
+           v.doc(ve) if re.search(r"\.(?:txt|md|docx)$", ve, re.I) else ve, int(so) if so.isdigit() else 0, "--mau-ai" in co)
         gan = [y["ma"] for y in ds[1:3] if y["diem"] > .7 * x["diem"]] if "diem" in x else []
         if gan:
             print(f"\nGần khớp nữa: {', '.join(gan)}.")

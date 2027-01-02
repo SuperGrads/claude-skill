@@ -2,20 +2,24 @@
 """So bản gốc với bản sửa: có đổi nghĩa không, đã đổi đủ chưa, có mất nội dung không.
 
 python3 so_sanh.py goc.txt sua.txt [--sua-sau] [--rut-gon]
+python3 so_sanh.py loi-tho.txt bai.txt --viet-cung
 
 --sua-sau: bản gốc do AI viết, đòi mức đổi của Sửa sâu.   --rut-gon: người dùng nhờ rút ngắn, bỏ kiểm độ dài.
+--viet-cung: bản gốc là lời thô của người dùng; đo xem bài ra còn bao nhiêu phần là chữ của họ, không kể thứ tự.
 Phần KHÓA NGHĨA so số liệu, tên riêng, mã hiệu, lời cấm, từ bắt buộc, giới hạn, điều kiện. Mỗi dòng báo là
 một chỗ phải đọc lại, không phải lúc nào cũng là lỗi.
 Mã thoát: 0 không có gì phải xem, 1 có chỗ phải xem, 2 lỗi đầu vào.
 """
 import re
 import sys
+import unicodedata
 from difflib import SequenceMatcher
 
 import vanban as v
 
 DAI_TU, DAI_DEN = 75, 120       # % độ dài bản gốc; ngoài khoảng này là rút gọn hoặc viết thêm
 Y_NGUYEN, KHUNG = 30, 45        # ngưỡng của Sửa sâu, định từ vài cặp bài mẫu
+GIU_CHU = 85                    # % chữ của người dùng phải còn trong bài Viết cùng; dưới mức này thì bot vẫn nhận ra văn AI
 CHO_TRONG = re.compile(r"\[[^\]\n]*\]")
 SO_CHU = {"không": 0, "một": 1, "hai": 2, "ba": 3, "bốn": 4, "tư": 4, "năm": 5, "sáu": 6, "bảy": 7, "tám": 8, "chín": 9, "mười": 10, "rưỡi": 0.5}
 
@@ -175,6 +179,27 @@ def muc_doi(goc, sua):
     }
 
 
+def _tron(t):
+    """Chữ bỏ dấu, để sửa chính tả, thêm dấu không bị tính là chữ mới."""
+    t = unicodedata.normalize("NFD", CHO_TRONG.sub(" ", v.chuan(t)).lower().replace("đ", "d"))
+    return re.findall(r"\w+", "".join(c for c in t if unicodedata.category(c) != "Mn"))
+
+
+def chu_nguoi_dung(tho, bai):
+    """Phần chữ trong bài lấy từ lời người dùng: chữ nằm trong một cặp liền nhau từng có ở lời thô. 'cau': câu dưới một nửa là của họ."""
+    a = _tron(tho)
+    cap, tong, giu, la = set(zip(a, a[1:])), 0, 0, []
+    for c in v.cau(CHO_TRONG.sub(" ", bai)):
+        w = _tron(c)
+        co = {j for i in range(len(w) - 1) if (w[i], w[i + 1]) in cap for j in (i, i + 1)} if len(w) > 1 else {0} if w and w[0] in a else set()
+        # chữ đứng một mình giữa hai phần của họ, và chữ đầu câu, cũng là của họ nếu lời thô có chữ ấy
+        co |= {i for i in range(len(w)) if i not in co and w[i] in a and (i == 0 or i - 1 in co) and (i == len(w) - 1 or i + 1 in co)}
+        tong, giu = tong + len(w), giu + len(co)
+        if w and len(co) < len(w) / 2:
+            la.append(c)
+    return {"giu": 100 * giu / max(1, tong), "cau": la}
+
+
 def chua_du_sau(m):
     """Bản sửa của bài AI viết còn bám bản gốc quá. Dưới 80 chữ thì số liệu, tên chiếm gần hết bài, không xét."""
     return m["chu_tu_do"] >= 80 and (m["y_nguyen"] > Y_NGUYEN or m["khung_tu_do"] > KHUNG)
@@ -182,8 +207,8 @@ def chua_du_sau(m):
 
 def main():
     a = sys.argv[1:]
-    sau, rut = "--sua-sau" in a, "--rut-gon" in a
-    a = [x for x in a if x not in ("--sua-sau", "--rut-gon")]
+    sau, rut, cung = "--sua-sau" in a, "--rut-gon" in a, "--viet-cung" in a
+    a = [x for x in a if x not in ("--sua-sau", "--rut-gon", "--viet-cung")]
     if len(a) != 2:
         print(__doc__)
         sys.exit(2)
@@ -203,6 +228,14 @@ def main():
     for x in kn:
         if not x["nang"]:
             print("- xem thêm: " + x["mo_ta"])
+    if cung:
+        c = chu_nguoi_dung(goc, sua)
+        print(f"\nCHỮ CỦA NGƯỜI DÙNG: {c['giu']:.0f}% (cần từ {GIU_CHU}%)")
+        for x in c["cau"]:
+            print("   chữ của AI: " + x)
+        dat = c["giu"] >= GIU_CHU
+        print("\nKẾT QUẢ: " + ("ĐẠT" if dat and not nang else "PHẢI XEM LẠI" + ("" if dat else ": trả câu chữ về như người dùng nói, thiếu ý thì hỏi họ, đừng viết thêm")))
+        sys.exit(0 if dat and not nang else 1)
     print(f"\nMỨC ĐỔI (không tính câu cấm, câu buộc): {m['y_nguyen']:.0f}% câu gần như y nguyên, {m['khung_tu_do']:.0f}% chữ giữ đúng thứ tự cũ; "
           f"{m['cau'][0]} → {m['cau'][1]} câu, {m['doan'][0]} → {m['doan'][1]} đoạn")
     if sau and m["chu_tu_do"] < 80:

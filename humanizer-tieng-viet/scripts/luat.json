@@ -1,5 +1,5 @@
 {
- "phien_ban": "4.4.0",
+ "phien_ban": "4.7.0",
  "ghi_chu": "Nguồn luật duy nhất. Sửa ở đây rồi chạy scripts/build.py ở gốc repo để sinh lại dau-hieu-nhanh.md và bản gọn. tl: AI dùng gấp mấy lần người ở báo, khóa luận, báo 2026 (tiếng Anh: tóm tắt bài báo khoa học). tru: nhóm giọng không tính dấu hiệu này. khong: chữ quanh chỗ khớp cho thấy đang dùng nghĩa đen hoặc có nguồn rõ thì bỏ qua.",
  "diem": {
   "kt": 10,
@@ -671,7 +671,9 @@
    "mau": ["\\bcho phép (?:bạn|người|các|doanh nghiệp|khách|giáo viên|học sinh|chúng ta|họ)\\b", "(?:^|(?<=[.!?…] )|(?<=\\n))bằng (?:cách|việc)\\b", "\\bcung cấp (?:cho \\w+ (?:\\w+ )?)?khả năng\\b", "khi nói đến|cho dù bạn là|dù bạn là"],
    "tl": [2.2, 0.9, 2.3],
    "ghi": "tăng 2,4 lần khi AI sửa bài của người"
-  }
+  },
+  {"ma": "K9", "ten": "Sạch quá mức: thiếu và, các, những, của", "muc": "khung", "sua": "Nối lại hai ý vốn đi đôi, trả số nhiều về nơi nói nhiều thứ; đừng rắc cho đủ số", "mau": [], "may": "ham"},
+  {"ma": "K10", "ten": "Tật của chính skill: chỗ, lúc, hôm, lần; giờ tới từng phút", "muc": "khung", "sua": "Gọi thẳng tên sự việc; giờ giấc không quyết định gì thì nói 'rạng sáng', 'sáng nay'", "mau": [], "may": "ham"}
  ],
  "nen_tang": [
   {
@@ -859,7 +861,8 @@
    "sua": "Let one idea run long and another stop short",
    "mau": [],
    "may": "ham"
-  }
+  },
+  {"ma": "EN17", "ten": "Not X, then Y, split over two sentences, again and again", "muc": "khung", "sua": "Keep one at most; elsewhere say Y and move on", "mau": [], "may": "ham"}
  ],
  "en_loi_nguoi_viet": [
   {

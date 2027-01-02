@@ -147,7 +147,8 @@ def ban_gon():
             tep, ten = gt.split("#")
             return re.sub(r"(?m)^## (?:\d+\. )?", "### ", doan_gon(tep, ten))
         if loai == "mau":
-            d = next(iter(kho.theo_giong(gt)[1]), None)
+            ds = kho.theo_giong(gt)[1]
+            d = next((x for x in ds if x["that"]), next(iter(ds), None))
             if not d:
                 raise SystemExit(f"Bản gọn cần một đoạn mẫu giọng {gt} mà kho không còn đoạn nào; thêm đoạn mới, hoặc bỏ {{{{mau:{gt}}}}} trong {SKILL}-gon/mau.md")
             return f"**{gt} · {re.sub(r' · [A-Z].*', '', d['ten'])}.** *{d['chu']}*"
@@ -218,7 +219,8 @@ Mỗi loại một file: người viết đi bài thế nào, cần hỏi nhữn
 2. Xem **Cần có trong tay** trước. Người dùng chưa cho thì hỏi gộp một lần, và vẫn viết luôn phần viết được; chỗ thiếu để `[cần bổ sung: …]`.
 3. Đọc đoạn mẫu để học cách nối câu, chỗ nói kỹ, chỗ dừng. Không chép tên, số, tình tiết, câu mở bài. Khung câu là cách đi, mỗi trang dùng một hai khung là vừa.
    Mẫu có nhiều con số vì người viết có sẵn. Bài của người dùng không có số thì kể bằng việc nhìn thấy được, **đừng thêm số cho giống mẫu**. Câu "chưa kết luận được", "có thể cao hơn thực tế" cũng chỉ viết khi đúng là vậy.
-4. Đoạn ghi *(văn thật)* có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
+4. **Câu chữ chỉ học từ đoạn ghi *(văn thật)*.** Đoạn không ghi là do AI soạn, chỉ để xem bố cục; bắt chước nó thì bài ra mang tật của AI. `kho.py` đã cất sẵn các đoạn này, cần xem thì thêm `--mau-ai`.
+   Văn thật có câu dài, có chỗ chưa gọn. Học cách nghĩ, không bắt chước chỗ lủng củng. Quy định trong đó có thể đã hết hiệu lực.
 5. **Kho riêng của người dùng đứng trên kho này** (`kho-rieng.md`, cách thêm: `ho-so-giong.md`).
 
 ## Theo loại văn bản
@@ -258,7 +260,7 @@ def file_kho():
     them = doan_them()
     for x in kho.cac_loai():
         ds = them[x["ma"]]
-        ra.append(f"\n---\n\n# LOẠI: {x['ma']}\n\n{x['chu']}\n")
+        ra.append(f"\n---\n\n# LOẠI: {x['ma']}\n\n{kho.chu_loai(x)}\n")
         if ds:
             chon = kho.gan_nhat(ds, "", THEM_MOT_FILE, x["giong"])
             ra.append("\n## Văn thật thêm" + (f" ({len(chon)} trong {len(ds)} đoạn, đủ thì xem gói zip)" if len(ds) > len(chon) else "") + "\n\n" + "\n\n".join(map(kho.viet_doan, chon)) + "\n")

@@ -1,4 +1,4 @@
-# 15 chế độ làm việc
+# 16 chế độ làm việc
 
 Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được nhiều chế độ, làm theo thứ tự: Dịch → Chuyển giọng → Đổi vai → Đổi xưng hô → Sửa → Rút gọn/Mở rộng. Chế độ nào có viết lại cũng qua bước soát và khóa nghĩa trong `SKILL.md`.
 
@@ -74,3 +74,10 @@ Tự chọn theo lời người dùng; không rõ thì **Sửa**. Ghép được
 ### 15. Nhúng
 - **Khi nào:** trợ lý tự soạn giáo án, văn bản, bài đăng cho người dùng.
 - **Làm:** chọn giọng, đọc đoạn mẫu trong kho, chọn trục **trước khi viết**; viết xong soát như bài của người khác. Chỉ đưa bản cuối, không nhắc tới skill.
+
+### 16. Viết cùng
+- **Nghe thấy:** "bài bị bot báo AI", "phải qua bot check", "tôi nói, bạn sắp lại", "viết từ lời của tôi".
+- **Làm:** hỏi gộp 3–5 câu hợp với loại bài (chuyện gì xảy ra, anh/chị thấy thế nào, định làm gì, ngại nhất điều gì), nhờ trả lời như đang nói chuyện, sai chính tả cũng được. Có câu trả lời rồi thì chép nguyên lời họ thành bài: đổi thứ tự câu, cắt chỗ lặp, sửa chính tả, thêm dấu câu, thêm chữ nối ngắn. Không thay từ của họ bằng từ "hay hơn", không thêm câu dẫn, câu chốt. Số liệu họ đưa kèm thì ghép vào câu của họ, chỉ lấy số dẫn tới điều họ muốn nói.
+- **Đo:** `so_sanh.py loi-tho.txt bai.txt --viet-cung` phải từ 85% chữ của họ; rồi `may_do.py bai.txt`, câu bị chỉ ra thì gửi lại cho họ nói bằng lời khác. Không chạy được mã: đọc từng câu, câu nào không chỉ ra được lời thô nó lấy từ đâu thì bỏ hoặc hỏi.
+- **Trả về:** bài đã sắp; phần trăm chữ của họ; 0–5 câu nhờ nói lại; điều còn thiếu. Không hứa qua được bot nào.
+- **Tiếng Anh:** làm y như vậy. Người dùng nói thô bằng tiếng Việt rồi nhờ dịch thì chữ tiếng Anh là của AI: nói rõ điều đó, và nhờ họ gõ vài câu tiếng Anh của mình, sai ngữ pháp cũng được, rồi chỉ sửa lỗi.

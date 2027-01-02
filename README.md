@@ -2,25 +2,35 @@
 
 Các skill cho Claude, ChatGPT, Gemini, Grok, Google Antigravity, Perplexity, Meta Muse và các AI khác đọc được định dạng SKILL.md.
 
-## humanizer-tieng-viet · v4.4.0
+## humanizer-tieng-viet · v4.7.0
 
 Skill này sửa những bài tiếng Việt (và tiếng Anh) nghe như máy viết, để đọc lên giống chính người ký tên viết ra: đúng vai, đúng nơi dùng, giữ nguyên nội dung. Dùng được cho văn bản trường học, chính quyền tỉnh/xã, Đảng, đoàn thể, doanh nghiệp, nhà máy, các ngành chuyên môn và đời sống cá nhân.
 
 ### Kho để AI học cách viết như người
 
-Kho có 33 loại văn bản, 1.915 đoạn mẫu, trong đó 1.791 đoạn văn thật lấy từ 25 môi trường: trường học, đại học, bệnh viện, điện lực, nhà máy, công trường, ruộng vườn, hải quan, ngân hàng, tòa án, công an, xã phường, chi bộ, tòa soạn, nhóm lập trình, diễn đàn, gia đình… Trước khi viết loại nào, AI mở phần của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, chỗ nào AI hay lộ, rồi đọc vài đoạn người ta viết thật ở nơi giống nơi của bạn.
+Kho có 33 loại văn bản, 1.929 đoạn mẫu, trong đó 1.805 đoạn văn thật lấy từ 25 môi trường: trường học, đại học, bệnh viện, điện lực, nhà máy, công trường, ruộng vườn, hải quan, ngân hàng, tòa án, công an, xã phường, chi bộ, tòa soạn, nhóm lập trình, diễn đàn, gia đình… Trước khi viết loại nào, AI mở phần của loại ấy để xem người ta đi bài thế nào, cần hỏi bạn những gì, chỗ nào AI hay lộ, rồi đọc vài đoạn người ta viết thật ở nơi giống nơi của bạn.
 
 - **Văn thật là văn người viết trước khi có ChatGPT** (30/11/2022). Đoạn nào cũng ghi nguồn, giấy phép; tên người và tên đơn vị nhỏ đã che. Kho chỉ chép thứ được phép chép: văn bản và tin của cơ quan nhà nước, đoàn thể, thảo luận và báo cáo mà chính người viết để mở trên GitHub, học liệu VOER, Wikibooks, trang thảo luận Wikipedia, tác phẩm hết hạn bảo hộ. Địa chỉ từng đoạn: [nguon-kho.tsv](docs/nguon-kho.tsv). Số đoạn từng nơi: [mục lục kho](humanizer-tieng-viet/references/kho/muc-luc.md).
 - **Chỗ còn mỏng.** Có mấy loại chưa tìm được nguồn nào được phép chép, nên kho chỉ có đoạn tự soạn hoặc văn gần loại ấy: bài văn do học sinh viết (đang mượn văn Thạch Lam), lời nhận xét của giáo viên phổ thông, email và văn bản nội bộ công ty, tin tuyển dụng, bài bán hàng, biên bản sinh hoạt chi bộ, đơn xin vào Đảng, lời cảm tạ tang lễ. Bạn viết những loại này thì thêm bài của mình vào kho riêng, AI học từ đó tốt hơn.
 - **Kho riêng của bạn.** Đưa vài bài tự viết, nói "thêm bài này vào kho của tôi": tên người, đơn vị, số điện thoại được che, lần sau AI đọc phần này trước. File do bạn giữ, không lên GitHub.
 
-### Mới ở bản 4.4
+### Mới ở bản 4.7
 
-- **Dày thêm ở chỗ mỏng.** Văn thật của báo cáo thực tập từ 3 lên 24 đoạn, phát biểu 10 lên 29, bài thu hoạch 7 lên 21, nhận xét học sinh và sinh viên 9 lên 22, sáng kiến 9 lên 18. Ngành điện từ 22 lên 89 đoạn, nhà máy 27 lên 56, xã phường 27 lên 55.
-- **Mở loại nào thấy đúng giọng loại ấy.** Hỏi "nhận xét học bạ" thì ra lời thầy cô nhận xét trò, nói với phụ huynh, không lẫn kế hoạch tuyển sinh. Loại gom nhiều kiểu như công văn, thông báo, giấy mời thì mỗi kiểu một đoạn.
-- **Gọi tên nơi như ngoài đời.** Nói "báo cáo sự cố ở nhà máy nhiệt điện", "hướng dẫn ở trạm y tế xã", nó mở đúng đoạn viết ở nơi ấy; loại nào chưa có đoạn ở nơi bạn nói thì nó báo là chưa có.
-- **Che tên kín hơn.** Tên đứng sau hai chữ ngành ("Công ty Cổ phần Thương mại và Dịch vụ …") trước đây bị lọt, chữ "Công nghiệp", "Dầu khí" thì bị cắt đôi. Nay che đúng phần tên.
-- **Soát lại giấy phép.** Gỡ 23 đoạn của bản 4.3: giấy phép treo ở đó là của mẫu giao diện, hoặc cấm sửa, chứ người viết chưa cho phép.
+- **Bot nhận ra văn chatbot chưa qua tay ai.** Bot cũ chỉ quen văn của skill, đưa bài ChatGPT viết thẳng vào thì gần như bỏ lọt. Nay có thêm bot thứ hai, bắt được khoảng 3 trong 4 đoạn ChatGPT tiếng Việt nó chưa thấy. Báo nhầm người viết trên trang web thường giảm, riêng khóa luận thì tăng.
+- **Bot tiếng Anh học tới mô hình năm 2026.** Gặp mô hình nó chưa thấy thì bắt được khoảng 4 trong 10 bài, bản trước chỉ hơn 1.
+
+### Mới ở bản 4.6
+
+- **Bot tiếng Việt bớt báo nhầm.** Dạy thêm 1.418 đoạn người viết ngoài kho, lấy từ bộ dữ liệu mở C4, gom trước khi có ChatGPT. Trên 3.108 đoạn để riêng, báo nhầm từ 159 xuống 90, mà vẫn bắt thêm được vài bài AI. Văn bản gốc không nằm trong skill, chỉ có trọng số và ngưỡng.
+- **Kho có thêm văn cơ quan nhà nước** về tuyển dụng, sáng kiến, tuyên truyền, tin bài.
+
+### Mới ở bản 4.5
+
+- **Viết cùng.** Bài cần đọc như chính bạn viết, hoặc đang bị bot báo AI: bạn nói thô vài câu, AI chỉ xếp lại, cắt lặp, sửa chính tả. Có công cụ đo xem trong bài còn bao nhiêu phần là chữ của bạn, dưới 85% thì phải làm lại.
+- **Có con bot chấm thử.** Bot học từ văn người trong kho và văn của chính skill này, chỉ ra vài câu lộ nhất để bạn nói lại. Nó không phải GPTZero hay Turnitin, qua được nó không có nghĩa là qua các bot ấy.
+- **Cả tiếng Việt lẫn tiếng Anh.** Mỗi thứ tiếng một con bot. Bot tiếng Anh yếu hơn: nó học văn AI đời 2023–2025, chấm chỗ lạ thì bắt được khoảng một nửa.
+- **Bớt có chừng mực.** Bản cũ dặn AI bỏ từ thừa mà không nói dừng ở đâu, nên bài ra gần như không còn "và, các, những". Nay thiếu cũng bị nhắc như thừa.
+- **Chỉ bắt chước văn người thật.** Đoạn mẫu do AI soạn vẫn nằm trong kho nhưng không đưa ra cho AI học câu chữ nữa.
 
 ### Kho được giữ thế nào
 
@@ -41,12 +51,12 @@ Cần bản cũ thì tải [gói 3.7.1](https://github.com/SuperGrads/claude-ski
 - **Theo giọng của chính bạn.** Đưa 2–5 bài tự viết, skill lập hồ sơ giọng (độ dài câu, từ nối, cách xưng, chính tả, dấu câu) rồi so bản sửa với hồ sơ đó.
 - **Dạy nối ý, không chỉ dạy xóa.** Có phần riêng về câu đề – thuyết, phép thế, hư từ, văn dịch.
 - **Khóa nghĩa.** Công cụ so bản gốc với bản sửa: số liệu, tên, mã hiệu, lời cấm, chữ "phải", giới hạn, điều kiện. Rơi hoặc thêm cái nào đều báo.
-- **Dấu hiệu có số đo.** 82 dấu hiệu tiếng Việt và 16 dấu hiệu tiếng Anh, đối chiếu với hơn 50.000 văn bản người và AI viết; dấu hiệu nào số liệu không xác nhận thì ghi rõ là đừng tự động sửa.
+- **Dấu hiệu có số đo.** 84 dấu hiệu tiếng Việt và 17 dấu hiệu tiếng Anh, đối chiếu với hơn 50.000 văn bản người và AI viết; dấu hiệu nào số liệu không xác nhận thì ghi rõ là đừng tự động sửa.
 - **Tiếng Anh và dịch.** 6 giọng tiếng Anh (mạng xã hội, email, README, báo cáo kỹ thuật, CV, học thuật), các lỗi người Việt hay mắc, chế độ dịch Việt – Anh hai chiều.
 - **Câu mở bài tự kiểm.** Dưới mỗi bài có một dòng "Người lạ đọc câu đầu sẽ hiểu: ai, làm gì, với ai". Còn từ xúc phạm trong lời người viết thì phải sửa xong mới trả bài.
 - **Sửa thẳng file Word** mà giữ nguyên chữ đậm, bảng, hình, đầu trang.
 - **Nhẹ hơn.** Việc dò dấu hiệu giao cho script, mỗi lần chỉ mở đúng giọng cần dùng.
-- 84 giọng, 15 chế độ, 17 ví dụ trước – sau, 59 bài kiểm thử.
+- 84 giọng, 16 chế độ, 17 ví dụ trước – sau, 60 bài kiểm thử.
 
 **Không làm:** không bịa chi tiết cho bài nghe thật hơn (chỗ thiếu ghi `[cần bổ sung: …]`), không bảo đảm qua được máy dò AI, không viết hộ bài học sinh phải nộp lấy điểm (skill chỉ ra chỗ nghe như máy rồi hỏi gợi ý để em tự viết lại).
 
@@ -61,6 +71,7 @@ Dán văn bản rồi nói một trong các câu:
 | Chỉ chấm điểm | "bài này có giống AI viết không?" |
 | Đoán AI nào viết | "bài này ChatGPT hay Gemini viết?" |
 | Soát văn bản hành chính, Đảng | "kiểm tra công văn này đúng mẫu chưa" |
+| Viết từ lời của bạn, để bớt bị bot báo | "tôi nói, bạn sắp lại", "bài này bị bot báo AI" |
 | Học cách tự sửa | "chỉ chỗ sai, giải thích để tôi tự sửa" |
 | Chuyển loại văn bản | "chuyển bài Facebook này thành thông báo của UBND xã" |
 | Viết theo chức vụ | "viết lại như Chủ tịch xã giao việc" |
@@ -112,7 +123,7 @@ humanizer-tieng-viet/
 │   ├── chuc-vu-xung-ho.md      chức vụ, quan hệ, đại từ nhân xưng
 │   ├── van-su-pham.md          giáo án, văn mẫu, nhận xét, sáng kiến
 │   ├── bai-dang-mxh.md         Facebook, X, Zalo
-│   ├── che-do.md               15 chế độ
+│   ├── che-do.md               16 chế độ
 │   ├── cham-diem.md, dau-hieu-nen-tang.md   chấm, truy nguồn, nhóm G, H
 │   ├── vi-du-mau.md, so-loi.md 17 ví dụ; sổ lỗi trợ lý hay lặp
 │   └── so-lieu-doi-chieu.md, nghien-cuu.md  số liệu và căn cứ
@@ -125,7 +136,7 @@ humanizer-tieng-viet/
 │   ├── word.py                 xuất, ghi file Word giữ định dạng
 │   ├── vanban.py               đọc file, tách câu (dùng chung)
 │   └── luat.json               nguồn duy nhất của mọi dấu hiệu
-└── evals/                      59 bài kiểm thử, không nằm trong gói cài
+└── evals/                      60 bài kiểm thử, không nằm trong gói cài
 
 humanizer-tieng-viet-gon/       bản gọn một file: mau.md là khung, SKILL.md do build.py sinh
 dist/                           gói đóng sẵn cho từng nền tảng

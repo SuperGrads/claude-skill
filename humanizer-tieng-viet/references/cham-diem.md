@@ -27,7 +27,7 @@ Dùng khi người dùng hỏi "bài này có giống AI không", "chấm xem", 
 Hai lần chấm một bài có thể lệch vài điểm, nên báo theo khoảng ("khoảng 55–60") và luôn kèm chỗ tìm thấy.
 <!-- /gon -->
 
-`python3 scripts/soat.py bai.txt` tính sẵn phần điểm từ ngữ máy thấy được; dấu hiệu phải đọc mới thấy thì cộng thêm bằng tay.
+`python3 scripts/soat.py bai.txt` tính sẵn phần điểm từ ngữ máy thấy được; dấu hiệu phải đọc mới thấy thì cộng thêm bằng tay. Chạy thêm `python3 scripts/may_do.py bai.txt`: bot nói bài giống văn qua skill hay giống văn chatbot. Ghi kết quả ấy thành một dòng riêng, đừng cộng vào điểm; đoạn khóa luận, đặc tả kỹ thuật hay bị bot báo nhầm.
 
 Chi tiết và số liệu cụ thể **không phải** bằng chứng người viết: AI được cấp dữ liệu cũng viết ra số cụ thể.
 

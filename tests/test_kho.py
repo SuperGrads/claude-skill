@@ -79,7 +79,7 @@ class Kho(unittest.TestCase):
         thieu = [g for g in giong.danh_sach() if not kho.theo_giong(g)[0]]
         self.assertEqual(thieu, ["KT-03"])  # phiếu thao tác: không được viết lại, nên không có đoạn mẫu
         self.assertIn("ĐOẠN MẪU", giong.lay("KT-01"))
-        self.assertIn("02 giờ 14", giong.lay("KT-01"))
+        self.assertIn("ĐOẠN MẪU, văn người viết", giong.lay("KT-01"))
 
     def test_tim_dung_loai(self):
         for hoi, ma in {
@@ -243,7 +243,7 @@ class Kho(unittest.TestCase):
             "công an, quân đội, chữa cháy": "đồn công an, công an phường, đơn vị bộ đội, doanh trại, đội cứu hỏa, PCCC",
             "chi bộ, Đảng": "đảng ủy, cấp ủy, huyện ủy, tỉnh ủy",
             "công đoàn, đoàn thể": "đoàn thanh niên, hội phụ nữ, hội nông dân, hội cựu chiến binh, mặt trận tổ quốc",
-            "xã, phường, thôn": "ủy ban xã, UBND xã, UBND phường, tổ dân phố, khu phố, xã Thọ Xuân, phường 5",
+            "xã, phường, thôn": "ủy ban xã, UBND xã, UBND phường, tổ dân phố, khu phố, xã Bình An, phường 5",
             "cơ quan nhà nước": "UBND tỉnh, UBND huyện, ủy ban tỉnh, cơ quan hành chính",
             "báo chí, xuất bản": "tòa soạn, nhà xuất bản, đài phát thanh, đài truyền hình, tòa báo",
             "văn hóa, du lịch, thể thao": "khách sạn, khu du lịch, bảo tàng, nhà văn hóa, sân vận động",
@@ -262,19 +262,19 @@ class Kho(unittest.TestCase):
                 self.assertIsNone(kho.moi_truong(viec))
 
     def test_ten_rieng_di_kem_van_la_ten_noi(self):
-        """"nhà máy nhiệt điện Nghi Sơn" vẫn chỉ là tên một nơi; thêm chuyện đã xảy ra thì mới tính là kể việc."""
-        for hoi, noi, cho in (("nhà máy nhiệt điện Nghi Sơn", "điện lực, năng lượng", "đúng"), ("trường THCS Xuân Giang", "trường học", "đúng"), ("Ủy ban nhân dân xã Thọ Xuân", "xã, phường, thôn", "đúng"),
-                              ("bệnh viện huyện Thọ Xuân", "bệnh viện, y tế", "đúng"), ("công ty cổ phần Sao Mai", "doanh nghiệp, thương mại", "đúng"), ("trạm biến áp 110kV Tĩnh Gia 2", "điện lực, năng lượng", "đúng"),
+        """"nhà máy nhiệt điện Sông Đá" vẫn chỉ là tên một nơi; thêm chuyện đã xảy ra thì mới tính là kể việc."""
+        for hoi, noi, cho in (("nhà máy nhiệt điện Sông Đá", "điện lực, năng lượng", "đúng"), ("trường THCS Hoa Mai", "trường học", "đúng"), ("Ủy ban nhân dân xã Bình An", "xã, phường, thôn", "đúng"),
+                              ("bệnh viện huyện Bình An", "bệnh viện, y tế", "đúng"), ("công ty cổ phần Sao Mai", "doanh nghiệp, thương mại", "đúng"), ("trạm biến áp 110kV Bình An 2", "điện lực, năng lượng", "đúng"),
                               ("nhà máy điện, rò nước ống áp lực", "điện lực, năng lượng", "đầu"), ("công ty nợ lương công nhân", "doanh nghiệp, thương mại", "đầu"),
                               ("máy biến áp ở trạm điện bị sét đánh", "điện lực, năng lượng", "giữa"), ("cháy tủ điện ở nhà máy", "nhà máy, an toàn lao động", "giữa"), ("quạt kêu to rồi dừng", None, ""),
-                              (unicodedata.normalize("NFD", "nhà máy nhiệt điện Nghi Sơn"), "điện lực, năng lượng", "đúng"), ("THCS Xuân Giang", "trường học", "đúng")):
+                              (unicodedata.normalize("NFD", "nhà máy nhiệt điện Sông Đá"), "điện lực, năng lượng", "đúng"), ("THCS Hoa Mai", "trường học", "đúng")):
             with self.subTest(hoi):
                 self.assertEqual(kho.tim_noi(hoi), (noi, cho))
 
     def test_go_ca_noi_ca_viec(self):
-        """Gõ "nhà máy nhiệt điện Nghi Sơn" thì đoạn của ngành điện phải đứng đầu, gõ thêm việc thì đoạn đúng việc ấy đứng đầu."""
+        """Gõ "nhà máy nhiệt điện Sông Đá" thì đoạn của ngành điện phải đứng đầu, gõ thêm việc thì đoạn đúng việc ấy đứng đầu."""
         ds = [d for m in kho.doc_kho(kho.THEM) if m["ma"] == "bao-cao-su-co" for d in kho._doan(m["chu"])]
-        ra = kho.gan_nhat(ds, "nhà máy nhiệt điện Nghi Sơn", 5)
+        ra = kho.gan_nhat(ds, "nhà máy nhiệt điện Sông Đá", 5)
         self.assertEqual([d["mt"] for d in ra], ["điện lực, năng lượng"] * 5)
         self.assertIn("ống áp lực", kho.gan_nhat([d for m in kho.doc_kho(kho.THEM) if m["ma"] == "bien-ban" for d in kho._doan(m["chu"])], "nhà máy điện, rò nước ống áp lực", 1)[0]["chu"])
         chu = chay("báo cáo thực tập", "--ve", "nhà máy nhiệt điện")[1]
@@ -335,6 +335,30 @@ class Kho(unittest.TestCase):
             ma, ra = chay("them", p, "--loai", "bao-cao-cong-tac", "-o", r)
             self.assertIn("giống AI", ra)
             self.assertFalse(os.path.exists(r))
+
+
+class ChiBatChuocVanThat(unittest.TestCase):
+    """Đoạn mẫu do AI soạn vẫn nằm trong kho, nhưng không đưa ra cho AI học giọng nữa."""
+    def test_mo_loai_nao_cung_chi_thay_van_that(self):
+        for x in kho.cac_loai():
+            with self.subTest(x["ma"]):
+                ra = chay(x["ma"])[1]
+                self.assertEqual([d["ten"] for d in x["doan"] if not d["that"] and d["chu"][:60] in ra], [])
+                self.assertIn("(văn thật)", ra)
+
+    def test_can_xem_bo_cuc_thi_van_mo_duoc(self):
+        x = next(x for x in kho.cac_loai() if x["ma"] == "bao-cao-su-co")
+        ra = chay("bao-cao-su-co", "--mau-ai")[1]
+        self.assertTrue(all(d["chu"][:60] in ra for d in x["doan"]))
+
+    def test_mo_giong(self):
+        import giong
+        for ma in giong.danh_sach():
+            that = [d for d in kho.theo_giong(ma)[1] if d["that"]]
+            ra = giong.lay(ma)
+            with self.subTest(ma):
+                if that:
+                    self.assertEqual([d["ten"] for d in kho.theo_giong(ma)[1] if not d["that"] and d["chu"][:60] in ra], [])
 
 
 if __name__ == "__main__":

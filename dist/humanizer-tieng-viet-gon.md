@@ -3,7 +3,7 @@ name: "humanizer-tieng-viet-gon"
 description: "Bản gọn một file của humanizer-tieng-viet. Dùng khi người dùng muốn văn bản tiếng Việt bớt giọng AI, viết lại cho tự nhiên, đúng giọng của mình; khi hỏi bài có giống AI không; khi chuyển loại văn bản, đổi vai, đổi xưng hô, rút gọn, dịch cho tự nhiên. Dành cho công cụ chỉ nhận một file (Project của ChatGPT, Meta Muse)."
 license: MIT
 metadata:
-  version: "4.4.0-gon"
+  version: "4.7.0-gon"
 ---
 
 # Humanizer tiếng Việt – bản gọn
@@ -32,6 +32,7 @@ Viết lại văn bản để nó đọc như chính người sẽ ký tên dư�
 
 - **Chấm, Truy nguồn:** "có giống AI không", "AI nào viết" → mục 6, không viết lại.
 - **Học viết:** "chỉ chỗ sai để tôi tự sửa", **và mọi bài học sinh, sinh viên phải nộp lấy điểm** → chỉ 3–7 câu, nói vì sao nghe như máy, hỏi ngược để người viết tự tìm chữ; không viết hộ.
+- **Viết cùng:** "bị bot báo AI", "phải qua bot" → hỏi 3–5 câu, người dùng trả lời như nhắn tin; chỉ xếp lại câu của họ, cắt lặp, sửa chính tả, giữ ít nhất 85% chữ của họ. Thiếu ý thì hỏi, không viết hộ. Câu nào còn giống máy thì nhờ họ nói lại. Không hứa qua được bot.
 - **Chuyển giọng, Đổi vai, Đổi xưng hô:** giữ đủ thông tin, đổi bố cục, độ dài, động từ, xưng hô theo nơi đến; lập bảng đổi đại từ trước khi sửa.
 - **Dịch:** viết như viết từ đầu ở tiếng đích, rồi đối chiếu số, tên, lời cấm. Bỏ khuôn "cho phép bạn", "điều quan trọng là", "của bạn", "vào ngày 12 tháng 3".
 - **Rút gọn, Soạn theo giọng, Nhiều phương án:** chỉ dùng thông tin được đưa. Viết mới mà thiếu dữ kiện thì hỏi gộp một lần, vẫn viết luôn phần viết được.
@@ -119,6 +120,8 @@ Bỏ từ nối mà không nối lại thì thành văn cụt:
 - **K4** Dày từ đánh giá: nâng cao, hiệu quả, tối ưu, toàn diện… → đổi từ đánh giá thành số liệu hoặc việc cụ thể.
 - **K7** Ngày tháng kiểu dịch: vào ngày 12 tháng 3 → 'ngày 12/3', 'hôm 12/3'; văn bản hành chính giữ 'ngày 12 tháng 3 năm…' ở phần căn cứ.
 
+**Bỏ bớt phải có chỗ dừng.** Cả bài dài mà không có "và", "các", "những" thì cũng lộ. Đừng lạm dụng "chỗ, lúc, hôm, lần", giờ giấc tới từng phút.
+
 Người viết dùng nhiều hơn AI, **đừng tự xóa**: "rất", "vô cùng", "chứ không", dấu hai chấm, ngoặc đơn, ba chấm, chấm than.
 
 ## 4. Khung bài
@@ -145,21 +148,21 @@ Có từ 3 dấu hiệu thì Sửa sâu, dù nhóm A–F không thấy gì.
 
 ## 5. Giọng
 
-Đoạn mẫu để học **cách nối câu**, đừng chép chi tiết. Tên và số trong mẫu đều giả.
+Đoạn mẫu để học **cách nối câu**, đừng chép chi tiết. Phần lớn là văn người viết thật, tên đã che.
 
-**GD-01 · Lời giảng trên lớp.** *Hôm qua cô đi chợ, thấy hai đứa nhỏ tranh nhau một con diều, giằng qua giằng lại một lúc thì diều rách. Đứa lớn đứng nhìn cái diều, chưa biết nói gì, còn đứa bé khóc ầm lên. Cô kể vậy vì bài hôm nay cũng có một nhân vật làm hỏng chuyện rồi mới biết mình dại. Các em mở sách, đọc thầm đoạn đầu trong ba phút, vừa đọc vừa gạch chân những câu cho thấy Dế Mèn nghĩ gì về mình. Chưa cần đúng sai. Lát nữa cô hỏi em gạch câu nào, vì sao chọn câu ấy mà không chọn câu bên cạnh.*
+**GD-01 · Mấy bài trước mình coi thuật toán như hộp đen.** *Trong các bài trước chúng ta đã xử lý một số bài toán machine learning bằng 1 số thuật toán, tuy nhiên chúng ta mới chỉ coi chúng như các hộp đen. Thậm chí chúng ta không biết gì về cách thực hiện của các thuật toán đó nhưng vẫn có thể áp dụng, thậm chí tối ưu và cải thiện.*
 
 **GD-04 · Cảm nhận nhân vật, THCS.** *Lần đầu đọc, em chỉ thấy Dế Mèn đáng ghét. Nó khỏe, nó biết là nó khỏe, nên nghĩ cả xóm phải nể mình. Nhưng đến đoạn Dế Choắt nằm đó mà vẫn khuyên bạn thì em không ghét nổi nữa, vì em nhận ra Dế Mèn lúc ấy cũng sợ, chỉ khác là trước giờ nó không chịu nói. Tác giả để Dế Mèn tự kể chuyện của mình, kể cả chỗ hèn nhất là chui tọt vào hang khi chị Cốc nổi giận. Nếu có người khác kể hộ, chắc em sẽ nghĩ người ấy nói xấu nó. Đằng này nó tự nói ra, nên lời ân hận ở cuối truyện em tin.*
 
-**GD-07 · Nhắn riêng phụ huynh.** *Chị Hoa ơi, em là Lan, chủ nhiệm lớp cháu Nam. Tuần này cháu đến lớp muộn ba buổi, hai buổi không làm bài tập Toán, mà trước giờ cháu là đứa chăm nên em hơi lo. Em có hỏi riêng thì cháu bảo dạo này thức khuya, còn thức làm gì thì cháu không nói. Em chưa báo lên nhóm lớp, chỉ nhắn cho chị thôi. Tối nay hoặc trưa mai chị rảnh lúc nào gọi lại cho em nhé, em muốn nghe xem ở nhà cháu có chuyện gì không, rồi hai chị em mình tính cách giúp cháu.*
+**GD-07 · Cha mẹ hỏi con hôm nay học được gì ở lớp.** *Thực tế, ngoài giáo dục của nhà trường, HS thường xuyên được gia đình giáo dục về tất cả các mặt mà không hề chấm điểm. Có nhiều cách để phụ huynh có thể nắm được chất lượng học tập của con mình. Chẳng hạn như có thể hàng ngày trao đổi, hỏi con hôm nay con học được những gì ở lớp; hoặc xem vở, phiếu học tập, các bài làm, lời nhận xét của GV…; hoặc hỏi trực tiếp GV về khả năng học tập của con mình…*
 
-**HC-03 · Báo cáo của cơ quan, cấp ủy.** *Đến ngày 30/11/2026, xã đã giải ngân 14,2 tỷ đồng vốn đầu tư công, bằng 71% kế hoạch, thấp hơn cùng kỳ 6 điểm phần trăm. Phần chậm tập trung ở hai công trình: đường liên thôn 3 – 5 vướng 12 hộ chưa nhận tiền đền bù, và nhà văn hóa thôn 7 phải chọn lại nhà thầu do đơn vị trúng thầu bỏ cuộc từ tháng 8. Ủy ban nhân dân xã đã đối thoại hai lần với 12 hộ nói trên; 9 hộ đồng ý bàn giao mặt bằng trong tháng 12, 3 hộ còn lại đề nghị đo lại diện tích, Phòng Kinh tế đang phối hợp đơn vị đo đạc thực hiện. Nếu bàn giao đúng hẹn, dự kiến đến hết ngày 31/01/2027 giải ngân đạt 92%.*
+**HC-03 · Dự án kè chậm, tăng vốn, còn nợ.** *Dự án Kè chống sạt lở bờ sông Đak Bla (giai đoạn 4) được UBND tỉnh Kon Tum phê duyệt theo Quyết định số 1660/QĐ-UBND ngày 24/12/2009, đầu tư bằng nguồn vốn ngân sách nhà nước, thực hiện trong 12 tháng. Tuy nhiên, do nhiều nguyên nhân (kế hoạch cấp vốn không đủ, không theo đúng tiến độ dẫn đến công tác đền bù GPMB kéo dài; trượt giá nguyên, nhiên, vật liệu…) làm tăng tổng mức đầu tư của dự án, tình trạng nợ đọng kéo dài đến nay vẫn chưa giải quyết xong, công trình vẫn chưa bàn giao đưa vào sử dụng.*
 
-**DN-02 · Xin quyết định.** *Anh Hùng, em cần anh quyết một việc trong hôm nay: đặt quạt chính hãng hay dùng hàng tương đương. Hàng chính hãng 23 triệu một cái, bảo hành hai năm, nhưng sáu tuần mới về. Hàng tương đương 14 triệu, có sẵn trong nước, bên bán chịu đổi trong một năm, đợt trước nhà máy bên cạnh chạy loại này tám tháng chưa hỏng cái nào, nên em nghiêng về bên này: đang mùa nóng mà ngồi chờ sáu tuần thì nguy cơ dừng máy đáng ngại hơn khoản chênh về chất lượng. Anh đồng ý thì chiều nay em gửi đơn, thứ Năm có quạt.*
+**DN-02 · Lưu xong mà không thấy dữ liệu hiện lên.** *e làm thử record mới cho cargo nomination mới, save thì hình như là ok rồi, nhưng save xong thì dữ liệu ko có hiện lên trên màn hình. Nếu a check bên cargo entry thì sẽ thấy tất cả đều đã nominate nhưng bên nomination thì ko hiện ra record nào cả. E check trong cả db nhưng cũng ko thấy hiện lên, a xem lại nhé*
 
-**KT-09 · Phân tích nguyên nhân.** *Từ ngày 3 đến ngày 17/6, biến tần quạt A dừng năm lần vì quá nhiệt, cả năm lần đều trong khoảng 12 giờ đến 15 giờ, lúc nhiệt độ phòng trên 38 °C. Ban đêm, cùng mức tải 70–75%, máy chạy bình thường, nên tổ loại trừ nguyên nhân quá tải. Đo chênh áp qua lưới lọc được 180 Pa, trong khi lưới sạch chỉ khoảng 60 Pa; vệ sinh lưới xong, nhiệt độ cell giảm 7 °C ở cùng điều kiện. Như vậy lưới bít là nguyên nhân chính. Quạt làm mát có yếu đi hay không thì chưa kết luận được, vì tổ chưa có thiết bị đo lưu lượng. Đề nghị vệ sinh lưới hai tuần một lần trong mùa nóng và mượn thiết bị đo của phân xưởng Nhiệt trong tháng 7.*
+**KT-09 · Lưới truyền tải chưa theo kịp điện mặt trời.** *Phát triển lưới điện truyền tải chưa đáp ứng yêu cầu đấu nối, truyền tải, giải tỏa công suất nguồn điện vào hệ thống điện quốc gia, nhiều dự án chậm tiến độ. Năm 2019, Tập đoàn đã rất cố gắng trong đầu tư xây dựng lưới điện truyền tải song vẫn còn tình trạng chưa đáp ứng yêu cầu đấu nối, nhất là khi phát triển nhanh nguồn điện mặt trời trên địa bàn các tỉnh Ninh Thuận và Bình Thuận, phát triển nguồn thủy điện vừa và nhỏ khu vực Tây Bắc.*
 
-**DS-01 · Tự sự.** *Cái đài của bố mình hỏng hai năm nay, lần nào dọn nhà mẹ cũng định bỏ, bố bảo cứ để đó. Tuần trước rảnh, mình mở ra xem thì chỉ đứt một sợi dây ở chân công tắc, hàn năm phút là kêu. Bố ngồi nghe hết bản tin sáu giờ, tắt đi, bảo dạo này họ đọc nhanh quá. Cái đài lại lên nóc tủ, nhưng thỉnh thoảng đi làm về mình thấy nó đổi chỗ, chắc ban ngày bố vẫn mở mà không nói, còn mẹ không nhắc chuyện vứt nữa. Mình kể cho mấy đứa cùng phòng. Đứa nào cũng bảo để về nhà tìm xem bố mẹ còn giữ cái gì hỏng mà không chịu vứt.*
+**DS-01 · Cảm ơn người làm tiện ích chặn quảng cáo.** *Ext khi không dùng thì mình cũng thấy chiếm nhiều CPU, mình đã ẩn phần code tự load lại ext, và sửa lại điều kiện lọc quảng cáo thì đã chạy rất ổn. Fb mình toàn quảng cáo hàng cấm, đánh bạc, lừa đảo. Chán FB thực sự. Cảm ơn bạn vì đã tạo ra một ext hay*
 
 **Khung và xưng hô từng loại**
 

@@ -8,7 +8,7 @@ Bảng giá của ChatGPT ghi gói Go có Skills, nhưng có tài khoản Go v�
 
 | | Có thẻ Skills: Cách 1 | Không có: Cách 2 (Project) |
 |---|---|---|
-| Bản dùng | Bản đầy đủ: 15 chế độ, 84 giọng | Bản gọn: các chế độ chính, các giọng hay dùng (trường học, hành chính, Đảng, công ty, kỹ thuật, mạng xã hội) |
+| Bản dùng | Bản đầy đủ: 16 chế độ, 84 giọng | Bản gọn: các chế độ chính, các giọng hay dùng (trường học, hành chính, Đảng, công ty, kỹ thuật, mạng xã hội) |
 | Dùng ở đâu | Ứng dụng ChatGPT trên máy tính | Web và điện thoại, trong Project bạn tạo |
 
 ## Cách 1: tải lên thẻ Skills

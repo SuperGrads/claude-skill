@@ -40,6 +40,13 @@ DON_VI = re.compile(r"\busd\b|(?:\d|nghìn|ngàn|triệu|tỷ|tỉ) đồng\b|\b
 # Từ đệm, từ nối kiểu nói: 99% bài người viết cùng thể loại, từ chừng ấy chữ trở lên, nằm dưới mức này (trên 1.000 chữ)
 KHAU_NGU = re.compile(r"(?<!\w)(?:mà|rồi|thì|hẳn|chứ|đâu|mấy|luôn|đấy|ấy)(?!\w)")
 TRAN_KHAU_NGU = {"mxh": ((250, 63), (150, 73), (80, 84)), "bao": ((150, 35),), "luan": ((150, 19), (80, 24))}
+# K9, K10: chữ thường ngày người viết nào cũng dùng (trên 1.000 chữ). 98% bài người viết cùng thể loại, từ chừng ấy chữ trở lên, nằm trên mức này
+CHU_THUONG = set("và các những của".split())
+SAN_CHU_THUONG = {"mxh": ((250, 7.6),), "bao": ((250, 10.3), (150, 8.3)), "luan": ((250, 11.4), (150, 12.9), (80, 8.5)), "hc": ((250, 28.3),)}
+# Tật của chính skill này: 99% bài người viết nằm dưới mức này; mốc giờ chính xác tới phút từ 3 lần thì chưa tới 1% bài
+TAT = re.compile(r"(?<!\w)(?:chỗ|lúc|hôm|lần)(?!\w)")
+TRAN_TAT = {"mxh": ((250, 20), (150, 31)), "bao": ((150, 16),), "luan": ((150, 13), (80, 14)), "hc": ((250, 6),)}
+GIO_PHUT = re.compile(r"(?<!\d)\d{1,2} ?(?:giờ|h|:) ?\d{2}(?![\d/])")
 TU_DEM = "hẳn|ngay|luôn|khá|cứ|đúng|thật|thực sự|hoàn toàn|cực kỳ|vô cùng|hết sức".split("|")
 # Hai dòng đầu luôn đưa riêng ra đọc: người lướt chỉ thấy chừng này
 DAU_BAI = 35
@@ -244,6 +251,35 @@ def _khau_ngu(t, f, moc):
     return ra
 
 
+def _san(t, f, moc, giong):
+    """Sạch quá mức cũng lộ: thiếu chữ thường, và tật riêng của skill."""
+    moc, n, ra = "hc" if (giong or "").upper()[:2] in ("HC", "DG") else moc, f["n"], []
+    w = v.chu(t)
+    if n >= 150 or moc == "luan":
+        k = 1000 * sum(x in CHU_THUONG for x in w) / max(1, n)
+        san = next((x for dai, x in SAN_CHU_THUONG.get(moc, ()) if n >= dai), 0)
+        if k < san:
+            khong = [x for x in ("và", "các", "những", "của") if x not in w]
+            ra.append({"ma": "K9", "mo_ta": f"THIẾU CHỮ THƯỜNG: {k:.0f} chữ 'và, các, những, của' trên 1.000 chữ; 98% bài người viết trên {san:.0f}" + (f". Cả bài không có: {', '.join(khong)}" if khong else "")
+                       + ". Nối lại hai ý vốn đi đôi, trả số nhiều về chỗ nói nhiều thứ; đừng rắc cho đủ số"})
+    tat, tran = 1000 * len(TAT.findall(t.lower())) / max(1, n), next((x for dai, x in TRAN_TAT.get(moc, ()) if n >= dai), 1e9)
+    gio = GIO_PHUT.findall(t.lower())
+    if tat > tran or n >= 150 and len(gio) >= 3 and moc in ("mxh", "bao"):
+        ly = ([f"{len(TAT.findall(t.lower()))} chữ 'chỗ, lúc, hôm, lần'"] if tat > tran else []) + ([f"{len(gio)} mốc giờ tới từng phút"] if len(gio) >= 3 else [])
+        ra.append({"ma": "K10", "mo_ta": "TẬT CỦA CHÍNH SKILL: " + ", ".join(ly) + ". Gọi thẳng tên sự việc; giờ giấc không quyết định gì thì nói 'rạng sáng', 'sáng nay'"})
+    return ra
+
+
+# "not X. It's Y", "not because X. Because Y", "is X, not Y.": một lần thì người viết hay dùng, từ hai lần là khuôn
+DOI_LAP_ANH = re.compile(r"\b(?:is|are|was|were|it's|that's|you're|we're|they're|he's|she's|i'm|isn't|aren't|wasn't|weren't)(?<=n't)? ?(?:(?<=n't )|not )[^.!?\n]{2,140}[.!]\s+(?:it|they|that|this|you|he|she|we)(?:'s|'re| is| are)\b(?! not\b|n't)"
+                         r"|\bnot because [^.!?\n]{2,120}[.!]\s+because\b|\b(?:is|are|'s|'re) [^.!?,;\n]{2,70}, not (?:an? |the )?[a-z' -]{2,40}[.!](?=\s|$)")
+
+
+def _doi_lap_anh(t):
+    c = [" ".join(m.group(0).split())[:90] for m in DOI_LAP_ANH.finditer(re.sub("[‘’]", "'", t.lower()))]
+    return [{"ma": "EN17", "mo_ta": f"NOT X, THEN Y {len(c)} lần, hai vế nằm ở hai câu: " + " | ".join(c[:3]) + ". Giữ nhiều nhất một, còn lại nói thẳng vế sau"}] if len(c) >= 2 else []
+
+
 def _nhip_anh(f):
     ra, d, c = [], f["dai"], f["dem"]
     if len(d) >= 5 and f["cv"] < 0.20:
@@ -330,8 +366,9 @@ def soat(t, giong=None, md=False, truoc=()):
     if f["n"] and moc in MOC:
         lech = _nhip_viet(f, moc) + _khuon(doan) + _so_lieu(sach, f, moc, giong) + _khau_ngu(sach, f, moc) + lech
     elif f["n"] and moc == "en":
-        lech = _nhip_anh(f) + lech
+        lech = _nhip_anh(f) + _doi_lap_anh(sach) + lech
     if viet:
+        lech += _san(sach, f, moc, giong)
         lech = _de_hieu_lam(sach, mo_dau, giong.upper().startswith("DS") if giong else moc == "mxh") + lech
     lech += so_bai_truoc(sach, truoc)
     chan = [f"{x['ma']} {x['ten'][0].lower() + x['ten'][1:]}" for x in dau_hieu if x["muc"] == "kt" and x["ma"] not in KHONG_CHAN]

@@ -45,6 +45,8 @@ Cột số là AI dùng gấp mấy lần người, ở báo / khóa luận / b�
 | K6 | **"này" liên tục:** điều này, giải pháp này, hệ thống này (*yếu*) | 1,7 / 2,0 / 1,4 | Gọi lại tên, dùng đó, ấy, hoặc lược. |
 | K7 | **Ngày tháng kiểu dịch:** "vào ngày 12 tháng 3" | trên 100 / 2 / trên 100 | *ngày 12/3*, *hôm 12/3*. Phần căn cứ của văn bản hành chính vẫn ghi đủ "ngày 12 tháng 3 năm…". |
 | K8 | **Khuôn dịch:** "cho phép người dùng…", "Bằng cách…" đầu câu, "cung cấp khả năng" (*yếu*) | 2,2 / 0,9 / 2,3 | *Phần mềm cho phép chấm bài trên điện thoại* → *Phần mềm chấm bài được trên điện thoại.* Dấu hiệu này tăng 2,4 lần khi AI **sửa** bài của người. |
+| K9 | **Sạch quá mức:** cả bài gần như không có "và, các, những, của" | 98% bài người viết trên mức sàn | Nối lại hai ý vốn đi đôi, trả số nhiều về nơi nói nhiều thứ. Đừng rắc cho đủ số. |
+| K10 | **Tật của chính skill:** "chỗ, lúc, hôm, lần" dày, giờ giấc tới từng phút | gấp 4–5 lần người | Gọi thẳng tên sự việc; *rạng sáng*, *sáng nay* thay cho *4 giờ 23 phút*, trừ báo cáo cần giờ chính xác. |
 
 Văn bản hành chính, văn bản Đảng dùng K1, K2, K4 theo quy ước: không tính.
 

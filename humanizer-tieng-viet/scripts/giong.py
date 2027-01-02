@@ -42,13 +42,13 @@ def lay(ma):
     ma = ma.upper()
     ten, khoi = _khoi()[ma]
     t = _doc(ten)
-    ra = [khoi]
+    ra = [khoi + "\n\n(Dòng Mẫu chỉ để xem xưng hô và độ dài; câu chữ thì theo đoạn văn người viết bên dưới.)" if "**Mẫu" in khoi else khoi]
     for m in re.finditer(r"(?ms)^## (?:Dấu hiệu AI|Quy ước không phải giọng AI|Đặc điểm của văn bản thật|Quy tắc an toàn).*?(?=^## |^---|\Z)", t):
         ra.append(m.group(0).strip())
     loai, doan = kho.theo_giong(ma)
     if doan:
-        chon = doan[:2] + [d for d in reversed(doan[2:]) if d["that"]][:2]  # hai đoạn trong file loại, hai đoạn văn thật cùng giọng
-        ra.append("ĐOẠN MẪU (học cách nối câu, không chép chi tiết)\n" + "\n\n".join(f"### {d['ten']}\n\n{d['chu']}" for d in chon))
+        chon = [d for d in reversed(doan) if d["that"]][:3] or doan[:2]  # văn người thật; giọng nào chưa có thì mới dùng đoạn AI soạn
+        ra.append(("ĐOẠN MẪU, văn người viết (học cách nối câu, không chép chi tiết)" if chon[0]["that"] else "ĐOẠN MẪU do AI soạn, giọng này chưa có văn thật (chỉ xem bố cục, đừng bắt chước câu chữ)") + "\n" + "\n\n".join(f"### {d['ten']}\n\n{d['chu']}" for d in chon))
     if loai:
         ra.append("Kho cho giọng này, có thêm đoạn mẫu và cách đi bài: " + "; ".join(f"python3 scripts/kho.py {x['ma']}" for x in loai))
     m = re.search(rf"(?ms)^## [^\n]*\b{ma}\b[^\n]*\n.*?(?=^## |^---|\Z)", _doc("vi-du-mau.md"))

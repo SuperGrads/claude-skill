@@ -71,6 +71,8 @@ Mục *yếu*: chỉ sửa khi cùng đoạn có từ hai dấu hiệu khác. Gi
 | K6 | 'này' lặp lại liên tục (*yếu*) · 1,7 / 2,0 / 1,4 | Gọi lại tên sự vật, dùng đó, ấy, hoặc lược |
 | K7 | Ngày tháng kiểu dịch: vào ngày 12 tháng 3 · trên 100 / 2,0 / trên 100 | 'ngày 12/3', 'hôm 12/3'; văn bản hành chính giữ 'ngày 12 tháng 3 năm…' ở phần căn cứ |
 | K8 | Khuôn dịch: cho phép người dùng…, bằng cách…, cung cấp khả năng (*yếu*) · 2,2 / 0,9 / 2,3 | 'Phần mềm cho phép giáo viên chấm bài' → 'Phần mềm chấm bài được' |
+| K9 | Sạch quá mức: thiếu và, các, những, của | Nối lại hai ý vốn đi đôi, trả số nhiều về nơi nói nhiều thứ; đừng rắc cho đủ số |
+| K10 | Tật của chính skill: chỗ, lúc, hôm, lần; giờ tới từng phút | Gọi thẳng tên sự việc; giờ giấc không quyết định gì thì nói 'rạng sáng', 'sáng nay' |
 
 ## Khung bài: từ 3 dấu hiệu thì Sửa sâu
 
